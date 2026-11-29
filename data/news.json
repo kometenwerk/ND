@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T12:54:26.179Z",
+ "stand": "2026-11-29T10:15:06.738Z",
  "gepusht": [
   "investitionsgipfel-berlin-nvidia",
   "afd-hackerangriff",
@@ -98,8 +98,8 @@
   "aerzte-ohne-grenzen-tote-gaza"
  ],
  "wetter": {
-  "stand": "2026-11-27T21:13:03.762Z",
-  "morgenTag": "Samstag",
+  "stand": "2026-11-29T10:15:06.738Z",
+  "morgenTag": "Montag",
   "orte": [
    {
     "name": "Hamburg",
@@ -109,246 +109,168 @@
     "jetzt": {
      "grad": -1,
      "code": 3,
-     "gefuehlt": -5,
-     "wind": 13,
-     "windAus": 131,
-     "feuchte": 75,
-     "druck": 1031,
+     "gefuehlt": -7,
+     "wind": 19,
+     "windAus": 144,
+     "feuchte": 78,
+     "druck": 1024,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
-     "code": 3,
-     "max": 4,
-     "min": -1,
-     "regen": 3,
-     "menge": 0,
-     "wind": 13,
-     "windAus": 86,
-     "uv": 1.1,
-     "auf": "08:06",
-     "unter": "16:08"
-    },
-    "morgen": {
-     "datum": "2026-11-28",
-     "code": 3,
+     "datum": "2026-11-29",
+     "code": 61,
      "max": 1,
      "min": -2,
-     "regen": 0,
+     "regen": 73,
+     "menge": 0.2,
+     "wind": 21,
+     "windAus": 145,
+     "uv": 0.8,
+     "auf": "08:10",
+     "unter": "16:06"
+    },
+    "morgen": {
+     "datum": "2026-11-30",
+     "code": 61,
+     "max": 5,
+     "min": 1,
+     "regen": 25,
      "menge": 0,
-     "wind": 18,
-     "windAus": 129,
-     "uv": 1.1,
-     "auf": "08:08",
-     "unter": "16:07"
+     "wind": 9,
+     "windAus": 186,
+     "uv": 0.9,
+     "auf": "08:11",
+     "unter": "16:05"
     },
     "tage": [
-     {
-      "datum": "2026-11-27",
-      "code": 3,
-      "max": 4,
-      "min": -1,
-      "regen": 3,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 86,
-      "uv": 1.1,
-      "auf": "08:06",
-      "unter": "16:08"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 3,
-      "max": 1,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 18,
-      "windAus": 129,
-      "uv": 1.1,
-      "auf": "08:08",
-      "unter": "16:07"
-     },
      {
       "datum": "2026-11-29",
       "code": 61,
       "max": 1,
       "min": -2,
-      "regen": 61,
-      "menge": 1.4,
-      "wind": 18,
+      "regen": 73,
+      "menge": 0.2,
+      "wind": 21,
       "windAus": 145,
-      "uv": 0.6,
+      "uv": 0.8,
       "auf": "08:10",
       "unter": "16:06"
      },
      {
       "datum": "2026-11-30",
-      "code": 3,
+      "code": 61,
       "max": 5,
       "min": 1,
-      "regen": 32,
+      "regen": 25,
       "menge": 0,
       "wind": 9,
-      "windAus": 195,
-      "uv": 1.1,
+      "windAus": 186,
+      "uv": 0.9,
       "auf": "08:11",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-01",
       "code": 3,
-      "max": 5,
-      "min": 1,
-      "regen": 3,
+      "max": 4,
+      "min": 0,
+      "regen": 5,
       "menge": 0,
-      "wind": 8,
-      "windAus": 171,
-      "uv": 0.9,
+      "wind": 10,
+      "windAus": 160,
+      "uv": 1,
       "auf": "08:13",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-02",
       "code": 61,
-      "max": 6,
-      "min": 1,
-      "regen": 47,
-      "menge": 0.9,
-      "wind": 10,
-      "windAus": 202,
-      "uv": 0.1,
+      "max": 10,
+      "min": 2,
+      "regen": 69,
+      "menge": 1.3,
+      "wind": 14,
+      "windAus": 204,
+      "uv": 0.6,
       "auf": "08:14",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-03",
       "code": 61,
-      "max": 8,
-      "min": 2,
-      "regen": 51,
-      "menge": 0.9,
+      "max": 10,
+      "min": 4,
+      "regen": 73,
+      "menge": 1.7,
       "wind": 10,
-      "windAus": 274,
-      "uv": 0.8,
+      "windAus": 304,
+      "uv": 1,
       "auf": "08:16",
       "unter": "16:03"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 3,
+      "max": 6,
+      "min": 2,
+      "regen": 3,
+      "menge": 0,
+      "wind": 11,
+      "windAus": 246,
+      "uv": 1,
+      "auf": "08:17",
+      "unter": "16:02"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 3,
+      "max": 3,
+      "min": 0,
+      "regen": 18,
+      "menge": 0,
+      "wind": 12,
+      "windAus": 237,
+      "uv": 0.9,
+      "auf": "08:18",
+      "unter": "16:02"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 0,
-      "code": 1,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 0,
-      "code": 2,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 1,
-      "code": 2,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 1,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 0,
-      "code": 2,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
@@ -361,24 +283,102 @@
       "zeit": "18:00",
       "grad": 0,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "19:00",
-      "grad": -1,
+      "grad": 0,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "20:00",
-      "grad": -1,
+      "grad": 0,
+      "code": 3,
+      "regen": 25
+     },
+     {
+      "zeit": "21:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 50
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 60
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 25
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
-      "zeit": "21:00",
-      "grad": -1,
+      "zeit": "07:00",
+      "grad": 3,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 51,
       "regen": 0
      }
     ]
@@ -389,79 +389,53 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 0,
+     "grad": -3,
      "code": 3,
-     "gefuehlt": -4,
-     "wind": 9,
-     "windAus": 102,
-     "feuchte": 69,
-     "druck": 1029,
+     "gefuehlt": -8,
+     "wind": 15,
+     "windAus": 128,
+     "feuchte": 68,
+     "druck": 1028,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
+     "datum": "2026-11-29",
      "code": 3,
-     "max": 0,
-     "min": -2,
+     "max": -1,
+     "min": -5,
      "regen": 0,
      "menge": 0,
-     "wind": 14,
-     "windAus": 73,
-     "uv": 1.2,
-     "auf": "07:48",
-     "unter": "15:59"
+     "wind": 18,
+     "windAus": 131,
+     "uv": 0.9,
+     "auf": "07:51",
+     "unter": "15:57"
     },
     "morgen": {
-     "datum": "2026-11-28",
+     "datum": "2026-11-30",
      "code": 3,
-     "max": 1,
-     "min": -3,
-     "regen": 0,
+     "max": 2,
+     "min": -1,
+     "regen": 3,
      "menge": 0,
-     "wind": 17,
-     "windAus": 107,
-     "uv": 1.2,
-     "auf": "07:49",
-     "unter": "15:58"
+     "wind": 11,
+     "windAus": 165,
+     "uv": 0.6,
+     "auf": "07:52",
+     "unter": "15:57"
     },
     "tage": [
      {
-      "datum": "2026-11-27",
-      "code": 3,
-      "max": 0,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 14,
-      "windAus": 73,
-      "uv": 1.2,
-      "auf": "07:48",
-      "unter": "15:59"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 3,
-      "max": 1,
-      "min": -3,
-      "regen": 0,
-      "menge": 0,
-      "wind": 17,
-      "windAus": 107,
-      "uv": 1.2,
-      "auf": "07:49",
-      "unter": "15:58"
-     },
-     {
       "datum": "2026-11-29",
       "code": 3,
-      "max": 0,
-      "min": -4,
-      "regen": 2,
+      "max": -1,
+      "min": -5,
+      "regen": 0,
       "menge": 0,
-      "wind": 16,
-      "windAus": 129,
-      "uv": 1,
+      "wind": 18,
+      "windAus": 131,
+      "uv": 0.9,
       "auf": "07:51",
       "unter": "15:57"
      },
@@ -469,89 +443,181 @@
       "datum": "2026-11-30",
       "code": 3,
       "max": 2,
-      "min": 0,
-      "regen": 20,
+      "min": -1,
+      "regen": 3,
       "menge": 0,
-      "wind": 8,
-      "windAus": 173,
-      "uv": 1.2,
+      "wind": 11,
+      "windAus": 165,
+      "uv": 0.6,
       "auf": "07:52",
       "unter": "15:57"
      },
      {
       "datum": "2026-12-01",
       "code": 3,
-      "max": 2,
-      "min": -1,
-      "regen": 2,
+      "max": 3,
+      "min": 0,
+      "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 164,
+      "wind": 9,
+      "windAus": 157,
       "uv": 1.2,
       "auf": "07:54",
       "unter": "15:56"
      },
      {
       "datum": "2026-12-02",
-      "code": 2,
-      "max": 2,
-      "min": -2,
-      "regen": 11,
+      "code": 3,
+      "max": 5,
+      "min": 0,
+      "regen": 49,
       "menge": 0,
-      "wind": 7,
-      "windAus": 187,
-      "uv": 1.1,
+      "wind": 9,
+      "windAus": 188,
+      "uv": 1.2,
       "auf": "07:55",
       "unter": "15:55"
      },
      {
       "datum": "2026-12-03",
       "code": 61,
-      "max": 4,
-      "min": -2,
-      "regen": 35,
-      "menge": 0.3,
-      "wind": 7,
-      "windAus": 258,
-      "uv": 0.8,
+      "max": 7,
+      "min": 2,
+      "regen": 57,
+      "menge": 0.6,
+      "wind": 9,
+      "windAus": 279,
+      "uv": 1.1,
       "auf": "07:57",
       "unter": "15:55"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 3,
+      "max": 5,
+      "min": 2,
+      "regen": 0,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 261,
+      "uv": 0.8,
+      "auf": "07:58",
+      "unter": "15:54"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 3,
+      "max": 4,
+      "min": 1,
+      "regen": 13,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 251,
+      "uv": 1,
+      "auf": "07:59",
+      "unter": "15:53"
      }
     ],
     "stunden": [
      {
+      "zeit": "11:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
       "zeit": "22:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 0,
-      "code": 2,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 0,
-      "code": 2,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
@@ -563,104 +629,38 @@
      },
      {
       "zeit": "05:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 0,
-      "code": 2,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
+      "grad": -1,
+      "code": 1,
+      "regen": 3
      },
      {
       "zeit": "10:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
       "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": -2,
-      "code": 1,
+      "code": 2,
       "regen": 0
      }
     ]
@@ -674,89 +674,63 @@
      "grad": -1,
      "code": 3,
      "gefuehlt": -5,
-     "wind": 10,
-     "windAus": 66,
+     "wind": 6,
+     "windAus": 104,
      "feuchte": 78,
-     "druck": 1017,
+     "druck": 1016,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
-     "code": 77,
-     "max": 0,
-     "min": -1,
-     "regen": 85,
-     "menge": 0.2,
-     "wind": 11,
-     "windAus": 52,
-     "uv": 1,
-     "auf": "07:47",
-     "unter": "16:08"
-    },
-    "morgen": {
-     "datum": "2026-11-28",
+     "datum": "2026-11-29",
      "code": 3,
-     "max": 0,
-     "min": -2,
+     "max": 1,
+     "min": -4,
      "regen": 0,
      "menge": 0,
-     "wind": 13,
-     "windAus": 88,
-     "uv": 1.4,
-     "auf": "07:48",
+     "wind": 10,
+     "windAus": 125,
+     "uv": 1.1,
+     "auf": "07:50",
      "unter": "16:07"
     },
+    "morgen": {
+     "datum": "2026-11-30",
+     "code": 3,
+     "max": 2,
+     "min": 0,
+     "regen": 3,
+     "menge": 0,
+     "wind": 10,
+     "windAus": 188,
+     "uv": 0.6,
+     "auf": "07:51",
+     "unter": "16:06"
+    },
     "tage": [
-     {
-      "datum": "2026-11-27",
-      "code": 77,
-      "max": 0,
-      "min": -1,
-      "regen": 85,
-      "menge": 0.2,
-      "wind": 11,
-      "windAus": 52,
-      "uv": 1,
-      "auf": "07:47",
-      "unter": "16:08"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 3,
-      "max": 0,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 88,
-      "uv": 1.4,
-      "auf": "07:48",
-      "unter": "16:07"
-     },
      {
       "datum": "2026-11-29",
       "code": 3,
       "max": 1,
-      "min": -3,
-      "regen": 8,
+      "min": -4,
+      "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 132,
-      "uv": 1,
+      "wind": 10,
+      "windAus": 125,
+      "uv": 1.1,
       "auf": "07:50",
       "unter": "16:07"
      },
      {
       "datum": "2026-11-30",
-      "code": 66,
-      "max": 3,
-      "min": 1,
-      "regen": 18,
-      "menge": 0.2,
-      "wind": 7,
-      "windAus": 185,
-      "uv": 1.2,
+      "code": 3,
+      "max": 2,
+      "min": 0,
+      "regen": 3,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 188,
+      "uv": 0.6,
       "auf": "07:51",
       "unter": "16:06"
      },
@@ -765,185 +739,211 @@
       "code": 3,
       "max": 3,
       "min": 0,
-      "regen": 2,
+      "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 177,
+      "wind": 8,
+      "windAus": 176,
       "uv": 1.3,
       "auf": "07:53",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-02",
-      "code": 2,
-      "max": 2,
-      "min": -2,
-      "regen": 12,
+      "code": 61,
+      "max": 5,
+      "min": 0,
+      "regen": 60,
       "menge": 0,
-      "wind": 8,
-      "windAus": 193,
+      "wind": 10,
+      "windAus": 191,
       "uv": 1.3,
       "auf": "07:54",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-03",
+      "code": 61,
+      "max": 6,
+      "min": 1,
+      "regen": 68,
+      "menge": 1.8,
+      "wind": 8,
+      "windAus": 265,
+      "uv": 1.3,
+      "auf": "07:55",
+      "unter": "16:04"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 45,
+      "max": 5,
+      "min": 0,
+      "regen": 1,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 252,
+      "uv": 0.5,
+      "auf": "07:57",
+      "unter": "16:04"
+     },
+     {
+      "datum": "2026-12-05",
       "code": 3,
       "max": 3,
       "min": 0,
-      "regen": 35,
+      "regen": 13,
       "menge": 0,
       "wind": 7,
-      "windAus": 235,
+      "windAus": 225,
       "uv": 1.2,
-      "auf": "07:55",
-      "unter": "16:04"
+      "auf": "07:58",
+      "unter": "16:03"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": -1,
-      "code": 2,
+      "grad": -2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": -1,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 0,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 0,
-      "code": 0,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 0,
-      "code": 0,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 0,
-      "code": 0,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 0,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": -1,
-      "code": 0,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": -1,
-      "code": 0,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": -1,
-      "code": 0,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": -1,
-      "code": 0,
+      "grad": 0,
+      "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "06:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -953,229 +953,151 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": -1,
-     "code": 0,
-     "gefuehlt": -4,
-     "wind": 8,
-     "windAus": 122,
-     "feuchte": 76,
-     "druck": 1021,
+     "grad": 2,
+     "code": 3,
+     "gefuehlt": -3,
+     "wind": 18,
+     "windAus": 140,
+     "feuchte": 68,
+     "druck": 1017,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
-     "code": 71,
-     "max": 2,
-     "min": -3,
-     "regen": 0,
-     "menge": 0.1,
-     "wind": 9,
-     "windAus": 85,
-     "uv": 1.5,
-     "auf": "08:07",
-     "unter": "16:32"
+     "datum": "2026-11-29",
+     "code": 61,
+     "max": 3,
+     "min": 1,
+     "regen": 94,
+     "menge": 4.8,
+     "wind": 20,
+     "windAus": 137,
+     "uv": 0.7,
+     "auf": "08:10",
+     "unter": "16:30"
     },
     "morgen": {
-     "datum": "2026-11-28",
-     "code": 3,
-     "max": 3,
-     "min": -2,
-     "regen": 0,
-     "menge": 0,
-     "wind": 19,
-     "windAus": 133,
-     "uv": 1.5,
-     "auf": "08:08",
-     "unter": "16:31"
+     "datum": "2026-11-30",
+     "code": 51,
+     "max": 6,
+     "min": 3,
+     "regen": 20,
+     "menge": 0.4,
+     "wind": 17,
+     "windAus": 140,
+     "uv": 0.9,
+     "auf": "08:11",
+     "unter": "16:29"
     },
     "tage": [
      {
-      "datum": "2026-11-27",
-      "code": 71,
-      "max": 2,
-      "min": -3,
-      "regen": 0,
-      "menge": 0.1,
-      "wind": 9,
-      "windAus": 85,
-      "uv": 1.5,
-      "auf": "08:07",
-      "unter": "16:32"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 3,
-      "max": 3,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 19,
-      "windAus": 133,
-      "uv": 1.5,
-      "auf": "08:08",
-      "unter": "16:31"
-     },
-     {
       "datum": "2026-11-29",
-      "code": 51,
-      "max": 4,
-      "min": 2,
-      "regen": 86,
-      "menge": 1.1,
+      "code": 61,
+      "max": 3,
+      "min": 1,
+      "regen": 94,
+      "menge": 4.8,
       "wind": 20,
       "windAus": 137,
-      "uv": 0.9,
+      "uv": 0.7,
       "auf": "08:10",
       "unter": "16:30"
      },
      {
       "datum": "2026-11-30",
-      "code": 45,
-      "max": 5,
-      "min": 0,
-      "regen": 3,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 143,
-      "uv": 1.2,
+      "code": 51,
+      "max": 6,
+      "min": 3,
+      "regen": 20,
+      "menge": 0.4,
+      "wind": 17,
+      "windAus": 140,
+      "uv": 0.9,
       "auf": "08:11",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-01",
       "code": 3,
-      "max": 5,
-      "min": -1,
-      "regen": 3,
+      "max": 6,
+      "min": 2,
+      "regen": 0,
       "menge": 0,
-      "wind": 16,
-      "windAus": 142,
-      "uv": 1.4,
+      "wind": 18,
+      "windAus": 143,
+      "uv": 1.3,
       "auf": "08:12",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-02",
-      "code": 80,
-      "max": 7,
+      "code": 61,
+      "max": 6,
       "min": 1,
-      "regen": 51,
-      "menge": 9.4,
-      "wind": 20,
-      "windAus": 163,
-      "uv": 1,
+      "regen": 67,
+      "menge": 7.4,
+      "wind": 16,
+      "windAus": 148,
+      "uv": 0.2,
       "auf": "08:14",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-03",
-      "code": 51,
-      "max": 7,
-      "min": 3,
-      "regen": 29,
-      "menge": 3,
-      "wind": 18,
-      "windAus": 269,
-      "uv": 1.2,
+      "code": 55,
+      "max": 6,
+      "min": 1,
+      "regen": 51,
+      "menge": 8.8,
+      "wind": 11,
+      "windAus": 111,
+      "uv": 1.3,
       "auf": "08:15",
       "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 45,
+      "max": 6,
+      "min": 0,
+      "regen": 4,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 75,
+      "uv": 1.2,
+      "auf": "08:16",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 0,
+      "max": 4,
+      "min": -1,
+      "regen": 2,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 117,
+      "uv": 1.2,
+      "auf": "08:18",
+      "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 0,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -1,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 0,
-      "code": 0,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 1,
-      "code": 2,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 2,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
@@ -1183,47 +1105,125 @@
       "zeit": "14:00",
       "grad": 3,
       "code": 3,
-      "regen": 0
+      "regen": 6
      },
      {
       "zeit": "15:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
+      "grad": 2,
+      "code": 53,
+      "regen": 14
      },
      {
       "zeit": "16:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
+      "grad": 2,
+      "code": 53,
+      "regen": 27
      },
      {
       "zeit": "17:00",
       "grad": 2,
-      "code": 3,
-      "regen": 0
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "18:00",
       "grad": 2,
-      "code": 3,
-      "regen": 0
+      "code": 55,
+      "regen": 77
      },
      {
       "zeit": "19:00",
       "grad": 2,
-      "code": 3,
-      "regen": 0
+      "code": 53,
+      "regen": 94
      },
      {
       "zeit": "20:00",
       "grad": 2,
       "code": 3,
-      "regen": 0
+      "regen": 93
      },
      {
       "zeit": "21:00",
-      "grad": 2,
+      "grad": 3,
+      "code": 3,
+      "regen": 82
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 67
+     },
+     {
+      "zeit": "23:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 46
+     },
+     {
+      "zeit": "00:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "01:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 2
+     },
+     {
+      "zeit": "02:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
       "code": 3,
       "regen": 0
      }
@@ -1237,76 +1237,50 @@
     "jetzt": {
      "grad": 1,
      "code": 3,
-     "gefuehlt": -3,
-     "wind": 5,
-     "windAus": 56,
-     "feuchte": 81,
-     "druck": 1016,
+     "gefuehlt": -2,
+     "wind": 6,
+     "windAus": 152,
+     "feuchte": 78,
+     "druck": 1014,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
-     "code": 3,
-     "max": 2,
-     "min": -2,
-     "regen": 0,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 32,
-     "uv": 1.5,
-     "auf": "07:56",
-     "unter": "16:28"
+     "datum": "2026-11-29",
+     "code": 61,
+     "max": 3,
+     "min": 0,
+     "regen": 73,
+     "menge": 0.6,
+     "wind": 6,
+     "windAus": 143,
+     "uv": 1.1,
+     "auf": "07:59",
+     "unter": "16:27"
     },
     "morgen": {
-     "datum": "2026-11-28",
-     "code": 2,
-     "max": 3,
-     "min": -1,
-     "regen": 0,
+     "datum": "2026-11-30",
+     "code": 61,
+     "max": 4,
+     "min": 1,
+     "regen": 18,
      "menge": 0,
-     "wind": 10,
-     "windAus": 78,
+     "wind": 5,
+     "windAus": 191,
      "uv": 1.5,
-     "auf": "07:58",
-     "unter": "16:27"
+     "auf": "08:00",
+     "unter": "16:26"
     },
     "tage": [
      {
-      "datum": "2026-11-27",
-      "code": 3,
-      "max": 2,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 32,
-      "uv": 1.5,
-      "auf": "07:56",
-      "unter": "16:28"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 2,
-      "max": 3,
-      "min": -1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 78,
-      "uv": 1.5,
-      "auf": "07:58",
-      "unter": "16:27"
-     },
-     {
       "datum": "2026-11-29",
       "code": 61,
-      "max": 2,
-      "min": -1,
-      "regen": 63,
-      "menge": 2.1,
-      "wind": 8,
-      "windAus": 118,
+      "max": 3,
+      "min": 0,
+      "regen": 73,
+      "menge": 0.6,
+      "wind": 6,
+      "windAus": 143,
       "uv": 1.1,
       "auf": "07:59",
       "unter": "16:27"
@@ -1316,197 +1290,223 @@
       "code": 61,
       "max": 4,
       "min": 1,
-      "regen": 42,
-      "menge": 0.3,
-      "wind": 3,
-      "windAus": 45,
-      "uv": 0.5,
+      "regen": 18,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 191,
+      "uv": 1.5,
       "auf": "08:00",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-01",
-      "code": 45,
-      "max": 4,
+      "code": 3,
+      "max": 5,
       "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 104,
-      "uv": 1.4,
+      "wind": 5,
+      "windAus": 153,
+      "uv": 1.3,
       "auf": "08:02",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-02",
-      "code": 3,
-      "max": 6,
-      "min": 1,
-      "regen": 26,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 159,
-      "uv": 0.9,
+      "code": 45,
+      "max": 4,
+      "min": 2,
+      "regen": 43,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 210,
+      "uv": 1.5,
       "auf": "08:03",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-03",
       "code": 61,
-      "max": 5,
-      "min": 2,
-      "regen": 46,
-      "menge": 0.2,
-      "wind": 5,
-      "windAus": 97,
+      "max": 7,
+      "min": 4,
+      "regen": 43,
+      "menge": 1.5,
+      "wind": 9,
+      "windAus": 332,
       "uv": 1.4,
       "auf": "08:04",
+      "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 3,
+      "max": 4,
+      "min": -1,
+      "regen": 1,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 29,
+      "uv": 1.3,
+      "auf": "08:06",
+      "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 3,
+      "max": 2,
+      "min": -1,
+      "regen": 8,
+      "menge": 0,
+      "wind": 3,
+      "windAus": 142,
+      "uv": 1.3,
+      "auf": "08:07",
       "unter": "16:24"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
       "grad": 1,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 2,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 3,
-      "code": 1,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 3,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 3,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 3,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 2,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 1,
-      "code": 0,
-      "regen": 0
+      "grad": 2,
+      "code": 3,
+      "regen": 23
      },
      {
       "zeit": "19:00",
-      "grad": 1,
-      "code": 0,
-      "regen": 0
+      "grad": 2,
+      "code": 61,
+      "regen": 38
      },
      {
       "zeit": "20:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 65
      },
      {
       "zeit": "21:00",
-      "grad": 0,
-      "code": 1,
+      "grad": 1,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 70
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 8
+     },
+     {
+      "zeit": "04:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 5
+     },
+     {
+      "zeit": "05:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 8
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 8
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 8
+     },
+     {
+      "zeit": "08:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 45,
       "regen": 0
      }
     ]
@@ -1517,79 +1517,53 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 0,
-     "code": 2,
+     "grad": 1,
+     "code": 3,
      "gefuehlt": -3,
-     "wind": 4,
-     "windAus": 31,
-     "feuchte": 86,
+     "wind": 6,
+     "windAus": 180,
+     "feuchte": 72,
      "druck": 996,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
-     "code": 71,
-     "max": 1,
-     "min": 0,
-     "regen": 8,
-     "menge": 0,
-     "wind": 8,
-     "windAus": 13,
+     "datum": "2026-11-29",
+     "code": 61,
+     "max": 3,
+     "min": -2,
+     "regen": 73,
+     "menge": 0.7,
+     "wind": 6,
+     "windAus": 172,
      "uv": 1.3,
-     "auf": "07:49",
-     "unter": "16:31"
+     "auf": "07:52",
+     "unter": "16:30"
     },
     "morgen": {
-     "datum": "2026-11-28",
-     "code": 2,
-     "max": 3,
-     "min": -1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 11,
-     "windAus": 115,
-     "uv": 1.6,
-     "auf": "07:50",
-     "unter": "16:31"
+     "datum": "2026-11-30",
+     "code": 61,
+     "max": 4,
+     "min": 2,
+     "regen": 85,
+     "menge": 0.6,
+     "wind": 4,
+     "windAus": 168,
+     "uv": 0.5,
+     "auf": "07:53",
+     "unter": "16:30"
     },
     "tage": [
-     {
-      "datum": "2026-11-27",
-      "code": 71,
-      "max": 1,
-      "min": 0,
-      "regen": 8,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 13,
-      "uv": 1.3,
-      "auf": "07:49",
-      "unter": "16:31"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 2,
-      "max": 3,
-      "min": -1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 11,
-      "windAus": 115,
-      "uv": 1.6,
-      "auf": "07:50",
-      "unter": "16:31"
-     },
      {
       "datum": "2026-11-29",
       "code": 61,
       "max": 3,
-      "min": -1,
-      "regen": 67,
-      "menge": 0.4,
+      "min": -2,
+      "regen": 73,
+      "menge": 0.7,
       "wind": 6,
       "windAus": 172,
-      "uv": 1.2,
+      "uv": 1.3,
       "auf": "07:52",
       "unter": "16:30"
      },
@@ -1597,199 +1571,225 @@
       "datum": "2026-11-30",
       "code": 61,
       "max": 4,
-      "min": 1,
-      "regen": 66,
-      "menge": 1.8,
-      "wind": 3,
-      "windAus": 175,
-      "uv": 1.2,
+      "min": 2,
+      "regen": 85,
+      "menge": 0.6,
+      "wind": 4,
+      "windAus": 168,
+      "uv": 0.5,
       "auf": "07:53",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-01",
       "code": 45,
-      "max": 4,
-      "min": 1,
+      "max": 5,
+      "min": 0,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 156,
-      "uv": 1.6,
+      "wind": 5,
+      "windAus": 182,
+      "uv": 1.2,
       "auf": "07:54",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-02",
-      "code": 45,
-      "max": 4,
-      "min": -1,
-      "regen": 7,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 183,
-      "uv": 1.3,
+      "code": 61,
+      "max": 6,
+      "min": 2,
+      "regen": 44,
+      "menge": 0.4,
+      "wind": 6,
+      "windAus": 178,
+      "uv": 1.6,
       "auf": "07:56",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-03",
-      "code": 45,
-      "max": 5,
-      "min": -2,
-      "regen": 33,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 224,
+      "code": 61,
+      "max": 8,
+      "min": 6,
+      "regen": 59,
+      "menge": 3.2,
+      "wind": 5,
+      "windAus": 202,
       "uv": 1.2,
       "auf": "07:57",
       "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 45,
+      "max": 7,
+      "min": 0,
+      "regen": 2,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 91,
+      "uv": 1.3,
+      "auf": "07:58",
+      "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 45,
+      "max": 3,
+      "min": -1,
+      "regen": 7,
+      "menge": 0,
+      "wind": 3,
+      "windAus": 164,
+      "uv": 0.9,
+      "auf": "07:59",
+      "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 1,
+      "grad": 0,
       "code": 2,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 2,
-      "code": 2,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 2,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 2,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 3,
-      "code": 0,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 2,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 1,
-      "code": 0,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
       "grad": 1,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 1,
-      "code": 0,
-      "regen": 0
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "20:00",
-      "grad": 0,
-      "code": 0,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 18
      },
      {
       "zeit": "21:00",
-      "grad": 0,
-      "code": 0,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "22:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 53
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 80
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 63
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 60
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 58
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 53
+     },
+     {
+      "zeit": "06:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "07:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "08:00",
+      "grad": 2,
+      "code": 51,
+      "regen": 23
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 8
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 3
      }
     ]
    },
@@ -1799,136 +1799,202 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": -1,
+     "grad": -2,
      "code": 3,
-     "gefuehlt": -4,
-     "wind": 7,
-     "windAus": 67,
+     "gefuehlt": -5,
+     "wind": 6,
+     "windAus": 122,
      "feuchte": 90,
-     "druck": 963,
+     "druck": 965,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-11-27",
+     "datum": "2026-11-29",
      "code": 77,
      "max": 0,
-     "min": -1,
-     "regen": 5,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 49,
-     "uv": 1.1,
-     "auf": "07:37",
-     "unter": "16:24"
-    },
-    "morgen": {
-     "datum": "2026-11-28",
-     "code": 3,
-     "max": 1,
-     "min": -2,
+     "min": -3,
      "regen": 0,
      "menge": 0,
-     "wind": 12,
-     "windAus": 90,
-     "uv": 1.7,
-     "auf": "07:38",
-     "unter": "16:24"
+     "wind": 13,
+     "windAus": 117,
+     "uv": 1.5,
+     "auf": "07:40",
+     "unter": "16:23"
+    },
+    "morgen": {
+     "datum": "2026-11-30",
+     "code": 61,
+     "max": 3,
+     "min": 0,
+     "regen": 58,
+     "menge": 2.2,
+     "wind": 5,
+     "windAus": 94,
+     "uv": 0.1,
+     "auf": "07:41",
+     "unter": "16:22"
     },
     "tage": [
      {
-      "datum": "2026-11-27",
+      "datum": "2026-11-29",
       "code": 77,
       "max": 0,
-      "min": -1,
-      "regen": 5,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 49,
-      "uv": 1.1,
-      "auf": "07:37",
-      "unter": "16:24"
-     },
-     {
-      "datum": "2026-11-28",
-      "code": 3,
-      "max": 1,
-      "min": -2,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 12,
-      "windAus": 90,
-      "uv": 1.7,
-      "auf": "07:38",
-      "unter": "16:24"
-     },
-     {
-      "datum": "2026-11-29",
-      "code": 48,
-      "max": 0,
-      "min": -4,
-      "regen": 14,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 119,
-      "uv": 1.4,
+      "wind": 13,
+      "windAus": 117,
+      "uv": 1.5,
       "auf": "07:40",
       "unter": "16:23"
      },
      {
       "datum": "2026-11-30",
-      "code": 71,
-      "max": 2,
-      "min": -1,
-      "regen": 45,
+      "code": 61,
+      "max": 3,
+      "min": 0,
+      "regen": 58,
       "menge": 2.2,
       "wind": 5,
-      "windAus": 346,
-      "uv": 1.2,
+      "windAus": 94,
+      "uv": 0.1,
       "auf": "07:41",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-01",
       "code": 45,
-      "max": -1,
-      "min": -3,
-      "regen": 1,
+      "max": 2,
+      "min": -2,
+      "regen": 0,
       "menge": 0,
       "wind": 5,
-      "windAus": 129,
-      "uv": 1.6,
+      "windAus": 99,
+      "uv": 1.7,
       "auf": "07:42",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-02",
       "code": 45,
-      "max": 1,
+      "max": 0,
       "min": -3,
-      "regen": 3,
+      "regen": 31,
       "menge": 0,
       "wind": 5,
-      "windAus": 143,
+      "windAus": 162,
       "uv": 1.6,
       "auf": "07:44",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-03",
-      "code": 3,
+      "code": 61,
       "max": 3,
-      "min": -3,
-      "regen": 37,
-      "menge": 0,
-      "wind": 3,
-      "windAus": 154,
-      "uv": 0.6,
+      "min": -1,
+      "regen": 82,
+      "menge": 3.3,
+      "wind": 5,
+      "windAus": 199,
+      "uv": 0.2,
       "auf": "07:45",
       "unter": "16:21"
+     },
+     {
+      "datum": "2026-12-04",
+      "code": 45,
+      "max": 2,
+      "min": -1,
+      "regen": 13,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 75,
+      "uv": 1.5,
+      "auf": "07:46",
+      "unter": "16:21"
+     },
+     {
+      "datum": "2026-12-05",
+      "code": 45,
+      "max": 1,
+      "min": -1,
+      "regen": 7,
+      "menge": 0,
+      "wind": 3,
+      "windAus": 111,
+      "uv": 0.7,
+      "auf": "07:47",
+      "unter": "16:20"
      }
     ],
     "stunden": [
+     {
+      "zeit": "11:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
      {
       "zeit": "22:00",
       "grad": -1,
@@ -1937,154 +2003,88 @@
      },
      {
       "zeit": "23:00",
-      "grad": -1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": -1,
+      "grad": 0,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "01:00",
-      "grad": -1,
+      "grad": 0,
       "code": 3,
-      "regen": 0
+      "regen": 13
      },
      {
       "zeit": "02:00",
-      "grad": -1,
+      "grad": 1,
       "code": 3,
-      "regen": 0
+      "regen": 13
      },
      {
       "zeit": "03:00",
-      "grad": -1,
+      "grad": 1,
       "code": 3,
-      "regen": 0
+      "regen": 23
      },
      {
       "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 35
      },
      {
       "zeit": "05:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 38
      },
      {
       "zeit": "06:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "07:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 55
      },
      {
       "zeit": "08:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 58
      },
      {
       "zeit": "09:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
+      "grad": 2,
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "10:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": -2,
-      "code": 2,
-      "regen": 0
+      "grad": 2,
+      "code": 61,
+      "regen": 45
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 0 und 4 Grad.",
-   "Die Vorhersage für morgen, Samstag: im Norden und Osten bewölkt, im Süden und Westen teils bewölkt.",
-   "Die Temperaturen erreichen dann 0 bis 3 Grad.",
-   "Am wärmsten wird es in Köln mit 3 Grad.",
+   "Heute liegen die Höchstwerte zwischen -1 und 3 Grad.",
+   "Die Vorhersage für morgen, Montag: im Norden und Osten bewölkt, im Süden und Westen leichter Regen.",
+   "Die Temperaturen erreichen dann 2 bis 6 Grad.",
+   "Am wärmsten wird es in Köln mit 6 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Samstag",
+   "tag": "Montag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2092,19 +2092,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 1,
+       "grad": 5,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 1,
+       "grad": 4,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 1,
+       "grad": 5,
        "regen": 0
       }
      ]
@@ -2115,7 +2115,7 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 1,
+       "grad": 2,
        "regen": 0
       },
       {
@@ -2127,36 +2127,13 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 0,
+       "grad": 3,
        "regen": 0
       }
      ]
     },
     {
      "name": "Leipzig",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 0,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 1,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 1,
-       "regen": -0.1
-      }
-     ]
-    },
-    {
-     "name": "Köln",
      "je": [
       {
        "name": "ICON",
@@ -2179,25 +2156,48 @@
      ]
     },
     {
-     "name": "Frankfurt",
+     "name": "Köln",
      "je": [
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 3,
+       "grad": 6,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 3,
+       "grad": 6,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 3,
+       "grad": 5,
+       "regen": 0.5
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 5,
        "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
+       "grad": 5,
+       "regen": 0.4
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 4,
+       "regen": 0.2
       }
      ]
     },
@@ -2207,20 +2207,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 3,
-       "regen": 0
+       "grad": 4,
+       "regen": 0.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 3,
-       "regen": 0
+       "grad": 4,
+       "regen": 1.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 3,
-       "regen": 0
+       "regen": 1.5
       }
      ]
     },
@@ -2230,28 +2230,38 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 1,
-       "regen": 0
+       "grad": 3,
+       "regen": 2.7
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 1,
-       "regen": 0
+       "regen": 4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 0,
-       "regen": 0.1
+       "grad": 2,
+       "regen": 2.4
       }
      ]
     }
    ],
    "spanneGrad": 2,
-   "uneinigRegen": null,
+   "uneinigRegen": {
+    "ort": "Stuttgart",
+    "nass": [
+     "GFS",
+     "ECMWF"
+    ],
+    "trocken": [
+     "ICON"
+    ]
+   },
    "saetze": [
-    "Für Köln gehen die Modelle am weitesten auseinander: zwischen 2 und 4 Grad."
+    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 1 und 3 Grad.",
+    "Und in Stuttgart erwartet GFS und ECMWF Regen, ICON dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2259,19 +2269,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 0 und 4 Grad. Die Vorhersage für morgen, S",
-   "d": "69398f7d11.mp3",
-   "l": 18.95,
-   "s": [
-    0.25,
-    3.68,
-    10.09,
-    13.54,
-    16.22
-   ]
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2474,6 +2472,374 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "bsw-parteitag-afd-streit",
+   "rubrik": "Deutschland",
+   "zeit": "2026-11-29T10:02:27.000Z",
+   "aktualisiert": "aktualisiert um 11:15 Uhr",
+   "titel": "BSW-Parteitag beschließt Kurs zur Zusammenarbeit mit der AfD",
+   "vorspann": "Auf einem Bundesparteitag in Dresden hat sich das Bündnis Sahra Wagenknecht mehrheitlich für eine punktuelle Zusammenarbeit mit der AfD ausgesprochen. Nach der Ablehnung eines Antrags zur strikten Abgrenzung traten mehrere Parteimitglieder aus.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Auf dem Bundesparteitag in Dresden lehnte das BSW einen Antrag ab, jegliche Zusammenarbeit mit der AfD auszuschließen. Damit setzte sich der Kurs von Parteigründerin Sahra Wagenknecht durch.",
+    "Das Vorgehen erlaubt punktuelle Absprachen und gemeinsame Anträge bei inhaltlichen Überschneidungen auf parlamentarischer Ebene, schließt Regierungskoalitionen mit der AfD jedoch aus.",
+    "Nach der Abstimmung traten mehrere Funktionäre und Delegierte aus der Partei aus, darunter Mitgründer Klaus Ernst und die Berliner Co-Vorsitzende Josephine Thyrêt.",
+    "Vertreter anderer Parteien wie Grünen-Fraktionschefin Britta Haßelmann kritisierten den Beschluss scharf. Am 8. Dezember steht in Sachsen-Anhalt die Wahl des Ministerpräsidenten an."
+   ],
+   "einig": [
+    [
+     "Auf dem Bundesparteitag in Dresden wurde ein Antrag auf vollständige Abgrenzung von der AfD abgelehnt.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Nach dem Votum traten Parteimitglieder, darunter Klaus Ernst, aus dem BSW aus.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Sahra Wagenknecht befürwortet punktuelle parlamentarische Zusammenarbeit bei Sachfragen, schließt Koalitionen aber aus.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "In Sachsen-Anhalt stimmten AfD und BSW bereits gemeinsam bei Sachfragen im Landtag ab.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob BSW-Vorstandsmitglied Christian Leye in der Partei verbleibt, ist laut Tagesschau/ARD noch offen."
+   ],
+   "positionen": [
+    [
+     "Sahra Wagenknecht (BSW-Gründungsmitglied)",
+     "Befürwortet punktuelle Sachabstimmungen und konkrete Vereinbarungen mit der AfD, um eigene politische Forderungen durchzusetzen, lehnt aber Regierungskoalitionen ab.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Fabio De Masi (BSW-Parteivorsitzender)",
+     "Hält eine strikte Brandmauer zur AfD für gescheitert und befürwortet sachbezogene parlamentarische Initiativen.",
+     "Deutsche Welle"
+    ],
+    [
+     "Christian Leye (stellvertretender BSW-Vorsitzender)",
+     "Lehnt jegliche Zusammenarbeit ab und sieht die AfD als politischen Gegner, mit dem keine Absprachen getroffen werden dürfen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Klaus Ernst (ehemaliges BSW-Gründungsmitglied)",
+     "Lehnt den Kurs der Annäherung an die AfD ab und begründet damit seinen Parteiaustritt.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Britta Haßelmann (Vorsitzende Grünen-Bundestagsfraktion)",
+     "Kritisiert den Beschluss und erklärt, das BSW verlasse damit das Spektrum demokratischer Parteien.",
+     "Deutschlandfunk"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von Vertretern der AfD zum Parteitagsbeschluss sowie von weiteren im Bundestag vertretenen Parteien wie SPD, CDU/CSU oder FDP.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "28.11.26, 21:06",
+     "fokus": "Parteitagsverlauf und Austritte",
+     "text": "Der Bericht hebt die Auseinandersetzungen im Saal und die Rededuelle hervor. Er beleuchtet die parlamentarische Vorgeschichte in Sachsen-Anhalt und vorherige Konflikte in Thüringen und Brandenburg.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 8,
+      "minuten": 4,
+      "woerter": 748,
+      "satzlaenge": 13,
+      "langeWoerter": 29
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "29.11.26, 11:02",
+     "fokus": "Kritik anderer Parteien",
+     "text": "Die Meldung konzentriert sich auf die politische Reaktion der Grünen-Fraktionsspitze im Bundestag auf das BSW-Parteitagsvotum.",
+     "url": "https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "28.11.26, 15:33",
+     "fokus": "Wagenknecht-Interview und Hintergründe",
+     "text": "Der Schwerpunkt liegt auf den Aussagen von Sahra Wagenknecht zu ihren Gesprächen mit AfD-Politikern. Zudem wird auf die Vorfälle rund um das Magazin Compact und personelle Austritte eingegangen.",
+     "url": "https://www.zdfheute.de/politik/deutschland/interview-sahra-wagenknecht-bsw-parteitag-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 695,
+      "satzlaenge": 19,
+      "langeWoerter": 35
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "28.11.26, 18:45",
+     "fokus": "Parteiführung und Wahlen",
+     "text": "Der Beitrag beleuchtet die Rolle von Fabio De Masi und Amira Mohamed Ali an der BSW-Spitze. Er setzt die Debatte in den Kontext der anstehenden Landtagswahlen und der Ministerpräsidentenwahl in Sachsen-Anhalt.",
+     "url": "https://www.dw.com/de/bsw-hat-sahra-wagenknechts-partei-noch-eine-zukunft-bsw-hat-sahra-wagenknechts-partei-noch-eine-zukunft/a-80084272?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 434,
+      "satzlaenge": 21,
+      "langeWoerter": 35
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Fokus auf Führungskräfte",
+     "Während Tagesschau und ZDFheute primär Wagenknecht zitieren, geht die Deutsche Welle ausführlich auf Aussagen der Parteivorsitzenden De Masi und Mohamed Ali ein."
+    ],
+    [
+     "Erwähnung des Treffens mit Chrupalla",
+     "ZDFheute berichtet detailliert über ein persönliches Gespräch zwischen Wagenknecht und AfD-Chef Chrupalla im Saarland, das in den anderen Texten nicht erwähnt wird."
+    ],
+    [
+     "Reaktionen außerhalb der Partei",
+     "Ausschließlich der Deutschlandfunk zitiert eine direkte Stellungnahme aus einer anderen Bundestagsfraktion (Grüne)."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Delegierte des BSW sowie Parteigründerin Sahra Wagenknecht",
+    "was": "Beschluss über punktuelle Zusammenarbeit mit der AfD",
+    "wann": "28. November 2026",
+    "wo": "Dresden, Sachsen",
+    "wie": "Mehrheitsentscheid gegen einen Abgrenzungsantrag nach kontroverser Parteitagsdebatte",
+    "warum": "Befürworter wollen parlamentarische Mehrheiten für eigene Vorhaben nutzen, so Sahra Wagenknecht",
+    "quellenlage": "Berichte von Tagesschau, ZDFheute, Deutscher Welle und Deutschlandfunk"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Auf dem Bundesparteitag des Bündnisses Soziale Gerechtigkeit und Wirtschaftliche Vernunft (BSW) in Dresden haben die Delegierten über den künftigen Umgang mit der AfD entschieden. Ein Antrag, der jegliche Zusammenarbeit mit der Partei ausschließen sollte, erhielt im Saal keine Mehrheit. Stattdessen setzte sich der von Parteigründerin Sahra Wagenknecht befürwortete Kurs durch. Dieser sieht vor, bei inhaltlichen Übereinstimmungen auf parlamentarischer Ebene punktuell mit der AfD abzustimmen.",
+      "Die Entscheidung führte unmittelbar vor Ort zu Protesten und Austritten aus der Partei. Unter anderem erklärten das Gründungsmitglied Klaus Ernst und weitere Delegierte noch während der Versammlung ihren Austritt. Einige Parteimitglieder gaben ihren Schritt über das Saalmikrofon bekannt, andere verfassten Erklärungen schriftlich. Laut Tagesschau/ARD unterzeichneten dreißig Mitglieder noch auf dem Parteitag eine gemeinsame Austrittserklärung.",
+      "Der Parteitag war von intensiven Auseinandersetzungen geprägt. Die Tagesschau berichtete über Buhrufe, Pfiffe und Unterbrechungen der Aussprache durch die Versammlungsleitung. Das BSW steht offiziell inzwischen für „Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft“, nachdem es zuvor den Namen seiner Gründerin trug. Über die künftige strategische Ausrichtung gegenüber der AfD herrscht in den Reihen der Delegierten Uneinigkeit."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der beschlossene Kurs wird von Befürwortern als „Magdeburger Weg“ bezeichnet. Parteigründerin Sahra Wagenknecht erläuterte das Vorgehen in Interviews. Demnach schließt die Partei Koalitionen oder eine formale Tolerierung einer AfD-geführten Landesregierung aus. Nach Angaben von ZDFheute und Tagesschau hält Wagenknecht jedoch gemeinsame Anträge, Sachabstimmungen und schriftliche Vereinbarungen zu konkreten Projekten für vertretbar. Zu den genannten Beispielen zählten beitragsfreie Kitas, friedenspolitische Initiativen und eine Reform des öffentlich-rechtlichen Rundfunks.",
+      "Wagenknecht bestätigte zudem im Gespräch mit dem ZDF ein Treffen mit AfD-Bundeschef Tino Chrupalla nach der Landtagswahl in Sachsen-Anhalt. Das Treffen habe im Saarland stattgefunden. Dabei sei besprochen worden, wie man sich im Parlament zueinander aufstelle. Geheimabsprachen habe es laut ihren Worten nicht gegeben. Die Parteiführung um die Vorsitzenden Amira Mohamed Ali und Fabio De Masi wirbt nach Angaben der Deutschen Welle für Zusammenhalt. De Masi befürwortete Sachabsprachen ebenfalls, etwa bei parlamentarischen Untersuchungsausschüssen.",
+      "Die innerparteilichen Kritiker wiesen diesen Weg zurück. Der stellvertretende Bundesvorsitzende Christian Leye erklärte laut Deutscher Welle, die Partei weiche mit diesem Kurs von ihrem Gründungskonsens ab. Er bezeichnete die AfD als politischen Gegner. Laut ZDFheute trat neben Klaus Ernst auch die Berliner Co-Landesvorsitzende Josephine Thyrêt aus dem BSW aus. Leye selbst ließ seine politische Zukunft in der Partei laut ARD zunächst offen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Ausgangspunkt der Debatte ist die Situation im Landtag von Sachsen-Anhalt nach der Wahl im September 2026. Dort verfügt die AfD über 39 Sitze und stellt die stärkste Fraktion, verfehlt die absolute Mehrheit jedoch um drei Mandate. Die Parteien CDU, SPD, Grüne und Linke stellen zusammen ebenfalls 39 Abgeordnete. Das BSW ist mit fünf Mandaten vertreten und besitzt damit eine ausschlaggebende Rolle bei Abstimmungen.",
+      "In Sachsen-Anhalt hatten BSW-Abgeordnete bereits zuvor mehrfach gemeinsam mit der AfD gestimmt. Nach Berichten von Tagesschau und ZDFheute wurde ein AfD-Politiker zum Landtagspräsidenten mitgewählt und ein gemeinsamer Antrag gegen Waffenlieferungen an die Ukraine verabschiedet. Zudem stimmten beide Fraktionen für die Beitragsfreiheit in Kindertagesstätten. Der Verfassungsschutz stuft den AfD-Landesverband in Sachsen-Anhalt seit 2023 als gesichert rechtsextremistisch ein.",
+      "Parteiinterne Austritte begleiteten das BSW bereits zuvor. Nach Angaben der Tagesschau kam es in Thüringen und Brandenburg im Vorfeld von Regierungsbildungen zu Austritten auf Landesebene. Bei den Landtagswahlen im Jahr 2026 erzielte die Partei lediglich in Sachsen-Anhalt den Einzug ins Parlament. Im Jahr 2027 stehen fünf weitere Wahlen zu Landtagen in westdeutschen Bundesländern an."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Bundesparteitag ist das oberste Beschlussorgan einer deutschen Partei. Delegierte, die von den Untergliederungen gewählt werden, stimmen dort über Grundsatzprogramme, Anträge und Satzungsänderungen ab. Parteitagsbeschlüsse legen fest, welche politischen Leitlinien die Parteiführung und die Mandatsträger bei ihrer parlamentarischen Arbeit verfolgen sollen.",
+      "Als sogenannte „Brandmauer“ wird in der bundesdeutschen Politik die Absprache parlamentarischer Parteien bezeichnet, weder Absprachen noch Koalitionen mit Kräften an den politischen Rändern einzugehen. Bei Landtagswahlen gilt in der Regel eine Fünf-Prozent-Hürde. Eine Partei zieht nur dann in Fraktionsstärke in ein Landesparlament ein, wenn sie mindestens fünf Prozent der abgegebenen Zweitstimmen erhält."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Aus anderen politischen Parteien folgte deutliche Kritik an dem Beschluss. Die Vorsitzende der Grünen-Fraktion im Bundestag, Britta Haßelmann, erklärte laut Deutschlandfunk gegenüber der Nachrichtenagentur dpa, das BSW habe sich damit aus dem Spektrum der demokratischen Parteien in Deutschland verabschiedet.",
+      "Sahra Wagenknecht wies die Einwände zurück und verteidigte die Linie in Medieninterviews. Sie bezeichnete formale Abgrenzungsdebatten als wirkungslos für die politische Arbeit. Wenn eigene Vorhaben für die Bevölkerung durchsetzbar seien, müsse man parlamentarische Mehrheiten auch nutzen. Gleichzeitig betonte sie gegenüber dem ZDF, rechtsextremistische Positionen innerhalb der AfD weiterhin abzulehnen und deren Kandidaten nicht aktiv ins Amt des Ministerpräsidenten zu wählen."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Im Landtag von Sachsen-Anhalt steht am 8. Dezember 2026 die Wahl des Ministerpräsidenten an. Für die AfD kandidiert Ulrich Siegmund. Laut Deutscher Welle planen die BSW-Abgeordneten, sich bei diesem Wahlgang zu enthalten. Wagenknecht plädierte nach ZDF-Angaben weiterhin für die Wahl eines parteilosen Regierungschefs. Die Bundespartei blickt zudem auf die fünf anstehenden Landtagswahlen im Jahr 2027."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "September 2026",
+     "Die AfD gewinnt die Landtagswahl in Sachsen-Anhalt, woraufhin es zu parlamentarischen Kooperationen mit dem BSW kommt."
+    ],
+    [
+     "28. November 2026",
+     "Der BSW-Bundesparteitag beginnt in Dresden mit Debatten über den Kurs zur AfD."
+    ],
+    [
+     "2023",
+     "Der Verfassungsschutz stuft den AfD-Landesverband Sachsen-Anhalt als gesichert rechtsextremistisch ein."
+    ],
+    [
+     "September 2026",
+     "Bei der Landtagswahl in Sachsen-Anhalt wird die AfD stärkste Kraft; das BSW zieht mit fünf Abgeordneten ein."
+    ],
+    [
+     "Oktober 2026",
+     "BSW-Fraktionsmitglieder nehmen an einem Treffen des Magazins Compact mit AfD-Politikern teil."
+    ],
+    [
+     "28. November 2026",
+     "Der BSW-Parteitag in Dresden votiert gegen ein striktes Kooperationsverbot mit der AfD; es folgen Parteiaustritte."
+    ],
+    [
+     "29. November 2026",
+     "Grünen-Fraktionschefin Haßelmann kritisiert die BSW-Entscheidung öffentlich."
+    ],
+    [
+     "8. Dezember 2026",
+     "Im Landtag von Sachsen-Anhalt ist die Wahl des neuen Ministerpräsidenten angesetzt."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Sahra Wagenknecht",
+     "bildunterschrift": "Sahra Wagenknecht, Gründungsmitglied des BSW, warb auf dem Parteitag für eine punktuelle Sachzusammenarbeit."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Fabio De Masi",
+     "bildunterschrift": "Fabio De Masi, Co-Vorsitzender des BSW, hält strikte Abgrenzungsbeschlüsse gegenüber der AfD für wirkungslos."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Klaus Ernst",
+     "bildunterschrift": "Klaus Ernst, Gründungsmitglied des BSW, erklärte nach der Abstimmung seinen Parteiaustritt."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Internationales Congress Center Dresden",
+     "bildunterschrift": "In Dresden fand der Bundesparteitag des BSW statt, auf dem über die künftige Ausrichtung beraten wurde."
+    }
+   ],
+   "ort": {
+    "name": "Dresden, Deutschland"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "dossier": {
+    "slug": "bsw-parteitag-afd",
+    "titel": "BSW-Parteitag und Kurs zur AfD"
+   },
+   "bildInfo": {
+    "titel": "2014-09-11 - Sahra Wagenknecht MdB - 8301.jpg",
+    "beschreibung": "Sahra Wagenknecht (* 16. Juli 1969 in Jena als Sarah Wagenknecht)[2] ist eine deutsche Politikerin der Partei Die Linke, promovierte Volkswirtin und Publizistin.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg/1280px-2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
+    "urheber": "Sven Teschke",
+    "lizenz": "CC BY-SA 3.0 de",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "art": "person",
+    "suchbegriff": "Sahra Wagenknecht politician",
+    "bildunterschrift": "Die Politikerin Sahra Wagenknecht, deren Partei BSW über den Umgang mit der AfD berät.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "2014-09-11 - Sahra Wagenknecht MdB - 8301.jpg",
+     "beschreibung": "Sahra Wagenknecht (* 16. Juli 1969 in Jena als Sarah Wagenknecht)[2] ist eine deutsche Politikerin der Partei Die Linke, promovierte Volkswirtin und Publizistin.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg/1280px-2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
+     "urheber": "Sven Teschke",
+     "lizenz": "CC BY-SA 3.0 de",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "art": "person",
+     "suchbegriff": "Sahra Wagenknecht politician",
+     "bildunterschrift": "Die Politikerin Sahra Wagenknecht, deren Partei BSW über den Umgang mit der AfD berät.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "2024-05-28-Fabio De Masi-Hart aber fair-5388.jpg",
+     "beschreibung": "Fabio De Masi in WDR-Show hart aber fair at 2024-05-28",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg/1280px-2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg",
+     "urheber": "Superbass",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Fabio De Masi",
+     "sprache": "en",
+     "art": "person",
+     "suchbegriff": "Fabio de Masi politician",
+     "bildunterschrift": "Der Politiker Fabio de Masi in einer Fernsehsendung.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Klaus ernst 050825 08.jpg",
+     "beschreibung": "Klaus Ernst",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Klaus_ernst_050825_08.jpg/1280px-Klaus_ernst_050825_08.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Klaus_ernst_050825_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Klaus_ernst_050825_08.jpg",
+     "urheber": "Unknown author Unknown author",
+     "lizenz": "Attribution",
+     "lizenzUrl": "",
+     "art": "person",
+     "suchbegriff": "Klaus Ernst politician",
+     "bildunterschrift": "Der Politiker Klaus Ernst.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Dresden, Deutschland",
+    "lat": 51.049,
+    "lon": 13.738
+   },
+   "version": 5
+  },
   {
    "id": "explosion-afghanistan-schulen",
    "rubrik": "Welt",
@@ -2867,7 +3233,7 @@
       27.99,
       34.35,
       40.2,
-      45.0,
+      45,
       49.29
      ]
     },
@@ -3586,548 +3952,6 @@
    ]
   },
   {
-   "id": "bsw-parteitag-afd-streit",
-   "rubrik": "Deutschland",
-   "zeit": "2026-11-28T12:45:30.000Z",
-   "titel": "Parteitag des Bündnisses Sahra Wagenknecht berät über den Kurs zur AfD",
-   "vorspann": "Das Bündnis Sahra Wagenknecht berät bei seinem Parteitag in Dresden über den zukünftigen Umgang mit der AfD. Dabei stehen eine mögliche sachbezogene Zusammenarbeit und innerparteiliche Konflikte im Mittelpunkt.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Das Bündnis Sahra Wagenknecht berät auf einem Parteitag in Dresden über den künftigen Kurs und den Umgang mit der AfD.",
-    "Parteichef Fabio de Masi und Gründerin Sahra Wagenknecht warben für eine sachbezogene Zusammenarbeit und parlamentarische Absprachen nach dem Vorbild des sogenannten Magdeburger Wegs in Sachsen-Anhalt.",
-    "Kritiker innerhalb der Partei, darunter Mitgründer Klaus Ernst, fordern hingegen eine klare Abgrenzung und warnen vor Austritten.",
-    "Eine formelle Koalition wird von der Parteispitze ausgeschlossen, während gemeinsame Sachanträge und schriftliche Vereinbarungen umstritten bleiben."
-   ],
-   "einig": [
-    [
-     "Das BSW hält eine formelle Koalition mit der AfD für ausgeschlossen.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel",
-      "SWR Baden-Württemberg"
-     ]
-    ],
-    [
-     "Fabio de Masi warb beim Parteitag in Dresden für eine sachbezogene Zusammenarbeit.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel",
-      "SWR Baden-Württemberg"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob die Partei den Leitantrag der Führung unverändert annimmt oder den Antrag der Kritiker auf schärfere Abgrenzung beschließt, ist offen."
-   ],
-   "positionen": [
-    [
-     "Fabio de Masi (BSW-Chef)",
-     "Wirbt für sachbezogene Zusammenarbeit und parlamentarische Absprachen, schließt aber Koalitionen aus.",
-     "Tagesschau/ARD, Spiegel, SWR Baden-Württemberg"
-    ],
-    [
-     "Sahra Wagenknecht (BSW-Gründerin)",
-     "Plädiert für einen differenzierten Umgang und das Nutzen von Zeitfenstern für Verbesserungen.",
-     "Tagesschau/ARD, SWR Baden-Württemberg"
-    ],
-    [
-     "Klaus Ernst (BSW-Gründungsmitglied)",
-     "Fordert eine klare Abgrenzung und lehnt schriftliche Vereinbarungen sowie gemeinsame Projekte ab.",
-     "ZDFheute, Spiegel"
-    ]
-   ],
-   "fehlend": "Stimmen oder offizielle Stellungnahmen der AfD zu den Debatten auf dem BSW-Parteitag.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "28.11.26, 13:20",
-     "fokus": "Reden auf dem Parteitag",
-     "text": "Berichtet über die Aussagen von Fabio de Masi und Sahra Wagenknecht in Dresden sowie über die Hintergründe in Sachsen-Anhalt.",
-     "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 3,
-      "woerter": 598,
-      "satzlaenge": 16,
-      "langeWoerter": 31
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "28.11.26, 11:27",
-     "fokus": "Interview mit Klaus Ernst",
-     "text": "Klaus Ernst fordert auf dem Parteitag eine klare Abgrenzung zur AfD und denkt über einen Austritt nach.",
-     "url": "https://www.zdfheute.de/politik/deutschland/bsw-klaus-ernst-afd-abgrenzung-parteitag-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 7,
-      "minuten": 3,
-      "woerter": 558,
-      "satzlaenge": 15,
-      "langeWoerter": 25
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "28.11.26, 13:27",
-     "fokus": "Details zum Magdeburger Weg",
-     "text": "Beleuchtet die parlamentarischen Vorgänge in Sachsen-Anhalt und zitiert aus den Reden des Parteitags.",
-     "url": "https://www.spiegel.de/politik/deutschland/bsw-und-afd-fabio-de-masi-wirbt-fuer-sachbezogene-zusammenarbeit-a-858dd2c9-8a00-41ef-925a-90558ed76c30#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 8,
-      "minuten": 2,
-      "woerter": 460,
-      "satzlaenge": 18,
-      "langeWoerter": 27
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "28.11.26, 13:45",
-     "fokus": "–",
-     "text": "",
-     "url": "https://www.zeit.de/news/2026-11/28/bsw-parteitag-lehnt-schaerfere-abgrenzung-gegen-afd-ab",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "SWR Baden-Württemberg",
-     "typ": "öffentlich-rechtlich (Region)",
-     "art": "öffentlich-rechtlich",
-     "stamm": false,
-     "datum": "28.11.26, 13:30",
-     "fokus": "Regionale Einordnung",
-     "text": "Übernimmt Meldungen zum Verlauf und den Streitpunkten des BSW-Parteitags.",
-     "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 3,
-      "woerter": 598,
-      "satzlaenge": 16,
-      "langeWoerter": 31
-     },
-     "traeger": "Südwestrundfunk, ARD-Anstalt für Baden-Württemberg und Rheinland-Pfalz",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Fokus auf innerparteiliche Konflikte",
-     "ZDFheute legt einen Schwerpunkt auf das Interview mit Klaus Ernst und dessen persönliche Enttäuschung, während Tagesschau und Spiegel die Reden der Parteispitze in den Vordergrund stellen."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Fabio de Masi, Sahra Wagenknecht, Klaus Ernst und Delegierte",
-    "was": "Debatte über die künftige Zusammenarbeit mit der AfD",
-    "wann": "An diesem Wochenende (28. November 2026)",
-    "wo": "Dresden",
-    "wie": "Auf einem Bundesparteitag mit Anträgen und Debatten",
-    "warum": "Wegen unterschiedlicher Auffassungen nach der Zusammenarbeit in Sachsen-Anhalt",
-    "quellenlage": "Öffentlich-rechtliche Medien und Nachrichtenmagazine"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Der Parteitag in Dresden",
-     "absaetze": [
-      "Das Bündnis Sahra Wagenknecht berät an diesem Wochenende in Dresden über seinen künftigen politischen Kurs. Im Mittelpunkt der Beratungen steht die Frage, wie die Partei künftig mit der AfD umgehen soll. Der Streit über diese Ausrichtung droht die Partei nach Angaben von Tagesschau/ARD und SWR Baden-Württemberg zu entzweien.",
-      "Mehrere Vorstandsmitglieder fordern eine klare Abgrenzung, während die Parteispitze für mehr Spielraum wirbt. Die Debatte findet vor dem Hintergrund früherer Entscheidungen auf Landesebene statt. Die Partei ringt um eine verbindliche Festlegung.",
-      "Das BSW wurde im Jahr 2024 gegründet. Nach Erfolgen bei der Europawahl und ostdeutschen Landtagswahlen scheiterte die Partei 2025 knapp an der Fünf-Prozent-Hürde bei der Bundestagswahl. Im September 2026 ging der Einzug in Berlin und Mecklenburg-Vorpommern verloren, während in Sachsen-Anhalt der Einzug ins Landesparlament gelang."
-     ]
-    },
-    {
-     "ueberschrift": "Positionen der Parteispitze",
-     "absaetze": [
-      "BSW-Chef Fabio de Masi sprach sich bei dem Parteitag für eine sachbezogene Zusammenarbeit aus. Wenn das BSW Unzufriedenheit abbauen wolle, müsse die Partei auch mit der AfD parlamentarische Absprachen führen, erklärte er laut Tagesschau/ARD und SWR Baden-Württemberg. Gleichzeitig betonte er laut Spiegel, dass man sich einig sei, dass es fundamentale Unterschiede zur AfD gebe.",
-      "Parteigründerin Sahra Wagenknecht warb in Dresden ebenfalls für einen differenzierten Umgang mit der AfD. Die AfD sei eine widersprüchliche Partei, sagte sie laut Tagesschau/ARD und SWR Baden-Württemberg. Mit pauschalen Urteilen mache man sich bei Wählern unglaubwürdig. Die AfD sei kein langfristiger strategischer Partner, aber man müsse Zeitfenster für konkrete Verbesserungen nutzen.",
-      "De Masi erklärte laut Spiegel weiter, dass die Politik der reinen Abgrenzung die AfD nur stärker gemacht habe. In Sachfragen wie Untersuchungsausschüssen oder gemeinsamen Anträgen müsse eine Zusammenarbeit möglich sein. Eine formelle Koalition schloss er aus, da die politischen Gemeinsamkeiten zu gering seien."
-     ]
-    },
-    {
-     "ueberschrift": "Innerparteiliche Kritik",
-     "absaetze": [
-      "Die Annäherung an die AfD sorgt im BSW für Widerstand. Mehrere prominente Gründungsmitglieder forderten vor dem Parteitag eine Klarstellung. Laut Tagesschau/ARD und SWR Baden-Württemberg verlangten sie, dass das BSW nicht nur Koalitionen ausschließt, sondern auch eine Tolerierung, die Stützung einer AfD-geführten Regierung sowie auf Dauer angelegte Absprachen untersagt.",
-      "Zu den Kritikern gehört das Gründungsmitglied Klaus Ernst. Laut ZDFheute forderte er eine eindeutige Linie der Partei und äußerte die Erwartung, dass der Parteitag eine feste Abgrenzung beschließt. Ernst kritisierte, dass der Leitantrag der Führung kein Kompromiss sei, da mit den Antragstellern nie gesprochen worden sei. Er warnte vor einer Austrittswelle und erwog im ZDF-Interview auch persönlich einen Austritt.",
-      "Ernst begründete seine Bedenken damit, dass eine Zusammenarbeit die Partei in die Nähe der AfD rücke. Co-Parteichefin Amira Mohamed Ali erklärte laut ZDFheute dazu, dass man guten Anträgen unabhängig vom Absender zustimme."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund des Streits",
-     "absaetze": [
-      "Hintergrund der Debatte ist die Zusammenarbeit zwischen dem BSW und der AfD in Sachsen-Anhalt. Dieses Vorgehen wird innerhalb der Partei als Magdeburger Weg bezeichnet. Die AfD hatte dort die Landtagswahl im September mit deutlichem Abstand gewonnen. Der Verfassungsschutz stuft die AfD in diesem Bundesland als gesichert rechtsextrem ein, während sie bundesweit als rechtsextremer Verdachtsfall gilt, wie der Spiegel berichtet.",
-      "Das BSW ist in Sachsen-Anhalt keine Koalition eingegangen, hat jedoch mehrmals im Landtag mit der AfD kooperiert. Dazu gehört laut Spiegel die Unterstützung der Wahl von Tobias Rausch zum Landtagspräsidenten sowie das gemeinsame Stimmen für beitragsfreie Kitas, wie das ZDF anmerkt."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "September 2026",
-     "Die AfD gewinnt die Landtagswahl in Sachsen-Anhalt, woraufhin es zu parlamentarischen Kooperationen mit dem BSW kommt."
-    ],
-    [
-     "28. November 2026",
-     "Der BSW-Bundesparteitag beginnt in Dresden mit Debatten über den Kurs zur AfD."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Sahra Wagenknecht politician",
-     "bildunterschrift": "Sahra Wagenknecht, Mitgründerin des BSW, plädiert auf dem Parteitag für einen differenzierten Umgang mit der AfD."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Fabio de Masi politician",
-     "bildunterschrift": "BSW-Chef Fabio de Masi warb auf dem Bundesparteitag in Dresden für eine sachbezogene Zusammenarbeit."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Klaus Ernst politician",
-     "bildunterschrift": "Gründungsmitglied Klaus Ernst forderte eine klare Abgrenzung zur AfD."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Dresden skyline",
-     "bildunterschrift": "Die Stadt Dresden bildet den Austragungsort für den Parteitag."
-    }
-   ],
-   "ort": {
-    "name": "Dresden, Deutschland"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Spekulative oder unbestätigte Zusätze im Abschnitt 'Zum Verständnis' entfernt.",
-    "Formulierungen in den W-Fragen und im Text strikt an die Angaben der Originalberichte angepasst."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Koalition",
-      "Eine Koalition ist ein Bündnis von mindestens zwei Parteien, um gemeinsam eine Regierung zu bilden."
-     ],
-     [
-      "Parteitag",
-      "Ein Parteitag ist eine Versammlung von Mitgliedern oder Delegierten einer Partei, um über den politischen Kurs zu beraten."
-     ]
-    ],
-    "fragen": [
-     "Welche Argumente nennen Befürworter und Kritiker für oder gegen eine Zusammenarbeit mit der AfD?",
-     "Welche Folgen kann ein interner Streit für eine junge Partei wie das BSW haben?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wo findet der Bundesparteitag des BSW statt?",
-      "optionen": [
-       "Berlin",
-       "Dresden",
-       "Magdeburg"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut übereinstimmenden Berichten findet der Parteitag an diesem Wochenende in Dresden statt."
-     },
-     {
-      "frage": "Wie steht die Parteispitze des BSW zu einer formellen Koalition mit der AfD?",
-      "optionen": [
-       "Sie wird angestrebt",
-       "Sie wird ausgeschlossen",
-       "Sie ist bereits beschlossen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut Tagesschau, Spiegel und SWR Baden-Württemberg scheint eine Koalition für das BSW weiterhin ausgeschlossen."
-     },
-     {
-      "frage": "Wer kritisierte den Kurs der Parteispitze und forderte eine klare Abgrenzung?",
-      "optionen": [
-       "Fabio de Masi",
-       "Sahra Wagenknecht",
-       "Klaus Ernst"
-      ],
-      "richtig": 2,
-      "erklaerung": "Laut ZDFheute und Spiegel fordert das Gründungsmitglied Klaus Ernst eine klare Abgrenzung zur AfD."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Die Partei Bündnis Sahra Wagenknecht streitet über den Umgang mit der AfD.",
-    "absaetze": [
-     "Das Bündnis Sahra Wagenknecht hält an diesem Wochenende einen Parteitag in Dresden ab.",
-     "Dort streiten die Mitglieder darüber, wie sie in Parlamenten mit der AfD zusammenarbeiten sollen.",
-     "Parteichef Fabio de Masi will in Sachfragen mit der AfD sprechen, weil man Unzufriedenheit abbauen müsse.",
-     "Kritiker wie das Gründungsmitglied Klaus Ernst fordern dagegen eine strenge Trennung von der AfD.",
-     "Eine feste Koalition schließt die Parteispitze jedoch für beide Seiten aus."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Das Bündnis Sahra Wagenknecht berät in Dresden über den künftigen Kurs zur AfD.",
-     "Parteichef Fabio de Masi schlägt eine sachbezogene Zusammenarbeit vor.",
-     "Kritiker fordern eine strikte Abgrenzung und warnen vor Austritten.",
-     "Eine formelle Koalition lehnen alle beteiligten Seiten ab."
-    ],
-    "lang": [
-     "Das Bündnis Sahra Wagenknecht hält an diesem Wochenende einen Bundesparteitag in Dresden ab.",
-     "Im Mittelpunkt steht dabei der Streit über den künftigen Umgang mit der AfD.",
-     "Nach Angaben der Tagesschau wirbt Parteichef Fabio de Masi für eine sachbezogene Zusammenarbeit.",
-     "Auch Parteigründerin Sahra Wagenknecht spricht sich für ein Nutzen von Zeitfenstern für Verbesserungen aus.",
-     "Als Hintergrund gilt die Zusammenarbeit beider Parteien in Sachsen-Anhalt.",
-     "Kritiker innerhalb der Partei wie das Gründungsmitglied Klaus Ernst fordern dagegen eine klare Abgrenzung.",
-     "Ernst warnt nach Angaben des ZDF vor einer Austrittswelle und denkt selbst über einen Austritt nach.",
-     "Eine formelle Koalition mit der AfD ist für das Bündnis nach übereinstimmenden Berichten ausgeschlossen.",
-     "Ob sich die Parteispitze mit ihrem Kurs durchsetzt, ist nach Angaben der Medien noch offen."
-    ],
-    "einfach": [
-     "Die Partei Bündnis Sahra Wagenknecht trifft sich zu einem Parteitag in Dresden.",
-     "Dabei geht es um die Frage der Zusammenarbeit mit der AfD.",
-     "Parteichef Fabio de Masi möchte in Sachfragen mit der AfD stimmen.",
-     "Kritiker wie Klaus Ernst finden das falsch und wollen eine klare Trennung.",
-     "Eine echte Koalition will die Partei mit der AfD aber nicht eingehen."
-    ]
-   },
-   "kurz": [
-    "Das Bündnis Sahra Wagenknecht berät auf einem Parteitag in Dresden über den Kurs zur AfD.",
-    "Die Parteispitze wirbt für eine sachbezogene Zusammenarbeit nach dem Vorbild in Sachsen-Anhalt.",
-    "Kritiker wie Klaus Ernst fordern eine klare Abgrenzung und drohen mit Parteiaustritten.",
-    "Eine formelle Koalition mit der AfD wird von der Parteispitze weiterhin ausgeschlossen."
-   ],
-   "fakten": [
-    [
-     "Wahlergebnis BSW Sachsen-Anhalt",
-     "5,3 Prozent"
-    ],
-    [
-     "Datum des Parteitags",
-     "Ende November 2026"
-    ]
-   ],
-   "dossier": {
-    "slug": "bsw-parteitag-afd",
-    "titel": "BSW-Parteitag und Kurs zur AfD"
-   },
-   "bildInfo": {
-    "titel": "2014-09-11 - Sahra Wagenknecht MdB - 8301.jpg",
-    "beschreibung": "Sahra Wagenknecht (* 16. Juli 1969 in Jena als Sarah Wagenknecht)[2] ist eine deutsche Politikerin der Partei Die Linke, promovierte Volkswirtin und Publizistin.",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg/1280px-2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
-    "urheber": "Sven Teschke",
-    "lizenz": "CC BY-SA 3.0 de",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "art": "person",
-    "suchbegriff": "Sahra Wagenknecht politician",
-    "bildunterschrift": "Die Politikerin Sahra Wagenknecht, deren Partei BSW über den Umgang mit der AfD berät.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "2014-09-11 - Sahra Wagenknecht MdB - 8301.jpg",
-     "beschreibung": "Sahra Wagenknecht (* 16. Juli 1969 in Jena als Sarah Wagenknecht)[2] ist eine deutsche Politikerin der Partei Die Linke, promovierte Volkswirtin und Publizistin.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg/1280px-2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:2014-09-11_-_Sahra_Wagenknecht_MdB_-_8301.jpg",
-     "urheber": "Sven Teschke",
-     "lizenz": "CC BY-SA 3.0 de",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "art": "person",
-     "suchbegriff": "Sahra Wagenknecht politician",
-     "bildunterschrift": "Die Politikerin Sahra Wagenknecht, deren Partei BSW über den Umgang mit der AfD berät.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "2024-05-28-Fabio De Masi-Hart aber fair-5388.jpg",
-     "beschreibung": "Fabio De Masi in WDR-Show hart aber fair at 2024-05-28",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg/1280px-2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:2024-05-28-Fabio_De_Masi-Hart_aber_fair-5388.jpg",
-     "urheber": "Superbass",
-     "lizenz": "CC BY-SA 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "artikel": "Fabio De Masi",
-     "sprache": "en",
-     "art": "person",
-     "suchbegriff": "Fabio de Masi politician",
-     "bildunterschrift": "Der Politiker Fabio de Masi in einer Fernsehsendung.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Klaus ernst 050825 08.jpg",
-     "beschreibung": "Klaus Ernst",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Klaus_ernst_050825_08.jpg/1280px-Klaus_ernst_050825_08.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Klaus_ernst_050825_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Klaus_ernst_050825_08.jpg",
-     "urheber": "Unknown author Unknown author",
-     "lizenz": "Attribution",
-     "lizenzUrl": "",
-     "art": "person",
-     "suchbegriff": "Klaus Ernst politician",
-     "bildunterschrift": "Der Politiker Klaus Ernst.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Dresden, Deutschland",
-    "lat": 51.049,
-    "lon": 13.738
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Das Bündnis Sahra Wagenknecht hält an diesem Wochenende einen Bundesparteitag in",
-     "d": "0f1d5e79f3.mp3",
-     "l": 51.5,
-     "s": [
-      0.25,
-      5.99,
-      10.55,
-      16.89,
-      22.86,
-      27.54,
-      33.74,
-      39.54,
-      46.04
-     ]
-    },
-    {
-     "k": "Das Bündnis Sahra Wagenknecht berät in Dresden über den künftigen Kurs zur AfD. ",
-     "d": "a50acd621d.mp3",
-     "l": 18.2,
-     "s": [
-      0.25,
-      5.22,
-      10.28,
-      14.21
-     ]
-    },
-    {
-     "k": "Die Partei Bündnis Sahra Wagenknecht trifft sich zu einem Parteitag in Dresden. ",
-     "d": "ac7bb32bf3.mp3",
-     "l": 24.36,
-     "s": [
-      0.25,
-      5.37,
-      9.39,
-      14.42,
-      19.59
-     ]
-    },
-    {
-     "k": "Ob die Partei den Leitantrag der Führung unverändert annimmt oder den Antrag der",
-     "d": "4334c4b31c.mp3",
-     "l": 8.03,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Koalition? Eine Koalition ist ein Bündnis von mindestens",
-     "d": "e8ecb359d4.mp3",
-     "l": 8.94,
-     "s": [
-      0.25,
-      2.66
-     ]
-    },
-    {
-     "k": "Das Bündnis Sahra Wagenknecht berät an diesem Wochenende in Dresden über seinen ",
-     "d": "a09e572250.mp3",
-     "l": 47.91,
-     "s": [
-      0.25,
-      6.38,
-      12.01,
-      19.56,
-      26.11,
-      30.93,
-      33.86,
-      38.25
-     ]
-    },
-    {
-     "k": "BSW-Chef Fabio de Masi sprach sich bei dem Parteitag für eine sachbezogene Zusam",
-     "d": "0b35a1bdb3.mp3",
-     "l": 54.62,
-     "s": [
-      0.25,
-      7.02,
-      17.83,
-      24.21,
-      30.72,
-      37.64,
-      41.22,
-      47.89
-     ]
-    },
-    {
-     "k": "Die Annäherung an die AfD sorgt im BSW für Widerstand. Mehrere prominente Gründu",
-     "d": "345bf3e0fd.mp3",
-     "l": 52.12,
-     "s": [
-      0.25,
-      3.83,
-      8.88,
-      21.31,
-      24.73,
-      33.47,
-      40.72,
-      46.24
-     ]
-    },
-    {
-     "k": "Hintergrund der Debatte ist die Zusammenarbeit zwischen dem BSW und der AfD in S",
-     "d": "3ac10107bc.mp3",
-     "l": 42.22,
-     "s": [
-      0.25,
-      6.09,
-      10.66,
-      15.46,
-      25.07,
-      32.12
-     ]
-    }
-   ]
-  },
-  {
    "id": "aerzte-ohne-grenzen-tote-gaza",
    "rubrik": "Welt",
    "zeit": "2026-11-28T12:22:00.000Z",
@@ -4495,7 +4319,7 @@
     {
      "k": "Bei einem Luftangriff in Gaza-Stadt sind zwei Wachleute der Hilfsorganisation Är",
      "d": "370fb37de5.mp3",
-     "l": 59.0,
+     "l": 59,
      "s": [
       0.25,
       6.84,
@@ -5633,7 +5457,7 @@
      "l": 63.54,
      "s": [
       0.25,
-      8.0,
+      8,
       16.99,
       19.65,
       25.13,
