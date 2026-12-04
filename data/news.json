@@ -1,7 +1,6 @@
 {
- "stand": "2026-12-04T09:40:39.876Z",
+ "stand": "2026-12-04T18:59:23.511Z",
  "gepusht": [
-  "russland-spion-brandenburg",
   "steuerschaeszung-rekordhoch",
   "korallenriffe-bedroht-un",
   "erdbeben-tibet-china",
@@ -80,19 +79,17 @@
   "ford-koeln-produktionsstopp",
   "michael-caine-verstorben",
   "estland-grenzschliessung-russland",
-  "us-senat-demokraten-schumer"
+  "us-senat-demokraten-schumer",
+  "unfall-atomzentrum-sarow"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
  "notified": [
-  "ford-koeln-produktionsstopp",
-  "michael-caine-verstorben",
-  "estland-grenzschliessung-russland",
-  "us-senat-demokraten-schumer"
+  "unfall-atomzentrum-sarow"
  ],
  "wetter": {
-  "stand": "2026-12-03T18:07:04.431Z",
-  "morgenTag": "Freitag",
+  "stand": "2026-12-04T18:59:23.511Z",
+  "morgenTag": "Samstag",
   "orte": [
    {
     "name": "Hamburg",
@@ -100,65 +97,52 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 4,
+     "grad": 1,
      "code": 45,
-     "gefuehlt": 2,
-     "wind": 2,
-     "windAus": 99,
-     "feuchte": 100,
+     "gefuehlt": -2,
+     "wind": 6,
+     "windAus": 144,
+     "feuchte": 98,
      "druck": 1038,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 61,
-     "max": 7,
-     "min": 3,
-     "regen": 25,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 1,
-     "uv": 1,
-     "auf": "08:16",
-     "unter": "16:03"
-    },
-    "morgen": {
      "datum": "2026-12-04",
      "code": 51,
-     "max": 3,
-     "min": 0,
+     "max": 4,
+     "min": 1,
      "regen": 0,
      "menge": 0,
      "wind": 8,
-     "windAus": 124,
+     "windAus": 135,
      "uv": 1,
      "auf": "08:17",
      "unter": "16:02"
     },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 48,
+     "max": 1,
+     "min": -1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 9,
+     "windAus": 157,
+     "uv": 1,
+     "auf": "08:18",
+     "unter": "16:02"
+    },
     "tage": [
-     {
-      "datum": "2026-12-03",
-      "code": 61,
-      "max": 7,
-      "min": 3,
-      "regen": 25,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 1,
-      "uv": 1,
-      "auf": "08:16",
-      "unter": "16:03"
-     },
      {
       "datum": "2026-12-04",
       "code": 51,
-      "max": 3,
-      "min": 0,
+      "max": 4,
+      "min": 1,
       "regen": 0,
       "menge": 0,
       "wind": 8,
-      "windAus": 124,
+      "windAus": 135,
       "uv": 1,
       "auf": "08:17",
       "unter": "16:02"
@@ -166,211 +150,224 @@
      {
       "datum": "2026-12-05",
       "code": 48,
-      "max": 0,
-      "min": -2,
+      "max": 1,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 10,
-      "windAus": 153,
+      "wind": 9,
+      "windAus": 157,
       "uv": 1,
       "auf": "08:18",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-06",
-      "code": 66,
-      "max": 2,
+      "code": 53,
+      "max": 1,
       "min": -2,
-      "regen": 8,
-      "menge": 0.1,
-      "wind": 4,
-      "windAus": 270,
-      "uv": 0.3,
+      "regen": 15,
+      "menge": 0.2,
+      "wind": 5,
+      "windAus": 237,
+      "uv": 0.8,
       "auf": "08:20",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
-      "max": 1,
-      "min": -1,
-      "regen": 7,
-      "menge": 0,
-      "wind": 11,
-      "windAus": 243,
-      "uv": 1,
+      "code": 61,
+      "max": 6,
+      "min": 1,
+      "regen": 22,
+      "menge": 0.9,
+      "wind": 14,
+      "windAus": 238,
+      "uv": 0.9,
       "auf": "08:21",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 4,
-      "min": 0,
-      "regen": 35,
-      "menge": 6.7,
-      "wind": 14,
-      "windAus": 244,
-      "uv": 0.2,
+      "max": 8,
+      "min": 6,
+      "regen": 63,
+      "menge": 12,
+      "wind": 15,
+      "windAus": 270,
+      "uv": 0.1,
       "auf": "08:22",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-09",
-      "code": 61,
-      "max": 4,
-      "min": 3,
-      "regen": 68,
-      "menge": 4,
-      "wind": 11,
-      "windAus": 229,
+      "code": 80,
+      "max": 9,
+      "min": 6,
+      "regen": 59,
+      "menge": 8.8,
+      "wind": 15,
+      "windAus": 255,
       "uv": 0.2,
       "auf": "08:23",
+      "unter": "16:00"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 45,
+      "max": 8,
+      "min": 5,
+      "regen": 53,
+      "menge": 0.6,
+      "wind": 12,
+      "windAus": 277,
+      "uv": 0.9,
+      "auf": "08:24",
       "unter": "16:00"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": 4,
+      "grad": 1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 4,
+      "grad": 1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 3,
+      "grad": 1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 3,
+      "grad": -1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 2,
-      "code": 45,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 2,
-      "code": 45,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 2,
-      "code": 51,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 2,
-      "code": 45,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 3,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 3,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 2,
-      "code": 45,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 2,
-      "code": 45,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 2,
+      "grad": 0,
       "code": 45,
       "regen": 0
      }
@@ -382,65 +379,52 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 2,
-     "wind": 4,
-     "windAus": 351,
-     "feuchte": 89,
-     "druck": 1035,
+     "grad": -1,
+     "code": 45,
+     "gefuehlt": -3,
+     "wind": 2,
+     "windAus": 225,
+     "feuchte": 99,
+     "druck": 1036,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 61,
-     "max": 7,
-     "min": 2,
-     "regen": 3,
-     "menge": 0.1,
-     "wind": 8,
-     "windAus": 304,
-     "uv": 1,
-     "auf": "07:57",
-     "unter": "15:55"
-    },
-    "morgen": {
      "datum": "2026-12-04",
-     "code": 56,
-     "max": 2,
-     "min": 0,
+     "code": 51,
+     "max": 3,
+     "min": -1,
      "regen": 0,
      "menge": 0,
-     "wind": 6,
-     "windAus": 25,
+     "wind": 4,
+     "windAus": 342,
      "uv": 1.1,
      "auf": "07:58",
      "unter": "15:54"
     },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 51,
+     "max": 2,
+     "min": -1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 9,
+     "windAus": 145,
+     "uv": 1.1,
+     "auf": "07:59",
+     "unter": "15:53"
+    },
     "tage": [
      {
-      "datum": "2026-12-03",
-      "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 3,
-      "menge": 0.1,
-      "wind": 8,
-      "windAus": 304,
-      "uv": 1,
-      "auf": "07:57",
-      "unter": "15:55"
-     },
-     {
       "datum": "2026-12-04",
-      "code": 56,
-      "max": 2,
-      "min": 0,
+      "code": 51,
+      "max": 3,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 25,
+      "wind": 4,
+      "windAus": 342,
       "uv": 1.1,
       "auf": "07:58",
       "unter": "15:54"
@@ -448,51 +432,51 @@
      {
       "datum": "2026-12-05",
       "code": 51,
-      "max": 3,
-      "min": 0,
+      "max": 2,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 140,
+      "wind": 9,
+      "windAus": 145,
       "uv": 1.1,
       "auf": "07:59",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-06",
-      "code": 45,
-      "max": 1,
-      "min": -1,
-      "regen": 4,
+      "code": 48,
+      "max": 0,
+      "min": -2,
+      "regen": 5,
       "menge": 0,
-      "wind": 6,
-      "windAus": 268,
-      "uv": 1.1,
+      "wind": 8,
+      "windAus": 267,
+      "uv": 1,
       "auf": "08:01",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
+      "code": 61,
       "max": 2,
       "min": -1,
-      "regen": 5,
-      "menge": 0.3,
+      "regen": 4,
+      "menge": 0.1,
       "wind": 10,
-      "windAus": 250,
-      "uv": 1.1,
+      "windAus": 246,
+      "uv": 1,
       "auf": "08:02",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 3,
-      "min": -1,
-      "regen": 37,
-      "menge": 6.2,
+      "max": 7,
+      "min": 2,
+      "regen": 54,
+      "menge": 7.5,
       "wind": 15,
-      "windAus": 255,
+      "windAus": 274,
       "uv": 0.3,
       "auf": "08:03",
       "unter": "15:52"
@@ -500,112 +484,125 @@
      {
       "datum": "2026-12-09",
       "code": 61,
-      "max": 3,
-      "min": 3,
-      "regen": 60,
-      "menge": 8.8,
-      "wind": 10,
-      "windAus": 266,
-      "uv": 0.1,
+      "max": 7,
+      "min": 4,
+      "regen": 44,
+      "menge": 12.4,
+      "wind": 13,
+      "windAus": 255,
+      "uv": 0.7,
       "auf": "08:04",
+      "unter": "15:52"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 80,
+      "max": 8,
+      "min": 5,
+      "regen": 54,
+      "menge": 1.8,
+      "wind": 12,
+      "windAus": 271,
+      "uv": 1,
+      "auf": "08:05",
       "unter": "15:52"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": 4,
-      "code": 3,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 3,
+      "grad": -1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 3,
+      "grad": -1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 2,
+      "grad": -1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 2,
+      "grad": -1,
       "code": 45,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 2,
-      "code": 51,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 1,
+      "grad": 0,
       "code": 51,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 1,
-      "code": 51,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 1,
-      "code": 51,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 0,
-      "code": 51,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 0,
-      "code": 51,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 0,
-      "code": 56,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 0,
-      "code": 56,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 0,
-      "code": 56,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
@@ -640,7 +637,7 @@
      },
      {
       "zeit": "16:00",
-      "grad": 1,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
@@ -664,104 +661,91 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 6,
+     "grad": 0,
      "code": 51,
-     "gefuehlt": 4,
-     "wind": 1,
-     "windAus": 90,
-     "feuchte": 96,
-     "druck": 1025,
+     "gefuehlt": -3,
+     "wind": 3,
+     "windAus": 117,
+     "feuchte": 91,
+     "druck": 1026,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 61,
-     "max": 6,
-     "min": 3,
-     "regen": 20,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 224,
-     "uv": 0.2,
-     "auf": "07:55",
-     "unter": "16:04"
-    },
-    "morgen": {
      "datum": "2026-12-04",
-     "code": 51,
+     "code": 61,
      "max": 5,
      "min": 0,
-     "regen": 18,
+     "regen": 20,
      "menge": 0,
      "wind": 7,
-     "windAus": 75,
+     "windAus": 81,
      "uv": 1.3,
      "auf": "07:57",
      "unter": "16:04"
     },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 77,
+     "max": 1,
+     "min": -1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 6,
+     "windAus": 108,
+     "uv": 1.2,
+     "auf": "07:58",
+     "unter": "16:03"
+    },
     "tage": [
      {
-      "datum": "2026-12-03",
-      "code": 61,
-      "max": 6,
-      "min": 3,
-      "regen": 20,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 224,
-      "uv": 0.2,
-      "auf": "07:55",
-      "unter": "16:04"
-     },
-     {
       "datum": "2026-12-04",
-      "code": 51,
+      "code": 61,
       "max": 5,
       "min": 0,
-      "regen": 18,
+      "regen": 20,
       "menge": 0,
       "wind": 7,
-      "windAus": 75,
+      "windAus": 81,
       "uv": 1.3,
       "auf": "07:57",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-05",
-      "code": 45,
-      "max": 0,
-      "min": -2,
+      "code": 77,
+      "max": 1,
+      "min": -1,
       "regen": 0,
       "menge": 0,
       "wind": 6,
-      "windAus": 117,
+      "windAus": 108,
       "uv": 1.2,
       "auf": "07:58",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-06",
-      "code": 77,
-      "max": -2,
+      "code": 48,
+      "max": -1,
       "min": -3,
       "regen": 3,
       "menge": 0,
-      "wind": 5,
-      "windAus": 271,
+      "wind": 6,
+      "windAus": 244,
       "uv": 1.2,
       "auf": "07:59",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-07",
-      "code": 3,
-      "max": 0,
-      "min": -2,
-      "regen": 3,
+      "code": 45,
+      "max": 1,
+      "min": -3,
+      "regen": 2,
       "menge": 0,
-      "wind": 6,
-      "windAus": 214,
+      "wind": 7,
+      "windAus": 226,
       "uv": 1.2,
       "auf": "08:00",
       "unter": "16:02"
@@ -769,167 +753,180 @@
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 2,
-      "min": 0,
-      "regen": 22,
-      "menge": 2.8,
-      "wind": 16,
-      "windAus": 244,
-      "uv": 0.9,
+      "max": 5,
+      "min": 1,
+      "regen": 61,
+      "menge": 9.1,
+      "wind": 13,
+      "windAus": 254,
+      "uv": 0.2,
       "auf": "08:01",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-09",
-      "code": 71,
-      "max": 1,
-      "min": 1,
-      "regen": 65,
-      "menge": 4.7,
-      "wind": 14,
-      "windAus": 232,
-      "uv": 0.1,
+      "code": 61,
+      "max": 6,
+      "min": 2,
+      "regen": 60,
+      "menge": 14.5,
+      "wind": 19,
+      "windAus": 248,
+      "uv": 0.3,
       "auf": "08:02",
+      "unter": "16:02"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 61,
+      "max": 8,
+      "min": 5,
+      "regen": 75,
+      "menge": 1.2,
+      "wind": 17,
+      "windAus": 240,
+      "uv": 1.2,
+      "auf": "08:03",
       "unter": "16:02"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": 6,
-      "code": 51,
-      "regen": 13
+      "grad": 1,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 6,
-      "code": 45,
-      "regen": 10
+      "grad": 0,
+      "code": 51,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 15
+      "grad": 0,
+      "code": 51,
+      "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 5,
+      "grad": 0,
       "code": 3,
-      "regen": 10
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 5,
+      "grad": 0,
       "code": 3,
-      "regen": 10
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 5,
+      "grad": 0,
       "code": 3,
-      "regen": 13
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 5,
+      "grad": -1,
       "code": 3,
-      "regen": 18
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": -1,
       "code": 3,
-      "regen": 8
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": -1,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 4,
-      "code": 51,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 4,
-      "code": 51,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 4,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 45,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 3,
-      "code": 45,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 2,
-      "code": 45,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 2,
-      "code": 3,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 3,
-      "code": 3,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 3,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 1,
+      "code": 51,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 1,
+      "code": 51,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 1,
+      "code": 51,
       "regen": 0
      },
      {
@@ -946,66 +943,53 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
-     "code": 51,
+     "grad": 8,
+     "code": 3,
      "gefuehlt": 5,
-     "wind": 5,
-     "windAus": 119,
-     "feuchte": 92,
+     "wind": 10,
+     "windAus": 137,
+     "feuchte": 82,
      "druck": 1030,
-     "niederschlag": 0.1,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 53,
-     "max": 7,
-     "min": 6,
-     "regen": 98,
-     "menge": 7.6,
-     "wind": 10,
-     "windAus": 118,
-     "uv": 0.7,
-     "auf": "08:15",
-     "unter": "16:28"
-    },
-    "morgen": {
      "datum": "2026-12-04",
      "code": 51,
-     "max": 9,
+     "max": 10,
      "min": 6,
      "regen": 0,
-     "menge": 1,
-     "wind": 8,
-     "windAus": 124,
-     "uv": 0.9,
+     "menge": 0.3,
+     "wind": 10,
+     "windAus": 123,
+     "uv": 1.2,
      "auf": "08:16",
+     "unter": "16:27"
+    },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 3,
+     "max": 8,
+     "min": 2,
+     "regen": 0,
+     "menge": 0,
+     "wind": 10,
+     "windAus": 132,
+     "uv": 1.3,
+     "auf": "08:18",
      "unter": "16:27"
     },
     "tage": [
      {
-      "datum": "2026-12-03",
-      "code": 53,
-      "max": 7,
-      "min": 6,
-      "regen": 98,
-      "menge": 7.6,
-      "wind": 10,
-      "windAus": 118,
-      "uv": 0.7,
-      "auf": "08:15",
-      "unter": "16:28"
-     },
-     {
       "datum": "2026-12-04",
       "code": 51,
-      "max": 9,
+      "max": 10,
       "min": 6,
       "regen": 0,
-      "menge": 1,
-      "wind": 8,
-      "windAus": 124,
-      "uv": 0.9,
+      "menge": 0.3,
+      "wind": 10,
+      "windAus": 123,
+      "uv": 1.2,
       "auf": "08:16",
       "unter": "16:27"
      },
@@ -1013,37 +997,37 @@
       "datum": "2026-12-05",
       "code": 3,
       "max": 8,
-      "min": 3,
+      "min": 2,
       "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 117,
+      "wind": 10,
+      "windAus": 132,
       "uv": 1.3,
       "auf": "08:18",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-06",
-      "code": 3,
+      "code": 45,
       "max": 3,
-      "min": -2,
-      "regen": 2,
+      "min": 0,
+      "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 333,
-      "uv": 1.3,
+      "wind": 11,
+      "windAus": 285,
+      "uv": 1.2,
       "auf": "08:19",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-07",
       "code": 45,
-      "max": 1,
-      "min": -2,
-      "regen": 2,
+      "max": 3,
+      "min": -1,
+      "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 157,
+      "wind": 5,
+      "windAus": 106,
       "uv": 1.3,
       "auf": "08:20",
       "unter": "16:26"
@@ -1051,173 +1035,186 @@
      {
       "datum": "2026-12-08",
       "code": 45,
-      "max": 5,
+      "max": 4,
       "min": -1,
-      "regen": 22,
+      "regen": 43,
       "menge": 0,
-      "wind": 11,
-      "windAus": 233,
-      "uv": 1,
+      "wind": 7,
+      "windAus": 196,
+      "uv": 0.3,
       "auf": "08:21",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
       "code": 53,
-      "max": 6,
-      "min": -2,
-      "regen": 63,
-      "menge": 3.6,
-      "wind": 12,
-      "windAus": 302,
-      "uv": 0.4,
+      "max": 8,
+      "min": 4,
+      "regen": 61,
+      "menge": 3.1,
+      "wind": 22,
+      "windAus": 265,
+      "uv": 0.5,
       "auf": "08:22",
       "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 53,
+      "max": 11,
+      "min": 5,
+      "regen": 63,
+      "menge": 10.5,
+      "wind": 20,
+      "windAus": 248,
+      "uv": 1.1,
+      "auf": "08:23",
+      "unter": "16:25"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 12
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 9
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 7,
-      "code": 51,
-      "regen": 4
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 7,
-      "code": 51,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 7,
-      "code": 51,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 6,
-      "code": 51,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 6,
-      "code": 51,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "06:00",
       "grad": 6,
-      "code": 51,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
       "grad": 6,
-      "code": 51,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 7,
-      "code": 51,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 7,
-      "code": 2,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 7,
-      "code": 2,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 7,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 9,
-      "code": 3,
+      "grad": 7,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 9,
-      "code": 1,
+      "grad": 8,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 9,
-      "code": 1,
+      "grad": 8,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 9,
+      "grad": 8,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 9,
-      "code": 1,
+      "grad": 7,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 9,
-      "code": 3,
+      "grad": 6,
+      "code": 0,
       "regen": 0
      }
     ]
@@ -1232,128 +1229,128 @@
      "code": 3,
      "gefuehlt": 3,
      "wind": 4,
-     "windAus": 38,
-     "feuchte": 92,
+     "windAus": 132,
+     "feuchte": 89,
      "druck": 1025,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 61,
-     "max": 5,
-     "min": 3,
-     "regen": 98,
+     "datum": "2026-12-04",
+     "code": 45,
+     "max": 7,
+     "min": 4,
+     "regen": 3,
      "menge": 0,
-     "wind": 5,
-     "windAus": 77,
-     "uv": 0.3,
-     "auf": "08:04",
+     "wind": 6,
+     "windAus": 85,
+     "uv": 1.2,
+     "auf": "08:06",
      "unter": "16:24"
     },
     "morgen": {
-     "datum": "2026-12-04",
-     "code": 3,
-     "max": 7,
-     "min": 5,
-     "regen": 3,
+     "datum": "2026-12-05",
+     "code": 45,
+     "max": 5,
+     "min": 0,
+     "regen": 0,
      "menge": 0,
-     "wind": 5,
-     "windAus": 66,
+     "wind": 7,
+     "windAus": 61,
      "uv": 1.4,
-     "auf": "08:06",
+     "auf": "08:07",
      "unter": "16:24"
     },
     "tage": [
      {
-      "datum": "2026-12-03",
-      "code": 61,
-      "max": 5,
-      "min": 3,
-      "regen": 98,
-      "menge": 0,
-      "wind": 5,
-      "windAus": 77,
-      "uv": 0.3,
-      "auf": "08:04",
-      "unter": "16:24"
-     },
-     {
       "datum": "2026-12-04",
-      "code": 3,
+      "code": 45,
       "max": 7,
-      "min": 5,
+      "min": 4,
       "regen": 3,
       "menge": 0,
-      "wind": 5,
-      "windAus": 66,
-      "uv": 1.4,
+      "wind": 6,
+      "windAus": 85,
+      "uv": 1.2,
       "auf": "08:06",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-05",
-      "code": 3,
-      "max": 7,
-      "min": 1,
+      "code": 45,
+      "max": 5,
+      "min": 0,
       "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 77,
+      "wind": 7,
+      "windAus": 61,
       "uv": 1.4,
       "auf": "08:07",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-06",
-      "code": 3,
-      "max": 1,
-      "min": 0,
+      "code": 48,
+      "max": 0,
+      "min": -2,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 45,
+      "wind": 8,
+      "windAus": 41,
       "uv": 1.4,
       "auf": "08:08",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-07",
-      "code": 3,
-      "max": 1,
-      "min": -1,
+      "code": 45,
+      "max": -1,
+      "min": -3,
       "regen": 0,
       "menge": 0,
       "wind": 5,
-      "windAus": 135,
-      "uv": 1.4,
+      "windAus": 70,
+      "uv": 1.3,
       "auf": "08:09",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-08",
-      "code": 3,
+      "code": 77,
       "max": 0,
-      "min": -1,
-      "regen": 10,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 206,
-      "uv": 1.1,
+      "min": -3,
+      "regen": 29,
+      "menge": 4,
+      "wind": 8,
+      "windAus": 222,
+      "uv": 1,
       "auf": "08:10",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-09",
-      "code": 77,
-      "max": 1,
-      "min": -1,
+      "code": 61,
+      "max": 4,
+      "min": 0,
       "regen": 62,
-      "menge": 6.3,
-      "wind": 13,
-      "windAus": 203,
-      "uv": 0.3,
+      "menge": 4,
+      "wind": 14,
+      "windAus": 219,
+      "uv": 0.2,
       "auf": "08:11",
+      "unter": "16:22"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 61,
+      "max": 8,
+      "min": 4,
+      "regen": 66,
+      "menge": 13.5,
+      "wind": 14,
+      "windAus": 211,
+      "uv": 0.7,
+      "auf": "08:12",
       "unter": "16:22"
      }
     ],
@@ -1362,25 +1359,25 @@
       "zeit": "19:00",
       "grad": 5,
       "code": 3,
-      "regen": 90
+      "regen": 0
      },
      {
       "zeit": "20:00",
       "grad": 5,
       "code": 3,
-      "regen": 73
+      "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 5,
-      "code": 61,
-      "regen": 23
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 5,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "23:00",
@@ -1392,7 +1389,7 @@
       "zeit": "00:00",
       "grad": 5,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "01:00",
@@ -1438,68 +1435,68 @@
      },
      {
       "zeit": "08:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 5,
-      "code": 3,
+      "grad": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
+      "grad": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 7,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 4,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 3,
+      "code": 1,
       "regen": 0
      }
     ]
@@ -1510,30 +1507,17 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 2,
-     "wind": 3,
-     "windAus": 36,
-     "feuchte": 87,
-     "druck": 1005,
+     "grad": 0,
+     "code": 2,
+     "gefuehlt": -3,
+     "wind": 5,
+     "windAus": 124,
+     "feuchte": 86,
+     "druck": 1006,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
-     "code": 3,
-     "max": 5,
-     "min": 0,
-     "regen": 3,
-     "menge": 0,
-     "wind": 5,
-     "windAus": 149,
-     "uv": 1.2,
-     "auf": "07:57",
-     "unter": "16:28"
-    },
-    "morgen": {
      "datum": "2026-12-04",
      "code": 3,
      "max": 3,
@@ -1541,25 +1525,25 @@
      "regen": 0,
      "menge": 0,
      "wind": 6,
-     "windAus": 148,
+     "windAus": 136,
      "uv": 1.5,
      "auf": "07:58",
      "unter": "16:28"
     },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 3,
+     "max": 3,
+     "min": -1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 4,
+     "windAus": 156,
+     "uv": 1.5,
+     "auf": "07:59",
+     "unter": "16:27"
+    },
     "tage": [
-     {
-      "datum": "2026-12-03",
-      "code": 3,
-      "max": 5,
-      "min": 0,
-      "regen": 3,
-      "menge": 0,
-      "wind": 5,
-      "windAus": 149,
-      "uv": 1.2,
-      "auf": "07:57",
-      "unter": "16:28"
-     },
      {
       "datum": "2026-12-04",
       "code": 3,
@@ -1568,7 +1552,7 @@
       "regen": 0,
       "menge": 0,
       "wind": 6,
-      "windAus": 148,
+      "windAus": 136,
       "uv": 1.5,
       "auf": "07:58",
       "unter": "16:28"
@@ -1576,25 +1560,25 @@
      {
       "datum": "2026-12-05",
       "code": 3,
-      "max": 5,
-      "min": 0,
+      "max": 3,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 119,
+      "wind": 4,
+      "windAus": 156,
       "uv": 1.5,
       "auf": "07:59",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-06",
-      "code": 3,
-      "max": 1,
-      "min": -2,
+      "code": 2,
+      "max": 2,
+      "min": -3,
       "regen": 0,
       "menge": 0,
       "wind": 4,
-      "windAus": 12,
+      "windAus": 210,
       "uv": 1.5,
       "auf": "08:00",
       "unter": "16:27"
@@ -1602,155 +1586,168 @@
      {
       "datum": "2026-12-07",
       "code": 3,
-      "max": -1,
-      "min": -2,
+      "max": 2,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 63,
-      "uv": 1.4,
+      "wind": 3,
+      "windAus": 194,
+      "uv": 1.5,
       "auf": "08:01",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-08",
-      "code": 3,
-      "max": 0,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 3,
-      "windAus": 225,
-      "uv": 1.2,
+      "code": 71,
+      "max": 1,
+      "min": -3,
+      "regen": 18,
+      "menge": 1.5,
+      "wind": 2,
+      "windAus": 200,
+      "uv": 1.3,
       "auf": "08:03",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
       "code": 71,
-      "max": 2,
-      "min": -2,
-      "regen": 50,
-      "menge": 3.3,
-      "wind": 4,
-      "windAus": 207,
-      "uv": 0.4,
+      "max": 5,
+      "min": 0,
+      "regen": 54,
+      "menge": 7.8,
+      "wind": 14,
+      "windAus": 217,
+      "uv": 0.2,
       "auf": "08:04",
+      "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 61,
+      "max": 8,
+      "min": 5,
+      "regen": 59,
+      "menge": 29.8,
+      "wind": 16,
+      "windAus": 229,
+      "uv": 0.2,
+      "auf": "08:05",
       "unter": "16:26"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": 4,
-      "code": 3,
+      "grad": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 1,
-      "code": 3,
+      "grad": 0,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
       "grad": -1,
       "code": 2,
       "regen": 0
      },
      {
+      "zeit": "02:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -1,
+      "code": 1,
+      "regen": 0
+     },
+     {
       "zeit": "10:00",
       "grad": 0,
-      "code": 2,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 1,
-      "code": 2,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 2,
+      "grad": 1,
       "code": 1,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 3,
+      "grad": 2,
       "code": 1,
       "regen": 0
      },
@@ -1763,25 +1760,25 @@
      {
       "zeit": "15:00",
       "grad": 3,
-      "code": 1,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 3,
-      "code": 1,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 2,
-      "code": 1,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "18:00",
       "grad": 1,
-      "code": 1,
+      "code": 0,
       "regen": 0
      }
     ]
@@ -1792,78 +1789,65 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": -1,
-     "code": 77,
-     "gefuehlt": -4,
-     "wind": 5,
-     "windAus": 90,
-     "feuchte": 96,
-     "druck": 973,
+     "grad": -2,
+     "code": 3,
+     "gefuehlt": -5,
+     "wind": 6,
+     "windAus": 135,
+     "feuchte": 91,
+     "druck": 974,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-03",
+     "datum": "2026-12-04",
      "code": 77,
-     "max": 0,
-     "min": -2,
+     "max": -2,
+     "min": -3,
      "regen": 0,
      "menge": 0,
      "wind": 6,
-     "windAus": 104,
-     "uv": 1.6,
-     "auf": "07:45",
-     "unter": "16:21"
-    },
-    "morgen": {
-     "datum": "2026-12-04",
-     "code": 77,
-     "max": 0,
-     "min": -4,
-     "regen": 0,
-     "menge": 0,
-     "wind": 8,
-     "windAus": 108,
+     "windAus": 101,
      "uv": 1.6,
      "auf": "07:46",
      "unter": "16:21"
     },
+    "morgen": {
+     "datum": "2026-12-05",
+     "code": 48,
+     "max": -1,
+     "min": -3,
+     "regen": 0,
+     "menge": 0,
+     "wind": 8,
+     "windAus": 96,
+     "uv": 1.6,
+     "auf": "07:47",
+     "unter": "16:20"
+    },
     "tage": [
-     {
-      "datum": "2026-12-03",
-      "code": 77,
-      "max": 0,
-      "min": -2,
-      "regen": 0,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 104,
-      "uv": 1.6,
-      "auf": "07:45",
-      "unter": "16:21"
-     },
      {
       "datum": "2026-12-04",
       "code": 77,
-      "max": 0,
-      "min": -4,
+      "max": -2,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 108,
+      "wind": 6,
+      "windAus": 101,
       "uv": 1.6,
       "auf": "07:46",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-05",
-      "code": 45,
-      "max": 0,
-      "min": -2,
+      "code": 48,
+      "max": -1,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 10,
-      "windAus": 90,
+      "wind": 8,
+      "windAus": 96,
       "uv": 1.6,
       "auf": "07:47",
       "unter": "16:20"
@@ -1871,38 +1855,38 @@
      {
       "datum": "2026-12-06",
       "code": 45,
-      "max": -2,
-      "min": -4,
+      "max": -1,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 88,
+      "wind": 7,
+      "windAus": 85,
       "uv": 1.5,
       "auf": "07:48",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
-      "max": -3,
-      "min": -4,
+      "code": 3,
+      "max": 0,
+      "min": -2,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 91,
+      "wind": 4,
+      "windAus": 108,
       "uv": 1.5,
       "auf": "07:49",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-08",
-      "code": 48,
-      "max": 0,
-      "min": -5,
-      "regen": 0,
-      "menge": 0,
+      "code": 71,
+      "max": 2,
+      "min": -2,
+      "regen": 23,
+      "menge": 0.8,
       "wind": 7,
-      "windAus": 231,
+      "windAus": 247,
       "uv": 1.3,
       "auf": "07:50",
       "unter": "16:20"
@@ -1910,64 +1894,77 @@
      {
       "datum": "2026-12-09",
       "code": 71,
-      "max": 1,
-      "min": -2,
-      "regen": 45,
-      "menge": 7.3,
-      "wind": 10,
-      "windAus": 248,
-      "uv": 1.3,
+      "max": 4,
+      "min": 1,
+      "regen": 58,
+      "menge": 14.3,
+      "wind": 25,
+      "windAus": 252,
+      "uv": 0.1,
       "auf": "07:51",
+      "unter": "16:19"
+     },
+     {
+      "datum": "2026-12-10",
+      "code": 61,
+      "max": 6,
+      "min": 4,
+      "regen": 62,
+      "menge": 23.2,
+      "wind": 29,
+      "windAus": 249,
+      "uv": 0.2,
+      "auf": "07:52",
       "unter": "16:19"
      }
     ],
     "stunden": [
      {
       "zeit": "19:00",
-      "grad": -1,
-      "code": 77,
+      "grad": -2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "20:00",
       "grad": -2,
-      "code": 77,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": -2,
-      "code": 45,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": -2,
-      "code": 45,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": -2,
-      "code": 77,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
       "grad": -2,
-      "code": 77,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "01:00",
       "grad": -2,
-      "code": 45,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
       "grad": -2,
-      "code": 3,
+      "code": 48,
       "regen": 0
      },
      {
@@ -1978,37 +1975,37 @@
      },
      {
       "zeit": "04:00",
-      "grad": -3,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": -3,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": -3,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": -3,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": -3,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": -4,
+      "grad": -2,
       "code": 48,
       "regen": 0
      },
@@ -2020,14 +2017,14 @@
      },
      {
       "zeit": "11:00",
-      "grad": -3,
-      "code": 3,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": -2,
-      "code": 3,
+      "code": 48,
       "regen": 0
      },
      {
@@ -2038,46 +2035,46 @@
      },
      {
       "zeit": "14:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 0,
-      "code": 51,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 0,
-      "code": 51,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 0,
-      "code": 56,
+      "grad": -2,
+      "code": 3,
       "regen": 0
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 0 und 7 Grad.",
-   "Die Vorhersage für morgen, Freitag: im Norden und Osten leichter Nieselregen, im Süden und Westen bewölkt.",
-   "Die Temperaturen erreichen dann 0 bis 9 Grad.",
-   "Am wärmsten wird es in Köln mit 9 Grad.",
+   "Heute liegen die Höchstwerte zwischen -2 und 10 Grad.",
+   "Die Vorhersage für morgen, Samstag: im Norden und Osten neblig, im Süden und Westen bewölkt.",
+   "Die Temperaturen erreichen dann -1 bis 8 Grad.",
+   "Am wärmsten wird es in Köln mit 8 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Freitag",
+   "tag": "Samstag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2085,19 +2082,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 3,
+       "grad": 1,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
+       "grad": 4,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 1,
+       "grad": 0,
        "regen": 0
       }
      ]
@@ -2114,14 +2111,14 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
+       "grad": 3,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 3,
-       "regen": 0
+       "grad": 1,
+       "regen": 0.1
       }
      ]
     },
@@ -2131,48 +2128,25 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
+       "grad": 1,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
+       "grad": 4,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 0.4
-      }
-     ]
-    },
-    {
-     "name": "Köln",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 9,
-       "regen": 0.6
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 8,
+       "grad": 0,
        "regen": 0.1
       }
      ]
     },
     {
-     "name": "Frankfurt",
+     "name": "Köln",
      "je": [
       {
        "name": "ICON",
@@ -2189,8 +2163,31 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
+       "grad": 7,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 5,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
        "grad": 6,
-       "regen": 0.1
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 5,
+       "regen": 0
       }
      ]
     },
@@ -2206,14 +2203,14 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
+       "grad": 5,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 3,
-       "regen": -0.1
+       "regen": 0
       }
      ]
     },
@@ -2223,7 +2220,7 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 0,
+       "grad": -1,
        "regen": 0
       },
       {
@@ -2235,7 +2232,7 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 1,
+       "grad": 0,
        "regen": 0
       }
      ]
@@ -2244,7 +2241,7 @@
    "spanneGrad": 4,
    "uneinigRegen": null,
    "saetze": [
-    "Für Hamburg gehen die Modelle am weitesten auseinander: zwischen 1 und 5 Grad."
+    "Für Hamburg gehen die Modelle am weitesten auseinander: zwischen 0 und 4 Grad."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2252,19 +2249,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 0 und 7 Grad. Die Vorhersage für morgen, F",
-   "d": "af2590e688.mp3",
-   "l": 19.34,
-   "s": [
-    0.25,
-    3.56,
-    10.95,
-    13.94,
-    16.68
-   ]
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2468,558 +2453,91 @@
  },
  "nachrichten": [
   {
-   "id": "ford-koeln-produktionsstopp",
-   "rubrik": "Wirtschaft",
-   "zeit": "2026-12-01T18:56:32.000Z",
-   "titel": "Ford beendet Autoproduktion in Köln bis zum Jahr 2028",
-   "vorspann": "Der Autobauer Ford stellt die Fahrzeugproduktion in Köln im Sommer 2028 vollständig ein. Durch diese Entscheidung fallen rund 2.300 Arbeitsplätze an dem Standort weg.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Ford stellt die Autoproduktion in Köln im Sommer 2028 ein und streicht dabei rund 2.300 Arbeitsplätze.",
-    "Als Gründe nennt das Unternehmen anhaltende Verluste im Pkw-Geschäft, hohe Standortkosten sowie den starken Druck durch chinesische Mitbewerber.",
-    "Bereits im Jahr 2023 war das Werk für mehr als zwei Milliarden US-Dollar auf die Produktion von Elektroautos umgestellt worden, die Verkaufszahlen blieben jedoch hinter den Erwartungen zurück.",
-    "Verwaltungs-, Entwicklungs- und Ersatzteilbereiche in Köln sollen mit insgesamt 5.000 Arbeitsplätzen erhalten bleiben."
-   ],
-   "einig": [
-    [
-     "Ford stellt die Autoproduktion in Köln bis zum Jahr 2028 ein.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Spiegel",
-      "Zeit",
-      "BBC"
-     ]
-    ],
-    [
-     "Durch die Schließung des Standortes fallen rund 2.300 Arbeitsplätze weg.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Spiegel",
-      "Zeit",
-      "BBC"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob die Pläne für den angekündigten kleinen Elektrokleinwagen als Fiesta-Nachfolger in der geplanten Form umgesetzt werden."
-   ],
-   "positionen": [
-    [
-     "Ford (Konzernleitung / Jim Baumbick)",
-     "Die Verluste im Pkw-Geschäft müssen gestoppt werden, da es seit über zehn Jahren keine Perspektive für eine profitable Fahrzeugfertigung in Europa gibt und die Standortkosten zu hoch sind.",
-     "Tagesschau/ARD,BBC"
-    ],
-    [
-     "Stefan Bratzel (Center for Automotive Research)",
-     "Der Produktionsstopp hat drastische Folgen für Zulieferer sowie die regionale Dienstleistungs- und Gastronomiebranche.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Anwohner und Beschäftigte in Köln",
-     "Die Ankündigung löst Bestürzung und Sorgen über die wirtschaftlichen Folgen für die Stadt aus.",
-     "Tagesschau/ARD"
-    ]
-   ],
-   "fehlend": "Stellungnahmen der Bundesregierung, der Gewerkschaft IG Metall zu Details sowie Reaktionen der Landesregierung von Nordrhein-Westfalen.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 19:26",
-     "fokus": "Hintergründe und lokale Reaktionen",
-     "text": "Der Bericht beleuchtet die historische Entwicklung des Werks seit 2019, zitiert betroffene Mitarbeiter sowie Experten und analysiert die politischen und marktbezogenen Rahmenbedingungen.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 3,
-      "woerter": 681,
-      "satzlaenge": 16,
-      "langeWoerter": 31
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 19:56",
-     "fokus": "–",
-     "text": "Der US-Autobauer Ford stellt nach rund einem Jahrhundert die Fahrzeugproduktion ‌in Deutschland ein. Rund 2.300 Arbeitsplätze werden mit dem Ende des Standorts Köln gestrichen, wie das Unternehmen ⁠mitteilte.",
-     "url": "https://www.deutschlandfunk.de/ford-beendet-fahrzeugproduktion-in-deutschland-2-300-jobs-fallen-weg-widerstand-bei-ig-metall-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "01.12.26, 15:31",
-     "fokus": "–",
-     "text": "Ford stellt in seinem defizitären Stammwerk in Köln die Autoproduktion ein, 2300 Menschen verlieren ihre Jobs. Die Entscheidung reicht weit über das Unternehmen hinaus.",
-     "url": "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 8,
-      "minuten": 1,
-      "woerter": 128,
-      "satzlaenge": 14,
-      "langeWoerter": 28
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "01.12.26, 12:54",
-     "fokus": "–",
-     "text": "Übereinstimmenden Medienberichten zufolge stellt Ford die Autoproduktion in Köln bis 2028 komplett ein. Rund 2.300 Arbeitsplätze sollen dadurch wegfallen.",
-     "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/ford-will-autoproduktion-in-koeln-bis-2028-einstellen",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "BBC",
-     "typ": "öffentlich-rechtlich (Großbritannien)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "01.12.26, 14:54",
-     "fokus": "Internationale Einordnung und Konkurrenzdruck",
-     "text": "Die Berichterstattung legt den Schwerpunkt auf die Geschichte des Standortes seit den 1930er-Jahren und vergleicht die Situation mit der Krise bei anderen europäischen Autobauern.",
-     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 2,
-      "woerter": 416,
-      "satzlaenge": 19,
-      "langeWoerter": 28
-     },
-     "traeger": "British Broadcasting Corporation, Großbritannien",
-     "finanzierung": "Rundfunkgebühr (Licence Fee)",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Ausführlichkeit",
-     "Während Tagesschau und BBC ausführliche Hintergründe zur Historie und zu den Marktbedingungen liefern, beschränken sich Deutschlandfunk, Spiegel und Zeit auf Kurzmeldungen zur Entscheidung und zum Stellenabbau."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Der US-Autobauer Ford",
-    "was": "Einstellung der Autoproduktion und Streichung von Arbeitsplätzen",
-    "wann": "2026-12-01",
-    "wo": "Köln, Deutschland",
-    "wie": "Durch schrittweise Schließung der Fahrzeugfertigung und Umstrukturierung",
-    "warum": "Anhaltende Verluste und hohe Kosten laut Unternehmensangaben",
-    "quellenlage": "Mitteilungen des Unternehmens Ford sowie Berichte verschiedener Medien"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Einstellung der Produktion in Köln",
-     "absaetze": [
-      "Der US-amerikanische Automobilkonzern Ford hat angekündigt, die Produktion von Autos am Standort Köln im Jahr 2028 komplett zu beenden. Nach Angaben des Unternehmens soll das letzte Fahrzeug im Juni 2028 vom Band rollen. Damit endet eine rund ein Jahrhundert andauernde Epoche der Fahrzeugherstellung des Unternehmens in Deutschland. Die Entscheidung betrifft das traditionsreiche Hauptwerk in Köln, das in den 1930er-Jahren gegründet wurde.",
-      "Mit dem Produktionsstopp sind erhebliche Einschnitte für die Beschäftigten verbunden. Nach Unternehmensangaben fallen rund 2.300 Arbeitsplätze weg. Betroffen sind davon vor allem Mitarbeiterinnen und Mitarbeiter in der Produktion sowie in der Verwaltung. Die Mitteilung des Konzerns löste in der Belegschaft und in der Region große Bestürzung aus. Viele Beschäftigte erfuhren nach eigenen Angaben zunächst über das Internet von den Plänen.",
-      "Das Werk in Köln-Merkenich war über viele Jahrzehnte ein zentraler Bestandteil der europäischen Aktivitäten des Unternehmens. Henry Ford, der Gründer des Konzerns, hatte im Jahr 1930 persönlich den ersten Grundstein gelegt. Auf dem Gelände wurden im Laufe der Jahrzehnte zahlreiche bekannte Fahrzeugmodelle wie der Fiesta, der Capri oder der Granada gebaut. Zuletzt investierte das Unternehmen hohe Summen in die Umstellung auf Elektrofahrzeuge."
-     ]
-    },
-    {
-     "ueberschrift": "Strukturelle Veränderungen und verbleibende Bereiche",
-     "absaetze": [
-      "Trotz des Endes der Autoproduktion soll ein Teil der Arbeitsplätze in Köln erhalten bleiben. Laut übereinstimmenden Berichten sollen insgesamt 5.000 Arbeitsplätze im Entwicklungs- und Ersatzteilzentrum sowie in der Verwaltung weitergeführt werden. Die Verwaltungszentrale für Deutschland und Europa verbleibt demnach am Standort. Auch die Ersatzteilproduktion soll über das Jahr 2028 hinaus fortgeführt werden.",
-      "Das Entwicklungszentrum am Standort wurde in den vergangenen Jahren bereits stark reduziert. Ford plant nach eigenen Angaben dennoch, weiterhin eine Präsenz in den Bereichen Engineering, Teile, Vertrieb und Marketing in Köln aufrechtzuerhalten. Das Unternehmen treibt zudem die Entwicklung neuer Fahrzeuge für den europäischen Markt voran. Dazu gehört laut BBC-Berichten auch ein kleiner Elektrokleinwagen, der möglicherweise die Nachfolge des früheren Fiesta antreten könnte.",
-      "Die Umstrukturierung ist Teil einer tiefgreifenden Neuausrichtung des US-Konzerns in Europa. In den vergangenen Jahren gab es bereits mehrere Wellen von Personalabbau und Restrukturierungen. Bereits im Jahr 2019 kündigte der Konzern ein europaweites Programm an, das den Wegfall von 12.000 Stellen und sechs Werken vorsah. Damals waren die deutschen Standorte in Köln und Saarlouis mit 5.400 Stellen beteiligt."
-     ]
-    },
-    {
-     "ueberschrift": "Wirtschaftliche Gründe und Marktbedingungen",
-     "absaetze": [
-      "Als Hauptgrund für die Entscheidung nennt die Konzernleitung anhaltende finanzielle Verluste. Ford-Europachef Jim Baumbick erklärte in einem Statement, dass das Pkw-Geschäft in Europa seit über zehn Jahren rote Zahlen schreibe. Um das Unternehmen nachhaltig und zukunftsfähig aufzustellen, müssten diese Verluste gestoppt werden. Die Entscheidung wurde in der Firmenzentrale im US-amerikanischen Detroit getroffen.",
-      "Laut Unternehmensangaben machen hohe Kosten für Arbeit, Energie und Materialien sowie regulatorische Vorgaben Deutschland zu einem sehr teuren Standort für die Fahrzeugfertigung. Zudem steht die europäische Automobilindustrie unter starkem Druck durch schnell wachsende chinesische Konkurrenten. Hersteller wie BYD und Chery konnten in den vergangenen Jahren rasch Marktanteile in Europa gewinnen und arbeiten nach Unternehmensangaben zu deutlich geringeren Kosten sowie mit staatlicher Unterstützung.",
-      "Auch die Nachfrage nach Elektrofahrzeugen blieb hinter den Erwartungen zurück. Im Jahr 2023 investierte Ford mehr als zwei Milliarden US-Dollar in den Umbau des Kölner Werkes für die Elektromobilität. Damit endete die Produktion des Kleinwagens Fiesta nach 47 Jahren. Der erhoffte große wirtschaftliche Erfolg blieb jedoch aus, da Ford eine frühe Verkaufsphase verpasste und die Bundesregierung die staatliche Förderung für Elektroautos reduzierte."
-     ]
-    },
-    {
-     "ueberschrift": "Auswirkungen auf den Markt und die Region",
-     "absaetze": [
-      "Die Produktionszahlen des Kölner Werkes blieben deutlich unter den Kapazitäten. Das Werk ist eigentlich auf eine Jahresproduktion von bis zu 250.000 Einheiten ausgelegt. Im vergangenen Jahr wurden in Deutschland jedoch lediglich 15.000 Fahrzeuge der Modelle Capri und Explorer zugelassen. Daraufhin kürzte das Unternehmen die Produktion auf eine Schicht und bot Abfindungsprogramme für weitere 1.000 Beschäftigte an.",
-      "Wirtschaftsexperten bewerten die Entwicklung als schweren Schlag für die gesamte Region. Stefan Bratzel vom Center for Automotive Research (CAR) geht davon aus, dass der Produktionsstopp gravierende Folgen für die Automobilbranche und Zulieferbetriebe hat. Demnach steht ein Arbeitsplatz in der Produktion statistisch für zwei bis drei weitere Arbeitsplätze in der indirekten Dienstleistungsbranche. Der Standort Köln ist seit Jahrzehnten eng mit lokalen Dienstleistern, der Hotellerie und der Gastronomie verflochten.",
-      "Zusätzlich steht die deutsche Automobilindustrie vor generellen Herausforderungen. Laut BBC beendete Volkswagen Ende 2025 die Produktion im sächsischen Dresden, was die erste Werksschließung des Unternehmens in Deutschland seit 88 Jahren darstellte. Auch an vier weiteren Volkswagen-Standorten ist die Zukunft ungewiss. Ford selbst versuchte zuvor durch Kooperationen mit Herstellern wie Renault und Geely gegenzusteuern, was die Krise am Standort jedoch nicht abwenden konnte."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "1930",
-     "Henry Ford legt den Grundstein für das Werk in Köln."
-    ],
-    [
-     "2023",
-     "Die Produktion des Ford Fiesta endet nach 47 Jahren; Beginn von Investitionen in die Elektromobilität."
-    ],
-    [
-     "Ende 2025",
-     "Volkswagen schließt das Werk in Dresden als erste deutsche Werksschließung seit 88 Jahren."
-    ],
-    [
-     "2026-12-01",
-     "Ford kündigt die vollständige Einstellung der Autoproduktion in Köln bis 2028 ein."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Jim Baumbick",
-     "bildunterschrift": "Jim Baumbick, Europachef des Autobauers Ford, äußerte sich zu den wirtschaftlichen Verlusten in Europa."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Cologne Cathedral",
-     "bildunterschrift": "Die Stadt Köln in Nordrhein-Westfalen ist seit rund einem Jahrhundert ein bedeutender Standort der deutschen Automobilindustrie."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Ford Motor Company",
-     "bildunterschrift": "Der US-amerikanische Automobilkonzern Ford steuert seine europäischen Aktivitäten unter anderem von der Firmenzentrale aus."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Electric car charging station",
-     "bildunterschrift": "Der Wandel hin zur Elektromobilität und veränderte Verkaufszahlen prägen die aktuelle Krise der europäischen Automobilbranche."
-    }
-   ],
-   "ort": {
-    "name": "Köln, Deutschland"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Keine Korrekturen erforderlich, da alle Angaben mit den Berichten übereinstimmen."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Automobilkonzern",
-      "Ein großes Unternehmen, das Autos herstellt und weltweit verkauft."
-     ],
-     [
-      "Elektromobilität",
-      "Das Fahren von Autos mit elektrischem Antrieb statt mit Benzin oder Diesel."
-     ],
-     [
-      "Wertschöpfungskette",
-      "Die Zusammenarbeit verschiedener Unternehmen von der Rohstoff-Herstellung bis zum fertigen Produkt für den Kunden."
-     ]
-    ],
-    "fragen": [
-     "Welche Gründe nennt der Konzern Ford für die Entscheidung zur Schließung der Produktion in Köln?",
-     "Welche Bedeutung hat das Werk laut Experten für andere Branchen wie die Gastronomie oder den Handel in der Region?",
-     "Wie bewertet ihr die Tatsache, dass viele Beschäftigte nach Medienberichten über das Internet von den Plänen erfuhren?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wann soll die Autoproduktion bei Ford in Köln enden?",
-      "optionen": [
-       "Im Jahr 2023",
-       "Im Sommer 2028",
-       "Im Jahr 2030"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut übereinstimmenden Berichten von Tagesschau, Deutschlandfunk, Spiegel, Zeit und BBC soll die Produktion im Sommer 2028 enden."
-     },
-     {
-      "frage": "Wie viele Arbeitsplätze fallen durch das Ende des Standorts in der Produktion weg?",
-      "optionen": [
-       "Rund 2.300 Arbeitsplätze",
-       "Rund 5.000 Arbeitsplätze",
-       "Rund 12.000 Arbeitsplätze"
-      ],
-      "richtig": 0,
-      "erklaerung": "Das Unternehmen teilte mit, dass durch das Ende des Standortes etwa 2.300 Stellen wegfallen."
-     },
-     {
-      "frage": "Wer ist laut den Berichten der Europachef von Ford?",
-      "optionen": [
-       "Henry Ford",
-       "Stefan Bratzel",
-       "Jim Baumbick"
-      ],
-      "richtig": 2,
-      "erklaerung": "Jim Baumbick führt in einem Statement als Ford-Europachef die Gründe für die Entscheidung aus."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Der Autohersteller Ford baut ab dem Jahr 2028 keine Autos mehr in Köln.",
-    "absaetze": [
-     "In dem Kölner Werk endet damit eine lange Geschichte der Autoproduktion. Das Unternehmen teilte mit, dass rund zweitausenddreihundert Arbeitsplätze wegfallen.",
-     "Als Grund nennt der Konzern, dass das Geschäft mit Personenkraftwagen in Europa seit vielen Jahren Verluste macht. Zudem seien die Kosten für Arbeit und Energie in Deutschland sehr hoch.",
-     "Fünfstausend Arbeitsplätze in der Verwaltung, im Entwicklungszentrum und bei der Ersatzteilproduktion sollen in Köln erhalten bleiben. Auch andere Autohersteller in Europa stehen derzeit unter großem wirtschaftlichem Druck."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Der Automobilkonzern Ford beendet im Sommer 2028 die Produktion von Autos in Köln. Das teilte das Unternehmen mit. Durch die Entscheidung fallen rund zweitausenddreihundert Arbeitsplätze weg."
-    ],
-    "lang": [
-     "Der amerikanische Automobilkonzern Ford schließt im Sommer 2028 seine Autoproduktion in Köln. Das gaben das Unternehmen und mehrere Medien am ersten Dezember bekannt. Nach Angaben des Konzerns fallen dadurch rund zweitausenddreihundert Arbeitsplätze in der Produktion und der Verwaltung weg. Ford begründet diesen Schritt mit langjährigen Verlusten im europäischen Pkw-Geschäft sowie mit hohen Kosten für Arbeit und Energie an dem Standort. Europachef Jim Baumbick erklärte dazu, dass die Verluste gestoppt werden müssen. Kritiker wie der Experte Stefan Bratzel befürchten schwere Folgen für die regionale Wirtschaft und Zulieferer. Das Werk in Köln wurde in den dreißiger Jahren von Henry Ford gegründet und war jahrzehntelang ein zentraler Standort für die Automobilindustrie. Ungefähr fünftausend Arbeitsplätze in der Verwaltung, der Entwicklung und der Ersatzteilproduktion sollen in Köln erhalten bleiben."
-    ],
-    "einfach": [
-     "Der Autohersteller Ford stoppt im Jahr 2028 die Autoproduktion in Köln. Das Unternehmen teilte das offiziell mit. Dabei verlieren rund zweitausenddreihundert Menschen ihren Arbeitsplatz. Der Konzern sagt, dass er in Europa zu viel Geld verloren hat. Auch hohe Kosten in Deutschland sind ein Grund für die Entscheidung. Viele Arbeitsplätze in der Verwaltung und in anderen Bereichen sollen aber bleiben."
-    ]
-   },
-   "kurz": [
-    "Der Autohersteller Ford beendet im Sommer 2028 die Autoproduktion in Köln.",
-    "Durch die Schließung des Standortes fallen rund 2.300 Arbeitsplätze weg.",
-    "Als Gründe nennt das Unternehmen anhaltende Verluste und hohe Kosten in Europa."
-   ],
-   "fakten": [
-    [
-     "Wegfallende Arbeitsplätze",
-     "2.300"
-    ],
-    [
-     "Erhaltene Arbeitsplätze",
-     "5.000"
-    ],
-    [
-     "Investition in Elektro-Umbau",
-     "Mehr als zwei Milliarden US-Dollar"
-    ],
-    [
-     "Zulassungen Capri und Explorer in Deutschland im Vorjahr",
-     "15.000"
-    ]
-   ],
-   "dossier": {
-    "slug": "ford-schliessung-koeln",
-    "titel": "Schließung der Ford-Autoproduktion in Köln"
-   },
-   "bildInfo": {
-    "titel": "Kölner Dom nachts 2013.jpg",
-    "beschreibung": "Cathedral in Cologne , Germany .",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
-    "urheber": "Thomas Wolf , www.foto-tw.de",
-    "lizenz": "CC BY-SA 3.0 de",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "art": "ort",
-    "suchbegriff": "Cologne Cathedral",
-    "bildunterschrift": "Der Kölner Dom in der Stadt Köln, dem Standort des Automobilwerks von Ford.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Kölner Dom nachts 2013.jpg",
-     "beschreibung": "Cathedral in Cologne , Germany .",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
-     "urheber": "Thomas Wolf , www.foto-tw.de",
-     "lizenz": "CC BY-SA 3.0 de",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "art": "ort",
-     "suchbegriff": "Cologne Cathedral",
-     "bildunterschrift": "Der Kölner Dom in der Stadt Köln, dem Standort des Automobilwerks von Ford.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Ford World Headquarters from sidewalk, against sun.jpg",
-     "beschreibung": "Exterior of the new Ford World Headquarters in Dearborn, Michigan, United States, seen the day after its grand opening.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg/1280px-Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ford_World_Headquarters_from_sidewalk%2C_against_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Ford_World_Headquarters_from_sidewalk,_against_sun.jpg",
-     "urheber": "42-BRT",
-     "lizenz": "CC BY 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
-     "artikel": "Ford",
-     "sprache": "de",
-     "art": "institution",
-     "suchbegriff": "Ford Motor Company",
-     "bildunterschrift": "Der Hauptsitz der Ford Motor Company in Dearborn im US-Bundesstaat Michigan.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Köln, Deutschland",
-    "lat": 50.938,
-    "lon": 6.96
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Der amerikanische Automobilkonzern Ford schließt im Sommer 2028 seine Autoproduk",
-     "d": "dac4782c32.mp3",
-     "l": 52.87,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Der Automobilkonzern Ford beendet im Sommer 2028 die Produktion von Autos in Köl",
-     "d": "9117ef936f.mp3",
-     "l": 12.46,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Der Autohersteller Ford stoppt im Jahr 2028 die Autoproduktion in Köln. Das Unte",
-     "d": "c8356db85e.mp3",
-     "l": 24.9,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Ob die Pläne für den angekündigten kleinen Elektrokleinwagen als Fiesta-Nachfolg",
-     "d": "cdcc1fd4cb.mp3",
-     "l": 7.6,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Automobilkonzern? Ein großes Unternehmen, das Autos hers",
-     "d": "072746a1f8.mp3",
-     "l": 7.64,
-     "s": [
-      0.25,
-      3.27
-     ]
-    },
-    {
-     "k": "Der US-amerikanische Automobilkonzern Ford hat angekündigt, die Produktion von A",
-     "d": "569a4c6636.mp3",
-     "l": 46.26,
-     "s": [
-      0.25,
-      10.28,
-      16.78,
-      22.55,
-      30.28,
-      35.04,
-      38.14,
-      40.27
-     ]
-    },
-    {
-     "k": "Trotz des Endes der Autoproduktion soll ein Teil der Arbeitsplätze in Köln erhal",
-     "d": "595009cf5c.mp3",
-     "l": 46.19,
-     "s": [
-      0.25,
-      5.87,
-      9.44,
-      15.53,
-      20.59,
-      26.4,
-      31.69,
-      40.79
-     ]
-    },
-    {
-     "k": "Als Hauptgrund für die Entscheidung nennt die Konzernleitung anhaltende finanzie",
-     "d": "4ba93cb9dc.mp3",
-     "l": 58.26,
-     "s": [
-      0.25,
-      5.47,
-      13.84,
-      20.02,
-      25.2,
-      35.58,
-      42.34,
-      53.8
-     ]
-    },
-    {
-     "k": "Die Produktionszahlen des Kölner Werkes blieben deutlich unter den Kapazitäten. ",
-     "d": "99db80260b.mp3",
-     "l": 33.83,
-     "s": [
-      0.25,
-      4.96,
-      10.03,
-      12.42,
-      16.33,
-      20.49,
-      26.65,
-      28.73
-     ]
-    }
-   ]
-  },
-  {
-   "id": "michael-caine-verstorben",
+   "id": "unfall-atomzentrum-sarow",
    "rubrik": "Welt",
-   "zeit": "2026-12-01T18:56:32.000Z",
-   "titel": "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben",
-   "vorspann": "Der britische Schauspieler und Oscar-Preisträger Michael Caine ist nach Angaben seiner Familie und seiner Managerin im Alter von 93 Jahren gestorben.",
+   "zeit": "2026-12-04T18:52:35.000Z",
+   "titel": "Fünf Tote nach Explosion auf dem Gelände des Atomforschungszentrums Sarow",
+   "vorspann": "Bei einer Explosion und einem Brand im russischen Atomforschungszentrum Sarow sind nach offiziellen Angaben fünf Beschäftigte ums Leben gekommen. Nach Angaben russischer Behörden und deutscher Stellen gibt es keine Hinweise auf den Austritt von Radioaktivität.",
    "eil": false,
    "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
    },
    "zusammenfassung": [
-    "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben.",
-    "Er wirkte in zahlreichen Filmen mit und gewann zweimal den Oscar als bester Nebendarsteller.",
-    "Im Jahr 2000 wurde er von der britischen Königin Elizabeth II. zum Ritter geschlagen.",
-    "Seinen Rückzug aus dem Filmgeschäft erklärte Caine im Jahr 2023."
+    "Im russischen Atomforschungszentrum Sarow sind bei einer Explosion und einem Brand fünf Beschäftigte ums Leben gekommen.",
+    "Nach Angaben der russischen Atombehörde Rosatom explodierte eine Pulverladung bei Arbeiten an konventioneller Munition außerhalb des Nuklearbereichs.",
+    "Sowohl russische Stellen als auch das deutsche Umweltministerium erklärten, dass keine erhöhte Radioaktivität gemessen wurde und keine Gefahr für die Bevölkerung bestehe.",
+    "Die Internationale Atomenergiebehörde IAEA bat Russland um offizielle Auskünfte, während das deutsche Auswärtige Amt Transparenz und Aufklärung forderte."
    ],
    "einig": [
     [
-     "Michael Caine starb im Alter von 93 Jahren.",
+     "Fünf Beschäftigte kamen bei dem Vorfall ums Leben.",
      [
       "Tagesschau/ARD",
       "ZDFheute",
       "Deutschlandfunk",
       "Spiegel",
-      "Zeit"
+      "Deutsche Welle"
      ]
     ],
     [
-     "Er gewann zweimal den Oscar.",
+     "Der Zwischenfall ereignete sich am Donnerstagabend im Atomforschungszentrum in Sarow in der Region Nischni Nowgorod.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Ursache war nach offiziellen Angaben die Explosion einer Pulverladung bei der Produktion konventioneller Munition.",
      [
       "Tagesschau/ARD",
       "ZDFheute",
       "Deutschlandfunk",
-      "Spiegel"
+      "Spiegel",
+      "Deutsche Welle"
      ]
     ],
     [
-     "Er wurde am 14. März 1933 geboren.",
+     "Der Brand wurde von der Feuerwehr schnell gelöscht.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Es wurde keine erhöhte Radioaktivität gemessen, und es besteht nach offiziellen Angaben keine Gefahr für Umwelt oder Bevölkerung.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Der Unfall geschah in einem Bereich, in dem nicht mit Nuklearmaterial gearbeitet wird.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Das Bundesumweltministerium rief zur Ruhe auf und erklärte, es gebe keine Anzeichen für eine Freisetzung von Radioaktivität.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Die IAEA nahm Kontakt zu den russischen Behörden auf, um Informationen zu erhalten.",
      [
       "Tagesschau/ARD",
       "ZDFheute",
@@ -3027,43 +2545,95 @@
      ]
     ],
     [
-     "Caine wurde im Jahr 2000 zum Ritter geschlagen.",
+     "Präsident Wladimir Putin hatte das Institut im Jahr 2025 besucht.",
      [
       "Tagesschau/ARD",
-      "ZDFheute"
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "In Sarow (früher Arsamas-16) wurde die erste sowjetische Atombombe entwickelt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Sarow ist eine geschlossene Stadt mit Zugangsbeschränkungen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "In der Vergangenheit haben sowjetische und russische Behörden Unfälle in Atomanlagen wiederholt heruntergespielt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
      ]
     ]
    ],
    "unklar": [
-    "Die genaue Gesamtzahl der Filme, in denen er mitwirkte: Die Tagesschau/ARD und ZDFheute nennen 'weit mehr als 100 Filme', während der Deutschlandfunk und der Spiegel von 'mehr als 160 Filmen' sprechen."
+    "Genaue Entfernung von Moskau nach Sarow: Tagesschau/ARD und Deutsche Welle sprechen von rund 400 Kilometern, ZDFheute von etwa 460 Kilometern.,Tagesschau/ARD, Deutsche Welle, ZDFheute",
+    "Möglicher Bezug zu Drohnenangriffen: Nutzer in sozialen Netzwerken vermuteten einen Zusammenhang mit Drohnenangriffen in der Region; das Atomzentrum wies dies laut Medien zurück, offizielle Stellen stellten keine Verbindung her.,ZDFheute, Spiegel"
    ],
    "positionen": [
     [
-     "Familie und Managerin",
-     "Caine ist im Alter von 93 Jahren friedlich in London im Kreise seiner Familie gestorben.",
-     "Tagesschau/ARD,ZDFheute,Deutschlandfunk,Spiegel"
+     "Russische Atomaufsichtsbehörde Rosatom / Institut",
+     "Der Vorfall ereignete sich bei Routinearbeiten durch eine Pulverladungsexplosion bei konventioneller Munition; es gibt keine Strahlungsschäden und die Lage ist unter Kontrolle.",
+     "Tagesschau/ARD, ZDFheute, Spiegel, Deutsche Welle"
+    ],
+    [
+     "Dmitri Peskow (Kreml-Sprecher)",
+     "Bestätigt Todesopfer, erklärt die Situation für unter Kontrolle und kündigt Unterstützung für Angehörige an.",
+     "ZDFheute"
+    ],
+    [
+     "Bundesumweltministerium (Deutschland)",
+     "Ruft zur Ruhe auf, verweist auf verlässliche eigene Messungen und sieht keine Anzeichen für Radioaktivität.",
+     "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, Deutsche Welle"
+    ],
+    [
+     "Auswärtiges Amt (Deutschland)",
+     "Nennt den Vorfall sehr besorgniserregend und fordert größtmögliche Transparenz und umfassende Aufklärung.",
+     "Spiegel, Deutsche Welle"
+    ],
+    [
+     "Georg Steinhauser (Radiochemiker, TU Wien)",
+     "Sieht wenig Anlass zur Sorge, da in solchen Forschungsanlagen weit weniger radioaktives Material gehandhabt wird als in Reaktoren.",
+     "ZDFheute"
+    ],
+    [
+     "Internationale Atomenergiebehörde (IAEA)",
+     "Hat Kenntnis von Berichten genommen und steht im Kontakt mit Russland für nähere Auskünfte.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
     ]
    ],
-   "fehlend": "Stimmen von Filmstudios, Kollegen oder politischen Amtsträgern zum Tod von Michael Caine.",
+   "fehlend": "Angehörige der getöteten Mitarbeiter, unabhängige Gutachter vor Ort sowie Vertreter der lokalen Bevölkerung in Sarow kommen nicht zu Wort.",
    "medien": [
     {
      "name": "Tagesschau/ARD",
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "01.12.26, 19:33",
-     "fokus": "Biografie und Filmografie",
-     "text": "Der Bericht beleuchtet Caines Kindheit in bescheidenen Verhältnissen und listet zahlreiche Stationen seiner Filmkarriere auf. Zudem werden Zitate aus früheren Interviews angeführt.",
-     "url": "https://www.tagesschau.de/kultur/michael-caine-oscarpreistraeger-tot-100.html",
+     "datum": "04.12.26, 13:18",
+     "fokus": "Behördenangaben und deutsches Messnetz",
+     "text": "Stützt sich auf Mitteilungen der Behörden und betont die Funktion der deutschen Überwachungssysteme. Hebt den Charakter Sarows als abgeschirmte Stadt hervor.",
+     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
      "video": false,
      "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 6,
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
       "minuten": 2,
-      "woerter": 395,
-      "satzlaenge": 14,
-      "langeWoerter": 26
+      "woerter": 351,
+      "satzlaenge": 12,
+      "langeWoerter": 42
      },
      "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
      "finanzierung": "Rundfunkbeitrag",
@@ -3074,19 +2644,19 @@
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "01.12.26, 18:27",
-     "fokus": "Todesumstände und Zitate",
-     "text": "Der Artikel konzentriert sich auf die Mitteilung der Familie und der Managerin zum Tod. Er nennt auch Details zu seinem Rückzug aus dem Filmgeschäft im Jahr 2023.",
-     "url": "https://www.zdfheute.de/panorama/prominente/michael-caine-schauspieler-tot-100.html",
+     "datum": "04.12.26, 15:25",
+     "fokus": "Hintergründe und Gerüchteeinordnung",
+     "text": "Geht zusätzlich auf Spekulationen über Drohnenangriffe und Aussagen des Kremls ein. Lässt zudem einen wissenschaftlichen Experten der TU Wien zu Wort kommen.",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
      "video": false,
      "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 7,
-      "minuten": 2,
-      "woerter": 345,
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 4,
+      "woerter": 785,
       "satzlaenge": 14,
-      "langeWoerter": 27
+      "langeWoerter": 37
      },
      "traeger": "ZDF, Anstalt des öffentlichen Rechts",
      "finanzierung": "Rundfunkbeitrag",
@@ -3097,10 +2667,10 @@
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "01.12.26, 19:56",
-     "fokus": "Kurzmeldung zum Tod",
-     "text": "Diese Quelle fasst das Ereignis kompakt zusammen und erwähnt die Informationen der Familie an das US-Filmmagazin Deadline.",
-     "url": "https://www.deutschlandfunk.de/oscar-preistraeger-michael-caine-ist-gestorben-100.html",
+     "datum": "04.12.26, 19:52",
+     "fokus": "Kurze Faktenmeldung",
+     "text": "Fasst das Geschehen in einer kurzen Meldung zusammen. Konzentriert sich auf Opferzahl, Unfallursache und die Erklärung des deutschen Umweltministeriums.",
+     "url": "https://www.deutschlandfunk.de/offenbar-sprengstoffexplosion-bei-der-produktion-konventioneller-geschosse-100.html",
      "video": false,
      "lesbar": null,
      "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
@@ -3112,1566 +2682,268 @@
      "typ": "Nachrichtenmagazin",
      "art": "privates Medium",
      "stamm": true,
-     "datum": "01.12.26, 18:27",
-     "fokus": "Ausführliche Karriere und Zitate",
-     "text": "Der Spiegel nennt Details zu den Golden-Globe-Ehrungen, weiteren Filmrollen und Caines Tätigkeit als Autor nach dem Abschied von der Kamera.",
-     "url": "https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss",
+     "datum": "04.12.26, 14:19",
+     "fokus": "Diplomatische Reaktion und Kontext",
+     "text": "Nennt die Forderung des Auswärtigen Amts nach Transparenz. Berichtet zudem über parallele Drohnenangriffe in der Region Nischni Nowgorod.",
+     "url": "https://www.spiegel.de/wissenschaft/russland-atomforschungszentrum-spricht-von-unfall-mit-sprengstoff-a-f364f610-9c69-42fe-987e-a4f7de52c1db#ref=rss",
      "video": false,
-     "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 7,
-      "minuten": 2,
-      "woerter": 356,
-      "satzlaenge": 18,
-      "langeWoerter": 26
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "01.12.26, 19:02",
-     "fokus": "Kurzer Nachruf",
-     "text": "Die Zeit würdigt Caine kurz als prägenden Charakterschauspieler Hollywoods über mehrere Jahrzehnte.",
-     "url": "https://www.zeit.de/feuilleton/film/2026-12/britischer-schauspieler-michael-caine-tot",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Anzahl der Filme",
-     "Während einige Quellen von mehr als 100 Filmen sprechen, nennen andere mehr als 160 Filme."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Der britische Schauspieler Michael Caine",
-    "was": "Er ist im Alter von 93 Jahren gestorben.",
-    "wann": "Am 1. Dezember 2026",
-    "wo": "London, Großbritannien",
-    "wie": "Er starb laut Mitteilung seiner Familie friedlich im Kreise seiner Angehörigen.",
-    "warum": "Altersbedingt, laut Angaben aus Mitteilungen seiner Familie und Managerin.",
-    "quellenlage": "Mitteilungen der Familie und der Managerin sowie US-Filmmagazin Deadline"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben. Dies gaben seine Familie und seine Managerin bekannt. Caine zählte zu den erfolgreichen und beliebten Schauspielern seiner Generation. Er stand jahrzehntelang vor der Kamera.",
-      "Nach Angaben seiner Managerin starb Caine in London. Seine Familie teilte mit, er sei friedlich in seinem Bett gestorben, umgeben von seinen Angehörigen. Die Berichte über seinen Tod wurden unter anderem von dem US-Filmmagazin Deadline verbreitet.",
-      "Der Schauspieler wirkte in seiner langen Karriere in zahlreichen Filmproduktionen mit. Er erhielt während seiner Laufbahn diverse bedeutende Auszeichnungen und wurde im Jahr 2000 zum Ritter geschlagen. Bis ins hohe Alter war er in Kinofilmen zu sehen."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Michael Caine wurde am 14. März 1933 als Maurice Joseph Micklewhite in London geboren. Er wuchs als Sohn eines Fischmarktarbeiters und einer Putzfrau in bescheidenen Verhältnissen in Süd-London auf. Im Alter von 16 Jahren verließ er die Schule, um zu arbeiten und seine junge Familie zu unterstützen.",
-      "Bücher und die Schauspielerei eröffneten ihm neue Perspektiven. Zunächst spielte er in kleineren Theater- und Filmproduktionen. Seine erste bedeutende Rolle erhielt er im Jahr 1964 in dem Kriegsfilm Zulu.",
-      "Zu seinen bekanntesten Filmklassikern zählen Ipcress – streng geheim aus dem Jahr 1965, Charlie staubt Millionen ab von 1969 sowie Jack rechnet ab aus dem Jahr 1971. In den folgenden Jahrzehnten wirkte er in mehr als 100 beziehungsweise laut einigen Quellen über 160 Filmen mit."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Caine erhielt im Laufe seiner Karriere insgesamt sechs Oscar-Nominierungen. Seine erste Nominierung bekam er für die Hauptrolle in dem Drama Alfie aus dem Jahr 1966. Er gewann den Oscar als bester Nebendarsteller zweimal.",
-      "Die erste Auszeichnung mit dem Oscar erhielt er für seine Mitwirkung in dem Film Hannah und ihre Schwestern aus dem Jahr 1986. Den zweiten Oscar bekam er für seine Rolle in Gottes Werk und Teufels Beitrag aus dem Jahr 1999. Zudem wurde er dreimal mit einem Golden Globe geehrt.",
-      "Im Jahr 2000 verlieh die damalige britische Königin Elizabeth II. ihm den Rittertitel, wodurch er sich fortan Sir Michael nennen durfte. In späteren Jahren trat er unter anderem in Werken des Regisseurs Christopher Nolan auf, darunter in der Dark-Knight-Trilogie als Batmans Butler Alfred, in Inception und in Interstellar."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Ein Oscar ist einer der bekanntesten Filmpreise weltweit, der jährlich in den Vereinigten Staaten verliehen wird. Er unterscheidet zwischen verschiedenen Kategorien wie Haupt- und Nebendarstellern.",
-      "Der Ritterschlag durch das britische Königshaus ist eine Ehrung für besondere Verdienste in verschiedenen gesellschaftlichen Bereichen. Personen, die diesen Titel erhalten, werden als Sir oder Dame angesprochen."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Die Familie von Michael Caine erklärte in einer Mitteilung laut ZDFheute, man teile mit großer Trauer das Ableben des Schauspielers. Laut Spiegel zitierte eine Erklärung seines Agenten, Caine sei im Kreise seiner Frau Shakira, seiner Kinder und Enkel gestorben.",
-      "Nach Angaben seiner Managerin, die von der Tagesschau/ARD und ZDFheute zitiert wird, starb Caine im Alter von 93 Jahren in London. Die Managerin teilte laut ZDFheute zudem mit, er sei friedlich in seinem Bett gestorben.",
-      "Laut dem Deutschlandfunk und dem Spiegel teilte die Familie den Tod des Schauspielers dem US-Filmmagazin Deadline mit. Über dieses Magazin und die BBC verbreiteten sich die Erklärungen des Agenten."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Caine hatte im Jahr 2023 im Alter von 90 Jahren seinen Rückzug aus dem Filmgeschäft verkündet. Damals äußerte er gegenüber dem Sender BBC Radio 4, dass er nun in Rente gehe.",
-      "Nach seinem Abschied von der Kamera versuchte er sich als Autor und veröffentlichte im Jahr 2023 den Thriller Deadly Game. Sein letzter Film vor der Kamera war ebenfalls im Jahr 2023 In voller Blüte, in dem er einen Kriegsveteranen spielte."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "14. März 1933",
-     "Michael Caine wird als Maurice Joseph Micklewhite in London geboren."
-    ],
-    [
-     "1964",
-     "Er erhält seine erste bedeutende Rolle im Kriegsfilm Zulu."
-    ],
-    [
-     "1986",
-     "Caine gewinnt seinen ersten Oscar als bester Nebendarsteller für Hannah und ihre Schwestern."
-    ],
-    [
-     "1999",
-     "Er erhält seinen zweiten Oscar als bester Nebendarsteller für Gottes Werk und Teufels Beitrag."
-    ],
-    [
-     "2000",
-     "Queen Elizabeth II. schlägt Caine zum Ritter."
-    ],
-    [
-     "2023",
-     "Er verkündet seinen Rückzug aus dem Filmgeschäft und veröffentlicht den Thriller Deadly Game."
-    ],
-    [
-     "1. Dezember 2026",
-     "Der Tod von Michael Caine im Alter von 93 Jahren wird bekanntgegeben."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Michael Caine actor",
-     "bildunterschrift": "Der britische Schauspieler Michael Caine, der im Alter von 93 Jahren gestorben ist."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "London",
-     "bildunterschrift": "Die Stadt London, in der Michael Caine geboren wurde und starb."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Academy Awards",
-     "bildunterschrift": "Die Verleihung der Academy Awards, bei denen Caine zweimal als bester Nebendarsteller ausgezeichnet wurde."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Cinema film reel",
-     "bildunterschrift": "Eine Filmrolle als Symbol für Caines jahrzehntelanges Schaffen als Kinodarsteller."
-    }
-   ],
-   "ort": {
-    "name": "London, Großbritannien"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Das wertende Wort krachend wurde entfernt, die Formulierung angepasst.",
-    "Im Abschnitt Zum Verständnis wurden nicht belegte Angaben und Details entfernt, sodass nur gesichertes Grundwissen verbleibt."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Oscar",
-      "Ein Oscar ist einer der bekanntesten Filmpreise der Welt, der jährlich in den Vereinigten Staaten verliehen wird."
-     ],
-     [
-      "Ritterschlag",
-      "Eine traditionelle Ehrung durch das britische Königshaus für besondere Verdienste, nach der man sich Sir nennen darf."
-     ]
-    ],
-    "fragen": [
-     "Welche Rolle spielten Quellen wie das US-Magazin Deadline bei der Verbreitung der Nachricht?",
-     "Warum ist es für Medien wichtig, bei Zahlen wie der Gesamtzahl von Filmrollen unterschiedliche Angaben zu nennen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wie alt wurde der Schauspieler Michael Caine?",
-      "optionen": [
-       "85 Jahre",
-       "90 Jahre",
-       "93 Jahre"
-      ],
-      "richtig": 2,
-      "erklaerung": "Laut übereinstimmenden Berichten mehrerer Medien starb Michael Caine im Alter von 93 Jahren."
-     },
-     {
-      "frage": "Wie oft gewann Michael Caine den Oscar?",
-      "optionen": [
-       "Einmal",
-       "Zweimal",
-       "Dreimal"
-      ],
-      "richtig": 1,
-      "erklaerung": "Er erhielt den Oscar zweimal als bester Nebendarsteller."
-     },
-     {
-      "frage": "In welchem Jahr wurde Caine zum Ritter geschlagen?",
-      "optionen": [
-       "1986",
-       "1999",
-       "2000"
-      ],
-      "richtig": 2,
-      "erklaerung": "Queen Elizabeth II. schlug ihn im Jahr 2000 zum Ritter."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben.",
-    "absaetze": [
-     "Das gaben seine Familie und seine Managerin bekannt.",
-     "Caine spielte in vielen bekannten Filmen mit und gewann zweimal den Oscar, einen sehr bekannten Filmpreis.",
-     "Im Jahr 2000 verlieh die britische Königin Elizabeth die zweite ihm den Titel eines Ritters.",
-     "Im Jahr 2023 beendete er seine Arbeit als Schauspieler und zog sich aus dem Filmgeschäft zurück."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Der britische Schauspieler Michael Caine ist mit 93 Jahren gestorben.",
-     "Er gewann in seiner Karriere zweimal den Oscar als bester Nebendarsteller.",
-     "Nach Angaben seiner Familie starb er friedlich im Kreise seiner Angehörigen."
-    ],
-    "lang": [
-     "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben.",
-     "Das gaben seine Familie und seine Managerin bekannt.",
-     "Caine starb nach Angaben seiner Managerin in London.",
-     "Er wirkte in seiner langen Karriere in zahlreichen Filmen mit.",
-     "Für seine Rollen in Hannah und ihre Schwestern und in Gottes Werk und Teufels Beitrag erhielt er jeweils einen Oscar.",
-     "Im Jahr 2000 schlug die britische Königin Elizabeth die zweite ihn zum Ritter.",
-     "Einige Quellen berichten von mehr als 100 Filmen, andere nennen mehr als 160 Filme.",
-     "Im Jahr 2023 verkündete Caine seinen Rückzug aus dem Filmgeschäft.",
-     "Nach seinem Abschied von der Kamera arbeitete er als Autor."
-    ],
-    "einfach": [
-     "Der Schauspieler Michael Caine ist tot.",
-     "Er wurde 93 Jahre alt.",
-     "Caine spielte in vielen Filmen mit.",
-     "Er gewann zweimal den Oscar als bester Nebendarsteller.",
-     "Im Jahr 2000 wurde er zum Ritter geschlagen."
-    ]
-   },
-   "kurz": [
-    "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren in London gestorben.",
-    "Er wirkte in zahlreichen Filmen mit und gewann im Laufe seiner Karriere zweimal den Oscar als bester Nebendarsteller.",
-    "Im Jahr 2000 wurde er von Königin Elizabeth II. zum Ritter geschlagen.",
-    "Seinen Rückzug aus dem Filmgeschäft hatte Caine im Jahr 2023 erklärt."
-   ],
-   "fakten": [
-    [
-     "Alter beim Tod",
-     "93 Jahre"
-    ],
-    [
-     "Geburtsdatum",
-     "14. März 1933"
-    ],
-    [
-     "Anzahl gewonnenem Oscars",
-     "zwei"
-    ],
-    [
-     "Jahr des Ritterschlags",
-     "2000"
-    ]
-   ],
-   "dossier": {
-    "slug": "tod-von-michael-caine",
-    "titel": "Tod des Schauspielers Michael Caine"
-   },
-   "bildInfo": {
-    "titel": "Michael Caine - Viennale 2012 b cropped.jpg",
-    "beschreibung": "Michael Caine , guest at the Vienna International Film Festival 2012, Gartenbaukino .",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_b_cropped.jpg",
-    "urheber": "Manfred Werner / Tsui",
-    "lizenz": "CC BY 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
-    "artikel": "Michael Caine filmography",
-    "sprache": "en",
-    "art": "person",
-    "suchbegriff": "Michael Caine actor",
-    "bildunterschrift": "Der britische Schauspieler Michael Caine bei einem Festivalauftritt im Jahr 2012.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Michael Caine - Viennale 2012 b cropped.jpg",
-     "beschreibung": "Michael Caine , guest at the Vienna International Film Festival 2012, Gartenbaukino .",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michael_Caine_-_Viennale_2012_b_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Michael_Caine_-_Viennale_2012_b_cropped.jpg",
-     "urheber": "Manfred Werner / Tsui",
-     "lizenz": "CC BY 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
-     "artikel": "Michael Caine filmography",
-     "sprache": "en",
-     "art": "person",
-     "suchbegriff": "Michael Caine actor",
-     "bildunterschrift": "Der britische Schauspieler Michael Caine bei einem Festivalauftritt im Jahr 2012.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Der britische Schauspieler Michael Caine ist mit 93 Jahren gestorben. Er gewann ",
-     "d": "36f64bf098.mp3",
-     "l": 13.72,
-     "s": [
-      0.25,
-      4.89,
-      9.26
-     ]
-    },
-    {
-     "k": "Der Schauspieler Michael Caine ist tot. Er wurde 93 Jahre alt. Caine spielte in ",
-     "d": "edab9ebb2a.mp3",
-     "l": 15.53,
-     "s": [
-      0.25,
-      2.99,
-      5.93,
-      8.54,
-      12.23
-     ]
-    },
-    {
-     "k": "Die genaue Gesamtzahl der Filme, in denen er mitwirkte: Die Tagesschau/ARD und Z",
-     "d": "fc586439c4.mp3",
-     "l": 11.34,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Oscar? Ein Oscar ist einer der bekanntesten Filmpreise d",
-     "d": "c2ee875b35.mp3",
-     "l": 9.16,
-     "s": [
-      0.25,
-      2.47
-     ]
-    },
-    {
-     "k": "Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben. D",
-     "d": "d6e1c4a58d.mp3",
-     "l": 36.35,
-     "s": [
-      0.25,
-      5.74,
-      9.01,
-      13.96,
-      16.19,
-      19.76,
-      25.7,
-      31.1
-     ]
-    },
-    {
-     "k": "Michael Caine wurde am 14. März 1933 als Maurice Joseph Micklewhite in London ge",
-     "d": "0d575e05cd.mp3",
-     "l": 49.77,
-     "s": [
-      0.25,
-      2.33,
-      8.86,
-      15.06,
-      21.25,
-      25.39,
-      29.31,
-      36.25
-     ]
-    },
-    {
-     "k": "Caine erhielt im Laufe seiner Karriere insgesamt sechs Oscar-Nominierungen. Sein",
-     "d": "2accdf4ec0.mp3",
-     "l": 44.62,
-     "s": [
-      0.25,
-      4.64,
-      11.77,
-      15.23,
-      24.24,
-      32.38,
-      35.45,
-      40.35
-     ]
-    },
-    {
-     "k": "Ein Oscar ist einer der bekanntesten Filmpreise weltweit, der jährlich in den Ve",
-     "d": "0c34fcb6e1.mp3",
-     "l": 23.29,
-     "s": [
-      0.25,
-      6.48,
-      10.98,
-      18.17
-     ]
-    },
-    {
-     "k": "Die Familie von Michael Caine erklärte in einer Mitteilung laut ZDFheute, man te",
-     "d": "cfb2fe028d.mp3",
-     "l": 43.9,
-     "s": [
-      0.25,
-      8.47,
-      16.17,
-      25.66,
-      31.37,
-      38.88
-     ]
-    },
-    {
-     "k": "Caine hatte im Jahr 2023 im Alter von 90 Jahren seinen Rückzug aus dem Filmgesch",
-     "d": "0ebe43259f.mp3",
-     "l": 28.35,
-     "s": [
-      0.25,
-      6.89,
-      12.34,
-      20.5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "estland-grenzschliessung-russland",
-   "rubrik": "Welt",
-   "zeit": "2026-12-01T18:56:32.000Z",
-   "titel": "Estland schließt verbleibende Grenzübergänge nach Russland",
-   "vorspann": "Ab sofort sind die letzten Grenzübergänge zwischen Estland und Russland für Fußgänger und den Straßenverkehr gesperrt. Die Regierung in Tallinn begründet die Maßnahme mit Sicherheitsrisiken und Sabotageakten.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Estland hat alle verbleibenden Grenzübergänge nach Russland für Fußgänger und den Straßenverkehr geschlossen.",
-    "Auslöser für die Schließung sind laut der Regierung in Tallinn mutmaßliche Brandanschläge und Sabotageakte russischer Geheimdienste auf die Rüstungsindustrie.",
-    "Moskau weist die Vorwürfe zurück, kritisiert die Maßnahme als unfreundlich und kündigt Gegenmaßnahmen an.",
-    "Die Grenzschließung soll zunächst sechs Monate gelten und führt zu Einschränkungen für Pendler und Familien in der Grenzregion."
-   ],
-   "einig": [
-    [
-     "Estland hat die letzten Grenzübergänge für Fußgänger und den Straßenverkehr nach Russland geschlossen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Die Maßnahme ist zunächst für sechs Monate angesetzt.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Als Anlass nennt die Regierung einen Anschlag auf eine Rüstungsfirma beziehungsweise Drohnenfabrik.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Welche konkreten Hilfsmaßnahmen die estnische Regierung für die Menschen in der Grenzregion plant, ist laut ZDFheute noch unkonkret.",
-    "Ob die Schließung über den Zeitraum von sechs Monaten hinaus verlängert wird, ist laut den Berichten unklar."
-   ],
-   "positionen": [
-    [
-     "Kristen Michal (Premierminister Estland)",
-     "Die Grenzschließung verbessert die Sicherheit Europas und ist ein klares Signal an Moskau.",
-     "ZDFheute,Spiegel"
-    ],
-    [
-     "Igor Taro (Innenminister Estland)",
-     "Die Grenzschließung ist eine Reaktion auf die Aggressionen Russlands, die erst bei einer Einstellungsänderung revidiert wird.",
-     "Tagesschau/ARD,Spiegel"
-    ],
-    [
-     "Dmitrij Peskow (Kremlsprecher Russland)",
-     "Die Schließung ist eine unfreundliche Politik, unter der die Menschen auf beiden Seiten leiden werden.",
-     "Spiegel"
-    ],
-    [
-     "Russisches Außenministerium",
-     "Die Vorwürfe sind haltlos; der Schritt ist ein Fall von Russenfeindlichkeit und der Bau einer Mauer.",
-     "Tagesschau/ARD,ZDFheute"
-    ]
-   ],
-   "fehlend": "Stimmen von Vertretern der Europäischen Union oder der Nato als Organisation zu diesem konkreten Schritt fehlen in den Berichten.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 05:09",
-     "fokus": "Bürgerperspektiven und lokale Auswirkungen in Narva",
-     "text": "Der Bericht beleuchtet ausführlich die Situation der wartenden Menschen an der Grenze sowie die Reaktionen des Bürgermeisters und der Lokalbevölkerung.",
-     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 3,
-      "woerter": 673,
-      "satzlaenge": 17,
-      "langeWoerter": 33
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 19:18",
-     "fokus": "Interview mit Premierminister Michal",
-     "text": "Der Beitrag konzentriert sich auf die Argumente des Regierungschefs zur europäischen Sicherheit und den Umgang mit möglichen Reaktionen Russlands.",
-     "url": "https://www.zdfheute.de/politik/ausland/interview-michal-kristen-estland-grenze-russland-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 3,
-      "woerter": 630,
-      "satzlaenge": 18,
-      "langeWoerter": 38
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 19:56",
-     "fokus": "–",
-     "text": "Estland hat wie angekündigt seine letzten Grenzübergänge für Fußgänger und den Straßenverkehr nach Russland gesperrt.",
-     "url": "https://www.deutschlandfunk.de/estland-schliesst-letzten-grenzuebergang-nach-russland-110.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "30.11.26, 19:45",
-     "fokus": "Hintergrund und Details zu den Festnahmen",
-     "text": "Der Artikel nennt konkrete Details zu den festgenommenen Verdächtigen und ordnet die Situation im Kontext der bisherigen Grenzöffnung ein.",
-     "url": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 2,
-      "woerter": 468,
-      "satzlaenge": 17,
-      "langeWoerter": 36
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "FAZ",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "01.12.26, 15:20",
-     "fokus": "–",
-     "text": "Ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Der Übergang ist der einzige in der Nähe einer russischen Großstadt. Hintergrund sind mutmaßlich russische Anschläge in Estland.",
-     "url": "https://www.faz.net/video/grenze-zwischen-estland-und-russland-dicht-201734635.html",
-     "video": true,
      "lesbar": {
       "stufe": "schwer",
       "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 13,
-      "minuten": 1,
-      "woerter": 71,
-      "satzlaenge": 14,
-      "langeWoerter": 48
-     },
-     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Zusätzliche Gesprächsinhalte",
-     "ZDFheute führt ein ausführliches Interview mit Premierminister Michal, während andere Quellen primär Agenturmeldungen und Pressekonferenzen zitieren."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Die Regierung der Republik Estland",
-    "was": "Schließung der verbleibenden Grenzübergänge nach Russland",
-    "wann": "2026-12-01",
-    "wo": "Estland und Russland",
-    "wie": "Durch geschlossene Tore und neue Absperrungen an den Übergängen",
-    "warum": "Wegen mutmaßlicher russischer Anschläge, laut Innenminister Igor Taro",
-    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, FAZ"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Die Republik Estland hat ihre letzten verbliebenen Grenzübergänge nach Russland für Fußgänger und den Straßenverkehr geschlossen. Ab sofort bleiben die Tore und Kontrollpunkte an der Grenze dicht. Die Maßnahme soll nach Angaben der Behörden zunächst für die Dauer von sechs Monaten überprüft werden. Einzig eine Bahnverbindung für den Schienengüterverkehr läuft unter strengen Zollkontrollen weiter. Betroffen sind die Übergänge in Narva, Luhamaa, Koidula und Saatse.",
-      "Der Zeitpunkt der Schließung war auf den Montagabend festgelegt worden. Kurz vor achtzehn Uhr Mitteleuropäischer Zeit schlossen sich die Tore auf beiden Seiten der Brücke zwischen dem estnischen Narva und dem russischen Iwangorod. Journalisten vor Ort beobachteten diesen Vorgang. Bislang waren in Narva sowie in Luhamaa und Koidula noch Übergänge für Fußgänger oder den Warenverkehr über die Straße geöffnet gewesen.",
-      "Diese Übergänge zählten zu den wenigen verbliebenen Verbindungen zwischen der Europäischen Union und Russland, die nach dem Beginn des russischen Angriffskriegs gegen die Ukraine im Februar zweitausendzweiundzwanzig noch passierbar geblieben waren. Die Regierung in Tallinn betont, dass der Schritt ein notwendiges Signal der Sicherheit darstelle. Gleichzeitig bringt die Maßnahme spürbare Einschnitte für die lokale Bevölkerung mit sich."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "In den vergangenen Tagen hatten sich an den Grenzübergängen lange Schlangen gebildet. Menschen harrten bei Regen und Kälte stundenlang aus, um noch vor der Schließung die Grenze zu überqueren. Einige Reisende erklärten gegenüber Medien, sie müssten Verwandte in Russland besuchen oder sich um Familienmitglieder kümmern. Andere verließen Estland, weil sie ihren Wohnort verlegen mussten.",
-      "Statistiken des estnischen Rundfunks verdeutlichen den Rückgang des Verkehrs in den vergangenen Jahren. Vor dem Beginn des Krieges gab es demnach noch mehr als vier Millionen Grenzübertritte jährlich. Im Jahr zweitausendfuendfundzwanzig lag die Zahl bei vier Millionen, während für das Jahr zweitausendsechsundzwanzig bislang rund siebenhundertsechzigtausend Übertritte verzeichnet wurden. Im Jahr zweitausendzweiundzwanzig hatte der Wert bei einer Million und sechshunderttausend gelegen.",
-      "Besonders stark betroffen ist die estnische Grenzstadt Narva, wo mehr als fünfundneunzig Prozent der rund fünfzigtausend Einwohner russischsprachig sind. Allein auf die Brücke zwischen Narva und Iwangorod entfielen nach Angaben des Spiegel im laufenden Jahr vierhundertsiebenundvierzigtausend Übertritte. Für den Fahrzeugverkehr war dieser Übergang bereits im Februar zweitausendvierundzwanzig gesperrt worden."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Hintergrund der Grenzschließungen sind nach Angaben der estnischen Behörden mehrere mutmaßliche Sabotageakte und Anschläge russischer Geheimdienste. Die Regierung in Tallinn macht den russischen Militärgeheimdienst GRU für einen vereitelten Brandanschlag auf eine Drohnenfabrik in Viimsi nördlich von Tallinn verantwortlich. Estnische Behörden sprachen von eindeutigen Beweisen in diesem Fall.",
-      "Die estnische Generalstaatsanwältin gab bekannt, dass im Zusammenhang mit dem Vorfall acht in Lettland wohnhafte Verdächtige festgenommen wurden. Bereits im August war ein Rüstungsunternehmen in der estnischen Hauptstadt das Ziel eines Brandanschlags gewesen. Auch für diesen Vorfall wird Russland verantwortlich gemacht.",
-      "Der Chef des Inlandsgeheimdienstes, Margo Palloson, erklärte im estnischen Fernsehen, dass Russland bei seinen Angriffsmethoden zunehmend rücksichtsloser vorgehe. Während vor drei Jahren noch Vandalismusakte beobachtet worden seien, zielen die aktuellen Brandstiftungen und Explosionen darauf ab, die Rüstungsindustrie zu schädigen. Dies stelle eine neue Eskalationsstufe dar."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Der Schengen-Raum ist ein Gebiet ohne Binnengrenzen, in dem der freie Personenverkehr innerhalb Europas gewährleistet wird. Zu den Aufgaben von Mitgliedstaaten an den Außengrenzen gehört die Durchführung von Kontrollen zur Sicherung dieses Raumes.",
-      "Nachrichtendienste wie der russische GRU sind staatliche Behörden, die für die Informationsbeschaffung und verdeckte Operationen im Ausland zuständig sind. Estland ist ein an Russland grenzender EU- und Nato-Mitgliedstaat im Baltikum."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Der estnische Premierminister Kristen Michal verteidigte die Schließung im Interview und betonte, die Sicherheit des Schengen-Raums werde dadurch verbessert. Er erklärte, man habe keine Angst vor einer Eskalation und verwies darauf, dass die europäischen Nato-Länder konventionell deutlich stärker seien. Zugleich betonte er, dass die russischsprachigen Menschen in Estland nicht zu Russland gehören möchten.",
-      "Der estnische Innenminister Igor Taro erklärte vor Journalisten, dass es menschlich wäre, die Grenze offen zu halten, Putins Krieg jedoch alles andere als menschlich sei. Man werde die Grenze erst dann wieder ändern, wenn Russland seine Aggressionen gegen die Ukraine sowie gegen Europa und Estland stoppt. Außenminister Margus Tsahkna betonte, Russland müsse erkennen, dass feindliche Handlungen Konsequenzen nach sich ziehen.",
-      "Moskau wies die Vorwürfe als haltlos zurück. Kremlsprecher Dmitrij Peskow erklärte, man höre aus Tallinn eine große Menge unfreundlicher Aussagen. Die Handlungen seien die Fortführung einer unfreundlichen Politik, und unter den Maßnahmen würden auf beiden Seiten der Menschen leiden. Das russische Außenministerium sprach von einem Fall von Russenfeindlichkeit, warf Estland vor, eine Mauer zu errichten, und kündigte Gegenmaßnahmen an."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Die getroffene Maßnahme der Grenzschließung ist laut den Berichten zunächst für einen Zeitraum von sechs Monaten angesetzt. Nach Ablauf dieser Frist soll die Regelung von der estnischen Regierung überprüft werden. Eine dauerhafte Öffnung oder Änderung hängt nach Angaben des Innenministers davon ab, ob Russland seine Handlungen einstellt.",
-      "Premierminister Michal kündigte zudem Hilfsmaßnahmen für die betroffenen Menschen in der Grenzregion an, ohne dabei konkrete Schritte zu nennen. Die Stadtverwaltung in Narva prüft unterdessen die wirtschaftlichen Folgen für die Region, während Unternehmen laut Regierungsangaben nach neuen Investitionsmöglichkeiten suchen."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Februar zweitausendzweiundzwanzig",
-     "Beginn des russischen Angriffskriegs gegen die Ukraine."
-    ],
-    [
-     "August zweitausendsechsundzwanzig",
-     "Brandanschlag auf ein Rüstungsunternehmen in Tallinn."
-    ],
-    [
-     "November zweitausendsechsundzwanzig",
-     "Estnische Behörden machen den Geheimdienst GRU für versuchte Brandstiftungen verantwortlich."
-    ],
-    [
-     "Erster Dezember zweitausendsechsundzwanzig",
-     "Estland schließt die letzten Grenzübergänge für Fußgänger und den Straßenverkehr."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Kristen Michal politician",
-     "bildunterschrift": "Der estnische Premierminister Kristen Michal verteidigte die Schließung der Grenzen im öffentlich-rechtlichen Fernsehen."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Narva River border",
-     "bildunterschrift": "Die Grenzregion an dem Fluss zwischen Estland und Russland ist von engen familiären und wirtschaftlichen Verbindungen geprägt."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Riigikogu building",
-     "bildunterschrift": "Das estnische Parlament in Tallinn ist das Zentrum der politischen Entscheidungen über die inneren Sicherheitsmaßnahmen."
-    }
-   ],
-   "ort": {
-    "name": "Tallinn, Estland"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "FAZ aus 'einig' für das Datum der Schließung entfernt, da dort kein genaues Datum genannt wird.",
-    "Zahlen und Jahreszahlen im Fließtext als Wörter ausgeschrieben, um den Vorgaben für die Sprachfassung zu entsprechen."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Sabotage",
-      "Gezielte Beschädigung oder Zerstörung von wichtigen Anlagen, Fabriken oder Infrastruktur, um einem Gegner zu schaden."
-     ],
-     [
-      "Schengen-Raum",
-      "Ein Gebiet in Europa mit offenen Grenzen, in dem Menschen frei reisen können, ohne an den Binnengrenzen kontrolliert zu werden."
-     ]
-    ],
-    "fragen": [
-     "Welche Folgen hat die Grenzschließung für Menschen, die in der Grenzregion Familie haben?",
-     "Wie bewerten die Regierungen in Estland und Russland die Situation jeweils unterschiedlich?"
-    ],
-    "quiz": [
-     {
-      "frage": "Welcher Zeitraum ist für die Überprüfung der Maßnahme angesetzt?",
-      "optionen": [
-       "Drei Monate",
-       "Sechs Monate",
-       "Ein Jahr"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut übereinstimmenden Berichten von Tagesschau, ZDFheute und Spiegel soll die Maßnahme nach sechs Monaten überprüft werden."
-     },
-     {
-      "frage": "Wer wird von der estnischen Regierung für die Brandanschläge verantwortlich gemacht?",
-      "optionen": [
-       "Der russische Geheimdienst GRU",
-       "Die Europäische Union",
-       "Die NATO"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die estnische Regierung macht den russischen Geheimdienst GRU für die Anschläge verantwortlich."
-     },
-     {
-      "frage": "Welches Verkehrsmittel darf die Grenze nach der Schließung weiterhin passieren?",
-      "optionen": [
-       "Autos",
-       "Schienengüterverkehr",
-       "Busse"
-      ],
-      "richtig": 1,
-      "erklaerung": "Einzig eine Bahnverbindung für den Schienengüterverkehr läuft nach den Berichten unter strengen Zollkontrollen weiter."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Estland hat seine letzten Grenzübergänge nach Russland geschlossen. Fußgänger und Autos kommen ab sofort nicht mehr über die Grenze.",
-    "absaetze": [
-     "Die Regierung in Tallinn begründet den Schritt mit großer Gefahr durch Sabotage und Anschläge.",
-     "Hintergrund sind mehrere mutmaßliche Brandanschläge auf Fabriken, für die estnische Behörden den russischen Geheimdienst verantwortlich machen.",
-     "Die Stadt Narva ist besonders stark betroffen, weil dort viele Familien und Verwandte getrennt werden.",
-     "Die Regierung in Moskau kritisiert die Grenzschließung scharf und kündigt eigene Gegenmaßnahmen an.",
-     "Die Sperrung soll erst einmal sechs Monate lang gelten und wird danach überprüft."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Estland hat die letzten Grenzübergänge nach Russland für Fußgänger und Autos geschlossen.",
-     "Die Regierung in Tallinn begründet diesen Schritt mit Sabotageakten und Sicherheitsrisiken.",
-     "Moskau weist alle Vorwürfe zurück und kündigt Gegenmaßnahmen an."
-    ],
-    "lang": [
-     "Estland hat seine letzten verbliebenen Grenzübergänge nach Russland für Fußgänger und den Straßenverkehr geschlossen.",
-     "Das gaben die Behörden am Montagabend bekannt.",
-     "Die Maßnahme betrifft unter anderem die wichtige Grenzstadt Narva.",
-     "Auslöser sind nach Angaben der Regierung in Tallinn mutmaßliche Brandanschläge russischer Geheimdienste auf estnische Rüstungsbetriebe.",
-     "Der estnische Premierminister Kristen Michal erklärte, die Sicherheit des Schengen-Raumes werde dadurch verbessert.",
-     "Das sagte er in einem Interview mit dem Sender ZDFheute.",
-     "Das russische Außenministerium wies die Vorwürfe als haltlos zurück und warf Estland Russenfeindlichkeit vor.",
-     "Die Sperrung ist zunächst für sechs Monate angesetzt und soll danach von der Regierung überprüft werden.",
-     "Für viele Familien in der Grenzregion bedeutet die Schließung eine schwere Trennung und lange Umwege."
-    ],
-    "einfach": [
-     "Estland hat die letzten Grenzen nach Russland geschlossen.",
-     "Autos und Fußgänger kommen dort nicht mehr durch.",
-     "Die Regierung sagt, dass es in letzter Zeit Anschläge gab.",
-     "Dahinter stecke der russische Geheimdienst.",
-     "Moskau streitet die Vorwürfe ab.",
-     "Die Grenzen bleiben erst einmal sechs Monate lang dicht."
-    ]
-   },
-   "kurz": [
-    "Estland hat die letzten Grenzübergänge nach Russland für Fußgänger und Fahrzeuge geschlossen.",
-    "Als Grund nennt die Regierung in Tallinn mutmaßliche Brandanschläge und Sabotageakte aus Russland.",
-    "Moskau weist die Vorwürfe zurück und kündigt Gegenmaßnahmen an.",
-    "Die Maßnahme ist vorerst auf sechs Monate angesetzt und trifft Familien sowie Pendler hart."
-   ],
-   "fakten": [
-    [
-     "Grenzübergänge geschlossen",
-     "Vier"
-    ],
-    [
-     "Geplante Überprüfung der Maßnahme",
-     "Sechs Monate"
-    ],
-    [
-     "Grenzübertritte im laufenden Jahr",
-     "Etwa siebenhundertsechzigtausend"
-    ],
-    [
-     "Einwohnerzahl in Narva",
-     "Etwa fünfzigtausend"
-    ]
-   ],
-   "dossier": {
-    "slug": "estland-grenzschliessung-russland",
-    "titel": "Grenzsicherheit und Beziehungen zwischen Estland und Russland"
-   },
-   "bildInfo": {
-    "titel": "Narva jõgi 1999.jpg",
-    "beschreibung": "Narva river, Narva castle on the left, Ivangorod castle on the right. The border between Estonia and Russia.",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/1280px-Narva_j%C3%B5gi_1999.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Narva_j%C3%B5gi_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
-    "urheber": "LHOON",
-    "lizenz": "CC BY-SA 2.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "artikel": "Narva (river)",
-    "sprache": "en",
-    "art": "ort",
-    "suchbegriff": "Narva River border",
-    "bildunterschrift": "Der Grenzverlauf zwischen Estland und Russland am Fluss Narva.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Narva jõgi 1999.jpg",
-     "beschreibung": "Narva river, Narva castle on the left, Ivangorod castle on the right. The border between Estonia and Russia.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/1280px-Narva_j%C3%B5gi_1999.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Narva_j%C3%B5gi_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
-     "urheber": "LHOON",
-     "lizenz": "CC BY-SA 2.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "artikel": "Narva (river)",
-     "sprache": "en",
-     "art": "ort",
-     "suchbegriff": "Narva River border",
-     "bildunterschrift": "Der Grenzverlauf zwischen Estland und Russland am Fluss Narva.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Tallinn, Estland",
-    "lat": 59.437,
-    "lon": 24.757
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Estland hat seine letzten verbliebenen Grenzübergänge nach Russland für Fußgänge",
-     "d": "8de8173f62.mp3",
-     "l": 50.4,
-     "s": [
-      0.25,
-      6.75,
-      9.89,
-      13.65,
-      21.31,
-      27.89,
-      31.77,
-      38.53,
-      44.06
-     ]
-    },
-    {
-     "k": "Estland hat die letzten Grenzübergänge nach Russland für Fußgänger und Autos ges",
-     "d": "6091c55348.mp3",
-     "l": 14.62,
-     "s": [
-      0.25,
-      5.19,
-      10.35
-     ]
-    },
-    {
-     "k": "Estland hat die letzten Grenzen nach Russland geschlossen. Autos und Fußgänger k",
-     "d": "d237aac34c.mp3",
-     "l": 19.89,
-     "s": [
-      0.25,
-      3.65,
-      6.95,
-      10.74,
-      13.44,
-      16.03
-     ]
-    },
-    {
-     "k": "Welche konkreten Hilfsmaßnahmen die estnische Regierung für die Menschen in der ",
-     "d": "7a4cc79edf.mp3",
-     "l": 8.21,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Sabotage? Gezielte Beschädigung oder Zerstörung von wich",
-     "d": "ac21ec6330.mp3",
-     "l": 10.26,
-     "s": [
-      0.25,
-      2.66
-     ]
-    },
-    {
-     "k": "Die Republik Estland hat ihre letzten verbliebenen Grenzübergänge nach Russland ",
-     "d": "b3f42aaa5b.mp3",
-     "l": 42.82,
-     "s": [
-      0.25,
-      7.23,
-      11.25,
-      17.15,
-      22.46,
-      26.86,
-      30.73,
-      39.65
-     ]
-    },
-    {
-     "k": "In den vergangenen Tagen hatten sich an den Grenzübergängen lange Schlangen gebi",
-     "d": "922de82fc5.mp3",
-     "l": 48.67,
-     "s": [
-      0.25,
-      4.82,
-      10.4,
-      17.97,
-      22.03,
-      27.39,
-      32.64,
-      42.82
-     ]
-    },
-    {
-     "k": "Hintergrund der Grenzschließungen sind nach Angaben der estnischen Behörden mehr",
-     "d": "fdaf68e6f6.mp3",
-     "l": 58.08,
-     "s": [
-      0.25,
-      8.47,
-      17.74,
-      21.66,
-      29.6,
-      36.12,
-      39.6,
-      48.42
-     ]
-    },
-    {
-     "k": "Der Schengen-Raum ist ein Gebiet ohne Binnengrenzen, in dem der freie Personenve",
-     "d": "0be8955594.mp3",
-     "l": 27.59,
-     "s": [
-      0.25,
-      7,
-      14.17,
-      22.4
-     ]
-    },
-    {
-     "k": "Der estnische Premierminister Kristen Michal verteidigte die Schließung im Inter",
-     "d": "1a234fe9b5.mp3",
-     "l": 55.72,
-     "s": [
-      0.25,
-      9.12,
-      17.29,
-      23.15,
-      32.4,
-      39.24,
-      46.45,
-      49.43
-     ]
-    },
-    {
-     "k": "Die getroffene Maßnahme der Grenzschließung ist laut den Berichten zunächst für ",
-     "d": "9054859687.mp3",
-     "l": 37.41,
-     "s": [
-      0.25,
-      7.5,
-      12.26,
-      19.56,
-      27.49
-     ]
-    }
-   ]
-  },
-  {
-   "id": "us-senat-demokraten-schumer",
-   "rubrik": "Welt",
-   "zeit": "2026-12-01T18:56:32.000Z",
-   "titel": "US-Demokraten wählen Chuck Schumer zum künftigen Mehrheitsführer im Senat",
-   "vorspann": "Die US-Demokraten haben Senator Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt. Er setzte sich bei einer geheimen Abstimmung gegen seinen innerparteilichen Herausforderer Chris Van Hollen durch.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Die US-Demokraten haben Senator Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt.",
-    "Schumer setzte sich in einer geheimen Abstimmung gegen seinen Herausforderer Chris Van Hollen durch.",
-    "Die Wahl gilt als parteiinterne Richtungsentscheidung zwischen dem moderaten Lager und linken Kräften.",
-    "Schumer übernimmt das Amt offiziell im Januar und soll den politischen Kurs der Partei mitbestimmen."
-   ],
-   "einig": [
-    [
-     "Chuck Schumer wurde zum künftigen Mehrheitsführer der US-Demokraten im Senat gewählt.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Spiegel",
-      "Zeit",
-      "NZZ"
-     ]
-    ],
-    [
-     "Schumer setzte sich in einer geheimen Wahl gegen seinen Herausforderer Chris Van Hollen durch.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel",
-      "NZZ"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob die Kritik aus dem linken Lager an Chuck Schumer vollständig verstummen wird, bleibt offen."
-   ],
-   "positionen": [
-    [
-     "Chuck Schumer (Mehrheitsführer der Demokraten)",
-     "Er will nach eigenen Angaben gegen Lebenshaltungskosten vorgehen und ist bereit zur Zusammenarbeit mit den Republikanern, wird aber von Linken laut den Berichten als zu nachgiebig kritisiert.",
-     "Tagesschau/ARD,Spiegel,NZZ"
-    ],
-    [
-     "Chris Van Hollen (Herausforderer)",
-     "Er forderte laut den Berichten einen Generationswechsel, ein offensiveres Vorgehen in der Gesetzgebung und eine progressive Politik.",
-     "Tagesschau/ARD,Spiegel,NZZ"
-    ],
-    [
-     "Donald Trump (US-Präsident)",
-     "Er reagierte laut NZZ positiv auf Schumers Wahl und hofft auf eine parlamentarische Zusammenarbeit.",
-     "NZZ"
-    ]
-   ],
-   "fehlend": "Stellungnahmen der republikanischen Fraktionsführung im Senat",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 17:46",
-     "fokus": "Hintergrund und parteiinterne Lager",
-     "text": "Der Bericht beleuchtet ausführlich den Konflikt zwischen moderaten und linken Kräften innerhalb der demokratischen Partei.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 1,
-      "woerter": 266,
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 388,
       "satzlaenge": 17,
-      "langeWoerter": 32
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "01.12.26, 19:56",
-     "fokus": "–",
-     "text": "Die US-Demokraten haben Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt.",
-     "url": "https://www.deutschlandfunk.de/demokraten-waehlen-chuck-schumer-zu-kuenftigem-mehrheitsfuehrer-im-senat-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "01.12.26, 17:10",
-     "fokus": "Stimmzahlen und Ausrichtung",
-     "text": "Das Nachrichtenmagazin nennt konkrete Stimmzahlen aus dem Portal Axios und ordnet die Wahl als Richtungsentscheidung ein.",
-     "url": "https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 8,
-      "minuten": 1,
-      "woerter": 267,
-      "satzlaenge": 15,
-      "langeWoerter": 30
+      "langeWoerter": 40
      },
      "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
      "finanzierung": "Abos und Werbung",
      "publikumWert": null
     },
     {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
      "stamm": true,
-     "datum": "01.12.26, 18:00",
-     "fokus": "–",
-     "text": "Chuck Schumer wird Mehrheitsführer der US-Demokraten im Senat. Er setzte sich gegen Chris Van Hollen durch. Die Wahl galt als parteiinterne Richtungsentscheidung.",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/chuck-schumer-zum-mehrheitsfuehrer-der-demokraten-im-us-senat-gewaehlt",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "NZZ",
-     "typ": "Tageszeitung (Schweiz)",
-     "art": "privates Medium",
-     "stamm": false,
-     "datum": "01.12.26, 19:50",
-     "fokus": "Ausführliche Analyse und Reaktionen",
-     "text": "Die NZZ liefert zahlreiche Details zu den politischen Positionen beider Kandidaten sowie Reaktionen von Donald Trump.",
-     "url": "https://www.nzz.ch/international/demokraten-waehlen-chuck-schumer-zum-senatsmehrheitsfuehrer-ld.10079777",
+     "datum": "04.12.26, 13:45",
+     "fokus": "Historischer Rahmen und Institut",
+     "text": "Hebt die Geschichte des Zentrums und die frühere Bezeichnung Arsamas-16 hervor. Zitiert ebenfalls das Auswärtige Amt zur geforderten Aufklärung.",
+     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf",
      "video": false,
      "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 5,
-      "woerter": 977,
-      "satzlaenge": 18,
-      "langeWoerter": 30
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 1,
+      "woerter": 267,
+      "satzlaenge": 14,
+      "langeWoerter": 40
      },
-     "traeger": "Neue Zürcher Zeitung AG, Schweiz",
-     "finanzierung": "Abos und Werbung",
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
      "publikumWert": null
     }
    ],
-   "unterschiede": [
-    [
-     "Stimmzahlen",
-     "Der Spiegel nennt 38 zu 12 Stimmen laut dem Portal Axios; die NZZ nennt dieselben Zahlen unter Berufung auf die Nachrichtenagentur Associated Press."
-    ]
-   ],
+   "unterschiede": [],
    "wfragen": {
-    "wer": "Die US-Demokraten",
-    "was": "Wahl von Chuck Schumer zum künftigen Mehrheitsführer im Senat",
-    "wann": "noch unklar",
-    "wo": "Washington, Vereinigte Staaten",
-    "wie": "In einer geheimen Wahl nach Angaben der Partei",
-    "quellenlage": "Tagesschau/ARD, Deutschlandfunk, Spiegel, Zeit, NZZ"
+    "wer": "Fünf Beschäftigte des russischen Atomforschungszentrums Sarow",
+    "was": "Tödliche Explosion einer Pulverladung und Brand",
+    "wann": "Donnerstagabend (gemeldet am Freitag, 4. Dezember 2026)",
+    "wo": "Sarow, Region Nischni Nowgorod, Russland",
+    "wie": "Unbeabsichtigte Sprengstoffexplosion bei der Produktion von Munition",
+    "warum": "Laut Rosatom Explosion einer Pulverladung bei konventioneller Munitionsherstellung",
+    "quellenlage": "Russische Behörden, Atombehörde Rosatom, deutsches Bundesumweltministerium, IAEA"
    },
    "artikel": [
     {
      "ueberschrift": "Das ist passiert",
      "absaetze": [
-      "Die demokratische Fraktion im US-Senat hat eine parteiinterne Richtungsentscheidung getroffen. Nach Angaben der Partei wurde Senator Chuck Schumer zum künftigen Mehrheitsführer gewählt. Der Senator setzte sich in einer geheimen Abstimmung gegen seinen Herausforderer Chris Van Hollen durch.",
-      "Laut dem Portal Axios, auf das sich der Spiegel beruft, entfielen bei der Abstimmung 38 Stimmen auf Schumer und 12 Stimmen auf Van Hollen. Die Schweizer NZZ nennt die Nachrichtenagentur Associated Press als Quelle für dieselben Stimmzahlen. Die Entscheidung betrifft auch die künftige Ausrichtung der Partei im Kongress.",
-      "Die Wahl beendet einen parteiinternen Machtkampf zwischen den verschiedenen politischen Lagern der Partei. Seit dem Jahr 1994 hatte es keine offene Kampfwahl mehr um dieses Amt gegeben. Schumer wird sein neues Amt offiziell am dritten Januar antreten und die parlamentarische Agenda der Demokraten bestimmen."
+      "Auf dem Gelände des russischen Atomforschungszentrums Sarow in der Region Nischni Nowgorod hat sich am Donnerstagabend ein Zwischenfall ereignet. Nach Angaben der russischen Behörden kamen dabei fünf Mitarbeiter ums Leben. Die Einrichtung ist offiziell als Allrussisches Forschungsinstitut für Experimentalphysik bekannt. Der Vorfall wurde von den Behörden am Freitag öffentlich bekannt gegeben.",
+      "Die russische staatliche Atomaufsichtsbehörde Rosatom sowie das Institut teilten mit, dass eine Pulverladung in einer Produktionsstätte für konventionelle Munition unbeabsichtigt explodiert sei. Konventionelle Munition bezeichnet militärische Waffen, die herkömmlichen Sprengstoff und kein nukleares Material enthalten. Die durch die Detonation ausgelösten Brände wurden nach Angaben der Rettungsdienste rasch gelöscht. Sowohl Rosatom als auch lokale Zivilschutzbehörden erklärten, dass die Lage vor Ort unter Kontrolle sei.",
+      "Nach Angaben der russischen Stellen bestand zu keinem Zeitpunkt eine Bedrohung für die Bevölkerung oder die Umwelt. Der Unfall habe sich in einem Teil des Geländes ereignet, in dem nicht mit spaltbarem Material gearbeitet werde. Spaltbares Material ist der Stoff, der für nukleare Kettenreaktionen in Kraftwerken oder Waffen verwendet wird. Die gemessenen Strahlenwerte in der Umgebung lagen nach offiziellen Angaben stets im normalen Bereich."
      ]
     },
     {
      "ueberschrift": "Die Einzelheiten",
      "absaetze": [
-      "Chuck Schumer ist 76 Jahre alt und stammt aus dem Bundesstaat New York. Er gehört dem Kongress in Washington seit mehr als 45 Jahren an und gilt als einer der erfahrensten Taktierer seiner Partei. Schumer führt die demokratische Fraktion im Senat bereits seit dem Jahr 2017 an.",
-      "Sein unterlegener Herausforderer Chris Van Hollen ist 67 Jahre alt und sitzt seit dem Jahr 2003 im Kongress. Van Hollen begründete seine Kandidatur mit der Forderung nach einem Generationswechsel. Seine Unterstützer hatten von ihm ein offensiveres Vorgehen in der Gesetzgebung erwartet.",
-      "Obwohl die Demokraten bei den Kongresswahlen Anfang November eine Mehrheit von 56 zu 44 Sitzen errangen, bleiben sie bei vielen Gesetzesvorhaben auf die Stimmen der Republikaner angewiesen. Das liegt unter anderem an den internen Mehrheitsverhältnissen in der Kammer."
+      "Laut Tagesschau/ARD handelte es sich bei den Todesopfern um fünf Mitarbeiter des experimentellen Montagebereichs der Anlage. Der russische Zivilschutz im Gebiet Nischni Nowgorod und die Rettungsdienste bekräftigten, dass Bereiche mit nuklearem Material nicht betroffen seien. Das Institut arbeite ungeachtet des Vorfalls wie gewohnt weiter, teilten die lokalen Behörden und Rosatom mit. Auch das Institut selbst informierte über das russische soziale Netzwerk VK über die ersten Untersuchungsergebnisse, wie der Spiegel berichtet.",
+      "Kreml-Sprecher Dmitri Peskow bestätigte das Unglück offiziell. Peskow erklärte laut ZDFheute, dass es Todesopfer gegeben habe, die Lage nun jedoch unter Kontrolle sei. Er kündigte an, dass der russische Staat die Familien der verstorbenen Mitarbeiter unterstützen werde. Unabhängige Bestätigungen für die Angaben russischer Behörden liegen laut Tagesschau/ARD und ZDFheute bisher nicht vor. Beide Medien verweisen darauf, dass sowjetische und russische Stellen Unfälle in nuklearen Einrichtungen in der Vergangenheit wiederholt heruntergespielt haben.",
+      "In sozialen Netzwerken gab es Spekulationen über einen Zusammenhang mit Drohnenangriffen in der Region Nischni Nowgorod in derselben Nacht. Nach Angaben von ZDFheute und dem Spiegel bestätigten sowohl der ukrainische Präsident Wolodymyr Selenskyj als auch der russische Gouverneur Gleb Nikitin Drohnenangriffe auf die Region. Der Gouverneur sprach laut Spiegel von Schäden an zwei nicht näher benannten Industrieanlagen. Das Portal Mediazona zitierte das Atomzentrum dahingehend, dass kein Zusammenhang mit Drohnenangriffen bestehe, und auch die Behörden zogen laut ZDFheute und Spiegel keine solche Verbindung."
      ]
     },
     {
      "ueberschrift": "Hintergrund",
      "absaetze": [
-      "Die Wahl findet nach den Zwischenwahlen statt, bei denen die Demokraten einen Wahlerfolg erzielen konnten. Chuck Schumer gilt als einer der Architekten dieses Sieges Anfang November. Die Partei errang dabei ihre größte Mehrheit in der Kammer seit fast 20 Jahren.",
-      "Nach dem Wahlerfolg entbrannte in der Partei ein Streit über den künftigen Kurs zwischen moderaten und linken Kräften. Die Parteilinke unterstützte den Herausforderer Van Hollen bei der Abstimmung. Schumer hingegen gehört dem moderaten Lager der Partei an.",
-      "Das linke Lager wirft Schumer laut den Berichten eine zu nachgiebige Haltung gegenüber dem republikanischen Präsidenten Donald Trump vor. In den vergangenen Jahren gab es immer wieder innerparteiliche Spannungen bezüglich Schumers politischem Kurs und seiner Amtsführung."
+      "Die Stadt Sarow liegt etwa 400 bis 460 Kilometer südöstlich von Moskau und ist eine sogenannte geschlossene Stadt. Der Zugang zu solchen Siedlungen ist streng reglementiert und Außenstehenden nur mit Sondergenehmigungen gestattet. Früher trug der Ort den Decknamen Arsamas-16. Die sowjetische Führung ließ dort ab den 1940er-Jahren die erste eigene Atombombe entwickeln. Auch heute noch gilt das Institut laut ZDFheute als zentrales Herzstück der russischen Atomwaffenforschung.",
+      "Auf der Website der dem Staatskonzern Rosatom unterstellten Einrichtung heißt es, Hauptaufgabe sei die Gewährleistung und Aufrechterhaltung der Zuverlässigkeit und Sicherheit russischer Atomwaffen. Staatspräsident Wladimir Putin hatte die Forschungseinrichtung im Jahr 2025 persönlich besucht. Der Staatskonzern Rosatom ist international tätig und baut unter anderem Atomkraftwerke und liefert Brennstäbe. In der Vergangenheit haben sich Russland und die Ukraine laut Spiegel wiederholt gegenseitig beschuldigt, nukleare Anlagen ins Visier von militärischen Angriffen zu nehmen."
      ]
     },
     {
      "ueberschrift": "Zum Verständnis",
      "absaetze": [
-      "Der US-Senat ist eine der beiden Kammern des Kongresses, der als Gesetzgebungsorgan der Vereinigten Staaten dient. In dieser Parlamentskammer sind alle Bundesstaaten vertreten, sodass ein Gremium von 100 Mitgliedern entsteht.",
-      "Der Mehrheitsführer leitet die Fraktion, die in der jeweiligen Kammer die Mehrheit der Sitze stellt. Diese Person hat großen Einfluss darauf, welche Gesetzentwürfe zur Abstimmung gestellt werden und wie die politische Agenda des Parlaments gestaltet wird."
+      "Atomforschungszentren unterscheiden sich in ihrem Aufbau und Betrieb wesentlich von kommerziellen Kernkraftwerken zur Stromerzeugung. In Forschungsstätten werden experimentelle physikalische Versuche und Materialprüfungen durchgeführt, wobei oft wesentlich geringere Mengen an Spaltmaterial bewegt werden als in großen Reaktoren. Ein Kernkraftwerk enthält dauerhaft große Mengen an hochradioaktivem Kernbrennstoff in einem aktiven Reaktorkern. Ein Unfall in einer Montagehalle für herkömmliche Munition berührt kerntechnische Anlagen in der Regel räumlich und technisch nicht direkt.",
+      "Zur Überwachung von Kernstrahlung existiert ein weltweites Netz automatisierter Messstationen, die von staatlichen Behörden und Umweltministerien betrieben werden. Diese Messfühler registrieren radioaktive Partikel und Edelgase in der Atmosphäre rund um die Uhr. Selbst minimale Abweichungen von der natürlichen Hintergrundstrahlung werden von solchen Messstellen über weite Distanzen hinweg erfasst. Dadurch können Freisetzungen von Nuklearmaterial auch unabhängig von den Berichten der betroffenen Staaten festgestellt werden."
      ]
     },
     {
      "ueberschrift": "Reaktionen",
      "absaetze": [
-      "Nach seiner Wahl betonte Chuck Schumer laut der NZZ die schwere Verantwortung in der aktuellen politischen Lage. Er rief die Demokraten zur Einheit auf und erklärte, gegen hohe Lebenshaltungskosten vorgehen zu wollen. Er sei bereit, mit den Republikanern zusammenzuarbeiten, notfalls aber auch ohne sie Gesetze zu schreiben.",
-      "Der unterlegene Chris Van Hollen betonte laut NZZ, dass sich die Vorgehensweise des Senats ändern müsse. Die Unterstützer von Van Hollen hatten sich zuvor einen stärkeren Einsatz für eine progressive Politik bei Löhnen und Gesundheitskosten erhofft.",
-      "US-Präsident Donald Trump reagierte laut NZZ positiv auf das Wahlergebnis und erklärte gegenüber Reportern, Schumer habe den Posten verdient. Er äußerte die Hoffnung auf eine Kooperation bei Themen wie der Gesundheitspolitik."
+      "Das deutsche Bundesumweltministerium rief dazu auf, die Ruhe zu bewahren, und sah keinen Anlass zur Sorge. Ein Sprecher des Ministeriums erklärte in Berlin, es gebe aktuell keinerlei Indizien für eine Freisetzung von Radioaktivität. Deutschland verfüge über international vernetzte Messstellen, um die radiologische Lage unabhängig beurteilen zu können. Das deutsche Messnetz sowie Messstellen näher an der betroffenen Region hätten keinerlei auffällige Messwerte festgestellt. Die Einrichtung in Sarow liegt mehr als 1800 Kilometer vom deutschen Staatsgebiet entfernt.",
+      "Das Auswärtige Amt in Berlin bezeichnete den Zwischenfall laut Spiegel und Deutscher Welle als sehr besorgniserregend. Eine Sprecherin des Ministeriums forderte größtmögliche Transparenz und eine umfassende Aufklärung der Vorkommnisse durch die russischen Stellen. Alle relevanten Informationen müssten der Öffentlichkeit zugänglich gemacht werden. Der Radiochemiker Georg Steinhauser von der TU Wien erklärte im ZDF, dass in derartigen Anlagen nicht die großen Mengen an Radioaktivität gehandhabt würden wie in Kraftwerken, weshalb wenig Anlass zur Besorgnis bestehe.",
+      "Die Internationale Atomenergiebehörde (IAEA) mit Sitz in Wien reagierte ebenfalls auf die Meldungen. Eine Sprecherin der Organisation erklärte, man habe die offiziellen Berichte zur Kenntnis genommen. Die UN-Behörde stehe mit den zuständigen Behörden der Russischen Föderation in Kontakt, um weitere detaillierte Informationen über den Zwischenfall zu erhalten."
      ]
     },
     {
      "ueberschrift": "Wie geht es weiter?",
      "absaetze": [
-      "Chuck Schumer wird sein Amt als Mehrheitsführer im US-Senat offiziell am dritten Januar antreten. In den kommenden zwei Jahren soll er dazu beitragen, den politischen Kurs der Demokraten im Hinblick auf die Präsidentschaftswahlen im Jahr 2028 zu bestimmen.",
-      "Beobachter erwarten, dass die innerparteiliche Opposition gegen Schumer nach seiner Wahl anhalten wird. Die genaue politische Linie der Fraktion bei kommenden Gesetzesvorhaben und Haushaltsstreitigkeiten bleibt vorerst abzuwarten."
+      "Die russischen Behörden und die Atombehörde Rosatom kündigten an, die Prüfung der Informationen zu den Opfern und den genauen Umständen fortzusetzen. Der Betrieb im Atomforschungszentrum Sarow wird nach Angaben der Leitung und der regionalen Verwaltung ohne Unterbrechung fortgeführt. Die IAEA will die Entwicklungen weiter beobachten und die Auskünfte der russischen Behörden auswerten. Auch das deutsche Bundesumweltministerium teilte mit, die radiologischen Messdaten über das internationale Messnetz weiterhin laufend zu überwachen."
      ]
     }
    ],
    "zeitleiste": [
     [
-     "Anfang November 2026",
-     "Die Demokraten erzielen einen Wahlerfolg bei den Kongresswahlen."
+     "1940er-Jahre",
+     "Gründung der Forschungseinrichtung unter dem Namen Arsamas-16 zur Entwicklung der ersten sowjetischen Atombombe"
     ],
     [
-     "03. Januar",
-     "Chuck Schumer übernimmt offiziell sein Amt als Mehrheitsführer im Senat."
+     "2025",
+     "Russlands Präsident Wladimir Putin besucht das Institut in Sarow"
+    ],
+    [
+     "Donnerstagabend, 3. Dezember 2026",
+     "Explosion einer Pulverladung und Brand im Forschungszentrum Sarow, fünf Mitarbeiter sterben"
+    ],
+    [
+     "Freitag, 4. Dezember 2026",
+     "Russische Behörden und Rosatom informieren die Öffentlichkeit; IAEA und deutsches Umweltministerium äußern sich"
     ]
    ],
    "bilder": [
     {
-     "art": "person",
-     "suchbegriff": "Chuck Schumer politician",
-     "bildunterschrift": "Chuck Schumer ist der neue Mehrheitsführer der Demokraten im US-Senat."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Chris Van Hollen politician",
-     "bildunterschrift": "Chris Van Hollen war der Herausforderer bei der Abstimmung über den Senatsvorsitz."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "United States Senate building Washington",
-     "bildunterschrift": "Das Kapitol in Washington ist der Tagungsort des US-Senats."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Donald Trump official portrait",
-     "bildunterschrift": "US-Präsident Donald Trump äußerte sich ebenfalls zu dem Wahlergebnis im Senat."
+     "art": "keins",
+     "suchbegriff": "Sarow nuclear research center",
+     "bildunterschrift": "Das Ereignis ist ein Industrieunfall mit Todesopfern, weshalb redaktionell auf Bildmaterial verzichtet wird."
     }
    ],
    "ort": {
-    "name": "Washington, D.C., USA"
+    "name": "Sarow, Russland"
    },
    "geprueft": true,
    "korrekturen": [
-    "Das Datum des Amtsantritts wurde auf den in der NZZ genannten dritten Januar korrigiert, das genaue Datum der Wahl selbst blieb in den Berichten jedoch offen und wurde angepasst."
+    "In 'wfragen.wann' die Datumsangabe präzisiert, da in den Quellentexten nur Donnerstagabend genannt und am Freitag, 4. Dezember berichtet wird."
    ],
-   "wortwarnung": [],
+   "wortwarnung": [
+    "besorgniserregend"
+   ],
    "lernen": {
     "begriffe": [
      [
-      "Mehrheitsführer",
-      "Der Mehrheitsführer leitet die Fraktion, die in einer Parlamentskammer die Mehrheit der Sitze stellt, und bestimmt die parlamentarische Arbeit mit."
+      "Atomforschungszentrum",
+      "Eine wissenschaftliche Einrichtung, in der die Eigenschaften von Atomkernen und Kernenergie erforscht werden, oft auch für militärische Zwecke."
      ],
      [
-      "Senat",
-      "Der Senat ist eine der beiden Gesetzgebungskammern des Kongrends der Vereinigten Staaten, in der alle Bundesstaaten vertreten sind."
+      "Konventionelle Munition",
+      "Waffen und Geschosse, die herkömmlichen Sprengstoff nutzen und keine nuklearen Stoffe enthalten."
+     ],
+     [
+      "Geschlossene Stadt",
+      "Ein Ort in Russland mit strengen Zugangskontrollen, den man nur mit besonderer Erlaubnis betreten darf, meist wegen militärischer Forschung."
+     ],
+     [
+      "IAEA",
+      "Die Internationale Atomenergiebehörde mit Sitz in Wien. Sie überwacht weltweit die friedliche Nutzung der Kernenergie."
      ]
     ],
     "fragen": [
-     "Welche Argumente hatten die beiden Kandidaten Chuck Schumer und Chris Van Hollen bei der parteiinternen Wahl?",
-     "Welche Rolle spielen die moderaten und die linken Kräfte innerhalb der demokratischen Partei laut den Berichten?"
+     "Warum ist die internationale Gemeinschaft bei Unfällen in Atomanlagen besonders vorsichtig und verlangt eigene Messdaten?",
+     "Welche Rolle spielt Transparenz bei Unfällen in staatlich abgeriegelten Sicherheitsbereichen?",
+     "Warum ist es wichtig, Berichte aus Krisen- oder Kriegsregionen anhand unabhängiger Quellen zu prüfen?"
     ],
     "quiz": [
      {
-      "frage": "Wer wurde zum künftigen Mehrheitsführer der Demokraten im Senat gewählt?",
+      "frage": "Was war laut offiziellen russischen Angaben die Ursache des Unglücks in Sarow?",
       "optionen": [
-       "Chris Van Hollen",
-       "Chuck Schumer",
-       "Donald Trump"
+       "Ein Leck in einem Kernreaktor",
+       "Die Explosion einer Pulverladung bei Munitionsarbeiten",
+       "Ein bestätigter Treffer durch eine Drohne"
       ],
       "richtig": 1,
-      "erklaerung": "Laut übereinstimmender Berichte von Tagesschau, Deutschlandfunk, Spiegel, Zeit und NZZ wurde Chuck Schumer zum künftigen Mehrheitsführer gewählt."
+      "erklaerung": "Die russische Atombehörde Rosatom erklärte, dass eine Pulverladung in einer Produktionsstätte für konventionelle Munition explodiert sei."
      },
      {
-      "frage": "Wie viele Stimmen entfielen laut dem Spiegel auf die beiden Kandidaten?",
+      "frage": "Wie viele Todesopfer gab es nach Behördenangaben bei dem Vorfall?",
       "optionen": [
-       "38 zu 12 Stimmen",
-       "56 zu 44 Stimmen",
-       "100 zu 0 Stimmen"
+       "Keine",
+       "Drei Mitarbeiter",
+       "Fünf Mitarbeiter"
+      ],
+      "richtig": 2,
+      "erklaerung": "Alle Berichte stimmen überein, dass nach Angaben der Behörden fünf Mitarbeiter ums Leben kamen."
+     },
+     {
+      "frage": "Was stellten die Messnetze in Bezug auf Radioaktivität fest?",
+      "optionen": [
+       "Es wurde keine erhöhte Strahlung gemessen.",
+       "Es gab eine erhebliche Freisetzung von Spaltmaterial.",
+       "Die Messstationen fielen komplett aus."
       ],
       "richtig": 0,
-      "erklaerung": "Der Spiegel nennt unter Berufung auf das Portal Axios 38 Stimmen für Schumer und 12 Stimmen für Van Hollen."
-     },
-     {
-      "frage": "Welchem Lager wird Chuck Schumer zugeordnet?",
-      "optionen": [
-       "Dem linken Lager",
-       "Dem moderaten Lager",
-       "Dem republikanischen Lager"
-      ],
-      "richtig": 1,
-      "erklaerung": "Mehrere Berichte, darunter die Tagesschau und der Spiegel, ordnen Chuck Schumer dem moderaten Lager der Partei zu."
+      "erklaerung": "Sowohl russische Stellen als auch das deutsche Umweltministerium bestätigten, dass die Strahlenwerte im Normalbereich lagen."
      }
     ]
    },
    "einfach": {
-    "vorspann": "Die US-Demokraten haben einen neuen Chef für ihre Gruppe im Senat gewählt.",
+    "vorspann": "In einem russischen Atomforschungszentrum gab es einen schweren Unfall. Fünf Mitarbeiter starben. Nach Angaben von Fachleuten trat keine gefährliche Strahlung aus.",
     "absaetze": [
-     "Der Senator Chuck Schumer hat die Wahl gewonnen. Er setzt sich gegen seinen Mitbewerber Chris Van Hollen durch. Die Wahl fand in einer geheimen Abstimmung statt. Schumer gilt als moderat und gehört dem moderaten Lager an. Das bedeutet, dass er eher eine ausgeglichene Politik vertritt. Die Partei hat nach den Kongresswahlen einen harten Streit über ihren künftigen Kurs geführt. Das linke Lager der Partei hatte den Gegenkandidaten unterstützt. Schumer tritt sein neues Amt offiziell im Januar an."
+     "Der Unfall passierte am Donnerstagabend in der russischen Stadt Sarow. Dort gibt es ein großes Zentrum für Atomforschung. Nach Angaben russischer Behörden explodierte Sprengstoff in einer Werkstatt für normale Munition. Dabei brach ein Brand aus. Fünf Menschen kamen ums Leben.",
+     "Die Feuerwehr löschte die Flammen schnell. Behörden in Russland erklärten, der Unfall sei nicht im Bereich mit Atommaterial passiert. Die Umwelt und die Menschen in der Umgebung seien nicht in Gefahr.",
+     "Auch das deutsche Umweltministerium gab Entwarnung. An Messstationen in Europa wurde keine gefährliche Radioaktivität gemessen. Für Deutschland besteht laut Behörden keine Gefahr.",
+     "Die Stadt Sarow ist streng abgeriegelt. Schon vor über achtzig Jahren wurde dort an Atomwaffen gearbeitet. Die Internationale Atomenergiebehörde in Wien forderte von Russland genaue Informationen zu dem Vorfall an."
     ]
    },
    "video": {
     "kurz": [
-     "Die US-Demokraten haben Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt.",
-     "Er setzte sich in einer geheimen Abstimmung gegen seinen Herausforderer Chris Van Hollen durch.",
-     "Die Wahl gilt als Richtungsentscheidung zwischen verschiedenen Lagern der Partei."
+     "Im russischen Atomforschungszentrum Sarow sind fünf Menschen bei einer Explosion gestorben.",
+     "Nach Behördenangaben explodierte Sprengstoff bei der Herstellung von herkömmlicher Munition.",
+     "Der Vorfall ereignete sich in einem Bereich ohne nukleare Stoffe.",
+     "Internationale Messstationen stellten keine erhöhte Radioaktivität fest."
     ],
     "lang": [
-     "Die US-Demokraten haben Senator Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt.",
-     "Das berichteten unter anderem die Tagesschau und der Spiegel am Dienstag.",
-     "Schumer setzte sich in einer geheimen Abstimmung gegen seinen Herausforderer Chris Van Hollen durch.",
-     "Nach Angaben aus Medienberichten entfielen dabei achtunddreißig Stimmen auf Schumer und zwölf Stimmen auf Van Hollen.",
-     "Die Wahl gilt als parteiinterne Richtungsentscheidung zwischen dem moderaten Lager und linken Kräften.",
-     "Der unterlegene Van Hollen hatte zuvor einen Generationswechsel und ein offensiveres Vorgehen gefordert.",
-     "US-Präsident Donald Trump reagierte positiv auf das Wahlergebnis und äußerte die Hoffnung auf eine Kooperation.",
-     "Chuck Schumer übernimmt sein neues Amt offiziell am dritten Januar."
+     "Im russischen Atomforschungszentrum Sarow sind fünf Mitarbeiter bei einem Unfall ums Leben gekommen.",
+     "Das teilten russische Behörden am Freitag mit.",
+     "Der Vorfall ereignete sich am Donnerstagabend in einer Werkstatt für herkömmliche Munition.",
+     "Dort war nach offiziellen Angaben eine Pulverladung explodiert.",
+     "Ein anschließender Brand wurde nach Behördenangaben rasch gelöscht.",
+     "Bereiche mit nuklearem Material waren nach russischen Angaben nicht betroffen.",
+     "Sowohl Russland als auch das deutsche Umweltministerium meldeten normale Strahlenwerte.",
+     "Sarow liegt über vierhundert Kilometer östlich von Moskau und ist eine geschlossene Stadt.",
+     "Das deutsche Auswärtige Amt forderte von Russland eine vollständige Aufklärung des Vorfalls.",
+     "Die Internationale Atomenergiebehörde in Wien bat um weitere Informationen."
     ],
     "einfach": [
-     "Die US-Demokraten haben einen neuen Chef für ihre Gruppe im Senat bestimmt.",
-     "Der Politiker Chuck Schumer hat die geheime Wahl gewonnen.",
-     "Er setzte sich gegen seinen Mitbewerber Chris Van Hollen durch.",
-     "Die Partei streitet über den künftigen politischen Kurs.",
-     "Schumer übernimmt das Amt offiziell im Januar."
+     "In einem russischen Atomzentrum gab es einen Unfall.",
+     "Fünf Mitarbeiter kamen dabei ums Leben.",
+     "Dort explodierte Sprengstoff für normale Munition.",
+     "Es entstand auch ein Brand.",
+     "Die Feuerwehr löschte das Feuer schnell.",
+     "Gefährliche Strahlung trat nach Messungen nicht aus."
     ]
    },
    "kurz": [
-    "Die US-Demokraten haben Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt.",
-    "Er setzte sich in einer geheimen Abstimmung mit 38 zu 12 Stimmen gegen Chris Van Hollen durch.",
-    "Die Wahl gilt als Richtungsentscheidung zwischen moderaten und linken Kräften in der Partei."
+    "Fünf Mitarbeiter sterben bei Explosion in russischem Atomzentrum Sarow.",
+    "Ursache war laut russischen Behörden Sprengstoff für herkömmliche Munition.",
+    "Keine erhöhte Radioaktivität in Russland oder Deutschland gemessen.",
+    "Deutsches Auswärtiges Amt fordert von Russland umfassende Aufklärung."
    ],
    "fakten": [
     [
-     "Stimmverhältnis bei der Wahl",
-     "38 zu 12"
+     "Todesopfer",
+     "5"
     ],
     [
-     "Sitze der Demokraten im Senat",
-     "56"
+     "Entfernung zu Moskau (Quellenangaben)",
+     "400 bis 460 Kilometer"
     ],
     [
-     "Alter von Chuck Schumer",
-     "76 Jahre"
+     "Entfernung zu Deutschland",
+     "mehr als 1800 Kilometer"
+    ],
+    [
+     "Besuch durch Wladimir Putin",
+     "2025"
     ]
    ],
    "dossier": {
-    "slug": "us-senat-demokraten-wahl",
-    "titel": "Wahl des Mehrheitsführers der US-Demokraten im Senat"
+    "slug": "atomunfall-sarow",
+    "titel": "Zwischenfall im Atomforschungszentrum Sarow"
    },
-   "bildInfo": {
-    "titel": "Chuck Schumer official photo.jpg",
-    "beschreibung": "Chuck Schumer 's 2nd official Congress photo",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
-    "urheber": "U.S. Senate Photographic Studio/Jeff McEvoy",
-    "lizenz": "Public domain",
-    "lizenzUrl": "",
-    "art": "person",
-    "suchbegriff": "Chuck Schumer politician",
-    "bildunterschrift": "Der US-Senator Chuck Schumer, der von den Demokraten zum künftigen Mehrheitsführer im Senat gewählt wurde.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Chuck Schumer official photo.jpg",
-     "beschreibung": "Chuck Schumer 's 2nd official Congress photo",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/1280px-Chuck_Schumer_official_photo.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
-     "urheber": "U.S. Senate Photographic Studio/Jeff McEvoy",
-     "lizenz": "Public domain",
-     "lizenzUrl": "",
-     "art": "person",
-     "suchbegriff": "Chuck Schumer politician",
-     "bildunterschrift": "Der US-Senator Chuck Schumer, der von den Demokraten zum künftigen Mehrheitsführer im Senat gewählt wurde.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "US Capitol east side.JPG",
-     "beschreibung": "\"Capitol Hill\"",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-     "urheber": "Martin Falbisoner",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "artikel": "Kapitol der Vereinigten Staaten",
-     "sprache": "de",
-     "art": "institution",
-     "suchbegriff": "United States Senate building Washington",
-     "bildunterschrift": "Das Kapitol in Washington, in dem der US-Senat tagt.",
-     "hinweis": "Archivfoto"
-    }
-   ],
+   "bildInfos": [],
    "ortInfo": {
-    "name": "Washington, D.C., USA",
-    "lat": 38.895,
-    "lon": -77.036
+    "name": "Sarow, Russland",
+    "lat": 54.923,
+    "lon": 43.343
    },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Die US-Demokraten haben Senator Chuck Schumer zum künftigen Mehrheitsführer im S",
-     "d": "0a10e8a1a3.mp3",
-     "l": 45.49,
-     "s": [
-      0.25,
-      5.94,
-      10.11,
-      15.35,
-      22.03,
-      27.91,
-      34.12,
-      41.49
-     ]
-    },
-    {
-     "k": "Die US-Demokraten haben Chuck Schumer zum künftigen Mehrheitsführer im Senat gew",
-     "d": "ee64b44c09.mp3",
-     "l": 14.39,
-     "s": [
-      0.25,
-      5.04,
-      9.99
-     ]
-    },
-    {
-     "k": "Die US-Demokraten haben einen neuen Chef für ihre Gruppe im Senat bestimmt. Der ",
-     "d": "703fd34acd.mp3",
-     "l": 19,
-     "s": [
-      0.25,
-      5.14,
-      8.59,
-      12.07,
-      15.72
-     ]
-    },
-    {
-     "k": "Ob die Kritik aus dem linken Lager an Chuck Schumer vollständig verstummen wird,",
-     "d": "973d9332f8.mp3",
-     "l": 5.78,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Mehrheitsführer? Der Mehrheitsführer leitet die Fraktion",
-     "d": "386a58497a.mp3",
-     "l": 11.32,
-     "s": [
-      0.25,
-      3.2
-     ]
-    },
-    {
-     "k": "Die demokratische Fraktion im US-Senat hat eine parteiinterne Richtungsentscheid",
-     "d": "72f63e5738.mp3",
-     "l": 49.79,
-     "s": [
-      0.25,
-      5.73,
-      10.98,
-      17.12,
-      26.19,
-      32.53,
-      36.99,
-      42.64
-     ]
-    },
-    {
-     "k": "Chuck Schumer ist 76 Jahre alt und stammt aus dem Bundesstaat New York. Er gehör",
-     "d": "fcc78a9291.mp3",
-     "l": 51.84,
-     "s": [
-      0.25,
-      5.81,
-      13.48,
-      19.02,
-      26.94,
-      31.88,
-      37.02,
-      47.32
-     ]
-    },
-    {
-     "k": "Die Wahl findet nach den Zwischenwahlen statt, bei denen die Demokraten einen Wa",
-     "d": "565abffe7e.mp3",
-     "l": 44.5,
-     "s": [
-      0.25,
-      5.77,
-      10.28,
-      15.28,
-      22.03,
-      26.12,
-      29.65,
-      37.2
-     ]
-    },
-    {
-     "k": "Der US-Senat ist eine der beiden Kammern des Kongresses, der als Gesetzgebungsor",
-     "d": "0a0981774f.mp3",
-     "l": 27.2,
-     "s": [
-      0.25,
-      6.39,
-      13.19,
-      18.65
-     ]
-    },
-    {
-     "k": "Nach seiner Wahl betonte Chuck Schumer laut der NZZ die schwere Verantwortung in",
-     "d": "19916cb152.mp3",
-     "l": 47.79,
-     "s": [
-      0.25,
-      6.65,
-      12.11,
-      18.48,
-      25.68,
-      33.87,
-      42.56
-     ]
-    },
-    {
-     "k": "Chuck Schumer wird sein Amt als Mehrheitsführer im US-Senat offiziell am dritten",
-     "d": "2b8cdf279e.mp3",
-     "l": 29.03,
-     "s": [
-      0.25,
-      6.23,
-      15.81,
-      21.27
-     ]
-    }
-   ]
+   "version": 5
   }
  ]
 }
