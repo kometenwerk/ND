@@ -1,10 +1,6 @@
 {
- "stand": "2026-12-05T10:36:18.682Z",
+ "stand": "2026-12-05T19:13:35.485Z",
  "gepusht": [
-  "tom-skerritt-tot",
-  "serbien-wahlen-studentenproteste",
-  "israel-abriegelung-westjordanland",
-  "volkswagen-sparkurs-konflikt",
   "pferdekutschen-central-park-new-york",
   "hitzetote-europa-studie",
   "feuerpause-oleschky-ukraine",
@@ -80,7 +76,11 @@
   "mike-waltz-pressesprecher-weisses-haus",
   "ralph-siegel-gestorben",
   "christine-lagarde-chefin-weltwirtschaftsforum",
-  "stromtrasse-ultranet-inbetriebnahme"
+  "stromtrasse-ultranet-inbetriebnahme",
+  "mercedes-benz-einigung-werkerhalt",
+  "michael-mronz-dosb-praesident",
+  "sepp-mueller-cdu-sachsen-anhalt",
+  "gruene-bundesvorsitzende-wiedergewaehlt"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -89,10 +89,14 @@
   "mike-waltz-pressesprecher-weisses-haus",
   "ralph-siegel-gestorben",
   "christine-lagarde-chefin-weltwirtschaftsforum",
-  "stromtrasse-ultranet-inbetriebnahme"
+  "stromtrasse-ultranet-inbetriebnahme",
+  "mercedes-benz-einigung-werkerhalt",
+  "michael-mronz-dosb-praesident",
+  "sepp-mueller-cdu-sachsen-anhalt",
+  "gruene-bundesvorsitzende-wiedergewaehlt"
  ],
  "wetter": {
-  "stand": "2026-12-05T10:36:18.682Z",
+  "stand": "2026-12-05T19:13:35.485Z",
   "morgenTag": "Sonntag",
   "orte": [
    {
@@ -101,15 +105,15 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 0,
-     "code": 45,
+     "grad": -1,
+     "code": 48,
      "gefuehlt": -4,
-     "wind": 6,
-     "windAus": 159,
-     "feuchte": 93,
+     "wind": 5,
+     "windAus": 176,
+     "feuchte": 97,
      "druck": 1037,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
@@ -119,7 +123,7 @@
      "regen": 0,
      "menge": 0,
      "wind": 9,
-     "windAus": 160,
+     "windAus": 158,
      "uv": 1,
      "auf": "08:18",
      "unter": "16:02"
@@ -127,13 +131,13 @@
     "morgen": {
      "datum": "2026-12-06",
      "code": 77,
-     "max": 3,
+     "max": 2,
      "min": -2,
-     "regen": 10,
-     "menge": 0,
+     "regen": 13,
+     "menge": 0.2,
      "wind": 9,
-     "windAus": 259,
-     "uv": 0.7,
+     "windAus": 254,
+     "uv": 0.5,
      "auf": "08:20",
      "unter": "16:01"
     },
@@ -146,7 +150,7 @@
       "regen": 0,
       "menge": 0,
       "wind": 9,
-      "windAus": 160,
+      "windAus": 158,
       "uv": 1,
       "auf": "08:18",
       "unter": "16:02"
@@ -154,25 +158,25 @@
      {
       "datum": "2026-12-06",
       "code": 77,
-      "max": 3,
+      "max": 2,
       "min": -2,
-      "regen": 10,
-      "menge": 0,
+      "regen": 13,
+      "menge": 0.2,
       "wind": 9,
-      "windAus": 259,
-      "uv": 0.7,
+      "windAus": 254,
+      "uv": 0.5,
       "auf": "08:20",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-07",
       "code": 61,
-      "max": 5,
-      "min": 1,
-      "regen": 57,
-      "menge": 1.2,
-      "wind": 13,
-      "windAus": 239,
+      "max": 7,
+      "min": 2,
+      "regen": 78,
+      "menge": 1.3,
+      "wind": 14,
+      "windAus": 249,
       "uv": 0.8,
       "auf": "08:21",
       "unter": "16:01"
@@ -180,111 +184,57 @@
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 68,
-      "menge": 5.5,
-      "wind": 14,
-      "windAus": 267,
+      "max": 9,
+      "min": 6,
+      "regen": 84,
+      "menge": 7,
+      "wind": 15,
+      "windAus": 278,
       "uv": 1,
       "auf": "08:22",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-09",
-      "code": 80,
+      "code": 61,
       "max": 9,
-      "min": 5,
-      "regen": 82,
-      "menge": 7.3,
-      "wind": 18,
-      "windAus": 258,
+      "min": 2,
+      "regen": 90,
+      "menge": 13.8,
+      "wind": 14,
+      "windAus": 287,
       "uv": 0.3,
       "auf": "08:23",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-10",
-      "code": 80,
-      "max": 7,
-      "min": 1,
-      "regen": 52,
-      "menge": 5.2,
-      "wind": 14,
-      "windAus": 13,
-      "uv": 0.3,
+      "code": 61,
+      "max": 5,
+      "min": 0,
+      "regen": 50,
+      "menge": 6.8,
+      "wind": 12,
+      "windAus": 275,
+      "uv": 0.8,
       "auf": "08:24",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-11",
-      "code": 45,
-      "max": 3,
-      "min": -1,
-      "regen": 51,
-      "menge": 0.2,
-      "wind": 15,
-      "windAus": 38,
+      "code": 3,
+      "max": 2,
+      "min": 0,
+      "regen": 50,
+      "menge": 0,
+      "wind": 16,
+      "windAus": 344,
       "uv": 0.6,
       "auf": "08:26",
       "unter": "16:00"
      }
     ],
     "stunden": [
-     {
-      "zeit": "11:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
      {
       "zeit": "20:00",
       "grad": -1,
@@ -294,19 +244,19 @@
      {
       "zeit": "21:00",
       "grad": -1,
-      "code": 3,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": -1,
-      "code": 45,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": -1,
-      "code": 48,
+      "code": 3,
       "regen": 0
      },
      {
@@ -329,50 +279,104 @@
      },
      {
       "zeit": "03:00",
-      "grad": -1,
+      "grad": -2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": -1,
-      "code": 77,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": -1,
-      "code": 45,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 0,
+      "grad": -1,
       "code": 77,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 0,
-      "code": 45,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 0,
-      "code": 45,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "10:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
       "grad": 0,
       "code": 45,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 0,
+      "code": 53,
+      "regen": 8
+     },
+     {
+      "zeit": "13:00",
+      "grad": 1,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 1,
+      "code": 51,
+      "regen": 13
+     },
+     {
+      "zeit": "15:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "16:00",
+      "grad": 2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 51,
       "regen": 0
      }
     ]
@@ -384,25 +388,25 @@
     "teil": "Osten",
     "jetzt": {
      "grad": -1,
-     "code": 77,
+     "code": 48,
      "gefuehlt": -4,
-     "wind": 5,
-     "windAus": 141,
-     "feuchte": 88,
-     "druck": 1036,
+     "wind": 6,
+     "windAus": 167,
+     "feuchte": 94,
+     "druck": 1035,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
      "code": 77,
-     "max": 0,
+     "max": -1,
      "min": -1,
      "regen": 3,
      "menge": 0,
      "wind": 7,
-     "windAus": 155,
-     "uv": 1.1,
+     "windAus": 154,
+     "uv": 0.7,
      "auf": "07:59",
      "unter": "15:53"
     },
@@ -411,11 +415,11 @@
      "code": 77,
      "max": 0,
      "min": -2,
-     "regen": 5,
-     "menge": 0,
-     "wind": 8,
-     "windAus": 265,
-     "uv": 1,
+     "regen": 3,
+     "menge": 0.1,
+     "wind": 7,
+     "windAus": 258,
+     "uv": 0.9,
      "auf": "08:01",
      "unter": "15:53"
     },
@@ -423,13 +427,13 @@
      {
       "datum": "2026-12-05",
       "code": 77,
-      "max": 0,
+      "max": -1,
       "min": -1,
       "regen": 3,
       "menge": 0,
       "wind": 7,
-      "windAus": 155,
-      "uv": 1.1,
+      "windAus": 154,
+      "uv": 0.7,
       "auf": "07:59",
       "unter": "15:53"
      },
@@ -438,11 +442,11 @@
       "code": 77,
       "max": 0,
       "min": -2,
-      "regen": 5,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 265,
-      "uv": 1,
+      "regen": 3,
+      "menge": 0.1,
+      "wind": 7,
+      "windAus": 258,
+      "uv": 0.9,
       "auf": "08:01",
       "unter": "15:53"
      },
@@ -451,10 +455,10 @@
       "code": 51,
       "max": 2,
       "min": 0,
-      "regen": 22,
+      "regen": 32,
       "menge": 0,
-      "wind": 14,
-      "windAus": 253,
+      "wind": 11,
+      "windAus": 257,
       "uv": 1,
       "auf": "08:02",
       "unter": "15:53"
@@ -462,126 +466,72 @@
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 6,
-      "min": 1,
-      "regen": 83,
-      "menge": 5.1,
-      "wind": 14,
-      "windAus": 271,
-      "uv": 0.4,
+      "max": 7,
+      "min": 2,
+      "regen": 82,
+      "menge": 3.5,
+      "wind": 16,
+      "windAus": 276,
+      "uv": 0.8,
       "auf": "08:03",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-09",
       "code": 61,
-      "max": 7,
+      "max": 6,
       "min": 2,
       "regen": 75,
-      "menge": 15.7,
-      "wind": 17,
-      "windAus": 238,
-      "uv": 1,
+      "menge": 18.5,
+      "wind": 10,
+      "windAus": 209,
+      "uv": 0.1,
       "auf": "08:04",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-10",
-      "code": 71,
-      "max": 7,
-      "min": 0,
-      "regen": 67,
-      "menge": 12.3,
-      "wind": 15,
-      "windAus": 25,
-      "uv": 0.1,
+      "code": 61,
+      "max": 4,
+      "min": 1,
+      "regen": 55,
+      "menge": 6.4,
+      "wind": 13,
+      "windAus": 281,
+      "uv": 0.4,
       "auf": "08:05",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-11",
-      "code": 71,
-      "max": 0,
-      "min": -2,
-      "regen": 51,
-      "menge": 1.4,
-      "wind": 17,
-      "windAus": 58,
-      "uv": 0.4,
+      "code": 85,
+      "max": 4,
+      "min": 0,
+      "regen": 59,
+      "menge": 2,
+      "wind": 21,
+      "windAus": 337,
+      "uv": 0.2,
       "auf": "08:06",
       "unter": "15:52"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": -1,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": -1,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 0,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "20:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 0
      },
@@ -617,43 +567,97 @@
      },
      {
       "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": -1,
-      "code": 77,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 48,
       "regen": 0
      },
      {
       "zeit": "10:00",
       "grad": -2,
+      "code": 48,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": -2,
+      "code": 48,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "17:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 0,
       "code": 3,
       "regen": 0
      }
@@ -666,14 +670,14 @@
     "teil": "Osten",
     "jetzt": {
      "grad": -1,
-     "code": 77,
-     "gefuehlt": -4,
-     "wind": 4,
-     "windAus": 110,
-     "feuchte": 89,
+     "code": 45,
+     "gefuehlt": -5,
+     "wind": 5,
+     "windAus": 148,
+     "feuchte": 95,
      "druck": 1025,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
@@ -683,21 +687,21 @@
      "regen": 0,
      "menge": 0,
      "wind": 5,
-     "windAus": 117,
+     "windAus": 118,
      "uv": 1.2,
      "auf": "07:58",
      "unter": "16:03"
     },
     "morgen": {
      "datum": "2026-12-06",
-     "code": 77,
+     "code": 48,
      "max": -1,
-     "min": -2,
+     "min": -3,
      "regen": 0,
      "menge": 0,
-     "wind": 5,
-     "windAus": 260,
-     "uv": 1.2,
+     "wind": 6,
+     "windAus": 253,
+     "uv": 1.1,
      "auf": "07:59",
      "unter": "16:03"
     },
@@ -710,33 +714,33 @@
       "regen": 0,
       "menge": 0,
       "wind": 5,
-      "windAus": 117,
+      "windAus": 118,
       "uv": 1.2,
       "auf": "07:58",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-06",
-      "code": 77,
+      "code": 48,
       "max": -1,
-      "min": -2,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 260,
-      "uv": 1.2,
+      "wind": 6,
+      "windAus": 253,
+      "uv": 1.1,
       "auf": "07:59",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
-      "max": 1,
+      "code": 77,
+      "max": 2,
       "min": -1,
-      "regen": 3,
+      "regen": 8,
       "menge": 0,
-      "wind": 10,
-      "windAus": 234,
+      "wind": 8,
+      "windAus": 237,
       "uv": 1.2,
       "auf": "08:00",
       "unter": "16:02"
@@ -745,9 +749,9 @@
       "datum": "2026-12-08",
       "code": 61,
       "max": 5,
-      "min": 0,
-      "regen": 77,
-      "menge": 11,
+      "min": 1,
+      "regen": 80,
+      "menge": 8.7,
       "wind": 14,
       "windAus": 253,
       "uv": 0.3,
@@ -756,14 +760,14 @@
      },
      {
       "datum": "2026-12-09",
-      "code": 80,
-      "max": 7,
-      "min": 4,
-      "regen": 88,
-      "menge": 13.8,
-      "wind": 17,
-      "windAus": 242,
-      "uv": 0.9,
+      "code": 61,
+      "max": 6,
+      "min": 3,
+      "regen": 98,
+      "menge": 14.8,
+      "wind": 16,
+      "windAus": 251,
+      "uv": 0.1,
       "auf": "08:02",
       "unter": "16:02"
      },
@@ -772,83 +776,29 @@
       "code": 61,
       "max": 7,
       "min": 4,
-      "regen": 73,
-      "menge": 7.3,
-      "wind": 15,
-      "windAus": 270,
-      "uv": 0.1,
+      "regen": 71,
+      "menge": 12.8,
+      "wind": 17,
+      "windAus": 266,
+      "uv": 0.4,
       "auf": "08:03",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-11",
-      "code": 77,
-      "max": 4,
-      "min": -3,
+      "code": 85,
+      "max": 7,
+      "min": 0,
       "regen": 73,
-      "menge": 3.6,
-      "wind": 20,
-      "windAus": 52,
+      "menge": 3.5,
+      "wind": 22,
+      "windAus": 326,
       "uv": 0.6,
       "auf": "08:04",
       "unter": "16:02"
      }
     ],
     "stunden": [
-     {
-      "zeit": "11:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": -1,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 0,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 0,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 0,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "20:00",
       "grad": -1,
@@ -858,12 +808,12 @@
      {
       "zeit": "21:00",
       "grad": -1,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": -1,
+      "grad": -2,
       "code": 45,
       "regen": 0
      },
@@ -882,7 +832,7 @@
      {
       "zeit": "01:00",
       "grad": -1,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
@@ -894,7 +844,7 @@
      {
       "zeit": "03:00",
       "grad": -2,
-      "code": 45,
+      "code": 48,
       "regen": 0
      },
      {
@@ -917,8 +867,8 @@
      },
      {
       "zeit": "07:00",
-      "grad": -2,
-      "code": 45,
+      "grad": -3,
+      "code": 48,
       "regen": 0
      },
      {
@@ -938,6 +888,60 @@
       "grad": -2,
       "code": 45,
       "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": -2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
      }
     ]
    },
@@ -947,15 +951,15 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
-     "code": 3,
-     "gefuehlt": 4,
-     "wind": 8,
-     "windAus": 112,
-     "feuchte": 79,
-     "druck": 1029,
+     "grad": 4,
+     "code": 1,
+     "gefuehlt": 1,
+     "wind": 6,
+     "windAus": 343,
+     "feuchte": 85,
+     "druck": 1030,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
@@ -965,20 +969,20 @@
      "regen": 0,
      "menge": 0,
      "wind": 11,
-     "windAus": 137,
+     "windAus": 132,
      "uv": 1.3,
      "auf": "08:18",
      "unter": "16:27"
     },
     "morgen": {
      "datum": "2026-12-06",
-     "code": 45,
-     "max": 4,
-     "min": 1,
+     "code": 3,
+     "max": 3,
+     "min": 0,
      "regen": 0,
      "menge": 0,
-     "wind": 9,
-     "windAus": 13,
+     "wind": 8,
+     "windAus": 292,
      "uv": 1.3,
      "auf": "08:19",
      "unter": "16:26"
@@ -992,173 +996,119 @@
       "regen": 0,
       "menge": 0,
       "wind": 11,
-      "windAus": 137,
+      "windAus": 132,
       "uv": 1.3,
       "auf": "08:18",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-06",
-      "code": 45,
-      "max": 4,
-      "min": 1,
+      "code": 3,
+      "max": 3,
+      "min": 0,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 13,
+      "wind": 8,
+      "windAus": 292,
       "uv": 1.3,
       "auf": "08:19",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-07",
-      "code": 3,
-      "max": 5,
-      "min": 0,
-      "regen": 1,
+      "code": 45,
+      "max": 4,
+      "min": -1,
+      "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 208,
-      "uv": 1.2,
+      "wind": 8,
+      "windAus": 155,
+      "uv": 1.3,
       "auf": "08:20",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-08",
       "code": 51,
-      "max": 4,
-      "min": 1,
-      "regen": 34,
-      "menge": 0.1,
-      "wind": 8,
-      "windAus": 189,
-      "uv": 0.1,
+      "max": 6,
+      "min": 2,
+      "regen": 24,
+      "menge": 0.5,
+      "wind": 13,
+      "windAus": 224,
+      "uv": 0.3,
       "auf": "08:21",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
-      "code": 53,
+      "code": 55,
       "max": 9,
-      "min": 3,
-      "regen": 71,
-      "menge": 5,
-      "wind": 17,
-      "windAus": 242,
+      "min": 4,
+      "regen": 89,
+      "menge": 5.4,
+      "wind": 22,
+      "windAus": 272,
       "uv": 0.2,
       "auf": "08:22",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-10",
-      "code": 53,
+      "code": 85,
       "max": 7,
-      "min": 4,
-      "regen": 69,
-      "menge": 6.1,
-      "wind": 20,
-      "windAus": 261,
-      "uv": 1,
+      "min": 3,
+      "regen": 78,
+      "menge": 9.6,
+      "wind": 26,
+      "windAus": 281,
+      "uv": 0.9,
       "auf": "08:23",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-11",
-      "code": 3,
+      "code": 85,
       "max": 5,
-      "min": -1,
-      "regen": 58,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 354,
-      "uv": 0.3,
+      "min": 1,
+      "regen": 49,
+      "menge": 2.1,
+      "wind": 26,
+      "windAus": 327,
+      "uv": 0.8,
       "auf": "08:24",
       "unter": "16:25"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "20:00",
       "grad": 4,
-      "code": 0,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 4,
-      "code": 0,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 3,
-      "code": 0,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": 2,
-      "code": 2,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "00:00",
       "grad": 2,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
@@ -1169,26 +1119,26 @@
      },
      {
       "zeit": "02:00",
-      "grad": 1,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 1,
-      "code": 2,
+      "grad": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 1,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 1,
-      "code": 45,
+      "code": 2,
       "regen": 0
      },
      {
@@ -1199,19 +1149,19 @@
      },
      {
       "zeit": "07:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
@@ -1219,6 +1169,60 @@
       "zeit": "10:00",
       "grad": 2,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 2,
       "regen": 0
      }
     ]
@@ -1229,39 +1233,39 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 1,
-     "wind": 8,
-     "windAus": 85,
-     "feuchte": 75,
+     "grad": 1,
+     "code": 1,
+     "gefuehlt": -2,
+     "wind": 3,
+     "windAus": 96,
+     "feuchte": 87,
      "druck": 1024,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
      "code": 51,
      "max": 5,
-     "min": 1,
+     "min": 0,
      "regen": 0,
      "menge": 0,
      "wind": 8,
-     "windAus": 75,
+     "windAus": 83,
      "uv": 1.4,
      "auf": "08:07",
      "unter": "16:24"
     },
     "morgen": {
      "datum": "2026-12-06",
-     "code": 45,
+     "code": 48,
      "max": 1,
      "min": -2,
      "regen": 0,
      "menge": 0,
      "wind": 6,
-     "windAus": 54,
-     "uv": 1.4,
+     "windAus": 50,
+     "uv": 1.2,
      "auf": "08:08",
      "unter": "16:23"
     },
@@ -1270,37 +1274,37 @@
       "datum": "2026-12-05",
       "code": 51,
       "max": 5,
-      "min": 1,
+      "min": 0,
       "regen": 0,
       "menge": 0,
       "wind": 8,
-      "windAus": 75,
+      "windAus": 83,
       "uv": 1.4,
       "auf": "08:07",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-06",
-      "code": 45,
+      "code": 48,
       "max": 1,
       "min": -2,
       "regen": 0,
       "menge": 0,
       "wind": 6,
-      "windAus": 54,
-      "uv": 1.4,
+      "windAus": 50,
+      "uv": 1.2,
       "auf": "08:08",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-07",
-      "code": 48,
+      "code": 45,
       "max": 0,
       "min": -3,
-      "regen": 1,
+      "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 98,
+      "wind": 5,
+      "windAus": 92,
       "uv": 1.4,
       "auf": "08:09",
       "unter": "16:23"
@@ -1309,113 +1313,59 @@
       "datum": "2026-12-08",
       "code": 77,
       "max": 1,
-      "min": -1,
-      "regen": 40,
-      "menge": 3.5,
-      "wind": 11,
-      "windAus": 222,
+      "min": -2,
+      "regen": 41,
+      "menge": 4.2,
+      "wind": 10,
+      "windAus": 223,
       "uv": 0.2,
       "auf": "08:10",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-09",
-      "code": 61,
-      "max": 6,
+      "code": 71,
+      "max": 5,
       "min": 1,
-      "regen": 58,
+      "regen": 70,
       "menge": 5.5,
-      "wind": 20,
-      "windAus": 224,
-      "uv": 0.2,
+      "wind": 16,
+      "windAus": 226,
+      "uv": 0.4,
       "auf": "08:11",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-10",
-      "code": 3,
+      "code": 61,
       "max": 8,
-      "min": 3,
-      "regen": 61,
-      "menge": 0.8,
-      "wind": 11,
-      "windAus": 258,
-      "uv": 0.5,
+      "min": 5,
+      "regen": 85,
+      "menge": 4.5,
+      "wind": 17,
+      "windAus": 232,
+      "uv": 1.2,
       "auf": "08:12",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-11",
-      "code": 3,
-      "max": 3,
-      "min": -1,
-      "regen": 63,
-      "menge": 0,
-      "wind": 20,
-      "windAus": 32,
-      "uv": 0.6,
+      "code": 61,
+      "max": 9,
+      "min": 0,
+      "regen": 88,
+      "menge": 2.4,
+      "wind": 14,
+      "windAus": 346,
+      "uv": 0.9,
       "auf": "08:13",
       "unter": "16:22"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 3,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 3,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 2,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "20:00",
-      "grad": 2,
+      "grad": 1,
       "code": 0,
       "regen": 0
      },
@@ -1427,44 +1377,44 @@
      },
      {
       "zeit": "22:00",
-      "grad": 1,
+      "grad": 0,
       "code": 1,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 1,
-      "code": 1,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 1,
-      "code": 1,
+      "grad": 0,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 0,
-      "code": 1,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 0,
-      "code": 1,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 0,
-      "code": 1,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 0,
-      "code": 2,
+      "grad": -1,
+      "code": 48,
       "regen": 0
      },
      {
@@ -1502,6 +1452,60 @@
       "grad": -2,
       "code": 45,
       "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": -2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
      }
     ]
    },
@@ -1511,38 +1515,38 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 1,
-     "code": 3,
-     "gefuehlt": -2,
-     "wind": 4,
-     "windAus": 114,
-     "feuchte": 79,
-     "druck": 1004,
+     "grad": -1,
+     "code": 0,
+     "gefuehlt": -4,
+     "wind": 3,
+     "windAus": 180,
+     "feuchte": 85,
+     "druck": 1005,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
      "code": 3,
-     "max": 3,
-     "min": -1,
+     "max": 2,
+     "min": -2,
      "regen": 0,
      "menge": 0,
-     "wind": 6,
-     "windAus": 154,
+     "wind": 7,
+     "windAus": 147,
      "uv": 1.5,
      "auf": "07:59",
      "unter": "16:27"
     },
     "morgen": {
      "datum": "2026-12-06",
-     "code": 3,
-     "max": 2,
-     "min": -2,
+     "code": 2,
+     "max": 1,
+     "min": -3,
      "regen": 0,
      "menge": 0,
-     "wind": 4,
-     "windAus": 203,
+     "wind": 5,
+     "windAus": 196,
      "uv": 1.5,
      "auf": "08:00",
      "unter": "16:27"
@@ -1551,25 +1555,25 @@
      {
       "datum": "2026-12-05",
       "code": 3,
-      "max": 3,
-      "min": -1,
+      "max": 2,
+      "min": -2,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 154,
+      "wind": 7,
+      "windAus": 147,
       "uv": 1.5,
       "auf": "07:59",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-06",
-      "code": 3,
-      "max": 2,
-      "min": -2,
+      "code": 2,
+      "max": 1,
+      "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 203,
+      "wind": 5,
+      "windAus": 196,
       "uv": 1.5,
       "auf": "08:00",
       "unter": "16:27"
@@ -1581,201 +1585,147 @@
       "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 3,
-      "windAus": 183,
+      "wind": 4,
+      "windAus": 176,
       "uv": 1.5,
       "auf": "08:01",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-08",
-      "code": 61,
+      "code": 71,
       "max": 1,
-      "min": -4,
-      "regen": 20,
-      "menge": 1.6,
-      "wind": 3,
-      "windAus": 221,
-      "uv": 1.3,
+      "min": -3,
+      "regen": 31,
+      "menge": 1.1,
+      "wind": 4,
+      "windAus": 206,
+      "uv": 1.2,
       "auf": "08:03",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
-      "code": 80,
-      "max": 7,
+      "code": 85,
+      "max": 6,
       "min": 1,
-      "regen": 65,
-      "menge": 6.6,
-      "wind": 20,
-      "windAus": 228,
-      "uv": 0.3,
+      "regen": 92,
+      "menge": 12.6,
+      "wind": 18,
+      "windAus": 246,
+      "uv": 0.5,
       "auf": "08:04",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-10",
-      "code": 80,
+      "code": 61,
       "max": 8,
-      "min": 3,
-      "regen": 65,
-      "menge": 2.3,
-      "wind": 20,
-      "windAus": 270,
-      "uv": 0.4,
+      "min": 6,
+      "regen": 92,
+      "menge": 6.1,
+      "wind": 25,
+      "windAus": 252,
+      "uv": 0.6,
       "auf": "08:05",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-11",
-      "code": 3,
-      "max": 4,
-      "min": 1,
-      "regen": 70,
-      "menge": 0.6,
-      "wind": 19,
-      "windAus": 34,
-      "uv": 0.1,
+      "code": 61,
+      "max": 8,
+      "min": 0,
+      "regen": 92,
+      "menge": 15.1,
+      "wind": 25,
+      "windAus": 320,
+      "uv": 1.3,
       "auf": "08:05",
       "unter": "16:26"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "20:00",
-      "grad": 0,
+      "grad": -1,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 0,
+      "grad": -1,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": -1,
+      "grad": -2,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": -1,
+      "grad": -2,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": -1,
+      "grad": -2,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": -1,
+      "grad": -2,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": -1,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": -1,
+      "grad": -2,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": -1,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": -1,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": -2,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": -2,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": -2,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": -2,
+      "grad": -3,
       "code": 0,
       "regen": 0
      },
@@ -1783,6 +1733,60 @@
       "zeit": "10:00",
       "grad": -1,
       "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 1,
+      "code": 1,
       "regen": 0
      }
     ]
@@ -1793,21 +1797,21 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": -2,
-     "code": 3,
-     "gefuehlt": -6,
+     "grad": -3,
+     "code": 48,
+     "gefuehlt": -7,
      "wind": 8,
      "windAus": 85,
-     "feuchte": 91,
+     "feuchte": 94,
      "druck": 972,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-05",
      "code": 77,
-     "max": -1,
-     "min": -3,
+     "max": -2,
+     "min": -4,
      "regen": 0,
      "menge": 0,
      "wind": 9,
@@ -1818,13 +1822,13 @@
     },
     "morgen": {
      "datum": "2026-12-06",
-     "code": 3,
+     "code": 45,
      "max": -1,
-     "min": -3,
+     "min": -4,
      "regen": 0,
      "menge": 0,
-     "wind": 6,
-     "windAus": 91,
+     "wind": 5,
+     "windAus": 85,
      "uv": 1.5,
      "auf": "07:48",
      "unter": "16:20"
@@ -1833,8 +1837,8 @@
      {
       "datum": "2026-12-05",
       "code": 77,
-      "max": -1,
-      "min": -3,
+      "max": -2,
+      "min": -4,
       "regen": 0,
       "menge": 0,
       "wind": 9,
@@ -1845,13 +1849,13 @@
      },
      {
       "datum": "2026-12-06",
-      "code": 3,
+      "code": 45,
       "max": -1,
-      "min": -3,
+      "min": -4,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 91,
+      "wind": 5,
+      "windAus": 85,
       "uv": 1.5,
       "auf": "07:48",
       "unter": "16:20"
@@ -1863,94 +1867,184 @@
       "min": -4,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 115,
+      "wind": 4,
+      "windAus": 144,
       "uv": 1.5,
       "auf": "07:49",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-08",
-      "code": 71,
+      "code": 61,
       "max": 2,
       "min": -4,
-      "regen": 29,
-      "menge": 0.8,
-      "wind": 8,
-      "windAus": 256,
-      "uv": 1.3,
+      "regen": 59,
+      "menge": 2.8,
+      "wind": 9,
+      "windAus": 251,
+      "uv": 1.4,
       "auf": "07:50",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-09",
-      "code": 71,
-      "max": 5,
+      "code": 73,
+      "max": 3,
       "min": 1,
-      "regen": 79,
-      "menge": 5.7,
-      "wind": 30,
-      "windAus": 251,
-      "uv": 0.1,
+      "regen": 90,
+      "menge": 13.8,
+      "wind": 24,
+      "windAus": 254,
+      "uv": 0.3,
       "auf": "07:51",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-10",
-      "code": 80,
-      "max": 6,
-      "min": 1,
-      "regen": 83,
-      "menge": 9.7,
-      "wind": 32,
-      "windAus": 269,
-      "uv": 0.1,
+      "code": 61,
+      "max": 4,
+      "min": 2,
+      "regen": 89,
+      "menge": 7,
+      "wind": 33,
+      "windAus": 254,
+      "uv": 0.2,
       "auf": "07:52",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-11",
-      "code": 77,
-      "max": 1,
-      "min": 0,
-      "regen": 79,
-      "menge": 8.9,
-      "wind": 25,
-      "windAus": 54,
-      "uv": 0.5,
+      "code": 85,
+      "max": 5,
+      "min": -1,
+      "regen": 95,
+      "menge": 11.6,
+      "wind": 35,
+      "windAus": 284,
+      "uv": 0.2,
       "auf": "07:53",
       "unter": "16:19"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
+      "zeit": "20:00",
       "grad": -3,
       "code": 48,
       "regen": 0
      },
      {
+      "zeit": "21:00",
+      "grad": -3,
+      "code": 48,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -4,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": -4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
       "zeit": "12:00",
-      "grad": -2,
+      "grad": -3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": -2,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 2,
       "regen": 0
      },
      {
@@ -1961,7 +2055,7 @@
      },
      {
       "zeit": "17:00",
-      "grad": -1,
+      "grad": -2,
       "code": 3,
       "regen": 0
      },
@@ -1976,105 +2070,15 @@
       "grad": -2,
       "code": 3,
       "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -3,
-      "code": 2,
-      "regen": 0
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen -1 und 7 Grad.",
-   "Die Vorhersage für morgen, Sonntag: im Norden und Osten Schneegriesel, im Süden und Westen bewölkt.",
-   "Die Temperaturen erreichen dann -1 bis 4 Grad.",
-   "Am wärmsten wird es in Köln mit 4 Grad.",
+   "Heute liegen die Höchstwerte zwischen -2 und 7 Grad.",
+   "Die Vorhersage für morgen, Sonntag: im Norden und Osten Schneegriesel, im Süden und Westen teils bewölkt.",
+   "Die Temperaturen erreichen dann -1 bis 3 Grad.",
+   "Am wärmsten wird es in Köln mit 3 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
@@ -2086,14 +2090,14 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 3,
-       "regen": 0
+       "grad": 2,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 4,
-       "regen": 0
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
@@ -2110,19 +2114,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 0,
-       "regen": 0
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 3,
+       "grad": 2,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 0,
-       "regen": 0
+       "grad": 1,
+       "regen": 0.1
       }
      ]
     },
@@ -2138,13 +2142,13 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 3,
+       "grad": 2,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": -1,
+       "grad": 0,
        "regen": 0
       }
      ]
@@ -2161,7 +2165,7 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
+       "grad": 5,
        "regen": 0
       },
       {
@@ -2184,7 +2188,7 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
+       "grad": 5,
        "regen": 0
       },
       {
@@ -2201,13 +2205,13 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 2,
+       "grad": 1,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
+       "grad": 4,
        "regen": 0
       },
       {
@@ -2230,7 +2234,7 @@
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 2,
+       "grad": 3,
        "regen": 0
       },
       {
@@ -2242,10 +2246,10 @@
      ]
     }
    ],
-   "spanneGrad": 5,
+   "spanneGrad": 4,
    "uneinigRegen": null,
    "saetze": [
-    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 1 und 6 Grad."
+    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 1 und 5 Grad."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2456,6 +2460,1934 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "mercedes-benz-einigung-werkerhalt",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-05T19:09:07.000Z",
+   "titel": "Einigung bei Mercedes-Benz: Erhalt aller deutschen Standorte gegen längere Arbeitszeiten",
+   "vorspann": "Der Automobilkonzern Mercedes-Benz und die Arbeitnehmerseite haben sich auf ein Paket zur Sicherung aller deutschen Produktionsstandorte geeinigt. Im Gegenzug arbeiten die Beschäftigten wöchentlich 2,5 Stunden länger ohne Entgeltausgleich, zudem entfallen laut ZDFheute bestimmte tarifliche Sonderleistungen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Mercedes-Benz hat sich mit dem Gesamtbetriebsrat und der Gewerkschaft IG Metall auf ein Sparpaket zur Standortsicherung verständigt.",
+    "Alle Produktionsstandorte in Deutschland bleiben erhalten, und der Autobauer plant Investitionen von über sieben Milliarden Euro in die Werke.",
+    "Als Ausgleich arbeiten die Beschäftigten wöchentlich 2,5 Stunden länger ohne Entgeltanpassung; die Wochenarbeitszeit steigt auf 37,5 Stunden.",
+    "Zusätzlich entfallen laut ZDFheute beziehungsweise Tagesschau/ARD einige tarifliche Leistungen; die Regelungen sind bis Ende 2031 befristet.",
+    "Die zuständigen Gremien müssen der Einigung noch zustimmen, eine Annahme wurde jedoch von allen Seiten empfohlen."
+   ],
+   "einig": [
+    [
+     "Alle deutschen Produktionsstandorte von Mercedes-Benz bleiben erhalten.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk"
+     ]
+    ],
+    [
+     "Es wurde eine Erhöhung der wöchentlichen Arbeitszeit um 2,5 Stunden ohne Entgeltausgleich vereinbart.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Das Unternehmen plant Investitionen von über sieben Milliarden Euro in die deutschen Standorte.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Die ausgehandelte Vereinbarung ist befristet bis Ende 2031.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Mercedes-Benz verzeichnete in der Vergangenheit Absatzrückgänge und Gewinneinbrüche.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Das Ergebnis steht unter dem Vorbehalt der Zustimmung der Gremien, die Annahme wird empfohlen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die exakte Höhe der Investitionssumme wird leicht unterschiedlich beziffert: Tagesschau/ARD berichtet von sieben Milliarden Euro, ZDFheute nennt mehr als sieben Milliarden Euro."
+   ],
+   "positionen": [
+    [
+     "Ergun Lümali (Gesamtbetriebsratsvorsitzender Mercedes-Benz Group)",
+     "Erklärte nach Angaben von Tagesschau/ARD und ZDFheute, dass man das wichtigste Ziel erreicht habe, da Werksschließungen verhindert wurden, und betonte die Notwendigkeit von Kompromissen sowie die Befristung der Maßnahmen.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Britta Seeger (Vorstandsmitglied und Arbeitsdirektorin Mercedes-Benz)",
+     "Bezeichnete das Paket laut Tagesschau/ARD und ZDFheute als absolutes Minimum für Investitionen und als wichtigen Schritt zur Sicherung von Arbeitsplätzen, der allen Beteiligten viel abverlangt.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Konzernvorstand Mercedes-Benz",
+     "Ließ im Sommer in einem Schreiben mitteilen, dass die Arbeitsstunde günstiger werden müsse und Mehrarbeit bei gleichem Geld der direkteste Weg sei.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Michael Schiebe (Produktionsvorstand Mercedes-Benz)",
+     "Kündigte laut ZDFheute im Vorfeld die Schließung von zwei Werken in Deutschland an, falls die Kosten nicht reduziert würden.",
+     "ZDFheute"
+    ],
+    [
+     "Ministerpräsident von Baden-Württemberg",
+     "Erklärte laut ZDFheute, dass die Politik ihren Beitrag leisten müsse und es weniger Streit brauche.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Detaillierte Stellungnahmen von einfacheren Beschäftigten vor Ort oder konkrete Äußerungen von Vertretern des Arbeitgeberverbandes.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 18:24",
+     "fokus": "Einigung und Investitionen",
+     "text": "Berichtet über die Einigung zwischen Mercedes-Benz und den Arbeitnehmern sowie über den Erhalt der Standorte.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 287,
+      "satzlaenge": 11,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 19:39",
+     "fokus": "Verhandlungen und Vorgeschichte",
+     "text": "Nennt Details zur Einigung, zu Investitionen sowie zur Vorgeschichte mit früheren Äußerungen des Vorstands.",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 548,
+      "satzlaenge": 13,
+      "langeWoerter": 41
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 20:09",
+     "fokus": "Meldung zum Kompromiss",
+     "text": "Teilt mit, dass sich der Autohersteller und Arbeitnehmervertreter auf den Erhalt aller Standorte geeinigt haben.",
+     "url": "https://www.deutschlandfunk.de/einigung-bei-mercedes-benz-werke-bleiben-erhalten-2-5-stunden-mehrarbeit-pro-woche-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 17:40",
+     "fokus": "Konfliktende",
+     "text": "Erwähnt in der Überschrift das vorläufige Ende eines historischen Konflikts.",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 120,
+      "satzlaenge": 13,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 18:25",
+     "fokus": "Arbeitskosten",
+     "text": "Berichtet kurz über das Ende des Streits um Arbeitskosten.",
+     "url": "https://www.zeit.de/wirtschaft/2026-12/mercedes-benz-will-alle-werke-in-deutschland-erhalten",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailgrad zur Vorgeschichte",
+     "ZDFheute nennt konkrete Vorstufen des Konflikts im November, darunter Aussagen von Michael Schiebe und Britta Seeger zu Werkschließungen und Investitionsstopps, die in den anderen Berichten fehlen."
+    ],
+    [
+     "Kürzung von Zusatzleistungen",
+     "ZDFheute spezifiziert genau, dass das tarifliche Zusatzgeld anteilig sinkt und der Zusatzbetrag entfällt, während Tagesschau/ARD dies allgemein als Wegfall einiger tariflicher Leistungen zusammenfasst."
+    ],
+    [
+     "Investitionssumme",
+     "Tagesschau/ARD nennt sieben Milliarden Euro, während ZDFheute von über sieben Milliarden Euro in Aufbau- und Komponentenwerke spricht."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Mercedes-Benz, Gesamtbetriebsrat und die Gewerkschaft IG Metall",
+    "was": "Einigung auf Standorterhalt gegen Mehrarbeit und Leistungskürzungen",
+    "wann": "5. Dezember 2026",
+    "wo": "Deutschland (unter anderem Stuttgart)",
+    "wie": "Durch Verhandlungen über ein bis Ende 2031 befristetes Sparpaket",
+    "warum": "Zur Senkung von Arbeitskosten nach Absatz- und Gewinnrückgängen laut Unternehmensführung",
+    "quellenlage": "Gemeinsame Mitteilung von Konzern, Betriebsrat, IG Metall und Arbeitgeberverband"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der Automobilhersteller Mercedes-Benz hat nach Verhandlungen mit den Vertretern der Arbeitnehmer eine Einigung im Streit über Einsparungen und Arbeitskosten erzielt. Wie das Unternehmen, der Gesamtbetriebsrat und die Gewerkschaft IG Metall in einer gemeinsamen Erklärung mitteilten, bleiben sämtliche Produktionsstandorte des Konzerns in Deutschland erhalten. Vorausgegangen waren wochenlange Auseinandersetzungen, bei denen nach Angaben von Tagesschau/ARD zwischenzeitlich auch Werksschließungen im Raum gestanden hatten. Diese Pläne sind mit dem Kompromiss nach Angaben der Verhandlungspartner abgewendet worden.",
+      "Als zentraler Bestandteil der Verständigung wurde vereinbart, dass das Unternehmen finanzielle Mittel in die heimischen Werke investiert. Nach Angaben von ZDFheute und Tagesschau/ARD sind Investitionen in Höhe von über sieben Milliarden Euro beziehungsweise sieben Milliarden Euro in die deutschen Standorte vorgesehen. Diese Mittel sollen nach Angaben von ZDFheute insbesondere den deutschen Aufbau- und Komponentenwerken der Mercedes-Benz AG zugutekommen.",
+      "Im Gegenzug leisten die Beschäftigten einen zeitlichen Beitrag zur Kostensenkung des Konzerns. Sie arbeiten künftig 2,5 zusätzliche Stunden pro Woche, ohne dafür einen Entgeltausgleich zu erhalten. Dadurch verlängert sich die wöchentliche Arbeitszeit der betroffenen Arbeitnehmer von 35 auf 37,5 Stunden. Die getroffenen Regelungen und Einschnitte sind nach übereinstimmenden Angaben bis zum Jahresende 2031 befristet."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Neben der Erhöhung der wöchentlichen Arbeitszeit umfasst das Verhandlungspaket laut Tagesschau/ARD auch den Wegfall einiger tariflicher Leistungen. Nach Angaben von ZDFheute soll zudem das tarifliche Zusatzgeld ab dem kommenden Jahr anteilig sinken, während der tarifliche Zusatzbetrag entfällt. Diese Maßnahmen sollen die Arbeitskosten pro Stunde reduzieren.",
+      "Die getroffene Vereinbarung gilt laut Tagesschau/ARD und ZDFheute maximal bis zum Jahresende 2031 und ist somit befristet. Der Gesamtbetriebsratsvorsitzende Ergun Lümali hob laut ZDFheute hervor, dass es entscheidend gewesen sei, dass alle Maßnahmen befristet seien. Die zuständigen Gremien beider Seiten müssen der ausgehandelten Vereinbarung formell noch zustimmen.",
+      "Trotz dieses noch ausstehenden formalen Beschlusses empfehlen nach eigenen Angaben alle Verhandlungsparteien die Annahme des Ergebnisses. Neben dem Konzern und dem Gesamtbetriebsrat war laut ZDFheute auch der Arbeitgeberverband an der gemeinsamen Erklärung am Samstag beteiligt."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Konzern Mercedes-Benz hatte in den vergangenen Jahren mit Absatzrückgängen und Gewinneinbrüchen zu kämpfen. Laut Tagesschau/ARD hatte der Autobauer unter anderem im zweiten Quartal erneut deutlich weniger Autos verkauft. Vor diesem Hintergrund stieß das Unternehmen im Sommer eine Debatte über das Niveau der Arbeitszeiten und Arbeitskosten in Deutschland an. In einem Schreiben des Vorstands hieß es damals laut Tagesschau/ARD und ZDFheute, dass die Arbeitsstunde günstiger werden müsse und Mehrarbeit bei gleichem Geld der direkteste Weg sei.",
+      "Die ursprünglichen Pläne der Unternehmensleitung führten in der Belegschaft zu Protesten. Nach Angaben von ZDFheute erhöhte die Konzernspitze Mitte November den Druck auf Betriebsrat und IG Metall weiter. Der Vorstand teilte damals mit, alle weiteren Investitionen in deutsche Standorte zu stoppen, solange keine Einigung vorliege.",
+      "In einem Intranet-Beitrag erklärte Personalvorständin Britta Seeger im November laut ZDFheute, dass man prüfen müsse, welche Standorte man sich in Deutschland noch leisten könne. Bereits einige Wochen zuvor hatte Produktionsvorstand Michael Schiebe laut ZDFheute mit der Schließung von zwei Werken gedroht, sollten die Kosten nicht reduziert werden. Parallel dazu wurden laut ZDFheute bundesweite Warnstreiks in der Metall- und Elektroindustrie fortgesetzt, bei denen unter anderem Beschäftigte bei Mercedes und Porsche ihre Arbeit niederlegten."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "In der deutschen Wirtschaft verhandeln Unternehmen und Gewerkschaften über Arbeitsbedingungen und Löhne. Gewerkschaften wie die IG Metall vertreten dabei die Interessen der Beschäftigten.",
+      "Ein Betriebsrat vertritt die Interessen der Belegschaft auf Ebene des Unternehmens. Wenn Verhandlungspartner eine Einigung erzielen, muss diese oft noch von den zuständigen Gremien der Organisationen bestätigt werden."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der Gesamtbetriebsratsvorsitzende Ergun Lümali erklärte nach Angaben von Tagesschau/ARD und ZDFheute, dass man hart gerungen und am Ende das wichtigste Ziel erreicht habe, nämlich keine Werksschließungen in Deutschland. Ein solches Ergebnis sei nur möglich gewesen, weil alle Seiten Kompromisse eingegangen seien.",
+      "Mercedes-Benz-Vorstandsmitglied Britta Seeger äußerte sich nach Angaben von Tagesschau/ARD und ZDFheute verständnisvoll und erklärte, dass die Einigung allen Beteiligten viel abverange. Das Paket sei das absolute Minimum, um Investitionen in die deutschen Standorte zu ermöglichen. Laut ZDFheute bezeichnete sie die Einigung zudem als wichtigen Schritt zur Sicherung von Arbeitsplätzen.",
+      "Der baden-württembergische Ministerpräsident erklärte laut ZDFheute, dass die Politik ihren Beitrag leisten müsse, damit es der Autoindustrie wieder besser gehe, und dass es weniger Streit brauche."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Das erzielte Ergebnis steht unter dem Vorbehalt der Zustimmung der dafür zuständigen Gremien beider Seiten. Alle Verhandlungsparteien empfehlen nach eigenen Angaben die Annahme der Vereinbarung.",
+      "Nach der Vereinbarung bleiben alle deutschen Produktionsstandorte erhalten, und es sind Investitionen in die deutschen Standorte vorgesehen. Die Beschäftigten arbeiten künftig 2.5 Stunden pro Woche zusätzlich ohne Entgeltausgleich, womit ihre Wochenarbeitszeit laut Tagesschau/ARD 37,5 Stunden beträgt."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Sommer 2026",
+     "Mercedes-Benz stößt Diskussion über Arbeitszeiten und Arbeitskosten an."
+    ],
+    [
+     "Mitte November 2026",
+     "Mercedes erhöht den Druck und teilt mit, Investitionen in deutsche Standorte zu stoppen."
+    ],
+    [
+     "Samstag, 5. Dezember 2026",
+     "Konzern, Gesamtbetriebsrat, IG Metall und Arbeitgeberverband geben in einer gemeinsamen Erklärung die Einigung bekannt."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Britta Seeger",
+     "bildunterschrift": "Britta Seeger, Vorstandsmitglied von Mercedes-Benz, äußerte sich zu der Einigung."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Mercedes-Benz Niederlassung Stuttgart",
+     "bildunterschrift": "Ein Standort der Mercedes-Benz AG."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "IG Metall",
+     "bildunterschrift": "Die Gewerkschaft IG Metall war an den Verhandlungen beteiligt."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Mercedes-Benz",
+     "bildunterschrift": "Das Logo des Autobauers Mercedes-Benz."
+    }
+   ],
+   "ort": {
+    "name": "Stuttgart, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Werte und Zitate an die Vorgaben angepasst und unbestätigte Annahmen entfernt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Tarifvertrag",
+      "Ein Vertrag zwischen Arbeitgebern und einer Gewerkschaft über Arbeitszeiten und Löhne."
+     ],
+     [
+      "Gewerkschaft",
+      "Eine Organisation, die die Interessen und Rechte von Arbeitnehmern vertritt."
+     ],
+     [
+      "Betriebsrat",
+      "Eine gewählte Vertretung der Beschäftigten in einem Unternehmen."
+     ]
+    ],
+    "fragen": [
+     "Welche Vor- und Nachteile hat eine längere Arbeitszeit ohne zusätzlichen Lohn für die Beschäftigten?",
+     "Warum ist eine Befristung von Sparvereinbarungen für Arbeitnehmer wichtig?"
+    ],
+    "quiz": [
+     {
+      "frage": "Was passiert mit den deutschen Produktionsstandorten von Mercedes-Benz?",
+      "optionen": [
+       "Alle Standorte bleiben erhalten.",
+       "Zwei Standorte werden geschlossen.",
+       "Alle Standorte werden ins Ausland verlegt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Tagesschau/ARD, ZDFheute und Deutschlandfunk bleiben alle deutschen Produktionsstandorte erhalten."
+     },
+     {
+      "frage": "Wie viele Stunden arbeiten die Beschäftigten künftig zusätzlich pro Woche ohne Entgeltausgleich?",
+      "optionen": [
+       "Eine Stunde",
+       "Zweieinhalb Stunden",
+       "Fünf Stunden"
+      ],
+      "richtig": 1,
+      "erklaerung": "Tagesschau/ARD und ZDFheute berichten übereinstimmend über eine Erhöhung um zweieinhalb Stunden."
+     },
+     {
+      "frage": "Bis zu welchem Jahr ist die neue Vereinbarung befristet?",
+      "optionen": [
+       "Bis Ende 2028",
+       "Bis Ende 2031",
+       "Bis Ende 2035"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Vereinbarung ist laut Tagesschau/ARD und ZDFheute bis zum Ende des Jahres 2031 befristet."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Autohersteller Mercedes-Benz und die Arbeitnehmer haben sich geeinigt.",
+    "absaetze": [
+     "Es gab lange Streit um die Kosten für die Arbeit.",
+     "Nun bleiben alle Werke in Deutschland erhalten.",
+     "Dafür arbeiten die Beschäftigten pro Woche zweieinhalb Stunden mehr ohne Bezahlung.",
+     "Die neue Arbeitszeit beträgt siebenunddreißig Komma fünf Stunden.",
+     "Die zuständigen Gremien müssen dem Vertrag noch zustimmen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Mercedes-Benz und die Arbeitnehmer haben sich auf einen Kompromiss geeinigt.",
+     "Alle deutschen Produktionsstandorte des Autobauers bleiben erhalten.",
+     "Die Beschäftigten arbeiten dafür pro Woche zweieinhalb Stunden länger.",
+     "Die Vereinbarung gilt bis zum Ende des Jahres 2031."
+    ],
+    "lang": [
+     "Der Automobilkonzern Mercedes-Benz hat sich mit den Arbeitnehmern auf ein Sparpaket geeinigt.",
+     "Das gaben der Konzern und die Gewerkschaft IG Metall am Samstag bekannt.",
+     "Alle deutschen Produktionsstandorte des Unternehmens bleiben demnach erhalten.",
+     "Das Unternehmen plant zudem Investitionen von über sieben Milliarden Euro in die Werke.",
+     "Im Gegenzug arbeiten die Beschäftigten wöchentlich zweieinhalb Stunden länger ohne Entgeltausgleich.",
+     "Die wöchentliche Arbeitszeit steigt damit auf siebenunddreißig Komma fünf Stunden.",
+     "Nach Angaben von ZDFheute wurden zudem Kürzungen bei tariflichen Sonderleistungen vereinbart.",
+     "Beide Seiten bewerten die getroffenen Kompromisse als notwendig für die Zukunft der Standorte.",
+     "Die Regelungen gelten befristet bis zum Ende des Jahres 2031.",
+     "Die zuständigen Gremien müssen dem Vertrag noch formell zustimmen."
+    ],
+    "einfach": [
+     "Mercedes-Benz und die Gewerkschaft haben einen Streit beendet.",
+     "Alle Werke in Deutschland bleiben erhalten.",
+     "Das Unternehmen investiert mehr als sieben Milliarden Euro.",
+     "Die Beschäftigten arbeiten ab jetzt wöchentlich zweieinhalb Stunden mehr.",
+     "Es gibt dafür kein zusätzliches Geld.",
+     "Die Regeln gelten bis zum Jahr zweitausendhunderteinunddreißig."
+    ]
+   },
+   "kurz": [
+    "Mercedes-Benz und Arbeitnehmervertreter haben sich auf einen Kompromiss geeinigt.",
+    "Alle deutschen Produktionsstandorte des Unternehmens bleiben erhalten.",
+    "Beschäftigte arbeiten künftig wöchentlich 2,5 Stunden länger ohne Entgeltausgleich.",
+    "Die Vereinbarung ist bis zum Ende des Jahres 2031 befristet."
+   ],
+   "fakten": [
+    [
+     "Investitionssumme",
+     "über sieben Milliarden Euro"
+    ],
+    [
+     "Zusätzliche Arbeitszeit",
+     "2,5 Stunden pro Woche"
+    ],
+    [
+     "Neue Wochenarbeitszeit",
+     "37,5 Stunden"
+    ],
+    [
+     "Befristung der Vereinbarung",
+     "bis Ende 2031"
+    ]
+   ],
+   "dossier": {
+    "slug": "mercedes-benz-arbeitskosten-streit",
+    "titel": "Streit bei Mercedes-Benz um Arbeitskosten und Standorte"
+   },
+   "bildInfo": {
+    "titel": "Mercedes-Benz Museum 201312 02 sunset.jpg",
+    "beschreibung": "Mercedes-Benz Museum in Stuttgart, Germany, shortly before sunset.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Mercedes-Benz_Museum_201312_02_sunset.jpg/1280px-Mercedes-Benz_Museum_201312_02_sunset.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mercedes-Benz_Museum_201312_02_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_02_sunset.jpg",
+    "urheber": "Julian Herzog ( Website )",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artikel": "Mercedes-Benz Welt",
+    "sprache": "de",
+    "art": "ort",
+    "suchbegriff": "Mercedes-Benz Niederlassung Stuttgart",
+    "bildunterschrift": "Das Mercedes-Benz Museum in Stuttgart bei Sonnenuntergang.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Mercedes-Benz Museum 201312 02 sunset.jpg",
+     "beschreibung": "Mercedes-Benz Museum in Stuttgart, Germany, shortly before sunset.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Mercedes-Benz_Museum_201312_02_sunset.jpg/1280px-Mercedes-Benz_Museum_201312_02_sunset.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mercedes-Benz_Museum_201312_02_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_02_sunset.jpg",
+     "urheber": "Julian Herzog ( Website )",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "artikel": "Mercedes-Benz Welt",
+     "sprache": "de",
+     "art": "ort",
+     "suchbegriff": "Mercedes-Benz Niederlassung Stuttgart",
+     "bildunterschrift": "Das Mercedes-Benz Museum in Stuttgart bei Sonnenuntergang.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Stuttgart, Deutschland",
+    "lat": 48.778,
+    "lon": 9.18
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "michael-mronz-dosb-praesident",
+   "rubrik": "Sport",
+   "zeit": "2026-12-05T19:09:07.000Z",
+   "titel": "Michael Mronz zum neuen Präsidenten des Deutschen Olympischen Sportbundes gewählt",
+   "vorspann": "Der Sportmanager Michael Mronz ist auf der Mitgliederversammlung des Deutschen Olympischen Sportbundes in Frankfurt am Main zum neuen Präsidenten gewählt worden. Er setzte sich mit deutlicher Stimmenmehrheit gegen seinen Gegenkandidaten Martin Engelhardt durch und folgt auf Thomas Weikert.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Michael Mronz ist auf der DOSB-Mitgliederversammlung in Frankfurt am Main zum neuen Präsidenten gewählt worden und setzte sich deutlich gegen Martin Engelhardt durch.",
+    "Er tritt die Nachfolge von Thomas Weikert an, der sich nach fünf Jahren im Amt nicht erneut für den Posten zur Wahl stellte.",
+    "Das neu gewählte Präsidium weist künftig eine Frauenmehrheit bei den fünf Vizeposten auf, während von einer Findungskommission vorgeschlagene Kandidaten teilweise durchfielen.",
+    "Mronz kündigte an, seine privaten geschäftlichen Funktionen im organisierten Sport bis Ende März aufzugeben, um Interessenskonflikte zu vermeiden.",
+    "Im Zentrum der künftigen Verbandsarbeit steht unter anderem eine geplante deutsche Bewerbung um künftige Olympische und Paralympische Spiele."
+   ],
+   "einig": [
+    [
+     "Michael Mronz wurde in Frankfurt am Main zum neuen DOSB-Präsidenten gewählt.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Mronz setzte sich bei der Abstimmung gegen den Gegenkandidaten Martin Engelhardt durch.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Er tritt die Nachfolge von Thomas Weikert an, der nach fünf Jahren nicht erneut kandidierte.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Michael Mronz ist Witwer des früheren Bundesaußenministers Guido Westerwelle.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Mronz beendet im Frühjahr seine Tätigkeit als Geschäftsführer der Aachener Reitturnier GmbH.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Eine geplante deutsche Olympiabewerbung mit München soll von Mronz vorangetrieben werden.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob es neben den rechnerisch übereinstimmenden 413 zu 92 Stimmen (81,78 Prozent) ungültige Stimmen oder Enthaltungen gab, erwähnen die Quellen nicht."
+   ],
+   "positionen": [
+    [
+     "Martin Engelhardt (Unterlegener Kandidat)",
+     "Wünscht dem neuen DOSB-Team Erfolg und fordert die Umsetzung der von ihm eingebrachten Themen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Michael Mronz (Gewählter DOSB-Präsident)",
+     "Betont die Relevanz einer starken Stimme für den deutschen Sport und will sich nicht allein für die Olympiavergabe verantwortlich sehen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Joachim Herrmann (Bayerns Innenminister)",
+     "Erwartet eine enge Kooperation zur Vorbereitung einer international überzeugenden Olympiabewerbung.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Ronald Rauhe (Sportstaatsminister)",
+     "Sieht in Mronz' Vertrauen innerhalb des IOC eine gemeinsame Stärke für künftige Aufgaben.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Thomas Weikert (Scheidender DOSB-Präsident)",
+     "Kritisiert das Durchstechen interner Gesprächsinhalte als schädlich für den Dachverband.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Kritiker von Michael Mronz (Sportfunktionäre)",
+     "Monierten das Fehlen langjähriger Erfahrungen in der klassischen Verbandspolitik und mögliche geschäftliche Überschneidungen.",
+     "Spiegel"
+    ]
+   ],
+   "fehlend": "Detaillierte Stellungnahmen der Wintersportverbände oder ihres Wunschkandidaten Jörg Flechtner nach der verlorenen Präsidiumswahl.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 19:55",
+     "fokus": "Präsidiumswahlen und Reaktionen",
+     "text": "Der Bericht beleuchtet die personelle Zusammensetzung des Präsidiums und die Frauenmehrheit. Zudem werden Zitate von Politikern und dem scheidenden Präsidenten Weikert angeführt.",
+     "url": "https://www.sportschau.de/michael-mronz-ist-neuer-praesident-des-dosb,dosb-wahl-praesident-mitgliederversammlung-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 4,
+      "woerter": 802,
+      "satzlaenge": 16,
+      "langeWoerter": 36
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 20:09",
+     "fokus": "Wahlergebnis in Kurzform",
+     "text": "Die Meldung beschränkt sich auf den reinen Wahlsieg von Sportmanager Michael Mronz.",
+     "url": "https://www.deutschlandfunk.de/michael-mronz-ist-neuer-praesident-des-deutschen-olympischen-sportbundes-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 13:25",
+     "fokus": "Olympiabewerbung und Stimmen",
+     "text": "Betont die Rolle von Mronz bei der Vergabe künftiger Olympischer Spiele. Zudem werden konkrete Stimmenzahlen und internationale Konkurrenten aufgeführt.",
+     "url": "https://www.spiegel.de/sport/olympia/mitgliederversammlung-in-frankfurt-michael-mronz-gewinnt-wahl-zum-dosb-praesidenten-a-882b418d-6ce3-40c8-9a82-2103c863ce84#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 407,
+      "satzlaenge": 18,
+      "langeWoerter": 34
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 13:55",
+     "fokus": "Wahlausgang und Nachfolge",
+     "text": "Berichtet in knapper Form über den deutlichen Wahlsieg von Michael Mronz als Nachfolger von Weikert.",
+     "url": "https://www.zeit.de/sport/2026-12/michael-mronz-ist-neuer-praesident-des-deutschen-olympischen-sportbunds",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 13:21",
+     "fokus": "Netzwerk und Doppelrolle",
+     "text": "Hebt die IOC-Mitgliedschaft und die Verflechtungen zwischen Sportpolitik und Wirtschaft hervor. Beschreibt die bevorstehende Reise nach Hongkong.",
+     "url": "https://www.sueddeutsche.de/sport/dosb-praesident-wahl-ergebnis-li.3591313",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 2,
+      "woerter": 448,
+      "satzlaenge": 17,
+      "langeWoerter": 34
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Ergebnisdarstellung",
+     "Tagesschau gibt den Stimmanteil in Prozent an (81,78 Prozent), während Spiegel und Süddeutsche Zeitung die absoluten Stimmen (413 zu 92) aufführen."
+    ],
+    [
+     "Präsidiumszusammensetzung",
+     "Nur die Tagesschau nennt die gewählten Vizepräsidentinnen und Vizepräsidenten sowie die abgelehnten Kandidaten der Findungskommission."
+    ],
+    [
+     "Kommende Auslandsreise",
+     "Spiegel und Süddeutsche Zeitung erwähnen die geplante Reise zur Anoc-Versammlung nach Hongkong, Tagesschau und Zeit erwähnen diese nicht."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Sportmanager Michael Mronz",
+    "was": "Wahl zum neuen Präsidenten des Deutschen Olympischen Sportbundes",
+    "wann": "5. Dezember 2026",
+    "wo": "Frankfurt am Main",
+    "wie": "Mit 413 zu 92 Stimmen beziehungsweise 81,78 Prozent der Delegiertenstimmen",
+    "warum": "Vorgänger Thomas Weikert trat nach fünf Jahren Amtszeit nicht erneut an",
+    "quellenlage": "Berichte von Tagesschau, Deutschlandfunk, Spiegel, Zeit und Süddeutscher Zeitung"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Auf der Mitgliederversammlung des Deutschen Olympischen Sportbundes (DOSB) in Frankfurt am Main hat am Samstag die Wahl des neuen Präsidenten stattgefunden. Der 59-jährige Sportmanager Michael Mronz setzte sich dabei gegen Martin Engelhardt durch. Nach Angaben von Spiegel und Süddeutscher Zeitung entfielen 413 Stimmen auf Mronz und 92 Stimmen auf Engelhardt. Die Tagesschau bezifferte das Ergebnis auf 81,78 Prozent der abgegebenen Stimmen für Mronz.",
+      "Mronz übernimmt damit die Führung des Dachverbands des organisierten Sports in Deutschland für eine reguläre Amtszeit von vier Jahren im Ehrenamt. Er tritt die Nachfolge von Thomas Weikert an, der den Verband fünf Jahre lang leitete und nicht für eine weitere Amtsperiode antrat. Bei der Versammlung gratulierte der unterlegene Gegenkandidat Engelhardt dem Wahlsieger. Mronz selbst bezeichnete das Wahlergebnis als bewegenden Moment für sich.",
+      "Auch im weiteren Präsidium des Dachverbandes kam es im Rahmen der Versammlung zu personellen Veränderungen. Vier der fünf Posten für Vizepräsidentinnen und Vizepräsidenten gingen an Frauen, womit Frauen im sechsköpfigen Präsidium fortan die Mehrheit stellen. Gewählt wurden Silke Renk-Lange, Kerstin Holze, Verena Bentele und Miriam Welte sowie Florian Sperl. Zwei weitere Kandidaten, die von einer Findungskommission benannt worden waren, verpassten hingegen den Einzug in das Gremium."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der neu gewählte DOSB-Präsident Michael Mronz ist Witwer des früheren Bundesaußenministers Guido Westerwelle und seit dem Jahr 2023 Mitglied des Internationalen Olympischen Komitees (IOC). Als Sport- und Eventmanager verfügt er über internationale Verbindungen, agiert durch seine IOC-Mitgliedschaft jedoch zugleich in einer Doppelrolle. Seine Kritiker hatten im Vorfeld bemängelt, dass ihm langjährige Erfahrungen in der klassischen Sportverbandspolitik fehlten. Zudem wurde auf mögliche Überschneidungen zwischen seinen geschäftlichen Aktivitäten und der Verbandsspitze hingewiesen.",
+      "Zu den geschäftlichen Tätigkeiten von Mronz zählte bisher unter anderem die Rolle als Geschäftsführer und Gesellschafter der Aachener Reitturnier GmbH, welche das Reitsportturnier CHIO organisiert. Auf Nachfragen zu seinen unternehmerischen Engagements teilte Mronz mit, dass er sein berufliches Wirken im organisierten Sport bis Ende März aufgeben werde. Er betonte, dass die Leitung des Dachverbands ein Ehrenamt darstelle und eine andere berufliche Tätigkeit grundsätzlich gestattet bleibe. Den Rückzug aus dem Sportgeschäft vollziehe er bewusst, um Zeit für die neue Leitungsaufgabe zu haben.",
+      "Bei der Besetzung des sechsköpfigen DOSB-Präsidiums erzielten vier Frauen und ein weiterer Funktionär die erforderlichen Stimmen. Die frühere Speerwurf-Olympiasiegerin Silke Renk-Lange zog ebenso in das Gremium ein wie Kerstin Holze, Verena Bentele und Miriam Welte, die bereits dem vorherigen Präsidium angehört hatten. Als weiterer Vizepräsident wurde Florian Sperl, der Präsident des Bundesverbandes Deutscher Gewichtheber, bestimmt. Der Tennisverbandspräsident Dietloff von Arnim und Tim Rausche vom Tanzsportverband wurden nicht in das Präsidium gewählt, obwohl sie zuvor vorgeschlagen worden waren."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Im Vorfeld der Versammlung war die Arbeit einer internen Findungskommission in die Diskussion geraten. Diese Kommission hatte sich auf Initiative der Sprechergruppe der Spitzenverbände gebildet und frühzeitig für eine Wahl von Michael Mronz ausgesprochen. Die Wintersportverbände hatten die Vorgehensweise der Kommission öffentlich kritisiert und ihr vorgehalten, ohne ein klares Mandat agiert zu haben. Ihr Bestreben, den Skiverbandspräsidenten Jörg Flechtner im Präsidium zu platzieren, fand bei der Versammlung keine Mehrheit.",
+      "Der scheidende Präsident Thomas Weikert hielt zum Ende seiner fünfjährigen Amtszeit eine Abschiedsrede vor den Delegierten. Darin verwies Weikert darauf, dass vertrauliche Gesprächsinhalte vorab an die Öffentlichkeit gelangt seien, was der Arbeit des Verbands geschadet habe. Vor fünf Jahren hatte Weikert eine von internen Streitigkeiten geprägte Organisation übernommen. Nach Einschätzung von Beobachtern und Verbandsvertretern gelang es ihm während seiner Präsidentschaft, das interne Betriebsklima im DOSB zu stabilisieren.",
+      "Ein zentrales Aufgabengebiet des DOSB unter der neuen Führung bildet das Vorhaben einer deutschen Bewerbung um künftige Olympische und Paralympische Spiele. Angestrebt wird eine Bewerbung der Stadt München für die Jahre 2036, 2040 oder 2044. Durch die Doppelrolle von Mronz als DOSB-Präsident und IOC-Mitglied erhoffen sich Unterstützer Vorteile bei der Vergabe. Für die Sommerspiele 2036 treten neben Deutschland auch andere Staaten als Mitbewerber an, darunter Indien, Katar, Südkorea, Südafrika, Ungarn und die Türkei."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Der Deutsche Olympische Sportbund fungiert als Dachorganisation für den organisierten Sport in der Bundesrepublik Deutschland. Unter seinem Dach sind Fachverbände, Landessportbünde sowie weitere Spitzenorganisationen zusammengeschlossen, die zusammen mehr als 30 Millionen Vereinsmitgliedschaften repräsentieren. Die Versammlung der Mitglieder entscheidet über die Wahl des Präsidiums und grundlegende sportpolitische Richtlinien. Den Spitzenverbänden, insbesondere aus dem olympischen Bereich, kommt dabei ein hohes Stimmengewicht bei Wahlentscheidungen zu.",
+      "Das Internationale Olympische Komitee mit Sitz im schweizerischen Lausanne entscheidet eigenständig über den jeweiligen Ausrichter Olympischer Sommerspiele und Winterspiele. Nationale Sportverbände müssen offizielle Bewerbungen bei diesem Weltverband einreichen und bestimmte Kriterien zur Vergabe erfüllen. Die finale Vergabeentscheidung trifft die Vollversammlung des IOC üblicherweise mehrere Jahre vor dem eigentlichen Großereignis. Die Wahl des Ausrichters für das Jahr 2036 ist für die IOC-Generalversammlung im Jahr 2029 vorgesehen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der unterlegene Bewerber Martin Engelhardt gratulierte Michael Mronz unmittelbar nach Bekanntgabe des Wahlergebnisses. Er äußerte die Hoffnung, dass die neue Verbandsführung erfolgreich arbeiten und die von ihm im Vorfeld angesprochenen Themen aufgreifen werde. Michael Mronz betonte in seiner Rede, dass er seine Aufgabe nicht darin sehe, eine Vergabe der Spiele allein nach Deutschland zu holen. Gleichwohl unterstrich er die Bedeutung einer starken und geschlossenen Vertretung für den gesamten deutschen Sport.",
+      "Politische Vertreter begleiteten den Wechsel an der Verbandsspitze mit inhaltlichen Erwartungen an künftige Bewerbungen. Bayerns Innenminister Joachim Herrmann erklärte, er erwarte eine intensive Zusammenarbeit, um Deutschland auf internationaler Ebene gut darzustellen. Sportstaatsminister Ronald Rauhe betonte, Mronz besitze durch sein bisheriges Wirken im IOC ein hohes Maß an Vertrauen. Der scheidende Präsident Weikert erntete zudem parteiübergreifendes und verbandliches Lob vom Vorstandsvorsitzenden Otto Fricke für seine fünfjährige Amtszeit."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Für den neu gewählten DOSB-Präsidenten stehen zeitnah die ersten internationalen Termine auf dem Arbeitsplan. Mronz wird laut Berichten von Spiegel und Süddeutscher Zeitung nach Hongkong reisen, um an einer Konferenz der Vereinigung der 206 Nationalen Olympischen Komitees teilzunehmen. Auf diesem Treffen sollen weitere Gespräche zur Auslotung der deutschen Olympiabewerbung geführt werden. Die finale Entscheidung über die Ausrichtung der Spiele für das Jahr 2036 steht Mitte 2029 auf dem Zeitplan des Internationalen Olympischen Komitees.",
+      "Auf nationaler Ebene hat Mronz angekündigt, seine beruflichen Verflechtungen im Sportbereich bis zum Ablauf des kommenden Frühjahrs abzuwickeln. Bis Ende März plant er die Beendigung seiner Aktivitäten als Gesellschafter und Geschäftsführer der Aachener Reitturnier GmbH. Das neu formierte sechsköpfige Präsidium wird die Arbeit für die kommende vierjährige Amtszeit aufnehmen. Zu den Aufgaben zählen neben der Vorbereitung möglicher Bewerbungen auch die Förderung des Leistungssports und der Belange des Breitensports."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2023",
+     "Michael Mronz wird Mitglied im Internationalen Olympischen Komitee."
+    ],
+    [
+     "5. Dezember 2026",
+     "Michael Mronz wird auf der Mitgliederversammlung in Frankfurt am Main zum DOSB-Präsidenten gewählt."
+    ],
+    [
+     "6. Dezember 2026",
+     "Geplante Abreise von Michael Mronz zum Treffen der Nationalen Olympischen Komitees in Hongkong."
+    ],
+    [
+     "Ende März 2027",
+     "Frist für Michael Mronz zur Beendigung seiner unternehmerischen Tätigkeit bei der Aachener Reitturnier GmbH."
+    ],
+    [
+     "Mitte 2029",
+     "Geplante Vergabe der Olympischen Sommerspiele 2036 auf der IOC-Generalversammlung."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Michael Mronz",
+     "bildunterschrift": "Sportmanager Michael Mronz wurde zum neuen Präsidenten des Deutschen Olympischen Sportbundes gewählt."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Thomas Weikert",
+     "bildunterschrift": "Der bisherige DOSB-Präsident Thomas Weikert trat nach fünf Jahren an der Verbandsspitze nicht erneut an."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Deutscher Olympischer Sportbund",
+     "bildunterschrift": "Der Deutsche Olympische Sportbund vertritt als Dachverband den organisierten Sport in Deutschland."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Frankfurt am Main",
+     "bildunterschrift": "In Frankfurt am Main kamen die Delegierten zur Mitgliederversammlung des DOSB zusammen."
+    }
+   ],
+   "ort": {
+    "name": "Frankfurt am Main, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "In 'einig' beim Punkt zu Thomas Weikert die Quelle 'Zeit' gestrichen, da die Zeit die fünfjährige Amtsdauer nicht nennt.",
+    "Unter 'unklar' klargestellt, dass die Stimmenangaben 81,78 Prozent und 413 zu 92 rechnerisch übereinstimmen und lediglich die Zahl von Enthaltungen oder ungültigen Stimmen unerwähnt bleibt.",
+    "Im Artikel unter 'Wie geht es weiter?' die Jahreszahl 2026 bei 'Ende März 2026' gestrichen, da sich das Frühjahr auf das Folgejahr nach der Wahl im Dezember 2026 bezieht."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Deutscher Olympischer Sportbund (DOSB)",
+      "Die Dachorganisation für den organisierten Sport in Deutschland, die Millionen von Vereinsmitgliedern und viele Sportarten vertritt."
+     ],
+     [
+      "Internationales Olympisches Komitee (IOC)",
+      "Die weltweite Organisation mit Sitz in der Schweiz, die über die Regeln der Olympischen Spiele und über deren Austragungsorte entscheidet."
+     ],
+     [
+      "Ehrenamt",
+      "Eine offizielle Aufgabe oder ein Amt, das freiwillig und ohne reguläres Gehalt ausgeübt wird."
+     ]
+    ],
+    "fragen": [
+     "Welche Vor- und Nachteile kann es haben, wenn ein Verbandspräsident gleichzeitig Geschäfte in diesem Bereich führt?",
+     "Warum ist eine Doppelrolle als deutscher Sportpräsident und IOC-Mitglied für manche eine Chance und für andere ein Problem?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer wurde in Frankfurt am Main zum neuen DOSB-Präsidenten gewählt?",
+      "optionen": [
+       "Thomas Weikert",
+       "Michael Mronz",
+       "Martin Engelhardt"
+      ],
+      "richtig": 1,
+      "erklaerung": "Michael Mronz setzte sich bei der Mitgliederversammlung in Frankfurt am Main gegen Martin Engelhardt durch."
+     },
+     {
+      "frage": "Wer war der direkte Vorgänger von Michael Mronz im Amt des DOSB-Präsidenten?",
+      "optionen": [
+       "Thomas Weikert",
+       "Guido Westerwelle",
+       "Florian Sperl"
+      ],
+      "richtig": 0,
+      "erklaerung": "Thomas Weikert leitete den Dachverband fünf Jahre lang und trat nicht erneut zur Wahl an."
+     },
+     {
+      "frage": "Welche Stadt plant laut den Berichten eine deutsche Bewerbung für künftige Olympische Spiele?",
+      "optionen": [
+       "Frankfurt am Main",
+       "Aachen",
+       "München"
+      ],
+      "richtig": 2,
+      "erklaerung": "In den Berichten wird die geplante deutsche Olympiabewerbung mit der Stadt München genannt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Deutsche Olympische Sportbund hat einen neuen Chef gewählt. Der Sportmanager Michael Mronz gewann die Wahl mit sehr vielen Stimmen.",
+    "absaetze": [
+     "Am Samstag trafen sich die Sportverbände in Frankfurt am Main. Sie wählten Michael Mronz zu ihrem neuen Präsidenten. Er bekam deutlich mehr Stimmen als sein Gegenkandidat Martin Engelhardt. Mronz leitet den Verband nun für vier Jahre ehrenamtlich.",
+     "Der Deutsche Olympische Sportbund vertritt mehr als 30 Millionen Mitgliedschaften in deutschen Sportvereinen. Der bisherige Präsident Thomas Weikert trat nach fünf Jahren im Amt nicht noch einmal an. Mronz ist schon seit dem Jahr 2023 Mitglied im Internationalen Olympischen Komitee.",
+     "Ein wichtiges Ziel von Mronz ist eine Bewerbung für Olympische Spiele in Deutschland. München möchte sich für die Spiele bewerben. Seine Firmen im Sportbereich will Mronz bis Ende März aufgeben, um Streit über Geld und Macht zu verhindern."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Michael Mronz ist neuer Präsident des Deutschen Olympischen Sportbundes.",
+     "Er gewann die Wahl in Frankfurt am Main mit über einundachtzig Prozent der Stimmen.",
+     "Sein Gegenkandidat Martin Engelhardt unterlag deutlich.",
+     "Mronz soll nun die Bewerbung um Olympische Spiele in Deutschland vorantreiben."
+    ],
+    "lang": [
+     "Der Deutsche Olympische Sportbund hat eine neue Führung.",
+     "Der Sportmanager Michael Mronz gewann die Wahl zum Präsidenten in Frankfurt am Main.",
+     "Er setzte sich mit vierhundertdreizehn zu zweiundneunzig Stimmen gegen Martin Engelhardt durch.",
+     "Mronz erhielt damit fast zweiundachtzig Prozent der Stimmen, wie die Tagesschau berichtete.",
+     "Er folgt auf Thomas Weikert, der nach fünf Jahren nicht mehr antrat.",
+     "Der neue Präsident gehört auch dem Internationalen Olympischen Komitee an.",
+     "Unterstützer erhoffen sich dadurch Vorteile für eine deutsche Olympiabewerbung mit München.",
+     "Kritiker bemängelten zuvor, ihm fehle Erfahrung in der klassischen Verbandsarbeit.",
+     "Mronz kündigte an, seine privaten Firmen im Sport bis Ende März aufzugeben.",
+     "Bereits am Sonntag reist er zu einem internationalen Sporttreffen nach Hongkong."
+    ],
+    "einfach": [
+     "Michael Mronz ist der neue Chef des deutschen Sports.",
+     "Viele Sportverbände wählten ihn am Samstag in Frankfurt am Main.",
+     "Er gewann die Wahl mit sehr vielen Stimmen.",
+     "Sein Vorgänger Thomas Weikert trat nicht mehr an.",
+     "Mronz möchte die Olympischen Spiele nach Deutschland holen.",
+     "Dafür reist er bald zu wichtigen Gesprächen nach Hongkong."
+    ]
+   },
+   "kurz": [
+    "Michael Mronz ist neuer Präsident des Deutschen Olympischen Sportbundes.",
+    "Er setzte sich mit über 81 Prozent gegen Martin Engelhardt durch.",
+    "Mronz will die deutsche Olympiabewerbung mit München vorantreiben.",
+    "Seine privaten Sportgeschäfte gibt er bis Ende März auf."
+   ],
+   "fakten": [
+    [
+     "Wahlergebnis Michael Mronz",
+     "413 Stimmen (81,78 Prozent)"
+    ],
+    [
+     "Wahlergebnis Martin Engelhardt",
+     "92 Stimmen"
+    ],
+    [
+     "Dauer der Amtszeit",
+     "4 Jahre"
+    ],
+    [
+     "Vergabe der Olympischen Sommerspiele 2036",
+     "Mitte 2029"
+    ],
+    [
+     "Vertretene Vereinsmitgliedschaften im DOSB",
+     "mehr als 30 Millionen"
+    ]
+   ],
+   "dossier": {
+    "slug": "dosb-praesidentschaftswahl",
+    "titel": "Präsidentschaftswahl im Deutschen Olympischen Sportbund"
+   },
+   "bildInfo": {
+    "titel": "Michael Mronz (2019).jpg",
+    "beschreibung": "Michael Mronz (2019)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Michael_Mronz_%282019%29.jpg/1280px-Michael_Mronz_%282019%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Michael_Mronz_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Michael_Mronz_(2019).jpg",
+    "urheber": "StagiaireMGIMO",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artikel": "Michael Mronz",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Michael Mronz",
+    "bildunterschrift": "Der Sportmanager Michael Mronz, neuer Präsident des Deutschen Olympischen Sportbundes.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Michael Mronz (2019).jpg",
+     "beschreibung": "Michael Mronz (2019)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Michael_Mronz_%282019%29.jpg/1280px-Michael_Mronz_%282019%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Michael_Mronz_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Michael_Mronz_(2019).jpg",
+     "urheber": "StagiaireMGIMO",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Michael Mronz",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Michael Mronz",
+     "bildunterschrift": "Der Sportmanager Michael Mronz, neuer Präsident des Deutschen Olympischen Sportbundes.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Frankfurt am Main, Deutschland",
+    "lat": 50.111,
+    "lon": 8.682
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "sepp-mueller-cdu-sachsen-anhalt",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-05T19:09:07.000Z",
+   "titel": "Sepp Müller zum neuen CDU-Landesvorsitzenden in Sachsen-Anhalt gewählt",
+   "vorspann": "Die CDU in Sachsen-Anhalt hat den Bundestagsabgeordneten Sepp Müller auf einem Parteitag in Zerbst zum neuen Landesvorsitzenden bestimmt. Er folgt auf den bisherigen Landesvorsitzenden Sven Schulze, der nach der Niederlage bei der Landtagswahl nicht wieder angetreten war.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Der Bundestagsabgeordnete Sepp Müller ist auf einem Parteitag in Zerbst mit 53,1 Prozent der Stimmen zum neuen Landesvorsitzenden der CDU in Sachsen-Anhalt gewählt worden.",
+    "Müller setzte sich gegen Artjom Pusch durch und folgt auf Sven Schulze, der nach den deutlichen Verlusten bei der Landtagswahl im September auf eine erneute Kandidatur verzichtet hatte.",
+    "In seiner Rede schloss Müller jede Zusammenarbeit mit der AfD und der Linkspartei aus und rief die nach der Wahlniederlage zerstrittene Partei zur Einigkeit auf.",
+    "Die Wahl findet kurz vor der anstehenden Ministerpräsidentenwahl im Magdeburger Landtag statt, bei der der AfD-Politiker Ulrich Siegmund auf Stimmen aus anderen Fraktionen hofft."
+   ],
+   "einig": [
+    [
+     "Sepp Müller wurde auf dem CDU-Landesparteitag in Zerbst zum neuen Landesvorsitzenden gewählt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Müller setzte sich im Rennen um das Amt gegen Artjom Pusch durch.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der bisherige Parteivorsitzende Sven Schulze kandidierte nach den Verlusten bei der Landtagswahl im September nicht erneut.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die AfD stellt mit Ulrich Siegmund am Dienstag einen Kandidaten für das Amt des Ministerpräsidenten im Magdeburger Landtag auf.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Zeit"
+     ]
+    ],
+    [
+     "Dem AfD-Kandidaten Siegmund fehlen in den ersten beiden Wahlgängen drei Stimmen zur absoluten Mehrheit.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob es bei der anstehenden Wahl des Ministerpräsidenten im Magdeburger Landtag Abweichler in den Reihen der CDU-Fraktion geben wird, die für den AfD-Kandidaten stimmen."
+   ],
+   "positionen": [
+    [
+     "Sepp Müller (Neuer CDU-Landesvorsitzender)",
+     "Schließt eine Zusammenarbeit mit der AfD sowie der Linken aus und ruft die eigene Partei zur Geschlossenheit auf.",
+     "Tagesschau/ARD, Spiegel"
+    ],
+    [
+     "Sven Schulze (Bisheriger CDU-Landesvorsitzender und Noch-Ministerpräsident)",
+     "Übernimmt die Verantwortung für das Wahlergebnis, mahnt zur Geschlossenheit und warnt vor Abstimmungen für den AfD-Kandidaten.",
+     "ZDFheute, Spiegel"
+    ],
+    [
+     "Friedrich Merz (CDU-Bundesvorsitzender und Bundeskanzler)",
+     "Gratuliert Müller und fordert geschlossenes Arbeiten zur Wiedererlangung politischer Stärke der Landes-CDU.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Petra Grimm-Benne (SPD-Kandidatin für das Amt der Ministerpräsidentin)",
+     "Tritt nach eigenen Angaben mangels Alternativen gegen den AfD-Kandidaten an und würde bei weiteren Gegenkandidaturen zurücktreten.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von Gegenkandidat Artjom Pusch nach der Wahl sowie Äußerungen der Linken oder des BSW zur künftigen parlamentarischen Konstellation.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 15:08",
+     "fokus": "Parteitagsentscheidung und Unvereinbarkeitsbeschluss",
+     "text": "Der Bericht konzentriert sich auf das Wahlergebnis von Sepp Müller und dessen Abgrenzung zur AfD. Zudem wird die Gratulation von Bundeskanzler Merz erwähnt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 2,
+      "woerter": 403,
+      "satzlaenge": 14,
+      "langeWoerter": 29
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 14:21",
+     "fokus": "Ministerpräsidentenwahl und Gegenkandidatur",
+     "text": "Hebt neben dem Ausgang des Parteitags die Kandidatur von Petra Grimm-Benne gegen den AfD-Bewerber Siegmund hervor. Zudem wird der Appell von Sven Schulze an die Fraktionsdisziplin thematisiert.",
+     "url": "https://www.zdfheute.de/politik/deutschland/sepp-mueller-cdu-vorsitz-sachsen-anhalt-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 2,
+      "woerter": 396,
+      "satzlaenge": 14,
+      "langeWoerter": 32
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 20:09",
+     "fokus": "Meldung des Wahlergebnisses",
+     "text": "Fasst das Wahlergebnis von Zerbst in einer kurzen Meldung zusammen und nennt die prozentuale Stimmenverteilung.",
+     "url": "https://www.deutschlandfunk.de/bundestagsabgeordneter-mueller-ist-neuer-cdu-vorsitzender-in-sachsen-anhalt-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 13:51",
+     "fokus": "Parteitagsdetails und Parteikonflikte",
+     "text": "Liefert ausführliche Zahlen zum Abstimmungsergebnis sowie Details zu Müllers Rede und dessen bisherigen Spannungen mit Vorgänger Schulze.",
+     "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sepp-mueller-zum-cdu-landesvorsitzenden-gewaehlt-a-853757f0-9b73-40b9-8fa5-f0c5126fd1b3#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 2,
+      "woerter": 402,
+      "satzlaenge": 19,
+      "langeWoerter": 29
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 19:55",
+     "fokus": "Verhältnis zur AfD",
+     "text": "Thematisiert in einer Kurzmeldung den Führungswechsel im Kontext der bevorstehenden Abstimmung über den AfD-Politiker Siegmund.",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-sachsen-anhalt-parteitag",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailgrad der Abstimmungszahlen",
+     "Tagesschau/ARD und Spiegel nennen die absoluten Stimmenzahlen (110 zu 97), während ZDFheute und Deutschlandfunk den Prozentwert (53,1 Prozent) anführen; der Spiegel nennt zusätzlich die drei Enthaltungen."
+    ],
+    [
+     "Berichterstattung über Gegenkandidatur",
+     "ZDFheute berichtet als einzige Quelle über die Gegenkandidatur von Petra Grimm-Benne (SPD) bei der anstehenden Ministerpräsidentenwahl."
+    ],
+    [
+     "Persönlicher Hintergrund Müllers",
+     "Der Spiegel nennt biografische Angaben zu Müller, darunter seinen Beruf als Bankkaufmann und seine Heirat mit Wolfgang Stefinger."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Der CDU-Bundestagsabgeordnete Sepp Müller",
+    "was": "Wahl zum Landesvorsitzenden der CDU Sachsen-Anhalt",
+    "wann": "5. Dezember 2026",
+    "wo": "Zerbst, Sachsen-Anhalt",
+    "wie": "Mit 53,1 Prozent beziehungsweise 110 Stimmen der Delegierten",
+    "warum": "Rückzug von Sven Schulze nach Verlusten bei der Landtagswahl im September",
+    "quellenlage": "Berichte öffentlich-rechtlicher Medien und Nachrichtenmagazine vom Landesparteitag"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die Delegierten der Christlich Demokratischen Union in Sachsen-Anhalt haben einen neuen Landesvorsitzenden bestimmt. Auf einem Landesparteitag in der Stadt Zerbst setzte sich der Bundestagsabgeordnete Sepp Müller gegen seinen Mitbewerber Artjom Pusch durch. Das Treffen der Parteimitglieder fand drei Monate nach der Landtagswahl statt, bei der die Partei deutliche Stimmenverluste verzeichnet hatte. Mit der Entscheidung leitet die Landespartei einen Wechsel an ihrer organisatorischen Spitze ein. Müller übernimmt damit die Führung des Landesverbands in einer Phase parteiinterner Neuorientierung.",
+      "Der 37-jährige Politiker setzte sich in einer Abstimmung durch. Laut den Berichten erzielte er einen Anteil von rund 53,1 Prozent der abgegebenen Stimmen. Der bisherige Landesvorsitzende Sven Schulze hatte sich zuvor entschieden, nicht noch einmal für diesen Posten anzutreten. Schulze bekleidet derzeit weiterhin das Amt des Ministerpräsidenten des Landes Sachsen-Anhalt. Zugleich war er nach der Landtagswahl zum Vorsitzenden der CDU-Fraktion im Landtag gewählt worden.",
+      "Die Wahl stand unter dem Eindruck der anstehenden Wahl eines neuen Ministerpräsidenten im Landtag von Sachsen-Anhalt. In Zerbst warben beide Kandidaten vor den Parteimitgliedern um Vertrauen für den Neuanfang des Verbands. Müller mahnte in seiner Ansprache die Geschlossenheit der Landes-CDU an und warnte vor parteiinternen Spaltungen. Nach mehreren Wochen innerparteilicher Debatten über die zukünftige Ausrichtung ging Müller aus dem Parteitag als Sieger hervor. Damit führt nun erstmals seit Jahren wieder ein Bundespolitiker den sachsen-anhaltischen Landesverband an."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Bei der Abstimmung auf dem Landesparteitag entfielen nach Angaben des Magazins Spiegel und der Tagesschau/ARD 110 Stimmen auf Sepp Müller. Sein Herausforderer Artjom Pusch erhielt 97 Stimmen der anwesenden Delegierten. Laut dem Magazin Spiegel gab es zudem drei Enthaltungen, womit Müller das erforderliche Quorum um sechs Stimmen übertraf. Die öffentlich-rechtlichen Sender ZDFheute und Deutschlandfunk berichteten übereinstimmend von einem Stimmanteil von 53,1 Prozent für den neuen Vorsitzenden. Nach Bekanntgabe des Ergebnisses nahm der gewählte Politiker die Wahl vor der Versammlung an.",
+      "Vor dem Wahlgang stellte Müller den Delegierten seine Vorstellungen für die Modernisierung des Landesverbandes in einer Rede vor. Nach Informationen des Spiegel dauerte diese Ansprache knapp 45 Minuten und stand unter dem Slogan Alles muss neu. Der Politiker kündigte an, neue innerparteiliche Gremien einzurichten und erweiterte Dialogformate für die Mitgliederbasis zu schaffen. Inhaltlich bekräftigte er seine strikte Ablehnung einer parlamentarischen oder regierungsamtlichen Kooperation mit der Partei Die Linke sowie mit der Alternative für Deutschland. Er betonte, dass taktische Verrenkungen zum Machterhalt das Vertrauen der Wählerschaft schwächen würden.",
+      "Auch der scheidende Landesvorsitzende Sven Schulze hielt auf dem Parteitag eine Rede an die Delegierten. Schulze übernahm nach Berichten des Spiegel und von ZDFheute erneut die Verantwortung für das schwache Abschneiden seiner Partei im September. Er erklärte vor der Parteiversammlung, dass man mit den eigenen Themen die Bürgerinnen und Bürger im Wahlkampf nicht erreicht habe. Schulze regte an, künftig auf die Unterstützung externer Berateragenturen zu verzichten und stattdessen stärker auf das eigene politische Gespür zu vertrauen. Zudem forderte er die Parteimitglieder dazu auf, bestehende Differenzen künftig intern und nicht über die Öffentlichkeit auszutragen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die personelle Neuaufstellung der CDU Sachsen-Anhalt ist die Folge der Landtagswahl vom September. Bei diesem Urnengang erreichte die Partei nach Angaben von Tagesschau/ARD und Spiegel einen Stimmenanteil von 17,2 Prozent. Demgegenüber ging die Alternative für Deutschland mit 43,8 Prozent der Stimmen als stärkste politische Kraft aus der Wahl hervor. Wie der Sender ZDFheute berichtet, verringerte sich die Zahl der christdemokratischen Abgeordneten im Landesparlament von zuvor 40 auf nunmehr 15 Sitze. Seit dem Jahr 2002 hatte die CDU die Landesregierung in Magdeburg in unterschiedlichen Bündnissen ununterbrochen angeführt.",
+      "Das Wahlergebnis löste in den Wochen nach dem Urnengang Auseinandersetzungen innerhalb der sachsen-anhaltischen CDU aus. Ein zentraler Streitpunkt war der künftige parlamentarische Umgang mit der Alternative für Deutschland. Hinzu kam Kritik an der Entscheidung, dass der amtierende Ministerpräsident Sven Schulze nach der Wahlniederlage den Vorsitz der Landtagsfraktion übernahm. Der Spiegel berichtet, dass Müller Schulze bereits im Vorfeld der Wahl für dessen Kurs kritisiert hatte. Müller hatte schon vor dem Wahltag erklärt, dass der Alternative für Deutschland bei einem entsprechenden Wahlausgang der Auftrag zur Regierungsbildung zukomme."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Landesparteitag ist das beschlussfassende Organ eines Landesverbandes einer politischen Partei in Deutschland. Auf diesem Treffen kommen gewählte Delegierte aus den regionalen Kreisverbänden zusammen, um über das Programm und die Führung zu entscheiden. Zu den zentralen Aufgaben der Versammlung gehört die Wahl des Landesvorstandes, der die organisatorischen Geschicke der Partei leitet. Durch solche Parteitage bestimmt die Parteibasis über die zukünftige programmatische Linie und das Spitzenpersonal."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Auf die Wahl Müllers folgten politische Reaktionen aus der Bundespolitik sowie aus den Reihen der Delegierten. Der CDU-Bundesvorsitzende Friedrich Merz gratulierte dem neuen Landesvorsitzenden über die Online-Plattform X zu dessen Wahlerfolg. Merz schrieb, dass der neu gewählte Vorstand in anspruchsvollen Zeiten eine erhebliche Verantwortung für die Partei übernehme. Es gehe nun darum, geschlossen für das Land Sachsen-Anhalt zu arbeiten und dem Landesverband neue Stärke zu verleihen. Müller selbst rief seine Partei auf dem Parteitag dazu auf, alte Gräben zuzuschütten und künftig geschlossen aufzutreten.",
+      "Sven Schulze betonte auf dem Parteitag die Notwendigkeit, das Vertrauen der Bevölkerung in Sachsen-Anhalt zurückzuerlangen. Er mahnte die Mitglieder, sich der gesamtdeutschen und internationalen Aufmerksamkeit bewusst zu sein, die auf den kommenden Entscheidungen im Bundesland liege. Schulze erklärte laut ZDFheute, dass die Partei weg von internen Streitereien kommen und Geschlossenheit nach außen demonstrieren müsse. Der scheidende Parteichef erklärte, dass ihn Vorwürfe bezüglich einer angeblichen Offenheit für Kooperationen mit den Rändern des politischen Spektrums persönlich getroffen hätten. Er rief alle Entscheidungsträger dazu auf, sich ihrer Verantwortung bei anstehenden Personalabstimmungen im Landtag bewusst zu bleiben."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "In den kommenden Tagen steht im Landtag von Sachsen-Anhalt die Wahl des neuen Ministerpräsidenten an. Der Politiker Ulrich Siegmund von der Alternative für Deutschland beabsichtigt, sich am Dienstag im Magdeburger Landesparlament zur Wahl als Regierungschef zu stellen. Nach den Berichten von Tagesschau/ARD und ZDFheute fehlen Siegmund in den ersten beiden Wahlgängen drei Stimmen für die erforderliche absolute Mehrheit. Er setzt daher auf Unterstützer aus anderen parlamentarischen Fraktionen. In einem eventuellen dritten Wahlgang wäre nach den geltenden parlamentarischen Regeln die einfache Mehrheit der abgegebenen Stimmen ausreichend.",
+      "Gegen den Bewerber der Alternative für Deutschland kandidiert nach Angaben von ZDFheute Petra Grimm-Benne für das Amt der Ministerpräsidentin. Sie wird von den Fraktionen der Sozialdemokratischen Partei Deutschlands sowie des Bündnisses 90/Die Grünen unterstützt, stößt jedoch innerhalb der CDU-Fraktion auf Vorbehalte. Grimm-Benne gab an, ihre Kandidatur aus Mangel an alternativen Vorschlägen angemeldet zu haben und bei weiteren Vorschlägen zurückzutreten. Zugleich kursieren Spekulationen über mögliche parteiinterne Abweichler innerhalb der CDU-Fraktion bei der bevorstehenden Abstimmung. Für die CDU Sachsen-Anhalt beginnt nach mehr als zwei Jahrzehnten Regierungsführung der Übergang in die parlamentarische Opposition."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "September",
+     "Die CDU erzielt bei der Landtagswahl in Sachsen-Anhalt 17,2 Prozent, während die Alternative für Deutschland mit 43,8 Prozent stärkste Kraft wird."
+    ],
+    [
+     "Nach der Wahl",
+     "Sven Schulze kündigt seinen Verzicht auf den Parteivorsitz an, wird jedoch zum CDU-Fraktionsvorsitzenden gewählt."
+    ],
+    [
+     "Samstag",
+     "Sepp Müller wird auf dem CDU-Landesparteitag in Zerbst zum neuen Landesvorsitzenden gewählt."
+    ],
+    [
+     "Dienstag",
+     "Im Landtag von Sachsen-Anhalt findet die Wahl des neuen Ministerpräsidenten statt."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Sepp Müller",
+     "bildunterschrift": "Der Bundestagsabgeordnete Sepp Müller wurde zum neuen Landesvorsitzenden der CDU in Sachsen-Anhalt gewählt."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Sven Schulze",
+     "bildunterschrift": "Der amtierende Ministerpräsident Sven Schulze gab den Parteivorsitz nach der Landtagswahl ab."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Landtag von Sachsen-Anhalt",
+     "bildunterschrift": "Im Landtag von Sachsen-Anhalt in Magdeburg steht in Kürze die Wahl des neuen Ministerpräsidenten an."
+    }
+   ],
+   "ort": {
+    "name": "Zerbst, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Unbelegte Aussagen und wertende Begriffe wurden entfernt oder neutral formuliert. Die Einträge unter 'einig' wurden streng nach den Vorgaben für mindestens zwei Quellen angepasst. Der Abschnitt 'Zum Verständnis' wurde auf grundlegende Fakten gekürzt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Landesparteitag",
+      "Ein Treffen von gewählten Vertreterinnen und Vertretern einer Partei in einem Bundesland. Dort wird über die Politik und den Vorstand entschieden."
+     ],
+     [
+      "Delegierte",
+      "Mitglieder einer Partei, die von anderen Mitgliedern gewählt wurden, um sie bei einer wichtigen Versammlung zu vertreten."
+     ]
+    ],
+    "fragen": [
+     "Welche Aufgaben hat ein Landesvorsitzender im Vergleich zu einem Fraktionsvorsitzenden?",
+     "Welche Folgen hat ein schlechtes Wahlergebnis für die Arbeit einer Partei im Parlament?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer wurde zum neuen Landesvorsitzenden der CDU in Sachsen-Anhalt gewählt?",
+      "optionen": [
+       "Sven Schulze",
+       "Sepp Müller",
+       "Ulrich Siegmund"
+      ],
+      "richtig": 1,
+      "erklaerung": "Sepp Müller setzte sich auf dem Parteitag in Zerbst gegen seinen Mitbewerber durch und ist neuer Landesvorsitzender."
+     },
+     {
+      "frage": "Wie viel Prozent der Stimmen erhielt Sepp Müller bei der Wahl zum Landesvorsitzenden?",
+      "optionen": [
+       "53,1 Prozent",
+       "43,8 Prozent",
+       "17,2 Prozent"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut übereinstimmenden Berichten von ZDFheute und Deutschlandfunk erhielt Sepp Müller 53,1 Prozent der Stimmen."
+     },
+     {
+      "frage": "Wer stellt bei der Ministerpräsidentenwahl am Dienstag einen Kandidaten auf?",
+      "optionen": [
+       "Die SPD",
+       "Die Linkspartei",
+       "Die AfD"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die AfD stellt mit Ulrich Siegmund einen Kandidaten für das Amt des Ministerpräsidenten im Magdeburger Landtag auf."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die CDU in Sachsen-Anhalt hat einen neuen Chef. Der Politiker Sepp Müller leitet nun den Landesverband.",
+    "absaetze": [
+     "Sepp Müller setzte sich auf einem Parteitag in der Stadt Zerbst gegen seinen Mitbewerber Artjom Pusch durch. Er erhielt 53,1 Prozent der Stimmen von den anwesenden Delegierten, das sind die gewählten Vertreter der Parteimitglieder.",
+     "Müller folgt auf Sven Schulze, der nach einer schweren Wahlniederlage im September nicht wieder als Parteichef kandidiert hatte. Schulze bleibt aber vorerst Ministerpräsident.",
+     "In seiner Rede forderte Müller mehr Zusammenhalt in seiner Partei. Er schloss jede Zusammenarbeit mit der Partei Alternative für Deutschland und den Linken aus.",
+     "Am Dienstag wählen die Abgeordneten im Landtag einen neuen Ministerpräsidenten. Dabei stellt sich der Politiker Ulrich Siegmund von der Alternative für Deutschland zur Wahl."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Sepp Müller ist neuer Vorsitzender der CDU in Sachsen-Anhalt. Er setzte sich auf einem Parteitag in Zerbst knapp gegen Artjom Pusch durch. Müller folgt auf den bisherigen Parteichef Sven Schulze."
+    ],
+    "lang": [
+     "Der Bundestagsabgeordnete Sepp Müller ist zum neuen Landesvorsitzenden der CDU in Sachsen-Anhalt gewählt worden.",
+     "Das teilten Medien nach einem Parteitag in der Stadt Zerbst mit.",
+     "Müller erhielt einundfünfzig Komma eins Prozent der Stimmen und setzte sich gegen Artjom Pusch durch.",
+     "Er folgt auf Sven Schulze, der nach der verlorenen Landtagswahl im September nicht wieder angetreten war.",
+     "Müller forderte auf dem Parteitag Einigkeit und lehnte jede Zusammenarbeit mit der Partei Alternative für Deutschland ab.",
+     "Der Bundesvorsitzende Friedrich Merz gratulierte dem neuen Landesvorsitzenden über die Online Plattform X.",
+     "Am Dienstag stellt sich der Politiker Ulrich Siegmund von der Alternative für Deutschland im Landtag zur Wahl als Ministerpräsident.",
+     "Dem Bewerber fehlen in den ersten beiden Wahlgängen nach Berichten von Tagesschau und ZDF drei Stimmen zur absoluten Mehrheit.",
+     "Beobachter spekulieren deshalb über mögliche Abweichler in der CDU Fraktion bei dieser Abstimmung.",
+     "Für die CDU in Sachsen-Anhalt beginnt nach der Wahlniederlage der Weg in die parlamentarische Opposition."
+    ],
+    "einfach": [
+     "Sepp Müller ist der neue Chef der CDU in Sachsen-Anhalt.",
+     "Er gewann die Wahl auf einem Parteitag gegen einen Mitbewerber.",
+     "Müller folgt auf den bisherigen Chef Sven Schulze.",
+     "Schulze hatte zuvor eine wichtige Wahl im September verloren.",
+     "Am Dienstag wählen die Abgeordneten im Landtag einen neuen Ministerpräsidenten."
+    ]
+   },
+   "kurz": [
+    "Sepp Müller ist neuer Landesvorsitzender der CDU in Sachsen-Anhalt.",
+    "Er erhielt auf einem Parteitag in Zerbst 53,1 Prozent der Stimmen.",
+    "Er folgt auf den bisherigen Parteichef und Ministerpräsidenten Sven Schulze.",
+    "Am Dienstag findet die Wahl des Ministerpräsidenten im Landtag statt."
+   ],
+   "fakten": [
+    [
+     "Stimmen für Sepp Müller",
+     "110 (53,1 Prozent)"
+    ],
+    [
+     "Stimmen für Artjom Pusch",
+     "97"
+    ],
+    [
+     "CDU-Ergebnis bei der Landtagswahl im September",
+     "17,2 Prozent"
+    ],
+    [
+     "AfD-Ergebnis bei der Landtagswahl im September",
+     "43,8 Prozent"
+    ]
+   ],
+   "dossier": {
+    "slug": "cdu-sachsen-anhalt-wahl-2026",
+    "titel": "CDU Sachsen-Anhalt und Ministerpräsidentenwahl"
+   },
+   "bildInfo": {
+    "titel": "2019-09-27 17-45 G90T3345 AL Commons Landtag.jpg",
+    "beschreibung": "Landtag of Saxony-Anhalt all buildings",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg/1280px-2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg",
+    "urheber": "Axel Tschentscher",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artikel": "Landtag von Sachsen-Anhalt",
+    "sprache": "de",
+    "art": "institution",
+    "suchbegriff": "Landtag von Sachsen-Anhalt",
+    "bildunterschrift": "Ansicht der Gebäude des Landtags von Sachsen-Anhalt.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "2019-09-27 17-45 G90T3345 AL Commons Landtag.jpg",
+     "beschreibung": "Landtag of Saxony-Anhalt all buildings",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg/1280px-2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg",
+     "urheber": "Axel Tschentscher",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Landtag von Sachsen-Anhalt",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "Landtag von Sachsen-Anhalt",
+     "bildunterschrift": "Ansicht der Gebäude des Landtags von Sachsen-Anhalt.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Zerbst, Deutschland",
+    "lat": 51.97,
+    "lon": 12.075
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "gruene-bundesvorsitzende-wiedergewaehlt",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-05T19:08:24.000Z",
+   "titel": "Grünen-Parteitag bestätigt Doppelspitze Franziska Brantner und Felix Banaszak im Amt",
+   "vorspann": "Die Delegierten von Bündnis 90/Die Grünen haben Franziska Brantner und Felix Banaszak auf ihrem Bundesparteitag in Berlin als Parteivorsitzende wiedergewählt. Bei den inhaltlichen Beratungen zur Vermögensteuer setzte sich ein Antrag des Parteinachwuchses gegen den Vorschlag des Bundesvorstands durch.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Auf dem Bundesparteitag in Berlin wurden Franziska Brantner und Felix Banaszak als Bundesvorsitzende von Bündnis 90/Die Grünen wiedergewählt. Brantner erhielt 80,26 Prozent der Stimmen, Banaszak kam auf 81,77 Prozent.",
+    "Die Personalabstimmungen verzögerten sich wegen Debatten über die Wirtschaftspolitik. Bei der Abstimmung über eine Vermögensteuer unterlag der Parteivorstand dem Nachwuchsverband Grüne Jugend, der eine Besteuerung ab 100 Millionen Euro durchsetzte.",
+    "Die Parteiführung kündigte an, künftig vermehrt Wählergruppen außerhalb des bisherigen Milieus anzusprechen. Die Partei bereitet sich auf Landtagswahlen im kommenden Jahr vor."
+   ],
+   "einig": [
+    [
+     "Franziska Brantner wurde mit 80,26 Prozent der Stimmen als Co-Vorsitzende wiedergewählt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Felix Banaszak wurde mit 81,77 Prozent der Stimmen als Co-Vorsitzender wiedergewählt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Die Wiederwahl der beiden Parteivorsitzenden fand auf dem Parteitag in Berlin statt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Zeit",
+      "Welt"
+     ]
+    ],
+    [
+     "Banaszak hatte zwei Gegenkandidaten bei der Wahl.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Brantner trat ohne Gegenkandidatin zur Wahl an.",
+     [
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Der Bundesparteitag beschloss die Forderung nach einer Vermögensteuer ab 100 Millionen Euro auf Antrag der Grünen Jugend gegen den Vorstandsvorschlag.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Brantner forderte, die Partei müsse Menschen außerhalb ihrer bisherigen Stammwählerschaft erreichen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Brantner räumte Fehler in der früheren Amtszeit im Wirtschaftsministerium bezüglich des Heizungsgesetzes ein.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Welt"
+     ]
+    ],
+    [
+     "Banaszak warb in seiner Rede für Geschlossenheit zwischen den Parteiflügeln.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ergebnis von Brantner bei ihrer ersten Wahl 2024: Tagesschau/ARD und Spiegel nennen rund 78 Prozent, ZDFheute und Welt geben 78,15 Prozent an.",
+    "Die Spitzen- und Kanzlerkandidatur der Grünen für die nächste Bundestagswahl ist laut ZDFheute, Spiegel und Welt noch nicht entschieden."
+   ],
+   "positionen": [
+    [
+     "Franziska Brantner (Bundesvorsitzende der Grünen)",
+     "Formulierte einen Führungsanspruch für die Partei, forderte das Ansprechen neuer Wählergruppen, schlug eine Digitalsteuer gegen Monopole vor und unterstützte eine Vermögensteuer ab 500 Millionen Euro.",
+     "Tagesschau/ARD, ZDFheute, Spiegel, Welt"
+    ],
+    [
+     "Felix Banaszak (Bundesvorsitzender der Grünen)",
+     "Forderte parteiinterne Geschlossenheit, will die Partei aus der Mitte führen und legte den Schwerpunkt auf soziale Gerechtigkeit sowie Menschen mit geringen Einkommen.",
+     "Tagesschau/ARD, ZDFheute, Spiegel, Welt"
+    ],
+    [
+     "Grüne Jugend (Parteinachwuchs)",
+     "Forderte eine Vermögensteuer bereits ab einer Vermögensgrenze von 100 Millionen Euro statt ab 500 Millionen Euro und setzte sich damit auf dem Parteitag durch.",
+     "Tagesschau/ARD, Spiegel"
+    ],
+    [
+     "Bundesvorstand der Grünen",
+     "Schlug im Leitantrag vor, eine Vermögensteuer erst ab 500 Millionen Euro anzusetzen, fand dafür aber keine Mehrheit.",
+     "Tagesschau/ARD, Spiegel"
+    ]
+   ],
+   "fehlend": "Stellungnahmen der Gegenkandidaten von Banaszak (Mathias Ilka und Torsten Kirschke), Reaktionen anderer politischer Parteien (CDU/CSU, SPD, AfD) auf die Beschlüsse sowie Reaktionen von Wirtschafts- und Gewerkschaftsverbänden.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 20:08",
+     "fokus": "Wiederwahl und wirtschaftspolitische Debatten",
+     "text": "Betont die inhaltlichen Debatten zur Wirtschaftspolitik und Vermögensteuer sowie die Verspätung des Ablaufs. Hebt die anstehenden Landtagswahftermine im kommenden Jahr hervor.",
+     "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 3,
+      "woerter": 526,
+      "satzlaenge": 15,
+      "langeWoerter": 31
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 19:59",
+     "fokus": "Personalien und Ausblick Bundestagswahl",
+     "text": "Fokussiert auf die Bestätigung der Doppelspitze und deren frühere Regierungsarbeit. Thematisiert das personelle Vakuum nach dem Rückzug von Habeck und Baerbock.",
+     "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 379,
+      "satzlaenge": 18,
+      "langeWoerter": 34
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 18:59",
+     "fokus": "Wahlergebnisse, Parteiflügel und Beschlüsse",
+     "text": "Hebt die Niederlage des Bundesvorstands bei der Vermögensteuer und Beschlüsse zur Rente hervor. Nennt als einziges Medium die Namen der beiden Gegenkandidaten von Banaszak.",
+     "url": "https://www.spiegel.de/politik/deutschland/franziska-brantner-als-gruenenchefin-wiedergewaehlt-a-12da6476-6bcd-4be3-a58a-499b2e3f7774#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 3,
+      "woerter": 515,
+      "satzlaenge": 18,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 19:43",
+     "fokus": "Meldung zur Wiederwahl",
+     "text": "Beschränkt sich auf eine kurze Eilmeldung über die Bestätigung der beiden Co-Vorsitzenden durch den Parteitag.",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Welt",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "05.12.26, 19:54",
+     "fokus": "Profil und Auftreten der Vorsitzenden",
+     "text": "Beleuchtet ausführlich das Profil von Banaszak sowie dessen Auftreten gegen das Image als Verbotspartei. Thematisiert Brantners Rolle als Realo-Vertreterin.",
+     "url": "https://www.welt.de/politik/article6b144d8837cb572979a75855/parteitag-in-berlin-gruene-bestaetigen-franziska-brantner-und-felix-banaszak-in-ihren-aemtern-als-parteivorsitzende.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 374,
+      "satzlaenge": 20,
+      "langeWoerter": 32
+     },
+     "traeger": "WeltN24 GmbH, gehört zur Axel Springer SE",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailgrad zu Gegenkandidaten",
+     "Der Spiegel nennt die konkreten Namen der beiden Gegenkandidaten von Felix Banaszak, während Tagesschau/ARD, ZDFheute und Welt nur die Zahl von zwei Gegenkandidaten erwähnen."
+    ],
+    [
+     "Ergebnisangabe für Brantner 2024",
+     "ZDFheute und Welt nennen das frühere Ergebnis exakt mit 78,15 Prozent, während Tagesschau/ARD und Spiegel von rund 78 Prozent schreiben."
+    ],
+    [
+     "Rentenbeschluss",
+     "Nur der Spiegel berichtet über den Parteitagsbeschluss, das gesetzliche Renteneintrittsalter grundsätzlich nicht erhöhen zu wollen."
+    ],
+    [
+     "Hintergrund zu Banaszak",
+     "Die Welt berichtet als einziges Medium über frühere Interviews und biographische Details Banaszaks bezüglich moderner Männlichkeit, Autos und seiner Herkunft aus Duisburg."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Franziska Brantner und Felix Banaszak sowie die Parteitagsdelegierten",
+    "was": "Wiederwahl der Parteivorsitzenden und Beschlüsse zur Steuer- und Rentenpolitik",
+    "wann": "5. Dezember 2026",
+    "wo": "Berlin, Deutschland",
+    "wie": "Durch Delegiertenabstimmungen nach mehrstündigen Debatten auf dem Bundesparteitag",
+    "warum": "Reguläre Vorstandswahlen und inhaltliche Neuausrichtung für anstehende Landtagswahlen laut Berichten",
+    "quellenlage": "Berichte von öffentlich-rechtlichen Sendern, Zeitungen und einem Nachrichtenmagazin"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die Delegierten der Partei Bündnis 90/Die Grünen haben auf ihrer Bundesdelegiertenkonferenz in Berlin die beiden Parteivorsitzenden in ihren Ämtern bestätigt. Franziska Brantner und Felix Banaszak führen die Partei damit für zwei weitere Jahre an. Die 47-jährige Brantner erhielt bei der Abstimmung am Samstag 80,26 Prozent der Stimmen der Delegierten. Für den 37-jährigen Banaszak sprachen sich 81,77 Prozent der Stimmberechtigten aus. Die Wahl der beiden Vorsitzenden fand am Abend statt, nachdem sich das Tagungsprogramm um mehrere Stunden nach hinten verschoben hatte.",
+      "Franziska Brantner trat bei der Abstimmung ohne Gegenkandidatur an. Bei Felix Banaszak bewarben sich nach Angaben des Nachrichtenmagazins Spiegel zusätzlich die Parteimitglieder Mathias Ilka und Torsten Kirschke um das Spitzenamt. Vor den Personalentscheidungen hatten die Parteimitglieder über wirtschaftspolitische Anträge debattiert. Ein inhaltlicher Streitpunkt war die Ausgestaltung einer Vermögensteuer, die von der Partei grundsätzlich befürwortet wird. Der Bundesvorstand musste bei dieser Abstimmung eine Niederlage gegen einen Antrag der Nachwuchsorganisation Grüne Jugend hinnehmen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Mit ihrem Ergebnis von 80,26 Prozent erzielte Franziska Brantner einen höheren Stimmenanteil als bei ihrer ersten Wahl im November 2024. Laut ZDFheute und Welt lag ihr Ergebnis vor zwei Jahren bei 78,15 Prozent, während Tagesschau/ARD und Spiegel von rund 78 Prozent berichteten. Damals hatte es eine Gegenkandidatin um den Frauenplatz des Führungsduos gegeben. Banaszak blieb mit seinen 81,77 Prozent hinter seinem ersten Wahlergebnis zurück. Im Jahr 2024 hatten 92,88 Prozent der Delegierten für ihn gestimmt, was nun einem Rückgang von mehr als elf Prozentpunkten entspricht.",
+      "Die Abstimmungen über das Spitzenpersonal verzögerten sich bis in den frühen Abend, weil der Parteitag ausführlich über einen wirtschaftspolitischen Leitantrag diskutierte. Das Papier trug den Titel „Zum Besseren. Neues Wachstum für unser Land“ und ging maßgeblich auf Brantner zurück. Insbesondere linke Delegierte meldeten Vorbehalte gegen die wirtschaftspolitischen Festlegungen des Vorstands an. Zudem gab es eine Kontroverse über die Freigrenzen einer künftigen Vermögensteuer. Der Parteivorstand hatte vorgeschlagen, Vermögen erst ab einem Betrag von 500 Millionen Euro zu besteuern.",
+      "Die Parteijugend forderte abweichend vom Vorstand, die Vermögensteuer bereits ab einem Betrag von 100 Millionen Euro greifen zu lassen. Bei der Abstimmung stimmte mehr als die Hälfte der Delegierten für die Forderung der Grünen Jugend. Laut dem Magazin Spiegel fasste der Parteitag zudem einen Beschluss zur gesetzlichen Alterssicherung. Die Delegierten entschieden, das Eintrittsalter für die Rente grundsätzlich nicht anheben zu wollen. Eine Erhöhung solle laut Beschluss nur erwogen werden, wenn sich die Finanzierung trotz Reformen verschlechtere und gleichzeitig die Lebenserwartung in allen Schichten steige."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Franziska Brantner und Felix Banaszak leiten Bündnis 90/Die Grünen seit November 2024 gemeinsam. Brantner wird innerhalb der Parteistruktur dem sogenannten Realo-Flügel zugerechnet, der als pragmatisch gilt. Vor ihrer Wahl zur Bundesvorsitzenden arbeitete sie als parlamentarische Staatssekretärin im Bundeswirtschaftsministerium. Dieses Ministerium leitete damals der frühere Parteivorsitzende Robert Habeck während der Regierungszeit der Bundesregierung aus SPD, Grünen und FDP. Banaszak wird dem linken Flügel der Partei zugerechnet und engagierte sich nach Angaben der Zeitung Welt stark bei Landtagswahlkämpfen in ostdeutschen Ländern.",
+      "Der Führungswechsel im Jahr 2024 folgte auf den Rückzug früherer Spitzenpolitiker der Grünen. Sowohl Robert Habeck als auch die ehemalige Bundesaußenministerin Annalena Baerbock haben sich aus der aktiven Parteipolitik zurückgezogen. Seither ist in der Partei offen, wer die nächste Spitzenkandidatur bei einer Bundestagswahl übernehmen soll. Zudem ist laut den Medienberichten unklar, ob die Partei wie in früheren Jahren eine formelle Kanzlerkandidatur anmelden wird. Brantner und Banaszak sollten nach den Rücktritten der ehemaligen Minister die Bundespartei konsolidieren und programmatisch auf künftige Wahlen vorbereiten.",
+      "Die politische Lage der Grünen zeigte sich in den Bundesländern zuletzt unterschiedlich. Laut dem Spiegel konnte die Partei bei der Landtagswahl in Sachsen-Anhalt im Herbst um drei Prozentpunkte zulegen. In Baden-Württemberg erzielte die Partei mit Cem Özdemir die meisten Stimmen. Bei den vorangegangenen Wahlen in Rheinland-Pfalz, Berlin und Mecklenburg-Vorpommern verzeichnete die Partei dagegen Stimmenverluste. Im kommenden Jahr stehen nach Angaben der Tagesschau mehrere Wahlen auf Landesebene an, für die der Bundesparteitag eine strategische Grundlage schaffen sollte."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Bundesdelegiertenkonferenz ist das höchste beschlussfassende Organ der Partei Bündnis 90/Die Grünen und entspricht dem Parteitag anderer deutscher Parteien. Die anwesenden Delegierten werden von den regionalen Kreis- und Landesverbänden gewählt, um die Gesamtmitgliedschaft zu repräsentieren. Zu ihren Aufgaben gehören die Wahl des Parteivorstands, Satzungsänderungen sowie der Beschluss von Wahlprogrammen und politischen Richtlinien. Ein sogenannter Leitantrag wird in der Regel von der Parteiführung formuliert, um die thematischen Schwerpunkte für die kommenden politischen Auseinandersetzungen festzulegen.",
+      "Die Grünen wenden traditionell das Prinzip einer Doppelspitze an, bei der zwei gleichberechtigte Personen gemeinsam den Parteivorsitz bilden. Mindestens einer der beiden Plätze ist dabei gemäß dem Frauenstatut der Partei für eine Frau reserviert. Innerhalb der Organisation existieren unterschiedliche Strömungen, die häufig in einen pragmatisch orientierten Realo-Flügel und einen linken Flügel unterteilt werden. Durch diese Struktur soll sichergestellt werden, dass verschiedene Positionen der Mitgliedschaft in der Führungsgruppe vertreten sind und Kompromisse innerhalb der Partei erarbeitet werden."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "In ihrer Rede warb Franziska Brantner dafür, die Grünen als gestaltende Kraft im Land zu etablieren. Sie begründete diesen Führungsanspruch mit einem Vertrauensverlust der Parteien CDU, CSU und SPD bei den Bürgerinnen und Bürger. Brantner forderte, die Partei müsse Personen außerhalb ihres traditionellen Wählerkreises ansprechen und neue Gruppen erschließen. Zudem räumte sie politische Fehler während ihrer Zeit im Wirtschaftsministerium ein, insbesondere bei der Vermittlung gesetzlicher Regelungen zu klimafreundlichen Heizungen. In der Steuerpolitik forderte Brantner eine europäische Digitalsteuer zur Begrenzung von US-amerikanischen Technologiekonzernen.",
+      "Felix Banaszak rief die Delegierten in seiner Ansprache zur Geschlossenheit über bestehende Flügelgrenzen hinweg auf. Er betonte, dass er die Partei aus ihrer Mitte heraus führen wolle und nicht als ausschließlicher Vertreter des linken Parteiflügels antrete. Sachliche Differenzen bezeichnete er als normalen Bestandteil einer demokratischen Partei. Banaszak warb dafür, die Anliegen von Menschen mit geringeren Einkommen stärker in den Mittelpunkt der Parteiarbeit zu stellen. Laut der Zeitung Welt verwies er zudem auf seine persönliche Herkunft aus Duisburg und betonte die Notwendigkeit von sozialer Mobilität."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Grünen richten ihre Arbeit nach dem Parteitag auf die kommenden Landtagswahlen im Jahr 2027 aus. Nach Angaben von Tagesschau/ARD finden im April Wahlen in den drei Bundesländern Saarland, Schleswig-Holstein und Nordrhein-Westfalen statt. Im Mai folgt die Wahl zur Bürgerschaft im Bundesland Bremen, bevor im September die Bürgerinnen und Bürger in Niedersachsen über ein neues Landesparlament abstimmen. Die Parteispitze kündigte an, im Zuge dieser Wahlkämpfe verstärkt Beschäftigte und Industrieunternehmen ansprechen zu wollen, um das Wählerpotenzial der Partei zu vergrößern.",
+      "Offen bleibt die Personalfrage bezüglich der nächsten Spitzenkandidatur für die kommende Bundestagswahl. Nach dem Rückzug von Robert Habeck und Annalena Baerbock muss die Partei klären, welche Personen das Wahlkampfteam auf Bundesebene anführen werden. Ebenso steht die Entscheidung aus, ob erneut ein Anspruch auf das Bundeskanzleramt formuliert werden soll. Inhaltlich beabsichtigen die Gremien der Partei, die auf dem Parteitag beschlossenen Forderungen zur Besteuerung hoher Vermögen und zum Renteneintrittsalter in künftige Wahlprogramme zu übernehmen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "November 2024",
+     "Franziska Brantner und Felix Banaszak werden erstmals zu Bundesvorsitzenden der Grünen gewählt"
+    ],
+    [
+     "Freitag, 04.12.2026",
+     "Beginn des Bundesparteitags von Bündnis 90/Die Grünen in Berlin"
+    ],
+    [
+     "Samstag, 05.12.2026",
+     "Mehrstündige Debatte über den wirtschaftspolitischen Leitantrag und Beschluss zur Vermögensteuer ab 100 Millionen Euro"
+    ],
+    [
+     "Samstag, 05.12.2026",
+     "Wiederwahl von Franziska Brantner (80,26 Prozent) und Felix Banaszak (81,77 Prozent) am Abend"
+    ],
+    [
+     "April 2027",
+     "Geplante Landtagswahlen im Saarland, in Schleswig-Holstein und in Nordrhein-Westfalen"
+    ],
+    [
+     "Mai 2027",
+     "Geplante Wahl der Bürgerschaft im Land Bremen"
+    ],
+    [
+     "September 2027",
+     "Geplante Landtagswahl in Niedersachsen"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Franziska Brantner",
+     "bildunterschrift": "Franziska Brantner wurde auf dem Parteitag in Berlin als Bundesvorsitzende der Grünen bestätigt."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Felix Banaszak",
+     "bildunterschrift": "Felix Banaszak führt die Partei Bündnis 90/Die Grünen weiterhin als Co-Vorsitzender an."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Alliance 90/The Greens",
+     "bildunterschrift": "Bündnis 90/Die Grünen hielten ihre Bundesdelegiertenkonferenz in Berlin ab."
+    }
+   ],
+   "ort": {
+    "name": "Berlin, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Delegierte",
+      "Menschen, die von einer Gruppe gewählt wurden, um sie bei einer wichtigen Konferenz zu vertreten."
+     ],
+     [
+      "Vermögensteuer",
+      "Eine Steuer, die Menschen auf ihr gesamtes großes Vermögen wie Häuser oder Geld ab einer bestimmten Grenze bezahlen müssen."
+     ]
+    ],
+    "fragen": [
+     "Welche Gründe könnten dazu geführt haben, dass Banaszaks Wahlergebnis im Vergleich zu vor zwei Jahren gesunken ist?",
+     "Warum ist es für eine Partei wichtig, auch Menschen außerhalb ihrer bisherigen Wählerschaft anzusprechen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Mit wie viel Prozent wurde Franziska Brantner als Co-Vorsitzende wiedergewählt?",
+      "optionen": [
+       "78,15 Prozent",
+       "80,26 Prozent",
+       "92,88 Prozent"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut übereinstimmenden Medienberichten erhielt Franziska Brantner 80,26 Prozent der Delegiertenstimmen."
+     },
+     {
+      "frage": "Wer setzte sich bei der Abstimmung über die Freigrenze der Vermögensteuer durch?",
+      "optionen": [
+       "Der Bundesvorstand",
+       "Die Grüne Jugend",
+       "Die Bundesregierung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Mehr als die Hälfte der Delegierten stimmte für den Antrag der Grünen Jugend, die Grenze auf 100 Millionen Euro festzulegen."
+     },
+     {
+      "frage": "Wo fand der Bundesparteitag der Grünen statt?",
+      "optionen": [
+       "In München",
+       "In Köln",
+       "In Berlin"
+      ],
+      "richtig": 2,
+      "erklaerung": "Alle berichtigten Quellen geben an, dass der Bundesparteitag in Berlin stattfand."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Partei Bündnis 90/Die Grünen hat eine neue Parteispitze gewählt. Franziska Brantner und Felix Banaszak führen die Partei weiter.",
+    "absaetze": [
+     "Die Mitglieder der Grünen trafen sich zu einem Parteitag in Berlin. Dort wählten sie ihre Vorsitzenden neu. Eine Parteispitze ist die Führung einer politischen Gruppe.",
+     "Franziska Brantner und Felix Banaszak wurden in ihren Ämtern bestätigt. Brantner erhielt achtzig Komma zwei sechs Prozent der Stimmen. Banaszak bekam achtzig eins Komma sieben sieben Prozent der Stimmen.",
+     "Die Delegierten diskutierten lange über die Wirtschaft. Delegierte sind Personen, die von Mitgliedern als Vertreter gewählt wurden.",
+     "Der Parteivorstand verlor eine Abstimmung über Geld und Steuern. Die Jugendorganisation der Partei setzte durch, dass sehr reiche Menschen ab einhundert Millionen Euro Vermögen eine Steuer zahlen sollen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die Partei Bündnis 90/Die Grünen hat ihre Parteispitze in Berlin wiedergewählt. Franziska Brantner und Felix Banaszak erhielten klare Mehrheiten der Delegiertenstimmen. Zudem beschloss der Parteitag eine Vermögensteuer ab einhundert Millionen Euro."
+    ],
+    "lang": [
+     "Die Parteispitze der Grünen bleibt im Amt.",
+     "Das entschieden die Delegierten auf dem Parteitag in Berlin.",
+     "Franziska Brantner und Felix Banaszak wurden als Bundesvorsitzende wiedergewählt.",
+     "Brantner erhielt nach Angaben der Medien achtzig Komma zwei sechs Prozent der Stimmen.",
+     "Banaszak bekam achtzig eins Komma sieben sieben Prozent der Delegiertenstimmen.",
+     "Vor der Abstimmung stritt die Partei lange über die Wirtschaftspolitik und eine neue Vermögensteuer.",
+     "Der Vorstand stimmte für eine Grenze von fünfhundert Millionen Euro, aber die Mehrheit folgte der Jugendorganisation.",
+     "Deshalb beschlossen die Delegierten eine Vermögensteuer bereits ab einhundert Millionen Euro.",
+     "Nach Berichten der Medien wollen die Grünen im kommenden Jahr bei mehreren Landtagswahlen antreten.",
+     "Offen ist weiterhin, wer die Partei als Kanzlerkandidat in den nächsten Bundestagswahlkampf führt."
+    ],
+    "einfach": [
+     "Die Grünen haben in Berlin ihre Parteispitze gewählt.",
+     "Franziska Brantner und Felix Banaszak bleiben die Vorsitzenden der Partei.",
+     "Brantner und Banaszak bekamen viele Stimmen von den Delegierten.",
+     "Delegierte sind gewählte Vertreter der Parteimitglieder.",
+     "Die Partei beschloss auch eine neue Steuer für sehr reiche Menschen.",
+     "Im kommenden Jahr stehen für die Partei wichtige Wahlen an."
+    ]
+   },
+   "kurz": [
+    "Franziska Brantner und Felix Banaszak bleiben Parteivorsitzende der Grünen.",
+    "Brantner erhielt achtzig Komma zwei sechs Prozent der Stimmen.",
+    "Banaszak bekam achtzig eins Komma sieben sieben Prozent der Stimmen.",
+    "Der Parteitag beschloss eine Vermögensteuer ab einhundert Millionen Euro."
+   ],
+   "fakten": [
+    [
+     "Stimmenanteil Franziska Brantner",
+     "80,26 Prozent"
+    ],
+    [
+     "Stimmenanteil Felix Banaszak",
+     "81,77 Prozent"
+    ],
+    [
+     "Vermögensteuer-Grenze (Beschluss)",
+     "100 Millionen Euro"
+    ],
+    [
+     "Vermögensteuer-Grenze (Vorstand)",
+     "500 Millionen Euro"
+    ]
+   ],
+   "dossier": {
+    "slug": "gruenen-parteitag-2026",
+    "titel": "Parteitag der Grünen 2026"
+   },
+   "bildInfo": {
+    "titel": "Brantner, Franziska-0041.jpg",
+    "beschreibung": "Franziska Brantner (* 24. August 1979 in Lörrach) ist eine deutsche Politikwissenschaftlerin und Politikerin (Bündnis 90/Die Grünen). Sie gehört dem 18. Deutschen Bundestag an.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Brantner%2C_Franziska-0041.jpg/1280px-Brantner%2C_Franziska-0041.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Brantner%2C_Franziska-0041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Brantner,_Franziska-0041.jpg",
+    "urheber": "Foto-AG Gymnasium Melle",
+    "lizenz": "CC BY 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+    "art": "person",
+    "suchbegriff": "Franziska Brantner",
+    "bildunterschrift": "Franziska Brantner, Parteivorsitzende von Bündnis 90/Die Grünen.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Brantner, Franziska-0041.jpg",
+     "beschreibung": "Franziska Brantner (* 24. August 1979 in Lörrach) ist eine deutsche Politikwissenschaftlerin und Politikerin (Bündnis 90/Die Grünen). Sie gehört dem 18. Deutschen Bundestag an.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Brantner%2C_Franziska-0041.jpg/1280px-Brantner%2C_Franziska-0041.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Brantner%2C_Franziska-0041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Brantner,_Franziska-0041.jpg",
+     "urheber": "Foto-AG Gymnasium Melle",
+     "lizenz": "CC BY 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+     "art": "person",
+     "suchbegriff": "Franziska Brantner",
+     "bildunterschrift": "Franziska Brantner, Parteivorsitzende von Bündnis 90/Die Grünen.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "MKr365420 Felix Banaszak (Grüne BDK 2024).jpg",
+     "beschreibung": "Felix Banaszak at the Federal Delegates' Conference of Bündnis 90/Die Grünen , 2024 in Wiesbaden",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/MKr365420_Felix_Banaszak_%28Gr%C3%BCne_BDK_2024%29.jpg/1280px-MKr365420_Felix_Banaszak_%28Gr%C3%BCne_BDK_2024%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/MKr365420_Felix_Banaszak_%28Gr%C3%BCne_BDK_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:MKr365420_Felix_Banaszak_(Gr%C3%BCne_BDK_2024).jpg",
+     "urheber": "Martin Kraft",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "art": "person",
+     "suchbegriff": "Felix Banaszak",
+     "bildunterschrift": "Felix Banaszak auf einer Bundesdelegiertenkonferenz von Bündnis 90/Die Grünen.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Berlin, Deutschland",
+    "lat": 52.517,
+    "lon": 13.395
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
   {
    "id": "mike-waltz-pressesprecher-weisses-haus",
    "rubrik": "Welt",
@@ -3644,7 +5576,7 @@
      "l": 10.58,
      "s": [
       0.25,
-      6.0
+      6
      ]
     },
     {
