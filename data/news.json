@@ -1,10 +1,6 @@
 {
- "stand": "2026-12-04T18:59:23.511Z",
+ "stand": "2026-12-05T10:36:18.682Z",
  "gepusht": [
-  "steuerschaeszung-rekordhoch",
-  "korallenriffe-bedroht-un",
-  "erdbeben-tibet-china",
-  "starshield-drosselung-ukraine",
   "tom-skerritt-tot",
   "serbien-wahlen-studentenproteste",
   "israel-abriegelung-westjordanland",
@@ -80,16 +76,24 @@
   "michael-caine-verstorben",
   "estland-grenzschliessung-russland",
   "us-senat-demokraten-schumer",
-  "unfall-atomzentrum-sarow"
+  "unfall-atomzentrum-sarow",
+  "mike-waltz-pressesprecher-weisses-haus",
+  "ralph-siegel-gestorben",
+  "christine-lagarde-chefin-weltwirtschaftsforum",
+  "stromtrasse-ultranet-inbetriebnahme"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
  "notified": [
-  "unfall-atomzentrum-sarow"
+  "unfall-atomzentrum-sarow",
+  "mike-waltz-pressesprecher-weisses-haus",
+  "ralph-siegel-gestorben",
+  "christine-lagarde-chefin-weltwirtschaftsforum",
+  "stromtrasse-ultranet-inbetriebnahme"
  ],
  "wetter": {
-  "stand": "2026-12-04T18:59:23.511Z",
-  "morgenTag": "Samstag",
+  "stand": "2026-12-05T10:36:18.682Z",
+  "morgenTag": "Sonntag",
   "orte": [
    {
     "name": "Hamburg",
@@ -97,92 +101,79 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 1,
+     "grad": 0,
      "code": 45,
-     "gefuehlt": -2,
+     "gefuehlt": -4,
      "wind": 6,
-     "windAus": 144,
-     "feuchte": 98,
-     "druck": 1038,
+     "windAus": 159,
+     "feuchte": 93,
+     "druck": 1037,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 51,
-     "max": 4,
-     "min": 1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 8,
-     "windAus": 135,
-     "uv": 1,
-     "auf": "08:17",
-     "unter": "16:02"
-    },
-    "morgen": {
      "datum": "2026-12-05",
-     "code": 48,
-     "max": 1,
+     "code": 56,
+     "max": 0,
      "min": -1,
      "regen": 0,
      "menge": 0,
      "wind": 9,
-     "windAus": 157,
+     "windAus": 160,
      "uv": 1,
      "auf": "08:18",
      "unter": "16:02"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 77,
+     "max": 3,
+     "min": -2,
+     "regen": 10,
+     "menge": 0,
+     "wind": 9,
+     "windAus": 259,
+     "uv": 0.7,
+     "auf": "08:20",
+     "unter": "16:01"
+    },
     "tage": [
      {
-      "datum": "2026-12-04",
-      "code": 51,
-      "max": 4,
-      "min": 1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 135,
-      "uv": 1,
-      "auf": "08:17",
-      "unter": "16:02"
-     },
-     {
       "datum": "2026-12-05",
-      "code": 48,
-      "max": 1,
+      "code": 56,
+      "max": 0,
       "min": -1,
       "regen": 0,
       "menge": 0,
       "wind": 9,
-      "windAus": 157,
+      "windAus": 160,
       "uv": 1,
       "auf": "08:18",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-06",
-      "code": 53,
-      "max": 1,
+      "code": 77,
+      "max": 3,
       "min": -2,
-      "regen": 15,
-      "menge": 0.2,
-      "wind": 5,
-      "windAus": 237,
-      "uv": 0.8,
+      "regen": 10,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 259,
+      "uv": 0.7,
       "auf": "08:20",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-07",
       "code": 61,
-      "max": 6,
+      "max": 5,
       "min": 1,
-      "regen": 22,
-      "menge": 0.9,
-      "wind": 14,
-      "windAus": 238,
-      "uv": 0.9,
+      "regen": 57,
+      "menge": 1.2,
+      "wind": 13,
+      "windAus": 239,
+      "uv": 0.8,
       "auf": "08:21",
       "unter": "16:01"
      },
@@ -190,12 +181,12 @@
       "datum": "2026-12-08",
       "code": 61,
       "max": 8,
-      "min": 6,
-      "regen": 63,
-      "menge": 12,
-      "wind": 15,
-      "windAus": 270,
-      "uv": 0.1,
+      "min": 5,
+      "regen": 68,
+      "menge": 5.5,
+      "wind": 14,
+      "windAus": 267,
+      "uv": 1,
       "auf": "08:22",
       "unter": "16:00"
      },
@@ -203,130 +194,47 @@
       "datum": "2026-12-09",
       "code": 80,
       "max": 9,
-      "min": 6,
-      "regen": 59,
-      "menge": 8.8,
-      "wind": 15,
-      "windAus": 255,
-      "uv": 0.2,
+      "min": 5,
+      "regen": 82,
+      "menge": 7.3,
+      "wind": 18,
+      "windAus": 258,
+      "uv": 0.3,
       "auf": "08:23",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-10",
-      "code": 45,
-      "max": 8,
-      "min": 5,
-      "regen": 53,
-      "menge": 0.6,
-      "wind": 12,
-      "windAus": 277,
-      "uv": 0.9,
+      "code": 80,
+      "max": 7,
+      "min": 1,
+      "regen": 52,
+      "menge": 5.2,
+      "wind": 14,
+      "windAus": 13,
+      "uv": 0.3,
       "auf": "08:24",
+      "unter": "16:00"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 45,
+      "max": 3,
+      "min": -1,
+      "regen": 51,
+      "menge": 0.2,
+      "wind": 15,
+      "windAus": 38,
+      "uv": 0.6,
+      "auf": "08:26",
       "unter": "16:00"
      }
     ],
     "stunden": [
      {
-      "zeit": "19:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -1,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -1,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -1,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -1,
-      "code": 48,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
       "grad": -1,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
@@ -338,19 +246,19 @@
      {
       "zeit": "13:00",
       "grad": 0,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 0,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 0,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
@@ -367,6 +275,102 @@
      },
      {
       "zeit": "18:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 0,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": -1,
+      "code": 48,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": -2,
+      "code": 48,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": -2,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 0,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 0,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 0,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
       "grad": 0,
       "code": 45,
       "regen": 0
@@ -380,90 +384,77 @@
     "teil": "Osten",
     "jetzt": {
      "grad": -1,
-     "code": 45,
-     "gefuehlt": -3,
-     "wind": 2,
-     "windAus": 225,
-     "feuchte": 99,
+     "code": 77,
+     "gefuehlt": -4,
+     "wind": 5,
+     "windAus": 141,
+     "feuchte": 88,
      "druck": 1036,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 51,
-     "max": 3,
-     "min": -1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 4,
-     "windAus": 342,
-     "uv": 1.1,
-     "auf": "07:58",
-     "unter": "15:54"
-    },
-    "morgen": {
      "datum": "2026-12-05",
-     "code": 51,
-     "max": 2,
+     "code": 77,
+     "max": 0,
      "min": -1,
-     "regen": 0,
+     "regen": 3,
      "menge": 0,
-     "wind": 9,
-     "windAus": 145,
+     "wind": 7,
+     "windAus": 155,
      "uv": 1.1,
      "auf": "07:59",
      "unter": "15:53"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 77,
+     "max": 0,
+     "min": -2,
+     "regen": 5,
+     "menge": 0,
+     "wind": 8,
+     "windAus": 265,
+     "uv": 1,
+     "auf": "08:01",
+     "unter": "15:53"
+    },
     "tage": [
      {
-      "datum": "2026-12-04",
-      "code": 51,
-      "max": 3,
-      "min": -1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 342,
-      "uv": 1.1,
-      "auf": "07:58",
-      "unter": "15:54"
-     },
-     {
       "datum": "2026-12-05",
-      "code": 51,
-      "max": 2,
+      "code": 77,
+      "max": 0,
       "min": -1,
-      "regen": 0,
+      "regen": 3,
       "menge": 0,
-      "wind": 9,
-      "windAus": 145,
+      "wind": 7,
+      "windAus": 155,
       "uv": 1.1,
       "auf": "07:59",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-06",
-      "code": 48,
+      "code": 77,
       "max": 0,
       "min": -2,
       "regen": 5,
       "menge": 0,
       "wind": 8,
-      "windAus": 267,
+      "windAus": 265,
       "uv": 1,
       "auf": "08:01",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-07",
-      "code": 61,
+      "code": 51,
       "max": 2,
-      "min": -1,
-      "regen": 4,
-      "menge": 0.1,
-      "wind": 10,
-      "windAus": 246,
+      "min": 0,
+      "regen": 22,
+      "menge": 0,
+      "wind": 14,
+      "windAus": 253,
       "uv": 1,
       "auf": "08:02",
       "unter": "15:53"
@@ -471,13 +462,13 @@
      {
       "datum": "2026-12-08",
       "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 54,
-      "menge": 7.5,
-      "wind": 15,
-      "windAus": 274,
-      "uv": 0.3,
+      "max": 6,
+      "min": 1,
+      "regen": 83,
+      "menge": 5.1,
+      "wind": 14,
+      "windAus": 271,
+      "uv": 0.4,
       "auf": "08:03",
       "unter": "15:52"
      },
@@ -485,171 +476,184 @@
       "datum": "2026-12-09",
       "code": 61,
       "max": 7,
-      "min": 4,
-      "regen": 44,
-      "menge": 12.4,
-      "wind": 13,
-      "windAus": 255,
-      "uv": 0.7,
+      "min": 2,
+      "regen": 75,
+      "menge": 15.7,
+      "wind": 17,
+      "windAus": 238,
+      "uv": 1,
       "auf": "08:04",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-10",
-      "code": 80,
-      "max": 8,
-      "min": 5,
-      "regen": 54,
-      "menge": 1.8,
-      "wind": 12,
-      "windAus": 271,
-      "uv": 1,
+      "code": 71,
+      "max": 7,
+      "min": 0,
+      "regen": 67,
+      "menge": 12.3,
+      "wind": 15,
+      "windAus": 25,
+      "uv": 0.1,
       "auf": "08:05",
+      "unter": "15:52"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 71,
+      "max": 0,
+      "min": -2,
+      "regen": 51,
+      "menge": 1.4,
+      "wind": 17,
+      "windAus": 58,
+      "uv": 0.4,
+      "auf": "08:06",
       "unter": "15:52"
      }
     ],
     "stunden": [
      {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 0,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 0,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 1,
-      "code": 3,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 1,
-      "code": 3,
+      "grad": -1,
+      "code": 77,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 1,
+      "grad": 0,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -1,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": -2,
       "code": 3,
       "regen": 0
      }
@@ -661,78 +665,65 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 0,
-     "code": 51,
-     "gefuehlt": -3,
-     "wind": 3,
-     "windAus": 117,
-     "feuchte": 91,
-     "druck": 1026,
+     "grad": -1,
+     "code": 77,
+     "gefuehlt": -4,
+     "wind": 4,
+     "windAus": 110,
+     "feuchte": 89,
+     "druck": 1025,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 61,
-     "max": 5,
-     "min": 0,
-     "regen": 20,
-     "menge": 0,
-     "wind": 7,
-     "windAus": 81,
-     "uv": 1.3,
-     "auf": "07:57",
-     "unter": "16:04"
-    },
-    "morgen": {
      "datum": "2026-12-05",
      "code": 77,
-     "max": 1,
-     "min": -1,
+     "max": 0,
+     "min": -2,
      "regen": 0,
      "menge": 0,
-     "wind": 6,
-     "windAus": 108,
+     "wind": 5,
+     "windAus": 117,
      "uv": 1.2,
      "auf": "07:58",
      "unter": "16:03"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 77,
+     "max": -1,
+     "min": -2,
+     "regen": 0,
+     "menge": 0,
+     "wind": 5,
+     "windAus": 260,
+     "uv": 1.2,
+     "auf": "07:59",
+     "unter": "16:03"
+    },
     "tage": [
-     {
-      "datum": "2026-12-04",
-      "code": 61,
-      "max": 5,
-      "min": 0,
-      "regen": 20,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 81,
-      "uv": 1.3,
-      "auf": "07:57",
-      "unter": "16:04"
-     },
      {
       "datum": "2026-12-05",
       "code": 77,
-      "max": 1,
-      "min": -1,
+      "max": 0,
+      "min": -2,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 108,
+      "wind": 5,
+      "windAus": 117,
       "uv": 1.2,
       "auf": "07:58",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-06",
-      "code": 48,
+      "code": 77,
       "max": -1,
-      "min": -3,
-      "regen": 3,
+      "min": -2,
+      "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 244,
+      "wind": 5,
+      "windAus": 260,
       "uv": 1.2,
       "auf": "07:59",
       "unter": "16:03"
@@ -741,11 +732,11 @@
       "datum": "2026-12-07",
       "code": 45,
       "max": 1,
-      "min": -3,
-      "regen": 2,
+      "min": -1,
+      "regen": 3,
       "menge": 0,
-      "wind": 7,
-      "windAus": 226,
+      "wind": 10,
+      "windAus": 234,
       "uv": 1.2,
       "auf": "08:00",
       "unter": "16:02"
@@ -754,77 +745,138 @@
       "datum": "2026-12-08",
       "code": 61,
       "max": 5,
-      "min": 1,
-      "regen": 61,
-      "menge": 9.1,
-      "wind": 13,
-      "windAus": 254,
-      "uv": 0.2,
+      "min": 0,
+      "regen": 77,
+      "menge": 11,
+      "wind": 14,
+      "windAus": 253,
+      "uv": 0.3,
       "auf": "08:01",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-09",
-      "code": 61,
-      "max": 6,
-      "min": 2,
-      "regen": 60,
-      "menge": 14.5,
-      "wind": 19,
-      "windAus": 248,
-      "uv": 0.3,
+      "code": 80,
+      "max": 7,
+      "min": 4,
+      "regen": 88,
+      "menge": 13.8,
+      "wind": 17,
+      "windAus": 242,
+      "uv": 0.9,
       "auf": "08:02",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-10",
       "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 75,
-      "menge": 1.2,
-      "wind": 17,
-      "windAus": 240,
-      "uv": 1.2,
+      "max": 7,
+      "min": 4,
+      "regen": 73,
+      "menge": 7.3,
+      "wind": 15,
+      "windAus": 270,
+      "uv": 0.1,
       "auf": "08:03",
+      "unter": "16:02"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 77,
+      "max": 4,
+      "min": -3,
+      "regen": 73,
+      "menge": 3.6,
+      "wind": 20,
+      "windAus": 52,
+      "uv": 0.6,
+      "auf": "08:04",
       "unter": "16:02"
      }
     ],
     "stunden": [
      {
+      "zeit": "11:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": -1,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 0,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 0,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 0,
+      "code": 77,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
       "zeit": "19:00",
-      "grad": 1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 0,
-      "code": 51,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 0,
-      "code": 51,
+      "grad": -1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 0,
-      "code": 3,
+      "grad": -1,
+      "code": 45,
       "regen": 0
      },
      {
@@ -836,103 +888,55 @@
      {
       "zeit": "02:00",
       "grad": -1,
-      "code": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": -1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": -1,
-      "code": 77,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": -1,
-      "code": 77,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": -1,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": -1,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 1,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 1,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 1,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 1,
-      "code": 3,
+      "grad": -2,
+      "code": 45,
       "regen": 0
      }
     ]
@@ -943,65 +947,52 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 8,
+     "grad": 7,
      "code": 3,
-     "gefuehlt": 5,
-     "wind": 10,
-     "windAus": 137,
-     "feuchte": 82,
-     "druck": 1030,
+     "gefuehlt": 4,
+     "wind": 8,
+     "windAus": 112,
+     "feuchte": 79,
+     "druck": 1029,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 51,
-     "max": 10,
-     "min": 6,
-     "regen": 0,
-     "menge": 0.3,
-     "wind": 10,
-     "windAus": 123,
-     "uv": 1.2,
-     "auf": "08:16",
-     "unter": "16:27"
-    },
-    "morgen": {
      "datum": "2026-12-05",
      "code": 3,
-     "max": 8,
+     "max": 7,
      "min": 2,
      "regen": 0,
      "menge": 0,
-     "wind": 10,
-     "windAus": 132,
+     "wind": 11,
+     "windAus": 137,
      "uv": 1.3,
      "auf": "08:18",
      "unter": "16:27"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 45,
+     "max": 4,
+     "min": 1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 9,
+     "windAus": 13,
+     "uv": 1.3,
+     "auf": "08:19",
+     "unter": "16:26"
+    },
     "tage": [
-     {
-      "datum": "2026-12-04",
-      "code": 51,
-      "max": 10,
-      "min": 6,
-      "regen": 0,
-      "menge": 0.3,
-      "wind": 10,
-      "windAus": 123,
-      "uv": 1.2,
-      "auf": "08:16",
-      "unter": "16:27"
-     },
      {
       "datum": "2026-12-05",
       "code": 3,
-      "max": 8,
+      "max": 7,
       "min": 2,
       "regen": 0,
       "menge": 0,
-      "wind": 10,
-      "windAus": 132,
+      "wind": 11,
+      "windAus": 137,
       "uv": 1.3,
       "auf": "08:18",
       "unter": "16:27"
@@ -1009,166 +1000,83 @@
      {
       "datum": "2026-12-06",
       "code": 45,
-      "max": 3,
-      "min": 0,
+      "max": 4,
+      "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 11,
-      "windAus": 285,
-      "uv": 1.2,
+      "wind": 9,
+      "windAus": 13,
+      "uv": 1.3,
       "auf": "08:19",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
-      "max": 3,
-      "min": -1,
-      "regen": 0,
+      "code": 3,
+      "max": 5,
+      "min": 0,
+      "regen": 1,
       "menge": 0,
-      "wind": 5,
-      "windAus": 106,
-      "uv": 1.3,
+      "wind": 6,
+      "windAus": 208,
+      "uv": 1.2,
       "auf": "08:20",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-08",
-      "code": 45,
+      "code": 51,
       "max": 4,
-      "min": -1,
-      "regen": 43,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 196,
-      "uv": 0.3,
+      "min": 1,
+      "regen": 34,
+      "menge": 0.1,
+      "wind": 8,
+      "windAus": 189,
+      "uv": 0.1,
       "auf": "08:21",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
       "code": 53,
-      "max": 8,
-      "min": 4,
-      "regen": 61,
-      "menge": 3.1,
-      "wind": 22,
-      "windAus": 265,
-      "uv": 0.5,
+      "max": 9,
+      "min": 3,
+      "regen": 71,
+      "menge": 5,
+      "wind": 17,
+      "windAus": 242,
+      "uv": 0.2,
       "auf": "08:22",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-10",
       "code": 53,
-      "max": 11,
-      "min": 5,
-      "regen": 63,
-      "menge": 10.5,
+      "max": 7,
+      "min": 4,
+      "regen": 69,
+      "menge": 6.1,
       "wind": 20,
-      "windAus": 248,
-      "uv": 1.1,
+      "windAus": 261,
+      "uv": 1,
       "auf": "08:23",
+      "unter": "16:25"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 3,
+      "max": 5,
+      "min": -1,
+      "regen": 58,
+      "menge": 0,
+      "wind": 12,
+      "windAus": 354,
+      "uv": 0.3,
+      "auf": "08:24",
       "unter": "16:25"
      }
     ],
     "stunden": [
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "11:00",
       "grad": 6,
@@ -1178,36 +1086,36 @@
      {
       "zeit": "12:00",
       "grad": 7,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 7,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 8,
-      "code": 0,
+      "grad": 7,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 8,
+      "grad": 7,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 8,
+      "grad": 7,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 7,
+      "grad": 6,
       "code": 0,
       "regen": 0
      },
@@ -1215,6 +1123,102 @@
       "zeit": "18:00",
       "grad": 6,
       "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 4,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 4,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 3,
       "regen": 0
      }
     ]
@@ -1225,248 +1229,152 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 5,
+     "grad": 4,
      "code": 3,
-     "gefuehlt": 3,
-     "wind": 4,
-     "windAus": 132,
-     "feuchte": 89,
-     "druck": 1025,
+     "gefuehlt": 1,
+     "wind": 8,
+     "windAus": 85,
+     "feuchte": 75,
+     "druck": 1024,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 45,
-     "max": 7,
-     "min": 4,
-     "regen": 3,
-     "menge": 0,
-     "wind": 6,
-     "windAus": 85,
-     "uv": 1.2,
-     "auf": "08:06",
-     "unter": "16:24"
-    },
-    "morgen": {
      "datum": "2026-12-05",
-     "code": 45,
+     "code": 51,
      "max": 5,
-     "min": 0,
+     "min": 1,
      "regen": 0,
      "menge": 0,
-     "wind": 7,
-     "windAus": 61,
+     "wind": 8,
+     "windAus": 75,
      "uv": 1.4,
      "auf": "08:07",
      "unter": "16:24"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 45,
+     "max": 1,
+     "min": -2,
+     "regen": 0,
+     "menge": 0,
+     "wind": 6,
+     "windAus": 54,
+     "uv": 1.4,
+     "auf": "08:08",
+     "unter": "16:23"
+    },
     "tage": [
      {
-      "datum": "2026-12-04",
-      "code": 45,
-      "max": 7,
-      "min": 4,
-      "regen": 3,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 85,
-      "uv": 1.2,
-      "auf": "08:06",
-      "unter": "16:24"
-     },
-     {
       "datum": "2026-12-05",
-      "code": 45,
+      "code": 51,
       "max": 5,
-      "min": 0,
+      "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 61,
+      "wind": 8,
+      "windAus": 75,
       "uv": 1.4,
       "auf": "08:07",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-06",
-      "code": 48,
-      "max": 0,
+      "code": 45,
+      "max": 1,
       "min": -2,
       "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 41,
+      "wind": 6,
+      "windAus": 54,
       "uv": 1.4,
       "auf": "08:08",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-07",
-      "code": 45,
-      "max": -1,
+      "code": 48,
+      "max": 0,
       "min": -3,
-      "regen": 0,
+      "regen": 1,
       "menge": 0,
-      "wind": 5,
-      "windAus": 70,
-      "uv": 1.3,
+      "wind": 6,
+      "windAus": 98,
+      "uv": 1.4,
       "auf": "08:09",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-08",
       "code": 77,
-      "max": 0,
-      "min": -3,
-      "regen": 29,
-      "menge": 4,
-      "wind": 8,
+      "max": 1,
+      "min": -1,
+      "regen": 40,
+      "menge": 3.5,
+      "wind": 11,
       "windAus": 222,
-      "uv": 1,
+      "uv": 0.2,
       "auf": "08:10",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-09",
       "code": 61,
-      "max": 4,
-      "min": 0,
-      "regen": 62,
-      "menge": 4,
-      "wind": 14,
-      "windAus": 219,
+      "max": 6,
+      "min": 1,
+      "regen": 58,
+      "menge": 5.5,
+      "wind": 20,
+      "windAus": 224,
       "uv": 0.2,
       "auf": "08:11",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-10",
-      "code": 61,
+      "code": 3,
       "max": 8,
-      "min": 4,
-      "regen": 66,
-      "menge": 13.5,
-      "wind": 14,
-      "windAus": 211,
-      "uv": 0.7,
+      "min": 3,
+      "regen": 61,
+      "menge": 0.8,
+      "wind": 11,
+      "windAus": 258,
+      "uv": 0.5,
       "auf": "08:12",
+      "unter": "16:22"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 3,
+      "max": 3,
+      "min": -1,
+      "regen": 63,
+      "menge": 0,
+      "wind": 20,
+      "windAus": 32,
+      "uv": 0.6,
+      "auf": "08:13",
       "unter": "16:22"
      }
     ],
     "stunden": [
      {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
       "grad": 4,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 4,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 4,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
@@ -1484,19 +1392,115 @@
      {
       "zeit": "16:00",
       "grad": 4,
-      "code": 2,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 4,
-      "code": 1,
+      "grad": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "18:00",
       "grad": 3,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 1,
       "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 0,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 0,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 0,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 0,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -2,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": -2,
+      "code": 45,
       "regen": 0
      }
     ]
@@ -1507,56 +1511,43 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 0,
-     "code": 2,
-     "gefuehlt": -3,
-     "wind": 5,
-     "windAus": 124,
-     "feuchte": 86,
-     "druck": 1006,
+     "grad": 1,
+     "code": 3,
+     "gefuehlt": -2,
+     "wind": 4,
+     "windAus": 114,
+     "feuchte": 79,
+     "druck": 1004,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 3,
-     "max": 3,
-     "min": -1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 6,
-     "windAus": 136,
-     "uv": 1.5,
-     "auf": "07:58",
-     "unter": "16:28"
-    },
-    "morgen": {
      "datum": "2026-12-05",
      "code": 3,
      "max": 3,
      "min": -1,
      "regen": 0,
      "menge": 0,
-     "wind": 4,
-     "windAus": 156,
+     "wind": 6,
+     "windAus": 154,
      "uv": 1.5,
      "auf": "07:59",
      "unter": "16:27"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 3,
+     "max": 2,
+     "min": -2,
+     "regen": 0,
+     "menge": 0,
+     "wind": 4,
+     "windAus": 203,
+     "uv": 1.5,
+     "auf": "08:00",
+     "unter": "16:27"
+    },
     "tage": [
-     {
-      "datum": "2026-12-04",
-      "code": 3,
-      "max": 3,
-      "min": -1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 136,
-      "uv": 1.5,
-      "auf": "07:58",
-      "unter": "16:28"
-     },
      {
       "datum": "2026-12-05",
       "code": 3,
@@ -1564,21 +1555,21 @@
       "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 156,
+      "wind": 6,
+      "windAus": 154,
       "uv": 1.5,
       "auf": "07:59",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-06",
-      "code": 2,
+      "code": 3,
       "max": 2,
-      "min": -3,
+      "min": -2,
       "regen": 0,
       "menge": 0,
       "wind": 4,
-      "windAus": 210,
+      "windAus": 203,
       "uv": 1.5,
       "auf": "08:00",
       "unter": "16:27"
@@ -1586,181 +1577,98 @@
      {
       "datum": "2026-12-07",
       "code": 3,
-      "max": 2,
-      "min": -1,
+      "max": 1,
+      "min": -3,
       "regen": 0,
       "menge": 0,
       "wind": 3,
-      "windAus": 194,
+      "windAus": 183,
       "uv": 1.5,
       "auf": "08:01",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-08",
-      "code": 71,
+      "code": 61,
       "max": 1,
-      "min": -3,
-      "regen": 18,
-      "menge": 1.5,
-      "wind": 2,
-      "windAus": 200,
+      "min": -4,
+      "regen": 20,
+      "menge": 1.6,
+      "wind": 3,
+      "windAus": 221,
       "uv": 1.3,
       "auf": "08:03",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-09",
-      "code": 71,
-      "max": 5,
-      "min": 0,
-      "regen": 54,
-      "menge": 7.8,
-      "wind": 14,
-      "windAus": 217,
-      "uv": 0.2,
+      "code": 80,
+      "max": 7,
+      "min": 1,
+      "regen": 65,
+      "menge": 6.6,
+      "wind": 20,
+      "windAus": 228,
+      "uv": 0.3,
       "auf": "08:04",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-10",
-      "code": 61,
+      "code": 80,
       "max": 8,
-      "min": 5,
-      "regen": 59,
-      "menge": 29.8,
-      "wind": 16,
-      "windAus": 229,
-      "uv": 0.2,
+      "min": 3,
+      "regen": 65,
+      "menge": 2.3,
+      "wind": 20,
+      "windAus": 270,
+      "uv": 0.4,
+      "auf": "08:05",
+      "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 3,
+      "max": 4,
+      "min": 1,
+      "regen": 70,
+      "menge": 0.6,
+      "wind": 19,
+      "windAus": 34,
+      "uv": 0.1,
       "auf": "08:05",
       "unter": "16:26"
      }
     ],
     "stunden": [
      {
-      "zeit": "19:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 0,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 0,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 1,
-      "code": 0,
+      "grad": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 1,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 2,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 3,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 3,
-      "code": 0,
+      "code": 1,
       "regen": 0
      },
      {
@@ -1778,6 +1686,102 @@
      {
       "zeit": "18:00",
       "grad": 1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -2,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": -1,
       "code": 0,
       "regen": 0
      }
@@ -1791,62 +1795,49 @@
     "jetzt": {
      "grad": -2,
      "code": 3,
-     "gefuehlt": -5,
-     "wind": 6,
-     "windAus": 135,
+     "gefuehlt": -6,
+     "wind": 8,
+     "windAus": 85,
      "feuchte": 91,
-     "druck": 974,
+     "druck": 972,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-04",
-     "code": 77,
-     "max": -2,
-     "min": -3,
-     "regen": 0,
-     "menge": 0,
-     "wind": 6,
-     "windAus": 101,
-     "uv": 1.6,
-     "auf": "07:46",
-     "unter": "16:21"
-    },
-    "morgen": {
      "datum": "2026-12-05",
-     "code": 48,
+     "code": 77,
      "max": -1,
      "min": -3,
      "regen": 0,
      "menge": 0,
-     "wind": 8,
+     "wind": 9,
      "windAus": 96,
      "uv": 1.6,
      "auf": "07:47",
      "unter": "16:20"
     },
+    "morgen": {
+     "datum": "2026-12-06",
+     "code": 3,
+     "max": -1,
+     "min": -3,
+     "regen": 0,
+     "menge": 0,
+     "wind": 6,
+     "windAus": 91,
+     "uv": 1.5,
+     "auf": "07:48",
+     "unter": "16:20"
+    },
     "tage": [
      {
-      "datum": "2026-12-04",
-      "code": 77,
-      "max": -2,
-      "min": -3,
-      "regen": 0,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 101,
-      "uv": 1.6,
-      "auf": "07:46",
-      "unter": "16:21"
-     },
-     {
       "datum": "2026-12-05",
-      "code": 48,
+      "code": 77,
       "max": -1,
       "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 8,
+      "wind": 9,
       "windAus": 96,
       "uv": 1.6,
       "auf": "07:47",
@@ -1854,26 +1845,26 @@
      },
      {
       "datum": "2026-12-06",
-      "code": 45,
+      "code": 3,
       "max": -1,
       "min": -3,
       "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 85,
+      "wind": 6,
+      "windAus": 91,
       "uv": 1.5,
       "auf": "07:48",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-07",
-      "code": 3,
-      "max": 0,
-      "min": -2,
+      "code": 45,
+      "max": -2,
+      "min": -4,
       "regen": 0,
       "menge": 0,
-      "wind": 4,
-      "windAus": 108,
+      "wind": 5,
+      "windAus": 115,
       "uv": 1.5,
       "auf": "07:49",
       "unter": "16:20"
@@ -1882,11 +1873,11 @@
       "datum": "2026-12-08",
       "code": 71,
       "max": 2,
-      "min": -2,
-      "regen": 23,
+      "min": -4,
+      "regen": 29,
       "menge": 0.8,
-      "wind": 7,
-      "windAus": 247,
+      "wind": 8,
+      "windAus": 256,
       "uv": 1.3,
       "auf": "07:50",
       "unter": "16:20"
@@ -1894,142 +1885,59 @@
      {
       "datum": "2026-12-09",
       "code": 71,
-      "max": 4,
+      "max": 5,
       "min": 1,
-      "regen": 58,
-      "menge": 14.3,
-      "wind": 25,
-      "windAus": 252,
+      "regen": 79,
+      "menge": 5.7,
+      "wind": 30,
+      "windAus": 251,
       "uv": 0.1,
       "auf": "07:51",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-10",
-      "code": 61,
+      "code": 80,
       "max": 6,
-      "min": 4,
-      "regen": 62,
-      "menge": 23.2,
-      "wind": 29,
-      "windAus": 249,
-      "uv": 0.2,
+      "min": 1,
+      "regen": 83,
+      "menge": 9.7,
+      "wind": 32,
+      "windAus": 269,
+      "uv": 0.1,
       "auf": "07:52",
+      "unter": "16:19"
+     },
+     {
+      "datum": "2026-12-11",
+      "code": 77,
+      "max": 1,
+      "min": 0,
+      "regen": 79,
+      "menge": 8.9,
+      "wind": 25,
+      "windAus": 54,
+      "uv": 0.5,
+      "auf": "07:53",
       "unter": "16:19"
      }
     ],
     "stunden": [
      {
-      "zeit": "19:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": -2,
-      "code": 77,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": -2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": -2,
-      "code": 48,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": -3,
-      "code": 48,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": -2,
+      "grad": -3,
       "code": 48,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": -2,
-      "code": 48,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": -1,
+      "grad": -2,
       "code": 3,
       "regen": 0
      },
@@ -2062,19 +1970,115 @@
       "grad": -2,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": -2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": -3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": -3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": -3,
+      "code": 2,
+      "regen": 0
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen -2 und 10 Grad.",
-   "Die Vorhersage für morgen, Samstag: im Norden und Osten neblig, im Süden und Westen bewölkt.",
-   "Die Temperaturen erreichen dann -1 bis 8 Grad.",
-   "Am wärmsten wird es in Köln mit 8 Grad.",
+   "Heute liegen die Höchstwerte zwischen -1 und 7 Grad.",
+   "Die Vorhersage für morgen, Sonntag: im Norden und Osten Schneegriesel, im Süden und Westen bewölkt.",
+   "Die Temperaturen erreichen dann -1 bis 4 Grad.",
+   "Am wärmsten wird es in Köln mit 4 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Samstag",
+   "tag": "Sonntag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2082,7 +2086,7 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 1,
+       "grad": 3,
        "regen": 0
       },
       {
@@ -2094,8 +2098,8 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 0,
-       "regen": 0
+       "grad": 3,
+       "regen": 0.2
       }
      ]
     },
@@ -2105,117 +2109,25 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 2,
+       "grad": 0,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 3,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 1,
-       "regen": 0.1
-      }
-     ]
-    },
-    {
-     "name": "Leipzig",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 1,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 4,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 0,
-       "regen": 0.1
-      }
-     ]
-    },
-    {
-     "name": "Köln",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 7,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 8,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 7,
        "regen": 0
       }
      ]
     },
     {
-     "name": "Frankfurt",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 6,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 5,
-       "regen": 0
-      }
-     ]
-    },
-    {
-     "name": "Stuttgart",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
-       "grad": 3,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 5,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 3,
-       "regen": 0
-      }
-     ]
-    },
-    {
-     "name": "München",
+     "name": "Leipzig",
      "je": [
       {
        "name": "ICON",
@@ -2232,16 +2144,108 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 0,
+       "grad": -1,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "Köln",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 2,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
+       "grad": 6,
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 3,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "Frankfurt",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 1,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
+       "grad": 6,
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 3,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "Stuttgart",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 2,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
+       "grad": 5,
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 4,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "München",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": -1,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
+       "grad": 2,
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 1,
        "regen": 0
       }
      ]
     }
    ],
-   "spanneGrad": 4,
+   "spanneGrad": 5,
    "uneinigRegen": null,
    "saetze": [
-    "Für Hamburg gehen die Modelle am weitesten auseinander: zwischen 0 und 4 Grad."
+    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 1 und 6 Grad."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2249,19 +2253,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen -2 und 10 Grad. Die Vorhersage für morgen,",
-   "d": "44407f7763.mp3",
-   "l": 19.13,
-   "s": [
-    0.25,
-    4.27,
-    10.29,
-    13.86,
-    16.48
-   ]
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2464,6 +2456,2074 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "mike-waltz-pressesprecher-weisses-haus",
+   "rubrik": "Welt",
+   "zeit": "2026-12-05T10:20:43.000Z",
+   "titel": "US-Regierung: Mike Waltz wird neuer Pressesprecher des Weißen Hauses",
+   "vorspann": "Der bisherige US-Botschafter bei den Vereinten Nationen, Mike Waltz, soll zum 1. Januar das Amt des Pressesprechers im Weißen Haus übernehmen. Dies gab US-Präsident Donald Trump über seine Plattform Truth Social bekannt.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "US-Präsident Donald Trump hat den bisherigen Botschafter bei den Vereinten Nationen, Mike Waltz, als neuen Pressesprecher des Weißen Hauses angekündigt. Der Amtsantritt ist für den 1. Januar geplant.",
+    "Der Posten war seit Oktober unbesetzt, nachdem Katie Zacharia das Amt nach wenigen Tagen wieder verlor. Zuvor war Karoline Leavitt im Sommer aus familiären Gründen ausgeschieden.",
+    "Waltz war zu Beginn von Trumps zweiter Amtszeit Nationaler Sicherheitsberater, verlor diesen Posten jedoch nach einer Chat-Panne, bei der Informationen über Angriffe auf die Huthi-Miliz an ein Magazin gelangten."
+   ],
+   "einig": [
+    [
+     "Mike Waltz soll neuer Pressesprecher des Weißen Hauses werden.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Zeit"
+     ]
+    ],
+    [
+     "US-Präsident Donald Trump gab die Personalentscheidung über seine Plattform Truth Social bekannt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Trump deutete die Personalie wenige Stunden zuvor bei einer Rede in Kalifornien an.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Waltz war zuvor Nationaler Sicherheitsberater und verlor den Posten im Frühjahr 2025 nach einer Affäre um einen Gruppenchat in der App Signal.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Im Signal-Chat landete versehentlich der Chefredakteur des US-Magazins The Atlantic, wodurch heikle Kommunikation über Angriffe auf die Huthi-Miliz im Jemen in der Presse landete.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Katie Zacharia verließ das Sprecheramt im Oktober nach nur wenigen Tagen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Karoline Leavitt begründete ihren Abgang im Sommer damit, dass sie sich mehr um ihre Kinder kümmern wolle.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genauen Umstände des Ausscheidens von Katie Zacharia: Während ZDFheute von einem Rücktritt nach Widersprüchen im juristischen Werdegang berichtet, schreiben Tagesschau/ARD und Spiegel, dass Trump sie nach verpatzten Auftritten gefeuert habe.",
+    "Wer Mike Waltz als Botschafter der USA bei den Vereinten Nationen nachfolgen soll, wird in den Berichten nicht erwähnt."
+   ],
+   "positionen": [
+    [
+     "Donald Trump (US-Präsident)",
+     "Bezeichnete die Versetzung von Waltz als Wechsel auf einen sehr guten Posten und gab die Ernennung bekannt.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Karoline Leavitt (Ehemalige Pressesprecherin)",
+     "Begründete ihren Rücktritt im Sommer damit, sich mehr um ihre Kinder kümmern zu wollen.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Dana White (Chef der UFC)",
+     "Lehnte laut ZDFheute ein Angebot von Donald Trump ab, Pressesprecher des Weißen Hauses zu werden.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Es fehlen Stellungnahmen von Mike Waltz selbst sowie Angaben dazu, wer seine bisherige Funktion bei den Vereinten Nationen übernehmen soll.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 08:12",
+     "fokus": "Personalwechsel und Vorgeschichte",
+     "text": "Berichtet ausführlich über die Ernennung von Waltz, die Signal-Panne und das schnelle Ausscheiden von Vorgängerin Zacharia.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 353,
+      "satzlaenge": 19,
+      "langeWoerter": 29
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 09:35",
+     "fokus": "Politische Einordnung und Iran-Konflikt",
+     "text": "Nennt Details zur Haltung von Waltz, das abgelehnte Angebot an Dana White sowie Hintergründe zum Iran-Konflikt.",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-mike-waltz-pressesprecher-weisses-haus-trump-un-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 482,
+      "satzlaenge": 17,
+      "langeWoerter": 32
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 11:14",
+     "fokus": "Kurzmeldung",
+     "text": "Fasst die Ernennung zum Jahresbeginn in wenigen Sätzen sachlich zusammen.",
+     "url": "https://www.deutschlandfunk.de/uno-botschafter-waltz-wird-neuer-pressesprecher-von-us-praesident-trump-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 06:28",
+     "fokus": "Hintergründe zu den Sprecherinnen",
+     "text": "Thematisiert neben der Personalie Waltz ausführlich die Probleme von Vorgängerin Katie Zacharia.",
+     "url": "https://www.spiegel.de/ausland/uno-botschafter-mike-waltz-wird-donald-trumps-neuer-pressesprecher-a-f2b9f6f2-1a45-43dc-bac0-6837ef311045#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 300,
+      "satzlaenge": 19,
+      "langeWoerter": 30
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 11:20",
+     "fokus": "Kurze Agenturmeldung",
+     "text": "Enthält lediglich die knappe Ankündigung der Ernennung von Waltz durch Trump.",
+     "url": "https://www.zeit.de/video/2026-12/trump-un-botschafter-waltz-wird-pressesprecher-des-weissen-hauses",
+     "video": true,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Umfang der Berichterstattung",
+     "Während Tagesschau/ARD, ZDFheute und Spiegel ausführliche Hintergrundberichte lieferten, beschränkten sich Deutschlandfunk und Zeit auf sehr kurze Meldungen."
+    ],
+    [
+     "Rücktritt oder Entlassung von Katie Zacharia",
+     "ZDFheute berichtet von einem Rücktritt nach Widersprüchen im juristischen Werdegang, während Tagesschau/ARD und Spiegel schreiben, dass Trump sie gefeuert habe."
+    ],
+    [
+     "Erwähnung weiterer Personen und Krisen",
+     "Nur ZDFheute erwähnt das abgelehnte Angebot an UFC-Chef Dana White sowie Details zum Iran-Konflikt und den Energiepreisen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "US-Präsident Donald Trump und der designierte Sprecher Mike Waltz",
+    "was": "Ernennung von Mike Waltz zum neuen Pressesprecher des Weißen Hauses",
+    "wann": "5. Dezember 2026; Amtsantritt geplant zum 1. Januar",
+    "wo": "Washington, D.C., USA",
+    "wie": "Mitteilung von US-Präsident Trump über die Plattform Truth Social",
+    "warum": "Neubesetzung nach dem Ausscheiden von Katie Zacharia im Oktober",
+    "quellenlage": "Mitteilungen von Donald Trump und Berichte von Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel und Zeit"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der US-Botschafter bei den Vereinten Nationen, Mike Waltz, wird zum 1. Januar neuer Pressesprecher des Weißen Hauses. Dies hat US-Präsident Donald Trump am 5. Dezember 2026 über seine Online-Plattform Truth Social mitgeteilt. Mit dieser Entscheidung besetzt die US-Regierung einen zentralen Posten in der Regierungszentrale neu. Die Stelle war seit Oktober unbesetzt gewesen.",
+      "Die Ankündigung hatte Trump bereits einige Stunden vor der schriftlichen Mitteilung angedeutet. Bei einer Rede im Bundesstaat Kalifornien sagte er, dass man möglicherweise eine Veränderung vornehmen werde. Trump erklärte dabei, man versetze Waltz auf einen anderen Posten, den er als einen sehr guten Posten bezeichnete.",
+      "Waltz folgt auf Katie Zacharia, die das Amt im Oktober nach nur wenigen Tagen wieder verlassen hatte. Der Pressesprecher vertritt die Regierung gegenüber den Medien und leitet die Presseunterrichtungen im Weißen Haus."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Vor der Ernennung von Waltz gab es laut ZDFheute auch Gespräche mit anderen Personen. Demnach hatte US-Präsident Trump dem Chef der Kampfsportorganisation UFC, Dana White, das Amt des Pressesprechers angeboten. White lehnte dieses Angebot jedoch ab.",
+      "Mike Waltz ist 52 Jahre alt, wie ZDFheute berichtet. Nach Angaben desselben Senders vertritt Waltz Trumps America-First-Strategie und das Prinzip von Frieden durch Stärke. Bei den Vereinten Nationen in New York trat Waltz laut Tagesschau/ARD, ZDFheute und Spiegel mit einer Mischung aus konfrontativer Rhetorik und diplomatischen Tönen auf. Zudem üben die USA nach Angaben von ZDFheute schon länger Reformdruck auf die Vereinten Nationen aus.",
+      "Zu den künftigen Aufgaben von Waltz wird nach Angaben von ZDFheute unter anderem die Kommunikation der US-Regierung im Iran-Konflikt gehören. Trump habe den Konflikt ursprünglich auf wenige Wochen begrenzen wollen. Der Krieg dauere jedoch seit Februar an und habe die weltweiten Energiepreise wegen der betroffenen Straße von Hormus nach oben getrieben."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Schritt folgt auf mehrere Personalwechsel an der Spitze des Pressestabs während Trumps zweiter Amtszeit. Ausgangspunkt war der Abgang von Karoline Leavitt im Sommer, die die Politik des Präsidenten zuvor öffentlich vertreten hatte. Leavitt begründete ihren Weggang laut den Berichten damit, dass sie sich mehr um ihre Kinder kümmern wolle.",
+      "Im Oktober präsentierte Trump daraufhin Katie Zacharia als neue Pressesprecherin. Zacharia blieb jedoch nur wenige Tage auf dem Posten. Laut ZDFheute trat sie nach Widersprüchen bezüglich ihres juristischen Werdegangs zurück. Der Spiegel berichtet ergänzend von einem geschönten Lebenslauf. Laut Tagesschau/ARD, ZDFheute und Spiegel feuerte Trump Zacharia nach einer kurzen Pressekonferenz mit unsicherem Auftreten und einem verpatzten Fernsehinterview, woraufhin Kritik und Spott laut geworden waren.",
+      "Auch Mike Waltz blickt innerhalb der US-Regierung auf eine Vorgeschichte zurück. Zu Beginn von Trumps zweiter Amtszeit diente er zunächst als Nationaler Sicherheitsberater des Präsidenten. Im Frühjahr 2025 stolperte Waltz über eine Affäre um die Kommunikations-App Signal. Er hatte versehentlich den Chefredakteur des Magazins The Atlantic zu einer Chatgruppe mit Regierungsmitgliedern hinzugefügt. Dadurch wurden vertrauliche Pläne über Angriffe auf die Huthi-Miliz im Jemen öffentlich. In der Folge berief Trump ihn ab und versetzte ihn als US-Botschafter zu den Vereinten Nationen nach New York."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Pressesprecherin oder der Pressesprecher des Weißen Hauses informiert die Öffentlichkeit und Medien über die Arbeit und Entscheidungen des US-Präsidenten. Der Sprecher beantwortet Fragen von Journalistinnen und Journalisten und erklärt Regierungsvorhaben.",
+      "Der Nationale Sicherheitsberater berät das US-Staatsoberhaupt in Fragen der Außen- und Sicherheitspolitik und stimmt das Vorgehen zwischen Ministerien und Geheimdiensten ab. Der Botschafter bei den Vereinten Nationen vertritt die Vereinigten Staaten in den Gremien der UN in New York."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "US-Präsident Donald Trump stellte die Versetzung von Mike Waltz positiv dar und bezeichnete den neuen Posten bei seinem Auftritt in Kalifornien als sehr gut. Eine direkte Stellungnahme von Waltz zu seiner Ernennung liegt in den Berichten nicht vor.",
+      "Medienberichte verweisen auf die bisherige Rolle von Waltz. Tagesschau/ARD berichtet, dass Beobachter sich bereits bei seiner Versetzung zur UNO gefragt hatten, ob mehr als die Signal-Affäre hinter dem Schritt steckte. ZDFheute merkt an, dass Waltz wie seine Vorgängerin Leavitt durch eine scharfe Rhetorik auffalle."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Mike Waltz soll sein neues Amt als Pressesprecher des Weißen Hauses zum 1. Januar antreten. Wer Waltz auf dem Posten des US-Botschafters bei den Vereinten Nationen in New York nachfolgen soll, ist laut den vorliegenden Berichten noch unklar."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Frühjahr 2025",
+     "Mike Waltz wird nach einer Chat-Panne als Nationaler Sicherheitsberater abberufen und wechselt als Botschafter zur UNO."
+    ],
+    [
+     "Februar",
+     "Laut ZDFheute beginnt der Iran-Konflikt, der in den Folgemonaten die weltweiten Energiepreise steigen lässt."
+    ],
+    [
+     "Sommer",
+     "Pressesprecherin Karoline Leavitt scheidet aus dem Amt aus, um sich um ihre Kinder zu kümmern."
+    ],
+    [
+     "Oktober",
+     "Katie Zacharia scheidet nach nur wenigen Tagen im Amt als Pressesprecherin wieder aus."
+    ],
+    [
+     "5. Dezember 2026",
+     "Donald Trump gibt bekannt, dass Mike Waltz zum 1. Januar neuer Pressesprecher des Weißen Hauses wird."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Mike Waltz",
+     "bildunterschrift": "Mike Waltz war Botschafter bei den Vereinten Nationen und soll neuer Sprecher des Weißen Hauses werden."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump kündigte die Personalentscheidung über Truth Social an."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "White House Press Briefing Room",
+     "bildunterschrift": "Im Presseraum des Weißen Hauses finden die regelmäßigen Pressekonferenzen statt."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United Nations Headquarters New York",
+     "bildunterschrift": "Am Hauptsitz der Vereinten Nationen in New York war Waltz zuvor als Botschafter der USA tätig."
+    }
+   ],
+   "ort": {
+    "name": "Washington, D.C., USA"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Die Quellenangabe 'Zeit' bei der Ankündigung über Truth Social in 'einig' wurde entfernt, da die Zeit diese Plattform nicht erwähnt.",
+    "Die Angabe 'zum 1. Januar' im ersten Einig-Punkt wurde auf die generelle Ernennung angepasst, da Zeit und Deutschlandfunk das exakte Datum nicht vollständig nennen.",
+    "In der Zeitleiste wurde die Jahreszahl '2026' beim Beginn des Iran-Konflikts entfernt, da die Quelle nur 'seit Februar' ohne Jahreszahl nennt.",
+    "Im Abschnitt 'Zum Verständnis' wurden spezifische Raumbezeichnungen gekürzt, um ausschließlich allgemeines Grundwissen darzustellen."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Pressesprecher des Weißen Hauses",
+      "Eine Person, die die Politik des US-Präsidenten und seiner Regierung öffentlich gegenüber den Medien vertritt und erklärt."
+     ],
+     [
+      "Vereinte Nationen (UNO)",
+      "Ein weltweiter Zusammenschluss von Staaten, der sich für den Frieden und die internationale Zusammenarbeit einsetzt."
+     ],
+     [
+      "Nationaler Sicherheitsberater",
+      "Ein enger Berater des US-Präsidenten in Fragen der Verteidigung, der Außenpolitik und der Nachrichtendienste."
+     ]
+    ],
+    "fragen": [
+     "Warum ist die Rolle der Pressesprecherin oder des Pressesprechers für eine Regierung so bedeutend?",
+     "Aus welchen Gründen könnten Berichte darüber auseinandergehen, ob jemand gefeuert wurde oder selbst zurücktrat?",
+     "Welche Auswirkungen können Fehler in der internen Kommunikation auf politische Karrieren haben?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welches Amt hatte Mike Waltz unmittelbar vor seiner Ernennung zum Pressesprecher inne?",
+      "optionen": [
+       "US-Botschafter bei den Vereinten Nationen",
+       "Chef der Kampfsportorganisation UFC",
+       "Chefredakteur des US-Magazins The Atlantic"
+      ],
+      "richtig": 0,
+      "erklaerung": "Mike Waltz war als US-Botschafter bei den Vereinten Nationen in New York tätig, bevor Trump ihn zum Sprecher ernannte."
+     },
+     {
+      "frage": "Über welche Online-Plattform verkündete Donald Trump die Personalie?",
+      "optionen": [
+       "Truth Social",
+       "X (ehemals Twitter)",
+       "Instagram"
+      ],
+      "richtig": 0,
+      "erklaerung": "Donald Trump gab die Ernennung von Mike Waltz über seine eigene Plattform Truth Social bekannt."
+     },
+     {
+      "frage": "Welche Panne führte im Frühjahr 2025 zur Abberufung von Waltz als Sicherheitsberater?",
+      "optionen": [
+       "Er fügte versehentlich einen Journalisten zu einem vertraulichen Signal-Gruppenchat hinzu.",
+       "Er verweigerte öffentliche Interviews im Fernsehen.",
+       "Er reichte einen geschönten Lebenslauf ein."
+      ],
+      "richtig": 0,
+      "erklaerung": "Waltz hatte versehentlich den Chefredakteur des Magazins The Atlantic zu einer internen Chatgruppe hinzugefügt, wodurch Pläne über Angriffe öffentlich wurden."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Diplomat Mike Waltz bekommt eine neue Aufgabe. Er wird ab Januar der neue Sprecher der US-Regierung.",
+    "absaetze": [
+     "US-Präsident Donald Trump hat einen neuen Pressesprecher ernannt. Mike Waltz soll die Aufgabe zum ersten Januar übernehmen. Trump gab die Entscheidung im Internet bekannt.",
+     "Ein Pressesprecher erklärt Zeitungen und dem Fernsehen die Politik der Regierung. Die Stelle im Weißen Haus war seit Oktober frei. Die vorherige Sprecherin hatte das Amt nach wenigen Tagen wieder aufgegeben.",
+     "Mike Waltz arbeitete bereits früher für Donald Trump. Zu Beginn war er Sicherheitsberater, wechselte dann aber als Botschafter zu den Vereinten Nationen.",
+     "Wer nun neuer US-Botschafter bei den Vereinten Nationen wird, ist noch nicht bekannt."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der bisherige Botschafter bei den Vereinten Nationen, Mike Waltz, wird neuer Pressesprecher des Weißen Hauses.",
+     "US-Präsident Donald Trump kündigte die Personalentscheidung auf seiner Plattform Truth Social an.",
+     "Waltz soll das Amt zum ersten Januar antreten.",
+     "Die Stelle in Washington war seit Oktober unbesetzt."
+    ],
+    "lang": [
+     "Der bisherige US-Botschafter bei den Vereinten Nationen, Mike Waltz, wird neuer Pressesprecher des Weißen Hauses.",
+     "Dies gab US-Präsident Donald Trump auf seiner Plattform Truth Social bekannt.",
+     "Die Entscheidung teilte der Präsident am fünften Dezember in Washington mit.",
+     "Waltz soll sein neues Amt zum ersten Januar antreten.",
+     "Zuvor hatte Katie Zacharia den Posten im Oktober nach nur wenigen Tagen wieder verlassen.",
+     "Waltz war zu Beginn von Trumps Amtszeit bereits Nationaler Sicherheitsberater gewesen.",
+     "Nach einer Panne mit einer Nachrichten-App wechselte er als Botschafter zur Organisation der Vereinten Nationen.",
+     "Über die Gründe für Zacharias schnellen Abgang im Oktober gibt es unterschiedliche Medienberichte.",
+     "Der Sprecherposten gilt als zentrale Schnittstelle zwischen der US-Regierung und den Medien.",
+     "Wer Waltz als Botschafter bei den Vereinten Nationen nachfolgen soll, ist derzeit noch offen."
+    ],
+    "einfach": [
+     "Mike Waltz wird neuer Sprecher im Weißen Haus.",
+     "Das gab US-Präsident Donald Trump im Internet bekannt.",
+     "Waltz soll die Arbeit am ersten Januar beginnen.",
+     "Ein Regierungssprecher erklärt die Politik für Medien und Menschen.",
+     "Der Posten war seit Oktober nicht besetzt.",
+     "Vorher arbeitete Waltz als Botschafter bei den Vereinten Nationen."
+    ]
+   },
+   "kurz": [
+    "Mike Waltz wird ab Januar neuer Pressesprecher des Weißen Hauses.",
+    "Donald Trump gab die Ernennung auf der Plattform Truth Social bekannt.",
+    "Waltz war zuvor Nationaler Sicherheitsberater und US-Botschafter bei den Vereinten Nationen.",
+    "Die Position der Regierungssprecherin war seit Oktober unbesetzt."
+   ],
+   "fakten": [
+    [
+     "Datum der Ankündigung",
+     "5. Dezember 2026"
+    ],
+    [
+     "Geplanter Amtsantritt",
+     "1. Januar"
+    ],
+    [
+     "Alter von Mike Waltz",
+     "52 Jahre"
+    ]
+   ],
+   "dossier": {
+    "slug": "trump-regierung-personal",
+    "titel": "Personalien der US-Regierung unter Trump"
+   },
+   "bildInfo": {
+    "titel": "Michael Waltz, official portrait, 116th Congress.jpg",
+    "beschreibung": "The official portrait of Rep. Michael Waltz (R-FL)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Michael_Waltz%2C_official_portrait%2C_116th_Congress.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Michael_Waltz%2C_official_portrait%2C_116th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Michael_Waltz,_official_portrait,_116th_Congress.jpg",
+    "urheber": "United States Congress",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "artikel": "Michael Waltz",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Mike Waltz",
+    "bildunterschrift": "Mike Waltz soll der neue Pressesprecher des Weißen Hauses werden.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Michael Waltz, official portrait, 116th Congress.jpg",
+     "beschreibung": "The official portrait of Rep. Michael Waltz (R-FL)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Michael_Waltz%2C_official_portrait%2C_116th_Congress.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Michael_Waltz%2C_official_portrait%2C_116th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Michael_Waltz,_official_portrait,_116th_Congress.jpg",
+     "urheber": "United States Congress",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Michael Waltz",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Mike Waltz",
+     "bildunterschrift": "Mike Waltz soll der neue Pressesprecher des Weißen Hauses werden.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+     "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+     "urheber": "Daniel Torok",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Donald Trump",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump gab die Personalentscheidung bekannt.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "James Brady Press Briefing Room 2007.jpg",
+     "beschreibung": "The \"James Brady Press Briefing Room\" a half hour before the morning gaggle. In the front rank, Helen Thomas .",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/James_Brady_Press_Briefing_Room_2007.jpg/1280px-James_Brady_Press_Briefing_Room_2007.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/James_Brady_Press_Briefing_Room_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:James_Brady_Press_Briefing_Room_2007.jpg",
+     "urheber": "Kellerbn at English Wikipedia",
+     "lizenz": "CC BY 2.5",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.5",
+     "artikel": "James S. Brady Press Briefing Room",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "White House Press Briefing Room",
+     "bildunterschrift": "Der Pressebriefing-Raum im Weißen Haus, in dem die offiziellen Pressekonferenzen stattfinden.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Washington, D.C., USA",
+    "lat": 38.895,
+    "lon": -77.036
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "ralph-siegel-gestorben",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-05T10:14:24.000Z",
+   "titel": "Komponist und Musikproduzent Ralph Siegel im Alter von 81 Jahren gestorben",
+   "vorspann": "Der deutsche Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren in München gestorben. Dies bestätigten seine Familie sowie die Bayerische Staatskanzlei.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Der deutsche Komponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren in München gestorben.",
+    "Zu seinen größten Erfolgen zählte der Sieg beim Eurovision Song Contest 1982 mit dem Lied Ein bisschen Frieden, gesungen von Nicole.",
+    "Siegel schuf im Laufe seines Lebens nach unterschiedlichen Angaben zwischen 2.000 und 3.000 Musiktitel für namhafte Schlagerinterpreten.",
+    "Bayerns Ministerpräsident Markus Söder würdigte das jahrzehntelange musikalische Wirken des Künstlers."
+   ],
+   "einig": [
+    [
+     "Ralph Siegel ist im Alter von 81 Jahren gestorben",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Die Familie des Musikers bestätigte den Tod gegenüber Medien",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Siegels größter internationaler Erfolg war der Sieg beim Grand Prix/ESC 1982 mit Nicole und dem Titel 'Ein bisschen Frieden'",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Siegel erreichte 1980 mit Katja Ebstein ('Theater') und 1981 mit Lena Valaitis ('Johnny Blue') jeweils Platz zwei beim Wettbewerb",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Siegel war Komponist beziehungsweise Produzent des Hits 'Griechischer Wein'",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Siegel plante vor seinem Tod eine Teilnahme am nächsten ESC-Vorentscheid mit der Gruppe Dschinghis Khan",
+     [
+      "ZDFheute",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Gesamtzahl der Lieder: Tagesschau/ARD und ZDFheute nennen mehr als 2.000 Kompositionen, die Süddeutsche Zeitung berichtet von rund 3.000 veröffentlichten Titeln.",
+    "Zeitpunkt der Ankündigung der ESC-Bewerbung: Laut Süddeutscher Zeitung erfolgte diese im September, laut ZDFheute im Oktober 2026."
+   ],
+   "positionen": [
+    [
+     "Markus Söder (Bayerischer Ministerpräsident)",
+     "Würdigte Siegel laut Staatskanzlei als Musiklegende und bayerisches Original, das trotz schwerer Krankheit Lebensfreude behalten habe",
+     "ZDFheute"
+    ],
+    [
+     "Ralph Siegel (Komponist)",
+     "Äußerte laut Süddeutscher Zeitung vor seinem Tod den Wunsch, mit seinem neu eingereichten Titel im deutschen ESC-Vorentscheid antreten zu dürfen",
+     "Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Angaben zu den konkreten Todesumständen, Termine für Trauerfeierlichkeiten sowie eine Entscheidung der Veranstalter über die Berücksichtigung seines eingereichten ESC-Beitrags.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "04.12.26, 21:31",
+     "fokus": "Biografie und Lebenswerk",
+     "text": "Der Bericht konzentriert sich auf die familiäre Herkunft Siegels, seine Erfolge beim ESC und das Bundesverdienstkreuz.",
+     "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 1,
+      "woerter": 269,
+      "satzlaenge": 11,
+      "langeWoerter": 34
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "04.12.26, 21:36",
+     "fokus": "Krankheitsverlauf und ESC-Erfolge",
+     "text": "ZDFheute stellt die gesundheitlichen Probleme, die Platzierungen beim ESC und die Erklärung von Ministerpräsident Söder dar.",
+     "url": "https://www.zdfheute.de/panorama/prominente/ralph-siegel-tot-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 8,
+      "minuten": 2,
+      "woerter": 393,
+      "satzlaenge": 16,
+      "langeWoerter": 30
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 11:14",
+     "fokus": "Kurzmeldung zum Ableben",
+     "text": "Der Sender meldet kurz das Alter und die Bestätigung des Todes durch die Familie.",
+     "url": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-112.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "05.12.26, 11:11",
+     "fokus": "–",
+     "text": "None",
+     "url": "https://www.zeit.de/news/2026-12/05/schlagerlegende-ralph-siegel-ist-tot-familie-unter-schock",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "04.12.26, 20:37",
+     "fokus": "Werkumfang und ESC-Pläne",
+     "text": "Die Zeitung berichtet über die Zahl von rund 3.000 Liedern und Siegels Bewerbung mit Dschingis Khan für den Vorentscheid.",
+     "url": "https://www.sueddeutsche.de/kultur/ralph-siegel-tot-alter-li.3591154",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 1,
+      "woerter": 137,
+      "satzlaenge": 12,
+      "langeWoerter": 33
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Titelanzahl",
+     "Tagesschau/ARD und ZDFheute sprechen von über 2.000 Stücken, während die Süddeutsche Zeitung von rund 3.000 veröffentlichten Titeln berichtet."
+    ],
+    [
+     "Offizielle Bestätigung",
+     "Tagesschau/ARD und Süddeutsche Zeitung berufen sich primär auf die Familie, ZDFheute nennt die Bestätigung durch die Bayerische Staatskanzlei."
+    ],
+    [
+     "Monat der ESC-Bewerbung",
+     "Die Süddeutsche Zeitung verortet die Bekanntgabe der ESC-Bewerbung im September, ZDFheute im Oktober 2026."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Komponist und Musikproduzent Ralph Siegel",
+    "was": "Ist im Alter von 81 Jahren gestorben",
+    "wann": "Anfang Dezember 2026",
+    "wo": "München, Deutschland",
+    "wie": "Nach langen gesundheitlichen Beschwerden",
+    "warum": "Genaue Todesursache nicht genannt; Vorerkrankungen Krebs und Lungenentzündung belegt",
+    "quellenlage": "Bestätigung durch die Familie Siegels und die Bayerische Staatskanzlei"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der deutsche Komponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Dies gaben Medienberichte unter Berufung auf seine Angehörigen Anfang Dezember 2026 bekannt. Auch die Bayerische Staatskanzlei in München bestätigte das Ableben des Musikers offiziell. Siegel zählte über mehrere Jahrzehnte hinweg zu den bekanntesten und produktivsten Persönlichkeiten der deutschsprachigen Unterhaltungsmusik. Der Musiker verstarb nach Angaben von Tagesschau/ARD in der bayerischen Landeshauptstadt München.",
+      "Siegel hatte sich über viele Jahrzehnte hinweg vor allem als Schöpfer zahlreicher Schlager und als Teilnehmer internationaler Wettbewerbe einen Namen gemacht. Seinen größten internationalen Erfolg feierte er im Jahr 1982 beim damaligen Grand Prix Eurovision de la Chanson. Damals gewann die deutsche Sängerin Nicole mit dem von ihm komponierten Lied Ein bisschen Frieden. Der Titel entwickelte sich nach dem Wettbewerb nach Angaben von Tagesschau/ARD zu einem weltweiten Verkaufserfolg mit mehr als fünf Millionen verkauften Tonträgern.",
+      "Berichten zufolge war Siegel bereits seit längerer Zeit durch schwere Vorerkrankungen gesundheitlich eingeschränkt. Bis zuletzt hatte er sich jedoch nach Angaben mehrerer Quellen um neue musikalische Projekte bemüht. Neben der Familie äußerte sich die bayerische Landesregierung zum Tod des Künstlers."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Über die genauen Todesumstände machten weder die Familie noch behördliche Stellen detaillierte Angaben. Wie ZDFheute berichtete, war der Komponist jedoch bereits seit Jahren gesundheitlich angeschlagen und unter anderem an Krebs erkrankt. Im Juli 2026 war der damals 80-Jährige wegen einer schweren Lungenentzündung zeitweise in ein künstliches Koma versetzt worden. Nach diesem Zustand konnte er im Sommer von der Intensivstation auf eine Normalstation verlegt werden. Später folgte laut ZDFheute ein weiterer Krankenhausaufenthalt.",
+      "Hinsichtlich der Gesamtzahl seiner Werke nennen die vorliegenden Medienberichte unterschiedliche Größenordnungen. Während Tagesschau/ARD und ZDFheute von mehr als 2.000 registrierten Kompositionen sprechen, nennt die Süddeutsche Zeitung rund 3.000 veröffentlichte Titel. Zu seinen bekanntesten Werken gehören neben Nicole-Titeln auch Lieder für Udo Jürgens, darunter das Stück Griechischer Wein. Zudem zeichnete er laut ZDFheute für Schlager wie Fiesta Mexicana, Moskau, Ein bisschen Spaß muss sein sowie Du kannst nicht immer 17 sein verantwortlich.",
+      "Siegel stammte aus einer musikalischen Familie, in der bereits sein Vater und sein Großvater als Komponisten tätig waren. Seine Mutter war als Operettensängerin aktiv. Nach Angaben von Tagesschau/ARD erlernte Siegel bereits in frühester Kindheit das Spielen mehrerer Instrumente. Im Verlauf seines Lebens war der Künstler viermal verheiratet und hatte vier Töchter."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Bereits in der Mitte der 1960er-Jahre begann Siegel seine Arbeit in der bundesdeutschen Schlagerszene. Er verfasste und produzierte Stücke für Interpreten wie Marianne Rosenberg, Roy Black oder Mireille Mathieu. Um seine eigenen Werke zu veröffentlichen, gründete er 1973 das Musiklabel Jupiter Records. Über dieses Label erschienen in den folgenden Jahrzehnten zahlreiche Titel.",
+      "Ein zentraler Schwerpunkt in Siegels beruflicher Laufbahn war die Teilnahme am Eurovision Song Contest, der früher Grand Prix Eurovision de la Chanson hieß. Neben dem Sieg von Nicole im Jahr 1982 erreichte Siegel mit deutschen Beiträgen mehrfach vordere Ränge. So belegte er 1980 mit Katja Ebstein und dem Titel Theater den zweiten Platz des Wettbewerbs. Ein Jahr später, 1981, erreichte die Sängerin Lena Valaitis mit dem Lied Johnny Blue ebenfalls den zweiten Rang.",
+      "Insgesamt erzielte Siegel für Deutschland laut ZDFheute zwischen 1974 und 1999 dreimal den zweiten, zweimal den dritten und zweimal den vierten Platz. Zu den späteren Erfolgen zählte der dritte Platz der Gruppe Sürpriz mit dem Lied Reise nach Jerusalem im Jahr 1999. Für seine Verdienste erhielt er 1982 das Bundesverdienstkreuz am Bande und 1998 das Bundesverdienstkreuz 1. Klasse. In den vergangenen Jahren kam er laut ZDFheute nicht mehr für deutsche ESC-Beiträge zum Zug, da er das Publikum in Deutschland polarisierte."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Der Eurovision Song Contest ist ein internationaler Musikwettbewerb für Rundfunkanstalten, die Mitglied der Europäischen Rundfunkunion sind. Jedes Teilnehmerland reicht ein Lied ein, das von Jurys und dem Fernsehpublikum bewertet wird. Die Veranstaltung findet seit 1956 jährlich statt und gehört zu den ältesten Musikwettbewerben im Fernsehen.",
+      "Das Bundesverdienstkreuz ist eine offizielle Auszeichnung der Bundesrepublik Deutschland für besondere Leistungen im Gemeinwohl. Es wird in verschiedenen Stufen verliehen, darunter das Verdienstkreuz am Bande und das Verdienstkreuz 1. Klasse. Damit werden Verdienste im politischen, wirtschaftlichen oder kulturellen Bereich gewürdigt."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Nach dem Bekanntwerden der Todesnachricht würdigte der bayerische Ministerpräsident Markus Söder den Verstorbenen über die Staatskanzlei. Söder bezeichnete Siegel laut ZDFheute als Musiklegende und bayerisches Original. Der Ministerpräsident hob hervor, dass Siegel trotz schwerer Krankheitsphasen bis zuletzt Lebensfreude und Optimismus ausgestrahlt habe. Er bezeichnete Siegel zudem als König des Schlagers und Mr. Eurovision."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Vor seinem Tod hatte sich Siegel noch um eine Teilnahme am nächsten deutschen Vorentscheid zum Eurovision Song Contest beworben. Laut Süddeutscher Zeitung und ZDFheute hatte er dafür ein Lied mit einer Formation der Gruppe Dschinghis Khan eingereicht. Nach seinem Tod bleibt offen, ob dieses eingereichte Musikstück im Auswahlverfahren berücksichtigt wird. Angaben zu einer Trauerfeier oder Beisetzung liegen bisher nicht vor."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1973",
+     "Gründung des eigenen Musiklabels Jupiter Records"
+    ],
+    [
+     "1980",
+     "Zweiter Platz beim Grand Prix mit Katja Ebstein und Theater"
+    ],
+    [
+     "1981",
+     "Zweiter Platz beim Grand Prix mit Lena Valaitis und Johnny Blue"
+    ],
+    [
+     "1982",
+     "Sieg beim Grand Prix mit Nicole und Ein bisschen Frieden; Verleihung des Bundesverdienstkreuzes am Bande"
+    ],
+    [
+     "1998",
+     "Verleihung des Bundesverdienstkreuzes 1. Klasse"
+    ],
+    [
+     "1999",
+     "Dritter Platz beim Eurovision Song Contest mit Sürpriz und Reise nach Jerusalem"
+    ],
+    [
+     "Juli 2026",
+     "Krankenhausaufenthalt und künstliches Koma wegen einer Lungenentzündung"
+    ],
+    [
+     "September/Oktober 2026",
+     "Bewerbung mit Dschinghis Khan für den deutschen ESC-Vorentscheid"
+    ],
+    [
+     "Dezember 2026",
+     "Tod von Ralph Siegel im Alter von 81 Jahren"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Ralph Siegel",
+     "bildunterschrift": "Der deutsche Schlagerkomponist und Musikproduzent Ralph Siegel verstarb im Alter von 81 Jahren."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Markus Söder",
+     "bildunterschrift": "Bayerns Ministerpräsident Markus Söder äußerte sich zum Tod von Ralph Siegel."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bayerische Staatskanzlei",
+     "bildunterschrift": "Die Bayerische Staatskanzlei in München bestätigte den Tod des Komponisten."
+    }
+   ],
+   "ort": {
+    "name": "München, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Quelle 'Zeit' aus der Medienübersicht entfernt, da in den Quelltexten kein Inhalt vorlag ('None').",
+    "Nicht belegte Aussagen über Reaktionen von 'Branchenvertretern' und 'Kolleginnen und Kollegen' in Zusammenfassung und Artikel gestrichen.",
+    "Zitate von Markus Söder im Artikel als Aussagen gekennzeichnet."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Komponist",
+      "Eine Person, die sich Musikstücke und Melodien neu ausdenkt und aufschreibt."
+     ],
+     [
+      "Eurovision Song Contest",
+      "Ein großer internationaler Musikwettbewerb für Rundfunkanstalten, der seit 1956 jedes Jahr veranstaltet wird."
+     ],
+     [
+      "Bundesverdienstkreuz",
+      "Ein staatlicher Orden in Deutschland für Menschen, die sich besonders für die Gesellschaft eingesetzt haben."
+     ]
+    ],
+    "fragen": [
+     "Warum nennen verschiedene Nachrichtenquellen unterschiedliche Zahlen für Siegels Werke?",
+     "Welche Aufgaben hat eine offizielle Bestätigung wie die der Staatskanzlei bei einem Todesfall?",
+     "Wie beeinflussen große Musikwettbewerbe den Erfolg von Liedern und Künstlern?"
+    ],
+    "quiz": [
+     {
+      "frage": "In welchem Alter ist Ralph Siegel gestorben?",
+      "optionen": [
+       "Mit 79 Jahren",
+       "Mit 80 Jahren",
+       "Mit 81 Jahren"
+      ],
+      "richtig": 2,
+      "erklaerung": "Alle vier berichtenden Medien bestätigen übereinstimmend, dass Ralph Siegel im Alter von 81 Jahren gestorben ist."
+     },
+     {
+      "frage": "Mit welchem Lied gewann Nicole 1982 den Eurovision Song Contest?",
+      "optionen": [
+       "Johnny Blue",
+       "Ein bisschen Frieden",
+       "Theater"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nicole siegte 1982 mit dem von Ralph Siegel komponierten Titel 'Ein bisschen Frieden'."
+     },
+     {
+      "frage": "Welchen Platz erreichte Katja Ebstein 1980 mit Siegels Titel 'Theater'?",
+      "optionen": [
+       "Platz eins",
+       "Platz zwei",
+       "Platz drei"
+      ],
+      "richtig": 1,
+      "erklaerung": "Tagesschau/ARD und ZDFheute berichten, dass Katja Ebstein 1980 mit 'Theater' den zweiten Platz belegte."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der bekannte deutsche Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Das gaben seine Familie und die Bayerische Staatskanzlei bekannt.",
+    "absaetze": [
+     "Ralph Siegel war einer der bekanntesten Komponisten in Deutschland. Er schrieb Schlager und Lieder für viele berühmte Sängerinnen und Sänger. Dazu gehören zum Beispiel Lieder wie 'Griechischer Wein' oder 'Fiesta Mexicana'. Insgesamt schuf er tausende Musiktitel.",
+     "Seinen größten Erfolg feierte Siegel beim Eurovision Song Contest. Im Jahr 1982 gewann die damals 17-jährige Sängerin Nicole mit seinem Lied 'Ein bisschen Frieden'. Das Lied verkaufte sich viele Millionen Male auf der ganzen Welt.",
+     "Siegel war schon seit längerer Zeit schwer krank. Er hatte unter anderem Krebs und lag im Sommer wegen einer Lungenentzündung im Krankenhaus. Trotzdem wollte er noch an einem neuen Musikwettbewerb teilnehmen. Er starb in München."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der deutsche Schlagerkomponist Ralph Siegel ist im Alter von einundachtzig Jahren in München gestorben.",
+     "Sein bekanntestes Werk war das Lied Ein bisschen Frieden, gesungen von Nicole im Jahr neunzehnhundertzweiundachtzig.",
+     "Nach Angaben von Medien schrieb oder produzierte Siegel im Laufe seines Lebens tausende Musiktitel.",
+     "Politik und Öffentlichkeit reagierten mit Anteilnahme auf das Ableben des Musikers."
+    ],
+    "lang": [
+     "Der deutsche Schlagerkomponist und Musikproduzent Ralph Siegel ist tot.",
+     "Er starb im Alter von einundachtzig Jahren in München.",
+     "Das bestätigten seine Angehörigen und die Bayerische Staatskanzlei.",
+     "Siegel feierte seinen größten Erfolg im Jahr neunzehnhundertzweiundachtzig beim Grand Prix Eurovision.",
+     "Damals siegte die Sängerin Nicole mit seinem Lied Ein bisschen Frieden.",
+     "Nach Medienberichten schrieb und produzierte Siegel zwischen zweitausend und dreitausend Musikstücke.",
+     "Dazu gehören bekannte Schlager wie Griechischer Wein und Fiesta Mexicana.",
+     "Der Komponist war laut Berichten seit längerer Zeit schwer an Krebs erkrankt.",
+     "Bayerns Ministerpräsident Markus Söder würdigte Siegel als großes Original des Freistaates.",
+     "Ob ein vor seinem Tod eingereichter Titel noch am ESC-Vorentscheid teilnimmt, bleibt unklar."
+    ],
+    "einfach": [
+     "Der Musikmacher Ralph Siegel ist gestorben.",
+     "Er wurde einundachtzig Jahre alt.",
+     "Siegel schrieb das berühmte Lied Ein bisschen Frieden.",
+     "Damit gewann Nicole neunzehnhundertzweiundachtzig den Musikwettbewerb ESC.",
+     "Siegel erfand im Leben mehr als zweitausend Lieder.",
+     "Er war lange Zeit sehr schwer krank."
+    ]
+   },
+   "kurz": [
+    "Komponist Ralph Siegel ist mit 81 Jahren in München gestorben.",
+    "Sein größter Erfolg war der Sieg beim Grand Prix 1982 mit Nicole.",
+    "Er schrieb und produzierte zwischen 2.000 und 3.000 Musiktitel.",
+    "Bayerns Ministerpräsident Markus Söder würdigte ihn als bayerisches Original."
+   ],
+   "fakten": [
+    [
+     "Alter beim Tod",
+     "81 Jahre"
+    ],
+    [
+     "Sieg beim Grand Prix mit Nicole",
+     "1982"
+    ],
+    [
+     "Verkaufte Singles von Ein bisschen Frieden",
+     "Mehr als 5 Millionen"
+    ],
+    [
+     "Verfasste Musiktitel",
+     "Mehr als 2.000 bis rund 3.000"
+    ]
+   ],
+   "dossier": {
+    "slug": "ralph-siegel-tod",
+    "titel": "Tod von Ralph Siegel"
+   },
+   "bildInfo": {
+    "titel": "Ralph Siegel (cropped).jpg",
+    "beschreibung": "Ralph Siegel (2015)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ralph_Siegel_%28cropped%29.jpg/1280px-Ralph_Siegel_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ralph_Siegel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Ralph_Siegel_(cropped).jpg",
+    "urheber": "Ralph Siegel",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artikel": "Ralph Siegel",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Ralph Siegel",
+    "bildunterschrift": "Der deutsche Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Ralph Siegel (cropped).jpg",
+     "beschreibung": "Ralph Siegel (2015)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ralph_Siegel_%28cropped%29.jpg/1280px-Ralph_Siegel_%28cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ralph_Siegel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Ralph_Siegel_(cropped).jpg",
+     "urheber": "Ralph Siegel",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Ralph Siegel",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Ralph Siegel",
+     "bildunterschrift": "Der deutsche Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Bayerische Staatskanzlei, München, Deutschland04.jpg",
+     "beschreibung": "Bavaria State Office, Munich, Germany",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bayerische_Staatskanzlei%2C_M%C3%BCnchen%2C_Deutschland04.jpg/1280px-Bayerische_Staatskanzlei%2C_M%C3%BCnchen%2C_Deutschland04.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bayerische_Staatskanzlei%2C_M%C3%BCnchen%2C_Deutschland04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Bayerische_Staatskanzlei,_M%C3%BCnchen,_Deutschland04.jpg",
+     "urheber": "Diego Delso",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Bayerische Staatskanzlei",
+     "sprache": "en",
+     "art": "institution",
+     "suchbegriff": "Bayerische Staatskanzlei",
+     "bildunterschrift": "Die Bayerische Staatskanzlei in München bestätigte den Tod des Musikproduzenten.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "München, Deutschland",
+    "lat": 48.137,
+    "lon": 11.575
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "christine-lagarde-chefin-weltwirtschaftsforum",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-05T10:14:24.000Z",
+   "titel": "Christine Lagarde wechselt nach Rücktritt bei der EZB an die Spitze des Weltwirtschaftsforums",
+   "vorspann": "Die amtierende Präsidentin der Europäischen Zentralbank, Christine Lagarde, übernimmt den Vorsitz des Weltwirtschaftsforums in Davos. Sie tritt ihr neues Amt voraussichtlich in der zweiten Märzhälfte an, nachdem sie die Notenbank Anfang Februar vorzeitig verlässt.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Christine Lagarde wird nach ihrem Rücktritt bei der Europäischen Zentralbank künftige Vorsitzende des Weltwirtschaftsforums in Davos.",
+    "Sie legt ihr Mandat bei der Notenbank am 7. Februar vorzeitig nieder und soll das neue Amt in der zweiten Märzhälfte nach einer Prüfung durch den EZB-Ethikausschuss antreten.",
+    "Als ihr Nachfolger an der Spitze der Europäischen Zentralbank ist der spanische Ökonom Pablo Hernández de Cos vorgesehen."
+   ],
+   "einig": [
+    [
+     "Christine Lagarde übernimmt den Vorsitz des Weltwirtschaftsforums.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Lagardes Amtsantritt beim WEF ist für die zweite Märzhälfte geplant.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Lagarde tritt am 7. Februar vorzeitig von der EZB-Spitze zurück.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Ihre reguläre Amtszeit bei der EZB wäre bis Ende Oktober 2027 gelaufen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Pablo Hernández de Cos soll Nachfolger von Lagarde als EZB-Präsident werden.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Das nächste WEF-Jahrestreffen in Davos findet vom 18. bis 22. Januar 2027 statt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Das WEF wird derzeit übergangsweise von Larry Fink und André Hoffmann geleitet.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Klaus Schwab trat im Frühjahr 2025 als Leiter des WEF zurück.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Lagarde war früher französische Finanzministerin und IWF-Chefin.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Zwischenzeitlich wurde über eine Kandidatur Lagardes bei der französischen Präsidentschaftswahl spekuliert.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Markus Brunnermeier ist für den Posten des Chefvolkswirts der Notenbank vorgesehen.",
+     [
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Das genaue Datum des Amtsantritts von Lagarde beim WEF in der zweiten Märzhälfte steht laut Stiftungsrat noch nicht fest."
+   ],
+   "positionen": [
+    [
+     "Larry Fink und André Hoffmann (Co-Vorsitzende des WEF)",
+     "Lagarde ist eine außergewöhnliche Führungspersönlichkeit, die um den Wert internationaler Zusammenarbeit und des Dialogs für Fortschritt weiß.",
+     "Tagesschau/ARD, ZDFheute, Spiegel, Süddeutsche Zeitung"
+    ],
+    [
+     "Christine Lagarde (Präsidentin der EZB)",
+     "Begründet ihren Rücktritt mit dem Wunsch, sich künftig wieder freier äußern zu können, als es die Neutralitätspflicht einer Notenbankchefin erlaubt.",
+     "Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Reaktionen von Wirtschaftsverbänden, Vertretern anderer Notenbanken oder der europäischen Zivilgesellschaft zur Ernennung Lagardes.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "04.12.26, 19:15",
+     "fokus": "Personalentscheidung und EZB-Nachfolge",
+     "text": "Berichtet über Lagardes Wechsel zum WEF und nennt Pablo Hernández de Cos als designierten Nachfolger. Hebt Lagardes Führungserfahrung und Mitgliedschaft im Führungsgremium des Forums hervor.",
+     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 1,
+      "woerter": 250,
+      "satzlaenge": 16,
+      "langeWoerter": 41
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "04.12.26, 18:53",
+     "fokus": "Gremienentscheidung und Prüfung",
+     "text": "Betont den Beschluss des WEF-Kuratoriums und die anstehende Prüfung durch den EZB-Ethikausschuss. Erwähnt frühere Präsidentschaftsspekulationen in Frankreich und den bevorstehenden Zinsentscheid.",
+     "url": "https://www.zdfheute.de/wirtschaft/lagarde-chefin-weltwirtschaftsforum-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 373,
+      "satzlaenge": 15,
+      "langeWoerter": 42
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "05.12.26, 11:14",
+     "fokus": "Kurzmeldung zur Ernennung",
+     "text": "Meldet in einem Satz, dass die scheidende EZB-Präsidentin Christine Lagarde den Vorsitz des Weltwirtschaftsforums in Davos übernehmen soll.",
+     "url": "https://www.deutschlandfunk.de/ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum-108.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "04.12.26, 19:08",
+     "fokus": "Details zu EZB-Personalien",
+     "text": "Fasst die Eckdaten des Wechsels zusammen und beleuchtet die EZB-Nachfolge. Nennt De Cos als Vertreter einer lockeren Geldpolitik und erwähnt Markus Brunnermeier als künftigen Chefvolkswirt.",
+     "url": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 394,
+      "satzlaenge": 17,
+      "langeWoerter": 39
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "04.12.26, 19:01",
+     "fokus": "Motive und EZB-Ausblick",
+     "text": "Hebt Lagardes Begründung hervor, sich künftig wieder freier äußern zu wollen. Erläutert die Personalie De Cos sowie die anstehenden Zinsberatungen der Notenbank.",
+     "url": "https://www.sueddeutsche.de/wirtschaft/christine-lagarde-weltwirtschaftsforum-wef-davos-ezb-li.3591133",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 424,
+      "satzlaenge": 17,
+      "langeWoerter": 38
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Begründung für Lagardes Rücktritt",
+     "Nur die Süddeutsche Zeitung berichtet über Lagardes persönliche Begründung, sie wolle sich künftig freier äußern können als im neutralen Amt der Notenbankchefin."
+    ],
+    [
+     "Prüfung durch Ethikausschuss",
+     "Nur ZDFheute erwähnt explizit, dass der Amtsantritt Lagardes beim WEF noch von der Prüfung des EZB-Ethikausschusses abhängt."
+    ],
+    [
+     "EZB-Chefvolkswirt",
+     "Nur Spiegel und Süddeutsche Zeitung erwähnen Markus Brunnermeier als künftigen Chefvolkswirt der EZB."
+    ],
+    [
+     "Einschätzung des Nachfolgers De Cos",
+     "Spiegel und Süddeutsche Zeitung ordnen Pablo Hernández de Cos als Vertreter einer eher lockeren Zinspolitik ein, während die öffentlich-rechtlichen Sender dies nicht thematisieren."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Christine Lagarde, amtierende Präsidentin der Europäischen Zentralbank",
+    "was": "Wahl zur künftigen Vorsitzenden des Weltwirtschaftsforums",
+    "wann": "Bekanntgabe am 4. Dezember 2026",
+    "wo": "Davos, Schweiz, und Frankfurt am Main, Deutschland",
+    "wie": "Durch Entscheidung des Kuratoriums beziehungsweise Stiftungsrats des Weltwirtschaftsforums",
+    "warum": "Lagarde begründet ihren Schritt laut eigener Aussage mit dem Wunsch nach mehr Äußerungsfreiheit; das WEF lobt ihre Führungserfahrung",
+    "quellenlage": "Mitteilungen des Weltwirtschaftsforums sowie Berichte von Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel und Süddeutscher Zeitung"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Das Weltwirtschaftsforum hat die amtierende Präsidentin der Europäischen Zentralbank, Christine Lagarde, zu seiner künftigen Vorsitzenden bestimmt. Das teilte die Organisation am Abend mit. Die 70-jährige Französin wird die Leitung der Organisation in den kommenden Monaten übernehmen. Ihr Wechsel folgt auf die Ankündigung ihres vorzeitigen Ausscheidens aus der Notenbank.",
+      "Lagarde hatte Ende Oktober ihren vorzeitigen Rückzug von der Spitze der Europäischen Zentralbank zum 7. Februar angekündigt. Regulär wäre ihre achtjährige Amtszeit an der EZB-Spitze erst Ende Oktober 2027 zu Ende gegangen. Sie verlässt das Amt damit vor dem regulären Ende. Der Antritt ihrer neuen Funktion beim Weltwirtschaftsforum ist für die zweite Märzhälfte geplant.",
+      "Auch der Deutschlandfunk meldete Lagardes bevorstehende Übernahme der Führung des Forums in Davos. Mit dem Beschluss des Führungsgremiums steht der künftige berufliche Schritt der früheren französischen Ministerin fest. Die Personalentscheidung beendet Spekulationen über ihre weiteren Tätigkeiten nach der Arbeit bei der Notenbank."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Nach Angaben des Weltwirtschaftsforums entschied das Kuratorium, dem Lagarde selbst angehört, am Freitag über die Personalie. Der Stiftungsrat teilte mit, dass das genaue Datum des Amtsantritts in der zweiten Märzhälfte noch nicht feststehe. Wie der Sender ZDFheute berichtet, unterliegt der genaue Starttermin zudem einer Prüfung durch den Ethikausschuss der Europäischen Zentralbank.",
+      "Das Weltwirtschaftsforum wird derzeit übergangsweise von Larry Fink, Chef des Vermögensverwalters Blackrock, und André Hoffmann, Vizepräsident des Pharmakonzerns Roche, geleitet. Der Gründer des Forums, Klaus Schwab, war im Frühjahr 2025 von der Leitung zurückgetreten. Schwab hatte das Treffen im Jahr 1971 ins Leben gerufen. Fink und Hoffmann fungieren seither als Co-Vorsitzende.",
+      "Auf einen Nachfolger an der Spitze der Europäischen Zentralbank haben sich die Staats- und Regierungschefs der Euroländer verständigt. Der 55-jährige Spanier Pablo Hernández de Cos soll neuer EZB-Präsident werden. Er ist derzeit Chef der Bank für Internationalen Zahlungsausgleich. Wie Spiegel und Süddeutsche Zeitung berichten, gilt De Cos als Vertreter einer eher lockeren Geldpolitik mit niedrigeren Zinsen. Zudem ist der deutsche Ökonom Markus Brunnermeier für den Posten des Chefvolkswirts der Notenbank vorgesehen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Vor ihrer Zeit bei der Europäischen Zentralbank war Christine Lagarde bereits in der Politik und in internationalen Finanzinstitutionen tätig. Sie war französische Wirtschafts- und Finanzministerin. Danach leitete sie den Internationalen Währungsfonds. Als Notenbankpräsidentin war sie regelmäßig Gast bei den Jahrestagungen in Davos und gehört seit Langem dem obersten Führungsgremium des Forums an.",
+      "Nach der Ankündigung ihres Rückzugs bei der Zentralbank war in Medienberichten zwischenzeitlich spekuliert worden, ob Lagarde bei der Präsidentschaftswahl in Frankreich im April antreten wolle. Laut Süddeutscher Zeitung begründete Lagarde ihren Schritt nun damit, sich künftig wieder freier äußern zu wollen, als es ihre Rolle als Notenbankerin mit Verpflichtung zur Neutralität erlaube. Bis zu ihrem Abschied werde sie ihre Aufgaben bei der EZB fokussiert wahrnehmen.",
+      "Die Europäische Zentralbank bestimmt über die Geldpolitik und die Zinsen im Euroraum. Laut ZDFheute steht die Notenbank vor der zweiten Zinssenkung im laufenden Jahr, um auf wirtschaftliche Entwicklungen zu reagieren. Die Süddeutsche Zeitung berichtet, dass Lagarde vor ihrem Abschied noch am Zinsentscheid der Notenbank im Februar teilnehmen wird. Anschließend gibt sie ihr Amt ab."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Das Weltwirtschaftsforum ist eine Stiftung mit Sitz in der Schweiz, die für ihre Jahrestagung im Alpenort Davos bekannt ist. Bei diesen Konferenzen kommen Spitzenpolitiker, Unternehmensleiter und Wissenschaftler zusammen. Ziel der Tagung ist der Austausch über weltweite wirtschaftliche und gesellschaftliche Herausforderungen. Das Forum trifft selbst keine Beschlüsse für Staaten, bietet aber eine Plattform für Gespräche.",
+      "Die Europäische Zentralbank ist die Zentralbank der Mitgliedstaaten der Europäischen Union, die den Euro nutzen. Ihre Hauptaufgabe ist die Steuerung der gemeinsamen Währung und die Sicherung stabiler Preise. Um Entscheidungen unabhängig von tagespolitischen Einflüssen treffen zu können, ist die Führung der Zentralbank zur Neutralität verpflichtet."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Die Co-Vorsitzenden des Weltwirtschaftsforums, Larry Fink und André Hoffmann, lobten die künftige Vorsitzende in einer Stellungnahme. Sie erklärten, Lagarde sei eine außergewöhnliche Führungspersönlichkeit, die um die Bedeutung internationaler Zusammenarbeit und die Kraft des Dialogs wisse, um Fortschritt voranzutreiben. Das Forum verwies zudem auf ihre Erfahrung im internationalen öffentlichen Dienst und in der multilateralen Zusammenarbeit.",
+      "Der Stiftungsrat des Forums hob hervor, dass Lagarde über Kenntnisse in wirtschafts- und finanzpolitischer Führung sowie institutioneller Steuerung verfüge. Das Gremium betrachtet diese Erfahrung als zentrale Grundlage für ihre neue Rolle. Weitere offizielle Reaktionen aus der Politik oder von Vertretern anderer Notenbanken sind in den vorliegenden Berichten nicht enthalten."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Beim nächsten Treffen des Weltwirtschaftsforums in Davos vom 18. bis 22. Januar 2027 wird Christine Lagarde als designierte Vorsitzende auftreten. Am 7. Februar folgt ihr offizieller Rückzug von der Spitze der Europäischen Zentralbank nach dem anstehenden Zinsentscheid. Danach steht die Prüfung durch den EZB-Ethikausschuss an, bevor sie die Leitung der Stiftung in der zweiten Märzhälfte antreten soll.",
+      "Parallel dazu vollzieht sich der Übergang bei der Europäischen Zentralbank. Der designierte Nachfolger Pablo Hernández de Cos soll die Leitung der Notenbank übernehmen. Zudem ist die Berufung von Markus Brunnermeier zum neuen Chefvolkswirt der Notenbank vorgesehen. Bis zu ihrem offiziellen Abscheid führt Lagarde die Geschäfte der Zentralbank fort."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1971",
+     "Klaus Schwab ruft das Treffen in Davos ins Leben."
+    ],
+    [
+     "Frühjahr 2025",
+     "WEF-Gründer Klaus Schwab tritt zurück; Larry Fink und André Hoffmann übernehmen die Leitung."
+    ],
+    [
+     "Ende Oktober",
+     "Christine Lagarde kündigt ihren vorzeitigen Rücktritt von der EZB-Spitze zum 7. Februar an."
+    ],
+    [
+     "4. Dezember 2026",
+     "Das Weltwirtschaftsforum teilt mit, dass Christine Lagarde künftige Vorsitzende wird."
+    ],
+    [
+     "18. bis 22. Januar 2027",
+     "Jahrestreffen des WEF in Davos; Lagarde soll als designierte Vorsitzende auftreten."
+    ],
+    [
+     "7. Februar",
+     "Geplanter offizieller Rücktritt Lagardes von der Spitze der EZB."
+    ],
+    [
+     "Zweite Märzhälfte",
+     "Geplanter Amtsantritt Lagardes beim Weltwirtschaftsforum."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Christine Lagarde",
+     "bildunterschrift": "Christine Lagarde wechselt von der Spitze der Europäischen Zentralbank zum Weltwirtschaftsforum."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Pablo Hernández de Cos",
+     "bildunterschrift": "Pablo Hernández de Cos soll die Nachfolge an der Spitze der Europäischen Zentralbank antreten."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Davos",
+     "bildunterschrift": "Der Schweizer Alpenort Davos ist alljährlicher Austragungsort des Weltwirtschaftsforums."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "European Central Bank headquarters",
+     "bildunterschrift": "Der Sitz der Europäischen Zentralbank in Frankfurt am Main."
+    }
+   ],
+   "ort": {
+    "name": "Davos, Schweiz"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Datum 5. Dezember bei Deutschlandfunk im Artikel korrigiert, da in den Quellentexten kein solches Datum vorkam.",
+    "Fakten und Zitate genau mit dem Quellentext abgeglichen."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Europäische Zentralbank",
+      "Die gemeinsame Notenbank der Staaten mit dem Euro. Sie steuert die Geldpolitik und achtet auf stabile Preise."
+     ],
+     [
+      "Weltwirtschaftsforum",
+      "Eine Stiftung, die jedes Jahr Spitzenkräfte aus Politik, Wirtschaft und Wissenschaft im Schweizer Ort Davos zusammenbringt."
+     ],
+     [
+      "Chefvolkswirt",
+      "Eine leitende Person in einer Notenbank, die wirtschaftliche Entwicklungen analysiert und Zinsentscheidungen vorbereitet."
+     ]
+    ],
+    "fragen": [
+     "Warum ist die Unabhängigkeit und Neutralität von Mitgliedern einer Zentralbank von Bedeutung?",
+     "Welche Vor- und Nachteile haben jährliche Treffen wie das Weltwirtschaftsforum für internationale Absprachen?",
+     "Wie wirken sich Spekulationen in Medien über persönliche Karrierepläne auf politische Ämter aus?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welches Amt soll Christine Lagarde künftig übernehmen?",
+      "optionen": [
+       "Vorsitzende des Weltwirtschaftsforums",
+       "Präsidentin von Frankreich",
+       "Leiterin der Bank für Internationalen Zahlungsausgleich"
+      ],
+      "richtig": 0,
+      "erklaerung": "Christine Lagarde wurde zur künftigen Vorsitzenden des Weltwirtschaftsforums bestimmt."
+     },
+     {
+      "frage": "Wann soll Christine Lagarde vorzeitig von der EZB-Spitze zurücktreten?",
+      "optionen": [
+       "Am 7. Februar",
+       "Ende Oktober 2027",
+       "In der zweiten Märzhälfte"
+      ],
+      "richtig": 0,
+      "erklaerung": "Lagarde hatte Ende Oktober angekündigt, ihren Posten bei der EZB zum 7. Februar abzugeben."
+     },
+     {
+      "frage": "Wer ist als Nachfolger von Christine Lagarde an der EZB-Spitze vorgesehen?",
+      "optionen": [
+       "Pablo Hernández de Cos",
+       "Markus Brunnermeier",
+       "André Hoffmann"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Spanier Pablo Hernández de Cos soll neuer Präsident der Europäischen Zentralbank werden."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Christine Lagarde bekommt eine neue Aufgabe. Die Chefin der Europäischen Zentralbank wechselt im Frühjahr zum Weltwirtschaftsforum in die Schweiz.",
+    "absaetze": [
+     "Christine Lagarde leitet seit mehreren Jahren die Europäische Zentralbank. Ende Oktober hat sie angekündigt, ihr Amt am siebten Februar vorzeitig abzugeben. Eigentlich hätte ihre Amtszeit noch bis zum Herbst 2027 gedauert.",
+     "Nun steht fest, wohin die siebzigjährige Französin geht. Sie wird neue Vorsitzende des Weltwirtschaftsforums. Das ist eine Stiftung, die jedes Jahr ein großes Treffen von Politikern und Wirtschaftsführern in Davos organisiert.",
+     "Ihr neues Amt in der Schweiz soll Lagarde in der zweiten Märzhälfte antreten. Davor muss noch ein Ausschuss der Europäischen Zentralbank prüfen, ob der Wechsel in Ordnung ist.",
+     "Für die Europäische Zentralbank gibt es bereits einen Nachfolger. Der Spanier Pablo Hernández de Cos soll neuer Präsident der Bank werden."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Christine Lagarde wird neue Vorsitzende des Weltwirtschaftsforums in Davos.",
+     "Die siebzigjährige Französin tritt Anfang Februar als Chefin der Europäischen Zentralbank zurück.",
+     "Ihr neues Amt in der Schweiz soll sie in der zweiten Märzhälfte antreten.",
+     "Als Nachfolger an der Spitze der Zentralbank ist der Spanier Pablo Hernández de Cos vorgesehen."
+    ],
+    "lang": [
+     "Christine Lagarde übernimmt den Vorsitz des Weltwirtschaftsforums im Schweizer Alpenort Davos.",
+     "Das gab die Stiftung bekannt.",
+     "Lagarde leitet derzeit noch die Europäische Zentralbank.",
+     "Ende Oktober kündigte sie ihren vorzeitigen Rücktritt zum siebten Februar an.",
+     "Regulär wäre ihre Amtszeit bis Ende Oktober zweitausendsiebenundzwanzig gelaufen.",
+     "Ihr neues Amt beim Weltwirtschaftsforum soll sie in der zweiten Märzhälfte antreten.",
+     "Der Starttermin unterliegt noch einer Prüfung durch den Ethikausschuss der Zentralbank.",
+     "Als Nachfolger für den Chefposten bei der Notenbank ist der Spanier Pablo Hernández de Cos vorgesehen.",
+     "Lagarde begründete ihren Rückzug laut Süddeutscher Zeitung mit dem Wunsch nach mehr Äußerungsfreiheit.",
+     "Beim nächsten Forumstreffen im Januar in Davos wird sie bereits als designierte Leiterin auftreten."
+    ],
+    "einfach": [
+     "Christine Lagarde bekommt eine neue wichtige Stelle.",
+     "Sie wird neue Chefin des Weltwirtschaftsforums in der Schweiz.",
+     "Das Weltwirtschaftsforum organisiert Treffen von Politikern und Chefs großer Firmen.",
+     "Lagarde leitet im Moment noch die Europäische Zentralbank.",
+     "Dort tritt sie am siebten Februar früher als geplant zurück.",
+     "Ihre neue Arbeit in der Schweiz beginnt voraussichtlich im März."
+    ]
+   },
+   "kurz": [
+    "Christine Lagarde übernimmt den Vorsitz des Weltwirtschaftsforums in Davos.",
+    "Ihren Rücktritt als EZB-Chefin plant sie für den siebten Februar.",
+    "Als Nachfolger an der EZB-Spitze ist Pablo Hernández de Cos vorgesehen.",
+    "Ihr Amtsantritt beim Weltwirtschaftsforum soll in der zweiten Märzhälfte erfolgen."
+   ],
+   "fakten": [
+    [
+     "Rücktritt bei der EZB",
+     "7. Februar"
+    ],
+    [
+     "Nächstes WEF-Treffen",
+     "18. bis 22. Januar 2027"
+    ],
+    [
+     "Reguläres Ende der EZB-Amtszeit",
+     "Ende Oktober 2027"
+    ],
+    [
+     "Gründung des WEF",
+     "1971"
+    ],
+    [
+     "Rücktritt von Klaus Schwab",
+     "Frühjahr 2025"
+    ],
+    [
+     "Alter von Christine Lagarde",
+     "70 Jahre"
+    ],
+    [
+     "Alter von Pablo Hernández de Cos",
+     "55 Jahre"
+    ]
+   ],
+   "dossier": {
+    "slug": "wef-ezb-lagarde",
+    "titel": "Führungswechsel bei EZB und Weltwirtschaftsforum"
+   },
+   "bildInfo": {
+    "titel": "Christine Lagarde, 2023.jpg",
+    "beschreibung": "Speech by Christine Lagarde, President of the ECB, at the plenary session of the European Parliament. ____ This photo is free to use under Creative Commons license CC-BY-4.0 and must be credited: \"CC-",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Christine_Lagarde%2C_2023.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Christine_Lagarde%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde,_2023.jpg",
+    "urheber": "European Parliament from EU",
+    "lizenz": "CC BY 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+    "art": "person",
+    "suchbegriff": "Christine Lagarde",
+    "bildunterschrift": "Die Präsidentin der Europäischen Zentralbank, Christine Lagarde, wechselt zum Weltwirtschaftsforum.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Christine Lagarde, 2023.jpg",
+     "beschreibung": "Speech by Christine Lagarde, President of the ECB, at the plenary session of the European Parliament. ____ This photo is free to use under Creative Commons license CC-BY-4.0 and must be credited: \"CC-",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Christine_Lagarde%2C_2023.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Christine_Lagarde%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde,_2023.jpg",
+     "urheber": "European Parliament from EU",
+     "lizenz": "CC BY 2.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+     "art": "person",
+     "suchbegriff": "Christine Lagarde",
+     "bildunterschrift": "Die Präsidentin der Europäischen Zentralbank, Christine Lagarde, wechselt zum Weltwirtschaftsforum.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Luftbild Davos2.jpg",
+     "beschreibung": "Davos in Switzerland: aerial view from paraglider",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Luftbild_Davos2.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Luftbild_Davos2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Luftbild_Davos2.jpg",
+     "urheber": "de:Benutzer:Flyout",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "artikel": "Davos",
+     "sprache": "de",
+     "art": "ort",
+     "suchbegriff": "Davos",
+     "bildunterschrift": "Luftaufnahme des Schweizer Ortes Davos, an dem das Weltwirtschaftsforum stattfindet.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Davos, Schweiz",
+    "lat": 46.796,
+    "lon": 9.824
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "stromtrasse-ultranet-inbetriebnahme",
+   "rubrik": "Wissen & Klima",
+   "zeit": "2026-12-05T07:33:06.000Z",
+   "titel": "Gleichstromleitung Ultranet symbolisch in Betrieb genommen",
+   "vorspann": "Die 340 Kilometer lange Stromleitung Ultranet verbindet Nordrhein-Westfalen mit Baden-Württemberg und transportiert Gleichstrom über umgerüstete Freileitungsmasten. Das Projekt ist die erste fertiggestellte Trasse von vier großen Nord-Süd-Gleichstromverbindungen in Deutschland.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die 340 Kilometer lange Gleichstromleitung Ultranet zwischen Meerbusch in Nordrhein-Westfalen und Philippsburg in Baden-Württemberg ist symbolisch in Betrieb genommen worden. Sie ist das erste von vier großen Gleichstromprojekten in Deutschland.",
+    "Anders als nachfolgende Projekte nutzt Ultranet bestehende Freileitungsmasten, auf denen Gleichstrom und Wechselstrom gemeinsam geführt werden. Die Trasse besitzt eine Leistung von bis zu 2000 Megawatt und kostete rund 2,4 Milliarden Euro.",
+    "Die Leitung soll Strom aus erneuerbaren Quellen in den Süden transportieren und teure Eingriffe zur Behebung von Netzengpässen verringern. Zeitgleich stieg der Anteil erneuerbarer Energien an der deutschen Stromerzeugung im dritten Quartal 2026 auf 65,4 Prozent.",
+    "Gegen den Trassenverlauf in Hessen ist eine Klage vor dem Bundesverwaltungsgericht anhängig, die Ende Februar 2027 verhandelt wird. Der reguläre Betrieb der Leitung sowie der Anschluss an die nördliche Zubringertrasse A-Nord werden für 2027 erwartet."
+   ],
+   "einig": [
+    [
+     "Ultranet ist 340 Kilometer lang und verläuft zwischen Meerbusch-Osterath und Philippsburg.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Deutsche Welle",
+      "Welt",
+      "SWR Baden-Württemberg"
+     ]
+    ],
+    [
+     "Die Leitung wird von den Netzbetreibern Amprion und TransnetBW betrieben.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Deutsche Welle",
+      "Welt",
+      "SWR Baden-Württemberg"
+     ]
+    ],
+    [
+     "Ultranet ist das erste fertiggestellte von vier großen Gleichstromprojekten in Deutschland.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Deutsche Welle",
+      "Welt",
+      "SWR Baden-Württemberg"
+     ]
+    ],
+    [
+     "Ultranet nutzt als Hybridleitung bestehende Masten gemeinsam mit Wechselstromleitungen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Welt",
+      "SWR Baden-Württemberg"
+     ]
+    ],
+    [
+     "Bundesnetzagentur-Präsident Klaus Müller bezeichnete die Trasse als wichtigen Meilenstein der Energiewende.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Der Anteil erneuerbarer Energien an der deutschen Stromerzeugung lag im dritten Quartal 2026 bei 65,4 Prozent.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Die Zubringerleitung A-Nord zwischen Emden und Meerbusch soll 2027 fertiggestellt werden.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Welt",
+      "SWR Baden-Württemberg"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Beginn des Regelbetriebs: Die Tagesschau berichtet von einem geplanten Start im kommenden Sommer, während der SWR unter Berufung auf TransnetBW Ende 2027 als Zeitpunkt für den offiziellen Betriebsstart nennt.",
+    "Ausgang des Gerichtsverfahrens: Die rechtlichen Folgen der für Ende Februar 2027 angesetzten Verhandlung vor dem Bundesverwaltungsgericht sind laut SWR noch offen."
+   ],
+   "positionen": [
+    [
+     "Klaus Müller (Präsident Bundesnetzagentur)",
+     "Begrüßt das Projekt als Meilenstein und erwartet spürbar sinkende Kosten für Eingriffe in Kraftwerksleistungen.",
+     "Tagesschau/ARD, Spiegel, Deutsche Welle"
+    ],
+    [
+     "Amprion (Übertragungsnetzbetreiber)",
+     "Erwartet gemeinsam mit der Trasse A-Nord jährliche Einsparungen von rund 700 Millionen Euro bei den Netzengpasskosten.",
+     "Welt"
+    ],
+    [
+     "Martin Braun (Fraunhofer IEE)",
+     "Bewertet die Kombination beider Stromsysteme auf denselben Masten als weltweite Pionierleistung und wertvolles Referenzprojekt.",
+     "Welt"
+    ],
+    [
+     "Christian Rehtanz (TU Dortmund)",
+     "Warnt davor, Hybridmasten als Allheilmittel zu sehen, da neue Trassen in vielen Fällen mehr zusätzliche Kapazität böten.",
+     "Welt"
+    ],
+    [
+     "Kommunen in Rheinland-Pfalz",
+     "Forderten größere Abstände der Masten zu Gemeinden, gaben ihren Widerstand wegen Zeit- und Kostenargumenten jedoch auf.",
+     "SWR Baden-Württemberg"
+    ],
+    [
+     "Kommunen, Landkreise und Bürgerinitiative in Hessen",
+     "Klagen vor dem Bundesverwaltungsgericht gegen den Planfeststellungsbeschluss der Bundesnetzagentur zur Trassenführung.",
+     "SWR Baden-Württemberg"
+    ]
+   ],
+   "fehlend": "In den Berichten kommen Umwelt- und Naturschutzverbände zu möglichen Auswirkungen der Freileitungen auf Natur und Landschaft nicht zu Wort.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "04.12.26, 12:34",
+     "fokus": "Netzausbau und Strommarktdaten",
+     "text": "Berichtet über die symbolische Inbetriebnahme und stellt den Zusammenhang zur deutschen Stromerzeugung im dritten Quartal her. Erläutert das Prinzip von Hybridmasten und das Verfahren des Redispatch.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 641,
+      "satzlaenge": 15,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "04.12.26, 10:33",
+     "fokus": "Netzstruktur und Übertragungsnetz",
+     "text": "Fasst die Eckdaten der Trasse zusammen und ordnet das Projekt in die Reihe der vier großen Gleichstromvorhaben ein. Erklärt die Weiterleitung vom Übertragungsnetz in regionale Verteilnetze.",
+     "url": "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 1,
+      "woerter": 245,
+      "satzlaenge": 14,
+      "langeWoerter": 41
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "04.12.26, 15:36",
+     "fokus": "Kosten und Energiestatistik",
+     "text": "Nennt die Gesamtbaukosten von 2,4 Milliarden Euro und die Übertragungsleistung von 2000 Megawatt. Führt detaillierte amtliche Zahlen zum deutschen Stromexport und zum Energiemix auf.",
+     "url": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 410,
+      "satzlaenge": 13,
+      "langeWoerter": 44
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    },
+    {
+     "name": "Welt",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "05.12.26, 08:33",
+     "fokus": "Technik und Netzengpasskosten",
+     "text": "Analysiert ausführlich die technischen Herausforderungen der Hybridtechnik anhand von Experteneinschätzungen. Beleuchtet historische Netzprobleme seit dem Atomausstieg und beziffert Engpasskosten.",
+     "url": "https://www.welt.de/wissenschaft/article6b12844466480c799eaa44ae/strom-deutschlands-modernste-trasse-gilt-als-pionierleistung-was-hinter-ultranet-steckt.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 4,
+      "woerter": 747,
+      "satzlaenge": 18,
+      "langeWoerter": 42
+     },
+     "traeger": "WeltN24 GmbH, gehört zur Axel Springer SE",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "SWR Baden-Württemberg",
+     "typ": "öffentlich-rechtlich (Region)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "04.12.26, 19:54",
+     "fokus": "Regionalverlauf und Klagen",
+     "text": "Schlüsselt die Trassenkilometer nach Bundesländern auf und berichtet über lokale Reaktionen. Thematisiert als einzige Quelle die Klage hessischer Kommunen vor dem Bundesverwaltungsgericht.",
+     "url": "https://www.swr.de/swraktuell-radio/energiewende-erste-strom-autobahn-ultranet-in-betrieb-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 472,
+      "satzlaenge": 16,
+      "langeWoerter": 34
+     },
+     "traeger": "Südwestrundfunk, ARD-Anstalt für Baden-Württemberg und Rheinland-Pfalz",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Widerstand und Gerichtsverfahren",
+     "Nur der SWR berichtet über die Klage hessischer Gebietskörperschaften vor dem Bundesverwaltungsgericht und über Bedenken rheinland-pfälzischer Kommunen."
+    ],
+    [
+     "Zeitangaben zum Regelbetrieb",
+     "Die Tagesschau nennt den kommenden Sommer für den Start des Regelbetriebs, während der SWR unter Berufung auf TransnetBW von Ende 2027 spricht."
+    ],
+    [
+     "Technische Detailanalysen",
+     "Die Welt befragt zwei Universitätsprofessoren zu Vor- und Nachteilen von Hybridmasten, während andere Medien die technische Umsetzung nur kurz erwähnen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Die Übertragungsnetzbetreiber Amprion und TransnetBW sowie Bundesnetzagentur-Präsident Klaus Müller",
+    "was": "Symbolische Inbetriebnahme der 340 Kilometer langen Gleichstromleitung Ultranet",
+    "wann": "4. Dezember 2026",
+    "wo": "Meerbusch (Nordrhein-Westfalen) bis Philippsburg (Baden-Württemberg)",
+    "wie": "Nutzung bestehender Wechselstrommasten als Hybridleitung für zusätzlichen Gleichstromtransport",
+    "warum": "Transport von Strom zwischen Norden und Süden zur Vermeidung von Netzengpässen laut Bundesnetzagentur",
+    "quellenlage": "Berichte stützen sich auf Bundesnetzagentur, Betreiberunternehmen, Statistisches Bundesamt und Wissenschaftler"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Am 4. Dezember 2026 ist die 340 Kilometer lange Gleichstromleitung Ultranet symbolisch in Betrieb genommen worden. Die Trasse verläuft zwischen Meerbusch-Osterath in Nordrhein-Westfalen und Philippsburg in Baden-Württemberg. Sie ist das erste von insgesamt vier großen Gleichstromprojekten in Deutschland, das fertiggestellt wurde. Verantwortlich für die Errichtung und den Betrieb der Hochspannungsleitung sind die Übertragungsnetzbetreiber Amprion und TransnetBW.",
+      "Die neue Leitung soll künftig Strom zwischen dem Westen beziehungsweise Norden und den industriellen Zentren im Südwesten transportieren. Im Gegensatz zu den drei anderen geplanten Gleichstromprojekten führt Ultranet den Strom nicht durch Erdkabel unter der Erde. Das Vorhaben nutzt stattdessen bereits bestehende Freileitungsmasten, die für die zusätzliche Technik umgerüstet wurden. Auf diesen Masten verlaufen nun sowohl Leitungen für Drehstrom als auch Kabel für Gleichstrom. Die Betreiber bezeichnen diese kombinierte Leitungsführung als Hybridleitung.",
+      "Zum Auftakt wurde am Standort in Meerbusch eine Konverterstation zum ersten Mal in Betrieb genommen. An beiden Endpunkten der Trasse stehen solche technischen Anlagen, um den Strom zwischen Wechselstrom und Gleichstrom umzuwandeln. In Philippsburg befindet sich die südliche Konverterstation auf dem Areal des früheren Kernkraftwerks. Während der Auftaktveranstaltung floss der erste Strom über die neu geschaltete Verbindung zwischen beiden Bundesländern."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Die Trasse durchquert auf ihrer Gesamtlänge von 340 Kilometern vier deutsche Bundesländer. Der erste Abschnitt führt über 90 Kilometer durch Nordrhein-Westfalen, woran sich rund 90 Kilometer in Rheinland-Pfalz anschließen. Mit 123 Kilometern liegt der längste Teil der Strecke auf hessischem Gebiet, bevor die letzten 45 Kilometer durch Baden-Württemberg verlaufen. Die Leitung besitzt nach Angaben von Deutscher Welle eine Kapazität zur Übertragung von bis zu 2000 Megawatt Leistung. Die Gesamtkosten für das Bauvorhaben beziffern die Betreiber auf rund 2,4 Milliarden Euro.",
+      "Die reine Umrüstung der Trasse dauerte nach Angaben der Welt knapp zwei Jahre. Ein Großteil der bereits vorhandenen Masten konnte weiter genutzt werden, während einzelne Konstruktionen erhöht oder ausgetauscht werden mussten. Martin Braun vom Fraunhofer-Institut für Energiewirtschaft und Energiesystemtechnik bezeichnete die parallele Führung beider Stromsysteme auf denselben Masten als weltweite Pionierleistung in dieser Leistungsklasse. Die Kombination stellt hohe Anforderungen an die elektrische Isolation sowie an die Beherrschung gegenseitiger Störungen. Gleichstrom bietet bei weiten Distanzen den physikalischen Vorteil, dass auf dem Transportweg weniger Energie verloren geht als bei Wechselstrom.",
+      "Die Inbetriebnahme der Leitung fällt zeitlich mit neuen Erhebungen zur Stromproduktion in Deutschland zusammen. Nach Angaben des Statistischen Bundesamtes stammten im dritten Quartal 2026 insgesamt 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Energiequellen. Mit einem Anteil von 28,3 Prozent blieb Windkraft der wichtigste Energieträger vor der Photovoltaik mit 26,4 Prozent. Die Stromproduktion aus Kohlekraftwerken stieg im Vergleich zum Vorjahresquartal um 15,8 Prozent und belegte mit 21,3 Prozent den dritten Platz. Im grenzüberschreitenden Handel verzeichnete Deutschland im dritten Quartal einen Exportüberschuss von 1,2 Milliarden Kilowattstunden."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Das deutsche Übertragungsnetz war historisch darauf ausgelegt, Strom nahe den großen Industriezentren zu erzeugen. Durch die Energiewende und den Zubau von Windenergieanlagen verlagerte sich die Erzeugung jedoch zunehmend in die nördlichen Regionen. Mit der Abschaltung der letzten süddeutschen Atomkraftwerke Isar 2 und Neckarwestheim 2 im April 2023 verstärkte sich das regionale Versorgungsgefälle weiter. In den 2010er Jahren wichen ungesteuerte Stromflüsse aus dem Norden zeitweise über Netze in Polen und Tschechien nach Süddeutschland aus. Nachdem beide Nachbarländer diese Ausweichrouten in den Jahren 2016 und 2017 sperrten, staute sich der Strom vermehrt innerhalb Deutschlands.",
+      "An windreichen Tagen stoßen bestehende Wechselstromleitungen häufig an ihre Belastungsgrenzen. Im Jahr 2025 mussten laut Welt rund 6,6 Terawattstunden Windstrom abgeregelt werden, weil die Netze den Transport nicht bewältigen konnten. Die Gesamtkosten für das sogenannte Netzengpassmanagement beliefen sich im Jahr 2025 auf 3,07 Milliarden Euro. Im Wechselstromnetz verteilt sich Elektrizität ungesteuert nach physikalischen Gesetzmäßigkeiten auf vorhandene Leitungen. Eine steuerbare Gleichstromverbindung wie Ultranet ermöglicht es Netzbetreibern dagegen, die übertragene Leistung gezielt einzustellen."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Das deutsche Stromnetz gliedert sich in verschiedene Spannungsebenen und Aufgabengebiete. Höchstspannungsleitungen bilden das sogenannte Übertragungsnetz, das als großräumiges Transportsystem über weite Strecken dient. An Übergabestationen wird der transportierte Strom in regionale Verteilnetze mit niedrigeren Spannungen weitergeleitet. Diese Verteilnetze beliefern schließlich private Haushalte sowie Industrie- und Gewerbebetriebe mit elektrischer Energie. Gleichstrom eignet sich besonders für den überregionalen Transport großer Strommengen, da geringere Leitungsverluste entstehen.",
+      "Um drohende Überlastungen im Netz abzuwenden, nutzen Netzbetreiber das Verfahren des sogenannten Redispatch. Wenn an einem Netzabschnitt ein Engpass droht, ordnen die Betreiber an, dass Kraftwerke vor dem Engpass ihre Einspeisung drosseln. Gleichzeitig müssen Kraftwerke hinter dem Engpass ihre Stromproduktion im gleichen Umfang hochfahren. Für diese verordneten Eingriffe und den damit verbundenen Mehraufwand erhalten die Kraftwerksbetreiber finanzielle Entschädigungen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Klaus Müller, der Präsident der Bundesnetzagentur, bezeichnete Ultranet als wichtigen Meilenstein für die Energiewende. Er betonte, dass durch die verbesserte Nord-Süd-Verbindung die Häufigkeit und die Kosten teurer Netzeingriffe spürbar sinken dürften. Der Betreiber Amprion teilte in einer Prognose mit, dass Ultranet zusammen mit der Trasse A-Nord die jährlichen Kosten für das Engpassmanagement um rund 700 Millionen Euro reduzieren könnte. Martin Braun vom Fraunhofer-Institut erklärte, die Erfahrungen aus dem Betrieb würden helfen, künftige Vorhaben im Netzausbau kosteneffizient zu gestalten.",
+      "Fachleute und betroffene Kommunen brachten auch Einwände und Bedenken vor. Christian Rehtanz von der Technischen Universität Dortmund erklärte, die Umrüstung bestehender Leitungen sei kein Allheilmittel, da neue Trassen in vielen Fällen mehr Kapazität böten. In Rheinland-Pfalz forderten mehrere Kommunen größere Abstände der Masten zu Siedlungsgebieten, akzeptierten die Pläne laut SWR jedoch zur Vermeidung weiterer Verzögerungen. In Hessen unterstützt eine Gruppe von Städten, Gemeinden und Landkreisen eine Klage vor Gericht gegen den Planfeststellungsbeschluss der Trasse."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Leitung befindet sich nach dem symbolischen Start noch nicht im regulären Dauerbetrieb. Zum Beginn des Regelbetriebs machen die Berichte unterschiedliche Angaben: Die Tagesschau nennt den kommenden Sommer, während der Betreiber TransnetBW laut SWR das Ende des Jahres 2027 als Ziel angibt. Ende Februar 2027 verhandelt das Bundesverwaltungsgericht über die Klage der hessischen Kommunen und Initiativen. Welchen Einfluss diese gerichtliche Entscheidung auf den weiteren Betrieb der Trasse haben wird, ist derzeit noch offen.",
+      "Die vollständige Wirkung von Ultranet entfaltet sich erst mit der Fertigstellung weiterer geplanter Leitungen. Die rund 300 Kilometer lange Gleichstromleitung A-Nord soll Emden in Niedersachsen mit Meerbusch in Nordrhein-Westfalen verbinden und ist nach übereinstimmenden Angaben der Berichte für 2027 geplant. Die beiden anderen Erdkabelprojekte SuedOstLink und SuedLink sollen nach Angaben der Welt bis 2027 beziehungsweise Ende 2028 folgen, weitere Nord-Süd-Trassen sind für die 2030er Jahre geplant."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2015",
+     "Die Bundesregierung beschließt gesetzlich den Vorrang für Erdkabel bei neuen Gleichstromtrassen."
+    ],
+    [
+     "2016–2017",
+     "Polen und Tschechien riegeln ihre Netze gegen ungesteuerte Stromflüsse aus Deutschland ab."
+    ],
+    [
+     "April 2023",
+     "Die letzten Atomkraftwerke in Süddeutschland werden endgültig vom Netz genommen."
+    ],
+    [
+     "2025",
+     "Das Management von Netzengpässen verursacht laut Welt Kosten von 3,07 Milliarden Euro."
+    ],
+    [
+     "4. Dezember 2026",
+     "Ultranet wird zwischen Meerbusch-Osterath und Philippsburg symbolisch in Betrieb genommen."
+    ],
+    [
+     "Ende Februar 2027",
+     "Das Bundesverwaltungsgericht verhandelt über Klagen hessischer Kommunen gegen die Trasse."
+    ],
+    [
+     "Sommer bis Ende 2027",
+     "Je nach Quellenangabe soll Ultranet den regulären Dauerbetrieb aufnehmen."
+    ],
+    [
+     "2027",
+     "Die nördliche Anschlussleitung A-Nord zwischen Emden und Meerbusch soll planmäßig fertiggestellt werden."
+    ],
+    [
+     "Ende 2028",
+     "Die Erdkabelleitung SuedLink soll laut Welt als viertes Großprojekt fertiggestellt werden."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Klaus Müller Bundesnetzagentur",
+     "bildunterschrift": "Klaus Müller, Präsident der Bundesnetzagentur, bewertete die Inbetriebnahme der Leitung als wichtigen Schritt für die Energiewende."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bundesnetzagentur Bonn",
+     "bildunterschrift": "Die Bundesnetzagentur mit Hauptsitz in Bonn genehmigt Trassenverläufe und überwacht das deutsche Stromnetz."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Philippsburg Nuclear Power Plant",
+     "bildunterschrift": "Am Standort des ehemaligen Kernkraftwerks Philippsburg in Baden-Württemberg endet die 340 Kilometer lange Ultranet-Trasse."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "High-voltage pylon",
+     "bildunterschrift": "Bei Ultranet wurden vorhandene Masten umgerüstet, um Gleich- und Wechselstrom gemeinsam zu leiten."
+    }
+   ],
+   "ort": {
+    "name": "Meerbusch, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Der angebliche Widerspruch bei der Fertigstellung von A-Nord wurde aufgelöst, da das 'kommende Jahr' (aus Sicht des Berichtsdatums Dezember 2026) und das Jahr 2027 denselben Zeitraum bezeichnen.",
+    "Die geplante Fertigstellung von A-Nord im Jahr 2027 wurde aus 'unklar' entfernt und unter 'einig' aufgenommen.",
+    "Der letzte Absatz unter 'Wie geht es weiter?' und der Zeitleisteneintrag zu A-Nord wurden entsprechend harmonisiert."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Gleichstrom",
+      "Strom, der immer in dieselbe Richtung fließt. Er lässt sich über weite Strecken transportieren, ohne dass viel Energie verloren geht."
+     ],
+     [
+      "Redispatch",
+      "Ein Eingriff der Netzbetreiber zur Vermeidung von Engpässen. Kraftwerke vor dem Engpass drosseln ihre Leistung, während andere dahinter hochgefahren werden."
+     ],
+     [
+      "Hybridleitung",
+      "Eine Stromleitung, bei der Wechselstrom und Gleichstrom gemeinsam auf denselben Masten geführt werden."
+     ]
+    ],
+    "fragen": [
+     "Warum nutzen Betreiber bei Ultranet bestehende Freileitungsmasten, während andere Projekte komplett unterirdisch als Erdkabel geplant sind?",
+     "Welche Vor- und Nachteile entstehen für Anwohnerinnen und Anwohner, wenn alte Strommasten weitergenutzt und aufgerüstet werden?",
+     "Warum ist der Ausbau des Übertragungsnetzes so eng mit der Erzeugung von Wind- und Solarenergie verknüpft?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie lang ist die Gleichstromleitung Ultranet?",
+      "optionen": [
+       "340 Kilometer",
+       "700 Kilometer",
+       "123 Kilometer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Alle Berichte bestätigen übereinstimmend eine Gesamtlänge der Trasse von 340 Kilometern."
+     },
+     {
+      "frage": "Was ist eine bauliche Besonderheit der Ultranet-Leitung im Vergleich zu den anderen drei großen Trassen?",
+      "optionen": [
+       "Sie verläuft vollständig in einem Tunnel unter der Elbe.",
+       "Sie nutzt bestehende Freileitungsmasten gemeinsam mit Wechselstromleitungen.",
+       "Sie transportiert Strom ausschließlich über unterirdische Erdkabel."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ultranet führt als Hybridleitung Gleichstrom und Wechselstrom gemeinsam auf bereits existierenden Freileitungsmasten."
+     },
+     {
+      "frage": "Wie hoch war der Anteil erneuerbarer Energien an der deutschen Stromerzeugung im dritten Quartal 2026?",
+      "optionen": [
+       "28,3 Prozent",
+       "50,0 Prozent",
+       "65,4 Prozent"
+      ],
+      "richtig": 2,
+      "erklaerung": "Nach amtlichen Angaben des Statistischen Bundesamtes lag der Anteil im dritten Quartal 2026 bei 65,4 Prozent."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In Deutschland ist eine neue, 340 Kilometer lange Stromleitung namens Ultranet gestartet. Sie soll viel Strom aus erneuerbaren Energien von West- nach Süddeutschland bringen.",
+    "absaetze": [
+     "Die neue Stromleitung Ultranet verbindet Meerbusch in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg. Sie ist das erste von vier großen neuen Leitungsprojekten in Deutschland, das fertig gebaut wurde. Die Trasse kann bis zu 2000 Megawatt Strom transportieren und hat rund 2,4 Milliarden Euro gekostet.",
+     "Das Besondere an Ultranet ist die Bauweise: Es wurden keine neuen Masten gebaut und keine Erdkabel vergraben. Stattdessen nutzen die Betreiber bereits vorhandene Strommasten. Auf diesen Masten laufen nun normaler Wechselstrom und Gleichstrom gemeinsam nebeneinander. Fachleute nennen das eine Hybridleitung.",
+     "Durch die Leitung soll vor allem Windstrom dorthin gebracht werden, wo viele große Fabriken stehen. Weil bisher Leitungen fehlten, mussten Windräder an stürmischen Tagen oft abgeschaltet werden, um das Netz nicht zu überlasten. Das kostete viel Geld. Mit der neuen Leitung sollen solche Probleme seltener werden.",
+     "Der Start am 4. Dezember 2026 war zunächst symbolisch. Der normale Dauerbetrieb beginnt erst im Laufe des Jahres 2027. Zudem gibt es noch Streit um den genauen Verlauf: Ein Verein und mehrere hessische Gemeinden haben gegen die Pläne geklagt. Das Gericht verhandelt darüber Ende Februar 2027."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die neue Gleichstromleitung Ultranet zwischen Nordrhein-Westfalen und Baden-Württemberg ist symbolisch gestartet.",
+     "Die dreihundertvierzig Kilometer lange Trasse kostete laut Betreibern rund zwei Komma vier Milliarden Euro.",
+     "Sie soll künftig große Mengen erneuerbaren Strom in den Süden transportieren.",
+     "Der reguläre Betrieb der Leitung ist für das Jahr zweitausendsiebenundzwanzig geplant."
+    ],
+    "lang": [
+     "Zwischen Nordrhein-Westfalen und Baden-Württemberg ist die neue Gleichstromleitung Ultranet symbolisch in Betrieb gegangen.",
+     "Die Trasse verbindet Meerbusch bei Düsseldorf mit Philippsburg bei Karlsruhe.",
+     "Am vierten Dezember floss dort der erste Strom über die umgerüsteten Masten.",
+     "Die Netzbetreiber Amprion und TransnetBW beziffern die Gesamtkosten auf rund zwei Komma vier Milliarden Euro.",
+     "Nach Angaben der Betreiber kann die Hybridleitung bis zu zweitausend Megawatt Strom übertragen.",
+     "Der Präsident der Bundesnetzagentur Klaus Müller sprach von einem Meilenstein für die Energiewende.",
+     "Mehrere hessische Kommunen klagen allerdings vor Gericht gegen den genauen Trassenverlauf.",
+     "Die Trasse soll künftig Windenergie aus dem Norden in den industriellen Süden leiten.",
+     "Der reguläre Dauerbetrieb soll nach unterschiedlichen Betreiberangaben im Sommer oder Ende zweitausendsiebenundzwanzig starten."
+    ],
+    "einfach": [
+     "In Deutschland gibt es eine neue, große Stromleitung namens Ultranet.",
+     "Sie verbindet Nordrhein-Westfalen mit Baden-Württemberg über dreihundertvierzig Kilometer.",
+     "Die Leitung transportiert Strom aus Windkraft und Sonne in den Süden.",
+     "Für den Bau nutzten die Firmen bereits vorhandene Strommasten.",
+     "Das spart viel Zeit und verbraucht weniger neue Flächen.",
+     "Richtig Strom durchleiten soll die Trasse ab dem Jahr zweitausendsiebenundzwanzig."
+    ]
+   },
+   "kurz": [
+    "Gleichstromleitung Ultranet zwischen Meerbusch und Philippsburg symbolisch in Betrieb genommen.",
+    "Trasse nutzt bestehende Freileitungsmasten und überträgt bis zu 2000 Megawatt.",
+    "Bundesnetzagentur erwartet spürbar sinkende Kosten für Eingriffe in das Stromnetz.",
+    "Regulärer Betrieb und Gerichtsentscheidung über Trassenführung stehen für 2027 an."
+   ],
+   "fakten": [
+    [
+     "Länge der Trasse Ultranet",
+     "340 Kilometer"
+    ],
+    [
+     "Übertragungsleistung",
+     "bis zu 2000 Megawatt"
+    ],
+    [
+     "Gesamtkosten laut Betreibern",
+     "rund 2,4 Milliarden Euro"
+    ],
+    [
+     "Anteil erneuerbarer Energien (Q3 2026)",
+     "65,4 Prozent"
+    ],
+    [
+     "Windkraft-Anteil an Stromerzeugung (Q3 2026)",
+     "28,3 Prozent"
+    ],
+    [
+     "Verhandlung vor Bundesverwaltungsgericht",
+     "Ende Februar 2027"
+    ]
+   ],
+   "dossier": {
+    "slug": "stromnetzausbau",
+    "titel": "Ausbau der Stromnetze und Energiewende"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Meerbusch, Deutschland",
+    "lat": 51.265,
+    "lon": 6.676
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
   {
    "id": "unfall-atomzentrum-sarow",
    "rubrik": "Welt",
@@ -2991,7 +5051,7 @@
      "l": 19.2,
      "s": [
       0.25,
-      4.0,
+      4,
       6.87,
       10.63,
       12.84,
@@ -3004,7 +5064,7 @@
      "l": 15.08,
      "s": [
       0.25,
-      11.0
+      11
      ]
     },
     {
@@ -3037,7 +5097,7 @@
      "l": 57.12,
      "s": [
       0.25,
-      8.0,
+      8,
       16.58,
       23.78,
       32.21,
