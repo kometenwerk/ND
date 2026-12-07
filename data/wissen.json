@@ -1,6 +1,91 @@
 {
- "stand": "2026-12-06T19:14:45.618Z",
+ "stand": "2026-12-07T11:26:32.022Z",
  "stuecke": [
+  {
+   "id": "wie-entsteht-eigentlich-ein-echo",
+   "zeit": "2026-12-07T11:28:52.774Z",
+   "bereich": "Sprache und Kultur",
+   "titel": "Wie entsteht eigentlich ein Echo?",
+   "vorspann": "Ein Echo entsteht, wenn Schallwellen von Flächen reflektiert werden und verzögert ankommen. Das menschliche Gehör kann solche Reflexionen als getrennten Ton wahrnehmen.",
+   "artikel": [
+    {
+     "ueberschrift": "Worum es geht",
+     "absaetze": [
+      "Ein Echo oder Widerhall entsteht, wenn die Reflexionen einer Schallwelle stark genug verzögert sind. Dadurch nehmen Menschen sie als ein separates Hörereignis wahr. Dies unterscheidet das Echo klar von einem Nachhall. Konzentrierte und starke späte Reflexionen sind als getrennte Echos zu hören. Der Begriff leitet sich von einer gleichnamigen mythologischen Figur her.",
+      "Das altgriechische Wort ĕchē bedeutet Schall. Ein einzelnes separat wahrgenommenes Echo hat genau dieselbe Tonhöhe wie das Original. Die Tonstärke ist jedoch immer geringer als bei der Ursprungsschallquelle. Menschen nutzen Echos mit dem Gehör, um Raumgrößen und Entfernungen einzuschätzen. Dabei sind Reflexionen von großer Bedeutung."
+     ]
+    },
+    {
+     "ueberschrift": "So funktioniert es",
+     "absaetze": [
+      "Die Verzögerungen, die ein reflektierter Schall aufweisen muss, nennt man Echoschwelle oder Echowahrnehmungsschwelle. Diese Schwelle ist stark abhängig von der Charakteristik des Schalls und dem Pegel der Reflexionen. Sie kann zwischen zwanzig Millisekunden und mehreren Sekunden liegen. Unterhalb dieser Schwelle nehmen Menschen Reflexionen lediglich als Nachhall war.",
+      "Echos sind besonders leicht wahrnehmbar, wenn es nur eine oder wenige reflektierende Flächen gibt. Dazu gehören Brücken oder Felswände. Bei einer Vielzahl von Flächen entsteht durch die Dichte der Diffusität eher ein Nachhall. In der Tontechnik sind starke Reflexionen im Tonstudio meist unerwünscht. Daher werden Studios oft mit speziellen Materialien ausgekleidet, die den Schall absorbieren."
+     ]
+    },
+    {
+     "ueberschrift": "Woher wir das wissen",
+     "absaetze": [
+      "Unter Ortung versteht man die Bestimmung des Ortes von Hindernissen durch aktives Aussenden von Wellenpaketen. Da die Schallgeschwindigkeit in Medien konstant ist, lässt sich aus der Laufzeit die Entfernung schätzen. Mehrere Tiergruppen haben im Laufe der Zeit Echoortungssysteme entwickelt. Ein bekanntes Beispiel dafür sind Fledermäuse, die so in der Nacht Beute jagen.",
+      "Auch blinde Menschen können die Echoortung nutzen, um sich in ihrer Umgebung zu orientieren. Sie schnalzen dazu mit der Zunge und nutzen die Reflexionen als Sekundärsignale. In der Schiffahrt bestimmen Schiffe mit Echoloten die Wassertiefe. In der Medizin nutzt die Sonografie ebenfalls diese physikalischen Prinzipien."
+     ]
+    },
+    {
+     "ueberschrift": "Was noch offen ist",
+     "absaetze": [
+      "Der bereitgestellte Text enthält keine Angaben zu ungelösten Forschungsfragen bezüglich des Echos."
+     ]
+    }
+   ],
+   "fakten": [
+    [
+     "Echoschwelle bei Klicks",
+     "20 ms"
+    ]
+   ],
+   "begriffe": [
+    [
+     "Echo",
+     "Ein verzögerter Schall, der als separates Hörereignis wahrgenommen wird."
+    ],
+    [
+     "Echolot",
+     "Ein technisches Gerät zur Bestimmung von Wassertiefen durch Schallreflexionen."
+    ]
+   ],
+   "quiz": [
+    {
+     "frage": "Wodurch unterscheidet sich die Tonhöhe eines Echos vom Original?",
+     "optionen": [
+      "Sie ist höher.",
+      "Sie ist exakt dieselbe.",
+      "Sie ist tiefer."
+     ],
+     "richtig": 1,
+     "erklaerung": "Ein einzelnes separat wahrgenommenes Echo hat laut Artikel dieselbe Tonhöhe wie das Original."
+    }
+   ],
+   "video": [
+    "Ein Echo entsteht durch stark verzögerte Reflexionen von Schallwellen.",
+    "Der Begriff leitet sich von einer altgriechischen Sagengestalt ab.",
+    "Die Tonhöhe eines Echos ist genau dieselbe wie beim Original.",
+    "Die Tonstärke ist jedoch immer leiser als das Ursprungssignal.",
+    "Ab einer gewissen Verzögerung spricht die Physik von der Echoschwelle.",
+    "Fledermäuse nutzen die Echoortung, um im Dunkeln zu jagen.",
+    "Auch Schiffe verwenden Echolote zur Bestimmung der Wassertiefe.",
+    "In Tonstudios werden Echos durch Dämmstoffe absichtlich verhindert."
+   ],
+   "bild": {
+    "art": "symbol",
+    "suchbegriff": "Echo",
+    "bildunterschrift": "Schallwellen können an Felswänden reflektiert werden und ein Echo erzeugen."
+   },
+   "quelle": {
+    "titel": "Echo",
+    "url": "https://de.wikipedia.org/wiki/Echo",
+    "lizenz": "CC BY-SA 4.0"
+   },
+   "woerter": 308
+  },
   {
    "id": "wie-lebten-gladiatoren-im-alten-rom-wirklich",
    "zeit": "2026-12-06T19:25:37.734Z",
@@ -6550,116 +6635,6 @@
     "art": "symbol",
     "hinweis": "Bild aus der Wikipedia",
     "bildunterschrift": "Kiemen sind Atmungsorgane bei vielen Wassertieren."
-   }
-  },
-  {
-   "id": "wie-entsteht-eigentlich-gaensehaut",
-   "zeit": "2026-10-24T07:32:29.212Z",
-   "bereich": "Körper und Gesundheit",
-   "titel": "Wie entsteht eigentlich Gänsehaut?",
-   "vorspann": "Manchmal stellen sich unsere Haare auf und die Haut zeigt kleine Erhebungen. Dies ähnelt dem Anblick einer gerupften Gans.",
-   "artikel": [
-    {
-     "ueberschrift": "Worum es geht",
-     "absaetze": [
-      "Als Gänsehaut bezeichnet man das typische Bild von aufgerichteter Körperbehaarung. Dabei entstehen kleine Erhebungen der Hautoberfläche vor allem an Armen und Beinen. Der medizinische Fachbegriff dafür lautet Piloerektion oder Piloarrektion. Auf Latein nennt man es cutis anserina. Teilweise verwendet man auch die Bezeichnungen Hühnerhaut oder Hinkelshaut. In Wien und Umgebung sagt man dazu Ganslhaut. Andere Länder nutzen ebenfalls Vergleiche mit Gänse- oder Hühnerfedern.",
-      "Das Phänomen tritt bei Kälte, Angst oder Erregung auf. Es kann auch entstehen, wenn man von einem positiven Moment berührt ist. Dazu gehören emotionale Erlebnisse wie ein Musikstück oder eine jubelnde Menschenmenge. Zudem kann Gänsehaut im Rahmen der Totenstarre entstehen. An generell unbehaarten Hautflächen wie Fußsohlen und Handflächen kann keine Gänsehaut entstehen. Regionen mit minimaler Behaarung zeigen diese Reaktion jedoch durchaus."
-     ]
-    },
-    {
-     "ueberschrift": "So funktioniert es",
-     "absaetze": [
-      "Bei Kälte, Angst oder Erregung kommt es zu einer Kontraktion des Haarbalgmuskels. Dieser Muskel heißt auf Latein Musculus arrector pili. Das vegetative Nervensystem steuert diesen Vorgang. Durch die Muskelbewegung erhebt sich der Haarfollikel über die Hautoberfläche und das Haar richtet sich auf.",
-      "Dieser Vorgang dient der Einschließung von mehr Luft zwischen den Haaren. Bei der Totenstarre ist die Ursache eine erhaltene Erregbarkeit der Musculi arrectores pilorum."
-     ]
-    },
-    {
-     "ueberschrift": "Was noch offen ist",
-     "absaetze": [
-      "Die genaue Ursache für das Entstehen einer Gänsehaut beim Menschen ist bis heute nicht vollständig geklärt."
-     ]
-    }
-   ],
-   "fakten": [
-    [
-     "Medizinischer Fachbegriff",
-     "Piloerektion"
-    ]
-   ],
-   "begriffe": [
-    [
-     "Piloerektion",
-     "Das Aufrichten der Haare und Entstehen kleiner Hauterhebungen durch Muskeln."
-    ],
-    [
-     "Vegetatives Nervensystem",
-     "Ein Teil des Nervensystems, der unbewusste Körperfunktionen steuert."
-    ]
-   ],
-   "quiz": [
-    {
-     "frage": "Wann entsteht keine Gänsehaut?",
-     "optionen": [
-      "Auf den Fußsohlen",
-      "Bei Kälte",
-      "Bei Angst"
-     ],
-     "richtig": 0,
-     "erklaerung": "An generell unbehaarten Hautflächen wie Fußsohlen kann keine Gänsehaut entstehen."
-    }
-   ],
-   "video": [
-    "Manchmal sehen wir kleine Erhebungen auf unserer Haut.",
-    "Diesen Zustand nennt man Gänsehaut oder Hühnerhaut.",
-    "Mediziner sprechen von einer Piloerektion.",
-    "Auslöser sind Kälte, Angst oder Erregung.",
-    "Auch schöne Musik kann Gänsehaut auslösen.",
-    "Ein Muskel unter der Haut zieht sich dabei zusammen.",
-    "Dadurch richten sich die Haare auf.",
-    "Die Ursache ist bis heute nicht vollständig geklärt."
-   ],
-   "bild": {
-    "art": "symbol",
-    "suchbegriff": "Gänsehaut",
-    "bildunterschrift": "Eine Gänsehaut zeigt sich durch kleine Erhebungen auf der Haut."
-   },
-   "quelle": {
-    "titel": "Gänsehaut",
-    "url": "https://de.wikipedia.org/wiki/G%C3%A4nsehaut",
-    "lizenz": "CC BY-SA 4.0"
-   },
-   "woerter": 206,
-   "bildInfos": [
-    {
-     "titel": "Gaensehaut.jpg",
-     "beschreibung": "Goose bumps, goose pimples, goose flesh",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gaensehaut.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gaensehaut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Gaensehaut.jpg",
-     "urheber": "Ralf Roletschek",
-     "lizenz": "GFDL 1.2",
-     "lizenzUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "artikel": "Gänsehaut",
-     "sprache": "de",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "Eine Gänsehaut zeigt sich durch kleine Erhebungen auf der Haut."
-    }
-   ],
-   "bildInfo": {
-    "titel": "Gaensehaut.jpg",
-    "beschreibung": "Goose bumps, goose pimples, goose flesh",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gaensehaut.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gaensehaut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Gaensehaut.jpg",
-    "urheber": "Ralf Roletschek",
-    "lizenz": "GFDL 1.2",
-    "lizenzUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "artikel": "Gänsehaut",
-    "sprache": "de",
-    "art": "symbol",
-    "hinweis": "Bild aus der Wikipedia",
-    "bildunterschrift": "Eine Gänsehaut zeigt sich durch kleine Erhebungen auf der Haut."
    }
   }
  ]
