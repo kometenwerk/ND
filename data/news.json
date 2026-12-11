@@ -1,9 +1,6 @@
 {
- "stand": "2026-12-10T17:59:23.307Z",
+ "stand": "2026-12-11T09:09:05.897Z",
  "gepusht": [
-  "csu-parteitag-merz-aigner",
-  "audi-us-werk-georgia",
-  "brasilien-stichwahl-praesident",
   "machado-rueckkehr-venezuela",
   "zugunglueck-spanien",
   "volkswagen-milliardenverlust",
@@ -80,17 +77,23 @@
   "cdu-kandidat-sachsen-anhalt",
   "formel-1-saisonfinale-abudhabi",
   "siegmund-ministerpraesident-sachsen-anhalt",
-  "12-uhr-regel-tankstellen-abschaffung"
+  "12-uhr-regel-tankstellen-abschaffung",
+  "machtwechsel-israel",
+  "cdu-ausschlussverfahren-mohring",
+  "wirecard-prozess-strafmassforderung"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
  "notified": [
   "siegmund-ministerpraesident-sachsen-anhalt",
-  "12-uhr-regel-tankstellen-abschaffung"
+  "12-uhr-regel-tankstellen-abschaffung",
+  "machtwechsel-israel",
+  "cdu-ausschlussverfahren-mohring",
+  "wirecard-prozess-strafmassforderung"
  ],
  "wetter": {
-  "stand": "2026-12-10T17:59:23.307Z",
-  "morgenTag": "Freitag",
+  "stand": "2026-12-11T09:09:05.897Z",
+  "morgenTag": "Samstag",
   "orte": [
    {
     "name": "Hamburg",
@@ -98,65 +101,52 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 6,
-     "code": 61,
-     "gefuehlt": 2,
-     "wind": 18,
-     "windAus": 20,
-     "feuchte": 89,
-     "druck": 991,
-     "niederschlag": 0.3,
-     "tag": 0
+     "grad": 4,
+     "code": 2,
+     "gefuehlt": 0,
+     "wind": 14,
+     "windAus": 265,
+     "feuchte": 90,
+     "druck": 999,
+     "niederschlag": 0,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
-     "code": 80,
-     "max": 10,
-     "min": 3,
-     "regen": 100,
-     "menge": 18.8,
-     "wind": 24,
-     "windAus": 283,
-     "uv": 0.1,
-     "auf": "08:24",
-     "unter": "16:00"
-    },
-    "morgen": {
      "datum": "2026-12-11",
      "code": 80,
      "max": 6,
-     "min": 0,
-     "regen": 90,
-     "menge": 2.3,
-     "wind": 18,
-     "windAus": 303,
+     "min": 1,
+     "regen": 80,
+     "menge": 1.9,
+     "wind": 17,
+     "windAus": 300,
      "uv": 0.9,
      "auf": "08:26",
      "unter": "16:00"
     },
+    "morgen": {
+     "datum": "2026-12-12",
+     "code": 71,
+     "max": 5,
+     "min": 0,
+     "regen": 48,
+     "menge": 2.6,
+     "wind": 12,
+     "windAus": 261,
+     "uv": 0.6,
+     "auf": "08:27",
+     "unter": "16:00"
+    },
     "tage": [
-     {
-      "datum": "2026-12-10",
-      "code": 80,
-      "max": 10,
-      "min": 3,
-      "regen": 100,
-      "menge": 18.8,
-      "wind": 24,
-      "windAus": 283,
-      "uv": 0.1,
-      "auf": "08:24",
-      "unter": "16:00"
-     },
      {
       "datum": "2026-12-11",
       "code": 80,
       "max": 6,
-      "min": 0,
-      "regen": 90,
-      "menge": 2.3,
-      "wind": 18,
-      "windAus": 303,
+      "min": 1,
+      "regen": 80,
+      "menge": 1.9,
+      "wind": 17,
+      "windAus": 300,
       "uv": 0.9,
       "auf": "08:26",
       "unter": "16:00"
@@ -164,38 +154,38 @@
      {
       "datum": "2026-12-12",
       "code": 71,
-      "max": 4,
-      "min": -1,
-      "regen": 40,
-      "menge": 1.6,
-      "wind": 11,
-      "windAus": 283,
+      "max": 5,
+      "min": 0,
+      "regen": 48,
+      "menge": 2.6,
+      "wind": 12,
+      "windAus": 261,
       "uv": 0.6,
       "auf": "08:27",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-13",
-      "code": 71,
-      "max": 0,
-      "min": -3,
-      "regen": 88,
-      "menge": 4.4,
-      "wind": 11,
-      "windAus": 80,
+      "code": 61,
+      "max": 8,
+      "min": 2,
+      "regen": 90,
+      "menge": 13.7,
+      "wind": 23,
+      "windAus": 261,
       "uv": 0.2,
       "auf": "08:28",
       "unter": "15:59"
      },
      {
       "datum": "2026-12-14",
-      "code": 71,
-      "max": 3,
-      "min": -3,
-      "regen": 60,
-      "menge": 4.7,
-      "wind": 9,
-      "windAus": 176,
+      "code": 61,
+      "max": 6,
+      "min": 2,
+      "regen": 53,
+      "menge": 7.5,
+      "wind": 7,
+      "windAus": 119,
       "uv": 0.9,
       "auf": "08:29",
       "unter": "16:00"
@@ -204,173 +194,186 @@
       "datum": "2026-12-15",
       "code": 61,
       "max": 11,
-      "min": 3,
-      "regen": 67,
-      "menge": 4.3,
-      "wind": 17,
-      "windAus": 241,
-      "uv": 0.7,
+      "min": 6,
+      "regen": 66,
+      "menge": 5,
+      "wind": 12,
+      "windAus": 244,
+      "uv": 0.2,
       "auf": "08:29",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-16",
-      "code": 3,
-      "max": 10,
-      "min": 8,
-      "regen": 41,
-      "menge": 0,
-      "wind": 17,
-      "windAus": 221,
-      "uv": 0.2,
+      "code": 61,
+      "max": 11,
+      "min": 6,
+      "regen": 46,
+      "menge": 0.9,
+      "wind": 12,
+      "windAus": 213,
+      "uv": 0.4,
       "auf": "08:30",
+      "unter": "16:00"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 3,
+      "max": 8,
+      "min": 4,
+      "regen": 51,
+      "menge": 0,
+      "wind": 16,
+      "windAus": 210,
+      "uv": 0.8,
+      "auf": "08:31",
       "unter": "16:00"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "19:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "21:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "22:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 18
-     },
-     {
-      "zeit": "06:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 38
-     },
-     {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 60
-     },
-     {
-      "zeit": "08:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 90
-     },
-     {
-      "zeit": "09:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 65
-     },
-     {
       "zeit": "10:00",
       "grad": 3,
       "code": 80,
-      "regen": 35
+      "regen": 28
      },
      {
       "zeit": "11:00",
       "grad": 5,
-      "code": 3,
-      "regen": 8
+      "code": 2,
+      "regen": 3
      },
      {
       "zeit": "12:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 3
+      "grad": 6,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 6,
-      "code": 2,
+      "code": 3,
       "regen": 5
      },
      {
       "zeit": "14:00",
       "grad": 6,
-      "code": 2,
-      "regen": 3
+      "code": 1,
+      "regen": 8
      },
      {
       "zeit": "15:00",
-      "grad": 5,
+      "grad": 6,
       "code": 1,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 4,
+      "grad": 5,
       "code": 1,
       "regen": 0
      },
      {
       "zeit": "17:00",
+      "grad": 4,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
       "grad": 3,
       "code": 1,
       "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 0,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 0,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 0,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 0,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 0,
+      "code": 71,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -380,279 +383,279 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 9,
-     "code": 80,
-     "gefuehlt": 5,
-     "wind": 16,
-     "windAus": 233,
-     "feuchte": 89,
-     "druck": 988,
-     "niederschlag": 0.1,
-     "tag": 0
+     "grad": 1,
+     "code": 61,
+     "gefuehlt": -3,
+     "wind": 12,
+     "windAus": 263,
+     "feuchte": 98,
+     "druck": 997,
+     "niederschlag": 0.3,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
+     "datum": "2026-12-11",
      "code": 80,
-     "max": 9,
-     "min": 5,
-     "regen": 100,
-     "menge": 9.3,
-     "wind": 19,
-     "windAus": 256,
-     "uv": 0.6,
-     "auf": "08:05",
+     "max": 4,
+     "min": 1,
+     "regen": 98,
+     "menge": 6.2,
+     "wind": 20,
+     "windAus": 300,
+     "uv": 0.3,
+     "auf": "08:06",
      "unter": "15:52"
     },
     "morgen": {
-     "datum": "2026-12-11",
-     "code": 80,
-     "max": 5,
+     "datum": "2026-12-12",
+     "code": 77,
+     "max": 4,
      "min": 0,
-     "regen": 90,
-     "menge": 3.8,
-     "wind": 20,
-     "windAus": 301,
-     "uv": 0.2,
-     "auf": "08:06",
+     "regen": 60,
+     "menge": 1.1,
+     "wind": 17,
+     "windAus": 284,
+     "uv": 1,
+     "auf": "08:07",
      "unter": "15:52"
     },
     "tage": [
      {
-      "datum": "2026-12-10",
-      "code": 80,
-      "max": 9,
-      "min": 5,
-      "regen": 100,
-      "menge": 9.3,
-      "wind": 19,
-      "windAus": 256,
-      "uv": 0.6,
-      "auf": "08:05",
-      "unter": "15:52"
-     },
-     {
       "datum": "2026-12-11",
       "code": 80,
-      "max": 5,
-      "min": 0,
-      "regen": 90,
-      "menge": 3.8,
+      "max": 4,
+      "min": 1,
+      "regen": 98,
+      "menge": 6.2,
       "wind": 20,
-      "windAus": 301,
-      "uv": 0.2,
+      "windAus": 300,
+      "uv": 0.3,
       "auf": "08:06",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-12",
       "code": 77,
-      "max": 1,
+      "max": 4,
       "min": 0,
-      "regen": 70,
-      "menge": 0.9,
-      "wind": 18,
-      "windAus": 290,
-      "uv": 0.9,
+      "regen": 60,
+      "menge": 1.1,
+      "wind": 17,
+      "windAus": 284,
+      "uv": 1,
       "auf": "08:07",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-13",
-      "code": 3,
-      "max": 0,
-      "min": -3,
-      "regen": 81,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 6,
-      "uv": 0.6,
+      "code": 80,
+      "max": 7,
+      "min": 1,
+      "regen": 89,
+      "menge": 10.5,
+      "wind": 23,
+      "windAus": 267,
+      "uv": 0.1,
       "auf": "08:08",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-14",
-      "code": 66,
-      "max": 0,
-      "min": -3,
-      "regen": 68,
-      "menge": 0.2,
-      "wind": 8,
-      "windAus": 261,
+      "code": 71,
+      "max": 2,
+      "min": 0,
+      "regen": 71,
+      "menge": 1.5,
+      "wind": 11,
+      "windAus": 56,
       "uv": 1,
       "auf": "08:09",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-15",
-      "code": 66,
-      "max": 9,
-      "min": 0,
-      "regen": 58,
-      "menge": 9,
-      "wind": 11,
-      "windAus": 220,
-      "uv": 1,
+      "code": 61,
+      "max": 11,
+      "min": 1,
+      "regen": 65,
+      "menge": 7.5,
+      "wind": 12,
+      "windAus": 219,
+      "uv": 1.1,
       "auf": "08:10",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 9,
-      "min": 6,
-      "regen": 39,
+      "max": 11,
+      "min": 5,
+      "regen": 33,
       "menge": 0,
-      "wind": 12,
-      "windAus": 218,
-      "uv": 0.2,
+      "wind": 13,
+      "windAus": 226,
+      "uv": 0.7,
       "auf": "08:11",
+      "unter": "15:52"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 3,
+      "max": 8,
+      "min": 4,
+      "regen": 37,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 192,
+      "uv": 1,
+      "auf": "08:12",
       "unter": "15:52"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 80
-     },
-     {
-      "zeit": "21:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "22:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 78
-     },
-     {
-      "zeit": "23:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "01:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "02:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 20
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 35
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "06:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 8
-     },
-     {
-      "zeit": "07:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 5
-     },
-     {
-      "zeit": "08:00",
-      "grad": 1,
-      "code": 1,
-      "regen": 10
-     },
-     {
-      "zeit": "09:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 20
-     },
-     {
       "zeit": "10:00",
       "grad": 1,
-      "code": 3,
-      "regen": 53
+      "code": 61,
+      "regen": 58
      },
      {
       "zeit": "11:00",
       "grad": 2,
       "code": 61,
-      "regen": 63
+      "regen": 78
      },
      {
       "zeit": "12:00",
       "grad": 2,
-      "code": 80,
-      "regen": 55
+      "code": 61,
+      "regen": 85
      },
      {
       "zeit": "13:00",
       "grad": 3,
-      "code": 3,
-      "regen": 38
+      "code": 80,
+      "regen": 60
      },
      {
       "zeit": "14:00",
       "grad": 3,
       "code": 3,
-      "regen": 48
+      "regen": 43
      },
      {
       "zeit": "15:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 30
+      "grad": 3,
+      "code": 80,
+      "regen": 48
      },
      {
       "zeit": "16:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 18
+      "grad": 3,
+      "code": 80,
+      "regen": 33
      },
      {
       "zeit": "17:00",
-      "grad": 4,
+      "grad": 3,
+      "code": 80,
+      "regen": 30
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
       "code": 3,
       "regen": 8
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "05:00",
+      "grad": 1,
+      "code": 51,
+      "regen": 13
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "08:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "09:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -662,118 +665,105 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 9,
+     "grad": 3,
      "code": 3,
-     "gefuehlt": 5,
+     "gefuehlt": -1,
      "wind": 16,
-     "windAus": 240,
-     "feuchte": 82,
-     "druck": 983,
+     "windAus": 264,
+     "feuchte": 79,
+     "druck": 991,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
+     "datum": "2026-12-11",
      "code": 80,
      "max": 9,
-     "min": 6,
+     "min": 2,
      "regen": 100,
-     "menge": 4.5,
-     "wind": 18,
-     "windAus": 241,
-     "uv": 0.3,
-     "auf": "08:03",
+     "menge": 4.1,
+     "wind": 23,
+     "windAus": 283,
+     "uv": 0.9,
+     "auf": "08:04",
      "unter": "16:02"
     },
     "morgen": {
-     "datum": "2026-12-11",
-     "code": 80,
-     "max": 8,
-     "min": 2,
-     "regen": 100,
-     "menge": 4.2,
-     "wind": 26,
-     "windAus": 282,
-     "uv": 0.8,
-     "auf": "08:04",
+     "datum": "2026-12-12",
+     "code": 71,
+     "max": 4,
+     "min": 0,
+     "regen": 60,
+     "menge": 1.1,
+     "wind": 15,
+     "windAus": 276,
+     "uv": 1.1,
+     "auf": "08:05",
      "unter": "16:02"
     },
     "tage": [
      {
-      "datum": "2026-12-10",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 100,
-      "menge": 4.5,
-      "wind": 18,
-      "windAus": 241,
-      "uv": 0.3,
-      "auf": "08:03",
-      "unter": "16:02"
-     },
-     {
       "datum": "2026-12-11",
       "code": 80,
-      "max": 8,
+      "max": 9,
       "min": 2,
       "regen": 100,
-      "menge": 4.2,
-      "wind": 26,
-      "windAus": 282,
-      "uv": 0.8,
+      "menge": 4.1,
+      "wind": 23,
+      "windAus": 283,
+      "uv": 0.9,
       "auf": "08:04",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-12",
-      "code": 80,
+      "code": 71,
       "max": 4,
       "min": 0,
-      "regen": 83,
-      "menge": 2.7,
-      "wind": 14,
+      "regen": 60,
+      "menge": 1.1,
+      "wind": 15,
       "windAus": 276,
-      "uv": 1.2,
+      "uv": 1.1,
       "auf": "08:05",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-13",
-      "code": 77,
-      "max": 4,
-      "min": 0,
-      "regen": 84,
-      "menge": 9.8,
-      "wind": 11,
-      "windAus": 257,
-      "uv": 0.7,
+      "code": 61,
+      "max": 8,
+      "min": 1,
+      "regen": 93,
+      "menge": 10.7,
+      "wind": 18,
+      "windAus": 248,
+      "uv": 0.2,
       "auf": "08:06",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-14",
       "code": 61,
-      "max": 2,
-      "min": -2,
-      "regen": 83,
-      "menge": 0.9,
-      "wind": 6,
-      "windAus": 280,
-      "uv": 0.7,
+      "max": 7,
+      "min": 6,
+      "regen": 86,
+      "menge": 10.8,
+      "wind": 17,
+      "windAus": 260,
+      "uv": 0.9,
       "auf": "08:07",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-15",
       "code": 61,
-      "max": 11,
-      "min": 2,
-      "regen": 62,
-      "menge": 3,
-      "wind": 13,
-      "windAus": 230,
-      "uv": 0.7,
+      "max": 10,
+      "min": 6,
+      "regen": 63,
+      "menge": 10.6,
+      "wind": 11,
+      "windAus": 238,
+      "uv": 0.3,
       "auf": "08:08",
       "unter": "16:02"
      },
@@ -781,160 +771,173 @@
       "datum": "2026-12-16",
       "code": 3,
       "max": 10,
-      "min": 6,
-      "regen": 44,
+      "min": 5,
+      "regen": 22,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 207,
+      "uv": 0.2,
+      "auf": "08:09",
+      "unter": "16:02"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 3,
+      "max": 9,
+      "min": 4,
+      "regen": 26,
       "menge": 0,
       "wind": 10,
-      "windAus": 208,
-      "uv": 0.8,
-      "auf": "08:09",
+      "windAus": 189,
+      "uv": 1.2,
+      "auf": "08:10",
       "unter": "16:02"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 8,
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 33
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
       "code": 61,
-      "regen": 53
+      "regen": 90
+     },
+     {
+      "zeit": "14:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 68
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 63
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 80,
+      "regen": 85
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 85
      },
      {
       "zeit": "19:00",
-      "grad": 9,
+      "grad": 3,
       "code": 3,
       "regen": 58
      },
      {
       "zeit": "20:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 25
+      "grad": 3,
+      "code": 2,
+      "regen": 35
      },
      {
       "zeit": "21:00",
-      "grad": 9,
+      "grad": 3,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "23:00",
+      "grad": 3,
       "code": 3,
       "regen": 10
      },
      {
-      "zeit": "22:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 28
-     },
-     {
-      "zeit": "23:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 45
-     },
-     {
       "zeit": "00:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
+      "grad": 3,
+      "code": 2,
+      "regen": 3
      },
      {
       "zeit": "01:00",
-      "grad": 7,
+      "grad": 2,
       "code": 61,
-      "regen": 100
+      "regen": 3
      },
      {
       "zeit": "02:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
+      "grad": 2,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 63
+      "grad": 2,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 5
+      "grad": 1,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 2,
-      "code": 2,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 5
+      "grad": 1,
+      "code": 71,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 2,
-      "code": 80,
-      "regen": 13
+      "grad": 0,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "11:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "12:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 53
-     },
-     {
-      "zeit": "13:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "14:00",
-      "grad": 4,
-      "code": 80,
-      "regen": 78
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
+      "grad": 0,
       "code": 3,
-      "regen": 65
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 75
-     },
-     {
-      "zeit": "17:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 85
+      "regen": 0
      }
     ]
    },
@@ -944,92 +947,79 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 10,
+     "grad": 5,
      "code": 3,
-     "gefuehlt": 7,
-     "wind": 19,
-     "windAus": 279,
-     "feuchte": 86,
-     "druck": 995,
+     "gefuehlt": 0,
+     "wind": 18,
+     "windAus": 275,
+     "feuchte": 79,
+     "druck": 1004,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
-     "code": 61,
-     "max": 11,
-     "min": 8,
-     "regen": 100,
-     "menge": 11.5,
-     "wind": 23,
-     "windAus": 268,
-     "uv": 0.3,
-     "auf": "08:23",
-     "unter": "16:25"
-    },
-    "morgen": {
      "datum": "2026-12-11",
-     "code": 63,
+     "code": 53,
      "max": 8,
      "min": 4,
      "regen": 100,
-     "menge": 7.2,
+     "menge": 2.9,
      "wind": 26,
-     "windAus": 294,
+     "windAus": 291,
      "uv": 1.2,
      "auf": "08:24",
      "unter": "16:25"
     },
+    "morgen": {
+     "datum": "2026-12-12",
+     "code": 51,
+     "max": 7,
+     "min": 2,
+     "regen": 78,
+     "menge": 0.8,
+     "wind": 14,
+     "windAus": 260,
+     "uv": 0.8,
+     "auf": "08:25",
+     "unter": "16:25"
+    },
     "tage": [
      {
-      "datum": "2026-12-10",
-      "code": 61,
-      "max": 11,
-      "min": 8,
-      "regen": 100,
-      "menge": 11.5,
-      "wind": 23,
-      "windAus": 268,
-      "uv": 0.3,
-      "auf": "08:23",
-      "unter": "16:25"
-     },
-     {
       "datum": "2026-12-11",
-      "code": 63,
+      "code": 53,
       "max": 8,
       "min": 4,
       "regen": 100,
-      "menge": 7.2,
+      "menge": 2.9,
       "wind": 26,
-      "windAus": 294,
+      "windAus": 291,
       "uv": 1.2,
       "auf": "08:24",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-12",
-      "code": 3,
-      "max": 6,
-      "min": 3,
-      "regen": 76,
-      "menge": 0,
-      "wind": 17,
-      "windAus": 268,
-      "uv": 1.2,
+      "code": 51,
+      "max": 7,
+      "min": 2,
+      "regen": 78,
+      "menge": 0.8,
+      "wind": 14,
+      "windAus": 260,
+      "uv": 0.8,
       "auf": "08:25",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-13",
-      "code": 80,
+      "code": 61,
       "max": 9,
-      "min": 3,
+      "min": 4,
       "regen": 98,
-      "menge": 4.6,
-      "wind": 24,
-      "windAus": 264,
-      "uv": 0.2,
+      "menge": 2.7,
+      "wind": 25,
+      "windAus": 250,
+      "uv": 0.4,
       "auf": "08:26",
       "unter": "16:25"
      },
@@ -1038,185 +1028,198 @@
       "code": 51,
       "max": 10,
       "min": 6,
-      "regen": 55,
+      "regen": 47,
       "menge": 0.3,
-      "wind": 18,
-      "windAus": 248,
-      "uv": 0.5,
+      "wind": 16,
+      "windAus": 254,
+      "uv": 0.1,
       "auf": "08:27",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-15",
-      "code": 3,
-      "max": 11,
+      "code": 51,
+      "max": 12,
       "min": 9,
-      "regen": 53,
-      "menge": 0,
-      "wind": 14,
+      "regen": 29,
+      "menge": 0.3,
+      "wind": 13,
       "windAus": 232,
-      "uv": 0.1,
+      "uv": 1,
       "auf": "08:28",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 11,
-      "min": 5,
-      "regen": 30,
+      "max": 10,
+      "min": 6,
+      "regen": 21,
       "menge": 0,
-      "wind": 15,
-      "windAus": 185,
-      "uv": 0.9,
+      "wind": 13,
+      "windAus": 177,
+      "uv": 1,
+      "auf": "08:29",
+      "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 51,
+      "max": 8,
+      "min": 6,
+      "regen": 43,
+      "menge": 4.6,
+      "wind": 13,
+      "windAus": 155,
+      "uv": 1.2,
       "auf": "08:29",
       "unter": "16:26"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 11,
-      "code": 51,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 99
-     },
-     {
-      "zeit": "21:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 98
-     },
-     {
-      "zeit": "22:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 98
-     },
-     {
-      "zeit": "23:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 100
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 100
-     },
-     {
-      "zeit": "01:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 80
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 51
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 27
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 13
-     },
-     {
-      "zeit": "06:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 5
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 4,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "10:00",
       "grad": 5,
-      "code": 0,
-      "regen": 6
+      "code": 3,
+      "regen": 4
      },
      {
       "zeit": "11:00",
-      "grad": 5,
+      "grad": 6,
       "code": 0,
-      "regen": 28
+      "regen": 15
      },
      {
       "zeit": "12:00",
       "grad": 6,
-      "code": 3,
-      "regen": 58
+      "code": 0,
+      "regen": 31
      },
      {
       "zeit": "13:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 80
+      "grad": 7,
+      "code": 51,
+      "regen": 45
      },
      {
       "zeit": "14:00",
       "grad": 7,
       "code": 3,
-      "regen": 86
+      "regen": 56
      },
      {
       "zeit": "15:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
-      "regen": 85
+      "regen": 65
      },
      {
       "zeit": "16:00",
       "grad": 6,
-      "code": 61,
-      "regen": 82
+      "code": 3,
+      "regen": 71
      },
      {
       "zeit": "17:00",
       "grad": 6,
-      "code": 63,
-      "regen": 80
+      "code": 53,
+      "regen": 72
+     },
+     {
+      "zeit": "18:00",
+      "grad": 6,
+      "code": 51,
+      "regen": 68
+     },
+     {
+      "zeit": "19:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 63
+     },
+     {
+      "zeit": "20:00",
+      "grad": 6,
+      "code": 51,
+      "regen": 55
+     },
+     {
+      "zeit": "21:00",
+      "grad": 5,
+      "code": 53,
+      "regen": 46
+     },
+     {
+      "zeit": "22:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 35
+     },
+     {
+      "zeit": "23:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 22
+     },
+     {
+      "zeit": "00:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 9
+     },
+     {
+      "zeit": "01:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 4
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
+      "code": 51,
+      "regen": 8
+     },
+     {
+      "zeit": "06:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 13
+     },
+     {
+      "zeit": "07:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "08:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 31
+     },
+     {
+      "zeit": "09:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 44
      }
     ]
    },
@@ -1226,65 +1229,52 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 10,
-     "code": 61,
-     "gefuehlt": 7,
-     "wind": 12,
-     "windAus": 244,
-     "feuchte": 91,
-     "druck": 990,
+     "grad": 4,
+     "code": 1,
+     "gefuehlt": 1,
+     "wind": 9,
+     "windAus": 252,
+     "feuchte": 80,
+     "druck": 998,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
-     "code": 80,
-     "max": 10,
-     "min": 4,
-     "regen": 100,
-     "menge": 10.1,
-     "wind": 16,
-     "windAus": 222,
-     "uv": 0.4,
-     "auf": "08:12",
-     "unter": "16:22"
-    },
-    "morgen": {
      "datum": "2026-12-11",
-     "code": 80,
+     "code": 61,
      "max": 9,
-     "min": 3,
+     "min": 4,
      "regen": 73,
-     "menge": 1.1,
-     "wind": 18,
-     "windAus": 277,
+     "menge": 1.5,
+     "wind": 17,
+     "windAus": 273,
      "uv": 1.4,
      "auf": "08:13",
      "unter": "16:22"
     },
+    "morgen": {
+     "datum": "2026-12-12",
+     "code": 61,
+     "max": 5,
+     "min": 2,
+     "regen": 25,
+     "menge": 0,
+     "wind": 12,
+     "windAus": 230,
+     "uv": 1.3,
+     "auf": "08:14",
+     "unter": "16:22"
+    },
     "tage": [
      {
-      "datum": "2026-12-10",
-      "code": 80,
-      "max": 10,
-      "min": 4,
-      "regen": 100,
-      "menge": 10.1,
-      "wind": 16,
-      "windAus": 222,
-      "uv": 0.4,
-      "auf": "08:12",
-      "unter": "16:22"
-     },
-     {
       "datum": "2026-12-11",
-      "code": 80,
+      "code": 61,
       "max": 9,
-      "min": 3,
+      "min": 4,
       "regen": 73,
-      "menge": 1.1,
-      "wind": 18,
-      "windAus": 277,
+      "menge": 1.5,
+      "wind": 17,
+      "windAus": 273,
       "uv": 1.4,
       "auf": "08:13",
       "unter": "16:22"
@@ -1294,50 +1284,50 @@
       "code": 61,
       "max": 5,
       "min": 2,
-      "regen": 19,
-      "menge": 0.4,
+      "regen": 25,
+      "menge": 0,
       "wind": 12,
-      "windAus": 237,
-      "uv": 0.7,
+      "windAus": 230,
+      "uv": 1.3,
       "auf": "08:14",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-13",
       "code": 61,
-      "max": 8,
-      "min": 2,
-      "regen": 95,
-      "menge": 4,
-      "wind": 12,
-      "windAus": 231,
-      "uv": 0.1,
+      "max": 9,
+      "min": 3,
+      "regen": 93,
+      "menge": 4.3,
+      "wind": 14,
+      "windAus": 227,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-14",
       "code": 61,
-      "max": 6,
-      "min": 4,
-      "regen": 67,
-      "menge": 0.7,
-      "wind": 11,
-      "windAus": 240,
+      "max": 8,
+      "min": 5,
+      "regen": 54,
+      "menge": 3.7,
+      "wind": 10,
+      "windAus": 224,
       "uv": 0.2,
       "auf": "08:16",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-15",
-      "code": 3,
+      "code": 61,
       "max": 10,
-      "min": 5,
-      "regen": 66,
-      "menge": 0.2,
-      "wind": 10,
-      "windAus": 213,
-      "uv": 0.1,
+      "min": 8,
+      "regen": 55,
+      "menge": 1.7,
+      "wind": 12,
+      "windAus": 221,
+      "uv": 0.7,
       "auf": "08:17",
       "unter": "16:23"
      },
@@ -1346,159 +1336,172 @@
       "code": 3,
       "max": 9,
       "min": 6,
-      "regen": 12,
+      "regen": 8,
       "menge": 0,
-      "wind": 10,
-      "windAus": 204,
+      "wind": 7,
+      "windAus": 195,
       "uv": 0.8,
+      "auf": "08:18",
+      "unter": "16:23"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 3,
+      "max": 8,
+      "min": 5,
+      "regen": 46,
+      "menge": 0,
+      "wind": 6,
+      "windAus": 204,
+      "uv": 1.2,
       "auf": "08:18",
       "unter": "16:23"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 75
-     },
-     {
-      "zeit": "19:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 63
-     },
-     {
-      "zeit": "21:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 53
-     },
-     {
-      "zeit": "22:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 53
-     },
-     {
-      "zeit": "23:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 28
-     },
-     {
-      "zeit": "00:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 33
-     },
-     {
-      "zeit": "01:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 40
-     },
-     {
-      "zeit": "02:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 73
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 55
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 40
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "10:00",
       "grad": 4,
-      "code": 2,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 5,
-      "code": 2,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 5,
-      "code": 1,
+      "grad": 6,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 6,
-      "code": 2,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 6,
-      "code": 2,
-      "regen": 10
+      "code": 61,
+      "regen": 5
      },
      {
       "zeit": "15:00",
       "grad": 6,
-      "code": 3,
+      "code": 61,
       "regen": 20
      },
      {
       "zeit": "16:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
-      "regen": 28
+      "regen": 33
      },
      {
       "zeit": "17:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 18
+     },
+     {
+      "zeit": "18:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "20:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "21:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
       "grad": 4,
       "code": 2,
-      "regen": 23
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 4,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 4,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "03:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 3
      }
     ]
    },
@@ -1508,65 +1511,52 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 9,
-     "code": 61,
-     "gefuehlt": 6,
-     "wind": 17,
-     "windAus": 231,
-     "feuchte": 83,
-     "druck": 975,
-     "niederschlag": 0.5,
-     "tag": 0
+     "grad": 4,
+     "code": 1,
+     "gefuehlt": 1,
+     "wind": 12,
+     "windAus": 301,
+     "feuchte": 75,
+     "druck": 982,
+     "niederschlag": 0,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
-     "code": 80,
-     "max": 9,
-     "min": 6,
-     "regen": 100,
-     "menge": 14.6,
-     "wind": 21,
-     "windAus": 225,
-     "uv": 0.4,
-     "auf": "08:05",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-11",
      "code": 80,
      "max": 9,
-     "min": 3,
-     "regen": 98,
-     "menge": 5.5,
+     "min": 4,
+     "regen": 100,
+     "menge": 7,
      "wind": 18,
-     "windAus": 280,
+     "windAus": 282,
      "uv": 1.4,
      "auf": "08:05",
      "unter": "16:26"
     },
+    "morgen": {
+     "datum": "2026-12-12",
+     "code": 3,
+     "max": 6,
+     "min": 2,
+     "regen": 30,
+     "menge": 0.1,
+     "wind": 12,
+     "windAus": 249,
+     "uv": 1.3,
+     "auf": "08:06",
+     "unter": "16:26"
+    },
     "tage": [
-     {
-      "datum": "2026-12-10",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 100,
-      "menge": 14.6,
-      "wind": 21,
-      "windAus": 225,
-      "uv": 0.4,
-      "auf": "08:05",
-      "unter": "16:26"
-     },
      {
       "datum": "2026-12-11",
       "code": 80,
       "max": 9,
-      "min": 3,
-      "regen": 98,
-      "menge": 5.5,
+      "min": 4,
+      "regen": 100,
+      "menge": 7,
       "wind": 18,
-      "windAus": 280,
+      "windAus": 282,
       "uv": 1.4,
       "auf": "08:05",
       "unter": "16:26"
@@ -1574,26 +1564,26 @@
      {
       "datum": "2026-12-12",
       "code": 3,
-      "max": 5,
-      "min": 1,
-      "regen": 13,
-      "menge": 0,
-      "wind": 11,
-      "windAus": 251,
-      "uv": 1.4,
+      "max": 6,
+      "min": 2,
+      "regen": 30,
+      "menge": 0.1,
+      "wind": 12,
+      "windAus": 249,
+      "uv": 1.3,
       "auf": "08:06",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-13",
-      "code": 71,
-      "max": 8,
-      "min": 1,
+      "code": 80,
+      "max": 9,
+      "min": 2,
       "regen": 83,
-      "menge": 7.1,
-      "wind": 21,
-      "windAus": 235,
-      "uv": 0.5,
+      "menge": 2,
+      "wind": 18,
+      "windAus": 239,
+      "uv": 0.4,
       "auf": "08:07",
       "unter": "16:26"
      },
@@ -1602,24 +1592,24 @@
       "code": 61,
       "max": 7,
       "min": 5,
-      "regen": 53,
-      "menge": 0.5,
-      "wind": 20,
-      "windAus": 279,
-      "uv": 0.3,
+      "regen": 68,
+      "menge": 6.3,
+      "wind": 16,
+      "windAus": 243,
+      "uv": 0.2,
       "auf": "08:08",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-15",
-      "code": 45,
-      "max": 10,
-      "min": 5,
-      "regen": 51,
-      "menge": 0,
-      "wind": 5,
-      "windAus": 206,
-      "uv": 0.1,
+      "code": 61,
+      "max": 11,
+      "min": 6,
+      "regen": 45,
+      "menge": 0.2,
+      "wind": 8,
+      "windAus": 211,
+      "uv": 1.3,
       "auf": "08:09",
       "unter": "16:27"
      },
@@ -1627,122 +1617,39 @@
       "datum": "2026-12-16",
       "code": 45,
       "max": 8,
-      "min": 1,
-      "regen": 5,
+      "min": 3,
+      "regen": 1,
       "menge": 0,
-      "wind": 7,
-      "windAus": 192,
-      "uv": 1.1,
+      "wind": 5,
+      "windAus": 200,
+      "uv": 1,
+      "auf": "08:10",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 61,
+      "max": 11,
+      "min": 2,
+      "regen": 36,
+      "menge": 0.3,
+      "wind": 6,
+      "windAus": 189,
+      "uv": 1.3,
       "auf": "08:10",
       "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 63,
-      "regen": 100
-     },
-     {
-      "zeit": "21:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "22:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "23:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "00:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 58
-     },
-     {
-      "zeit": "01:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "02:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "03:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 83
-     },
-     {
-      "zeit": "04:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "06:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "07:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 45
-     },
-     {
-      "zeit": "08:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 0
-     },
-     {
       "zeit": "10:00",
-      "grad": 5,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 4,
+      "grad": 5,
       "code": 1,
       "regen": 0
      },
@@ -1750,25 +1657,25 @@
       "zeit": "12:00",
       "grad": 5,
       "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 2,
       "regen": 0
      },
      {
+      "zeit": "13:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 3
+     },
+     {
       "zeit": "14:00",
-      "grad": 5,
+      "grad": 6,
       "code": 2,
       "regen": 5
      },
      {
       "zeit": "15:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
+      "grad": 6,
+      "code": 2,
+      "regen": 8
      },
      {
       "zeit": "16:00",
@@ -1778,8 +1685,104 @@
      },
      {
       "zeit": "17:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
       "grad": 4,
       "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "19:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "20:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 43
+     },
+     {
+      "zeit": "21:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "22:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "23:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 38
+     },
+     {
+      "zeit": "00:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "01:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "02:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "03:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "04:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "05:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "06:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "07:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "08:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 3,
       "regen": 10
      }
     ]
@@ -1790,104 +1793,91 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 7,
+     "grad": 2,
      "code": 61,
-     "gefuehlt": 3,
-     "wind": 19,
-     "windAus": 243,
+     "gefuehlt": -1,
+     "wind": 7,
+     "windAus": 299,
      "feuchte": 85,
-     "druck": 945,
-     "niederschlag": 0.4,
-     "tag": 0
+     "druck": 948,
+     "niederschlag": 0,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-10",
-     "code": 61,
+     "datum": "2026-12-11",
+     "code": 80,
      "max": 7,
-     "min": 4,
+     "min": 1,
      "regen": 100,
-     "menge": 13.5,
-     "wind": 23,
-     "windAus": 252,
-     "uv": 0.2,
-     "auf": "07:52",
+     "menge": 7.8,
+     "wind": 25,
+     "windAus": 270,
+     "uv": 1.5,
+     "auf": "07:53",
      "unter": "16:19"
     },
     "morgen": {
-     "datum": "2026-12-11",
-     "code": 85,
-     "max": 6,
-     "min": 0,
-     "regen": 100,
-     "menge": 12.4,
-     "wind": 23,
-     "windAus": 271,
-     "uv": 1.2,
-     "auf": "07:53",
+     "datum": "2026-12-12",
+     "code": 80,
+     "max": 3,
+     "min": 1,
+     "regen": 63,
+     "menge": 1.6,
+     "wind": 17,
+     "windAus": 264,
+     "uv": 0.8,
+     "auf": "07:54",
      "unter": "16:19"
     },
     "tage": [
      {
-      "datum": "2026-12-10",
-      "code": 61,
-      "max": 7,
-      "min": 4,
-      "regen": 100,
-      "menge": 13.5,
-      "wind": 23,
-      "windAus": 252,
-      "uv": 0.2,
-      "auf": "07:52",
-      "unter": "16:19"
-     },
-     {
       "datum": "2026-12-11",
-      "code": 85,
-      "max": 6,
-      "min": 0,
+      "code": 80,
+      "max": 7,
+      "min": 1,
       "regen": 100,
-      "menge": 12.4,
-      "wind": 23,
-      "windAus": 271,
-      "uv": 1.2,
+      "menge": 7.8,
+      "wind": 25,
+      "windAus": 270,
+      "uv": 1.5,
       "auf": "07:53",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-12",
-      "code": 85,
+      "code": 80,
       "max": 3,
       "min": 1,
-      "regen": 43,
-      "menge": 0.5,
+      "regen": 63,
+      "menge": 1.6,
       "wind": 17,
-      "windAus": 265,
-      "uv": 1.5,
+      "windAus": 264,
+      "uv": 0.8,
       "auf": "07:54",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-13",
-      "code": 71,
+      "code": 61,
       "max": 6,
-      "min": 0,
-      "regen": 92,
-      "menge": 6.9,
-      "wind": 22,
-      "windAus": 253,
-      "uv": 1.4,
+      "min": 1,
+      "regen": 90,
+      "menge": 4.2,
+      "wind": 25,
+      "windAus": 251,
+      "uv": 0.2,
       "auf": "07:55",
       "unter": "16:19"
      },
      {
       "datum": "2026-12-14",
-      "code": 61,
-      "max": 6,
-      "min": 3,
-      "regen": 86,
-      "menge": 8,
-      "wind": 21,
-      "windAus": 275,
+      "code": 80,
+      "max": 5,
+      "min": 4,
+      "regen": 76,
+      "menge": 15.4,
+      "wind": 18,
+      "windAus": 263,
       "uv": 0.2,
       "auf": "07:56",
       "unter": "16:20"
@@ -1896,155 +1886,72 @@
       "datum": "2026-12-15",
       "code": 61,
       "max": 8,
-      "min": 2,
-      "regen": 72,
-      "menge": 0.6,
-      "wind": 12,
-      "windAus": 238,
-      "uv": 0.1,
+      "min": 3,
+      "regen": 66,
+      "menge": 4.6,
+      "wind": 17,
+      "windAus": 244,
+      "uv": 0.2,
       "auf": "07:57",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-16",
       "code": 45,
-      "max": 4,
+      "max": 5,
       "min": 0,
-      "regen": 11,
+      "regen": 8,
       "menge": 0,
       "wind": 4,
-      "windAus": 162,
-      "uv": 1.3,
+      "windAus": 143,
+      "uv": 0.8,
       "auf": "07:57",
+      "unter": "16:20"
+     },
+     {
+      "datum": "2026-12-17",
+      "code": 45,
+      "max": 7,
+      "min": 0,
+      "regen": 21,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 134,
+      "uv": 0.9,
+      "auf": "07:58",
       "unter": "16:20"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 80,
-      "regen": 95
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 80,
-      "regen": 80
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "07:00",
-      "grad": 4,
-      "code": 63,
-      "regen": 100
-     },
-     {
-      "zeit": "08:00",
-      "grad": 1,
-      "code": 63,
-      "regen": 90
-     },
-     {
-      "zeit": "09:00",
-      "grad": 0,
-      "code": 73,
-      "regen": 63
-     },
-     {
       "zeit": "10:00",
-      "grad": 1,
-      "code": 71,
-      "regen": 35
+      "grad": 2,
+      "code": 61,
+      "regen": 73
      },
      {
       "zeit": "11:00",
-      "grad": 1,
-      "code": 55,
-      "regen": 25
+      "grad": 2,
+      "code": 61,
+      "regen": 38
      },
      {
       "zeit": "12:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 28
+      "grad": 3,
+      "code": 3,
+      "regen": 15
      },
      {
       "zeit": "13:00",
       "grad": 3,
-      "code": 61,
-      "regen": 8
+      "code": 2,
+      "regen": 13
      },
      {
       "zeit": "14:00",
       "grad": 3,
-      "code": 2,
-      "regen": 8
+      "code": 3,
+      "regen": 10
      },
      {
       "zeit": "15:00",
@@ -2054,28 +1961,124 @@
      },
      {
       "zeit": "16:00",
-      "grad": 2,
-      "code": 2,
+      "grad": 3,
+      "code": 3,
       "regen": 3
      },
      {
       "zeit": "17:00",
       "grad": 2,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
       "code": 3,
-      "regen": 5
+      "regen": 13
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 38
+     },
+     {
+      "zeit": "20:00",
+      "grad": 1,
+      "code": 71,
+      "regen": 75
+     },
+     {
+      "zeit": "21:00",
+      "grad": 1,
+      "code": 71,
+      "regen": 78
+     },
+     {
+      "zeit": "22:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 58
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 80,
+      "regen": 48
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 80,
+      "regen": 63
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 80,
+      "regen": 55
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 80,
+      "regen": 35
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 80,
+      "regen": 30
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
+      "code": 80,
+      "regen": 30
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 33
+     },
+     {
+      "zeit": "08:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 23
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 7 und 11 Grad.",
-   "Die Vorhersage für morgen, Freitag, im ganzen Land: Regenschauer.",
-   "Die Temperaturen erreichen dann 5 bis 9 Grad.",
-   "Am wärmsten wird es in Frankfurt mit 9 Grad.",
+   "Heute liegen die Höchstwerte zwischen 4 und 9 Grad.",
+   "Die Vorhersage für morgen, Samstag: im Norden und Osten leichter Schneefall, im Süden und Westen bewölkt.",
+   "Die Temperaturen erreichen dann 3 bis 7 Grad.",
+   "Am wärmsten wird es in Köln mit 7 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Freitag",
+   "tag": "Samstag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2083,20 +2086,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 6,
-       "regen": 2.3
+       "grad": 5,
+       "regen": 2.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 0.4
+       "grad": 5,
+       "regen": 2.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 7.2
+       "grad": 4,
+       "regen": 0.8
       }
      ]
     },
@@ -2106,20 +2109,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 3.8
+       "grad": 4,
+       "regen": 1.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 4,
-       "regen": 3.8
+       "regen": 0.8
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 8.5
+       "grad": 3,
+       "regen": 2
       }
      ]
     },
@@ -2129,20 +2132,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 4.2
+       "grad": 4,
+       "regen": 1.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 4.5
+       "grad": 4,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 6.2
+       "grad": 4,
+       "regen": 0.8
       }
      ]
     },
@@ -2152,20 +2155,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 7,
-       "regen": 1
+       "grad": 6,
+       "regen": 0.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 1.9
+       "grad": 6,
+       "regen": 0.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 4.1
+       "grad": 5,
+       "regen": 0.7
       }
      ]
     },
@@ -2175,20 +2178,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 1.1
+       "grad": 5,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 1.2
+       "grad": 7,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 2.8
+       "grad": 5,
+       "regen": 1.7
       }
      ]
     },
@@ -2198,20 +2201,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 5.5
+       "grad": 6,
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 7.7
+       "grad": 5,
+       "regen": 0.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 9.3
+       "grad": 5,
+       "regen": 1.4
       }
      ]
     },
@@ -2221,38 +2224,38 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 6,
-       "regen": 12.4
+       "grad": 3,
+       "regen": 1.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 18
+       "grad": 3,
+       "regen": 0.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 10
+       "grad": 2,
+       "regen": 2.1
       }
      ]
     }
    ],
-   "spanneGrad": 3,
+   "spanneGrad": 2,
    "uneinigRegen": {
     "ort": "Hamburg",
     "nass": [
      "ICON",
-     "ECMWF"
+     "GFS"
     ],
     "trocken": [
-     "GFS"
+     "ECMWF"
     ]
    },
    "saetze": [
-    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 4 und 7 Grad.",
-    "Und in Hamburg erwartet ICON und ECMWF Regen, GFS dagegen nicht."
+    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 5 und 7 Grad.",
+    "Und in Hamburg erwartet ICON und GFS Regen, ECMWF dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2463,6 +2466,1938 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "cdu-ausschlussverfahren-mohring",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-11T08:53:28.000Z",
+   "titel": "CDU-Bundesvorstand leitet Parteiausschluss von Mike Mohring ein",
+   "vorspann": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren thüringischen Landesvorsitzenden Mike Mohring beschlossen. Hintergrund ist Mohrings neue Tätigkeit als Staatssekretär in der AfD-geführten Regierung von Sachsen-Anhalt.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Der CDU-Bundesvorstand hat einstimmig beschlossen, ein Parteiausschlussverfahren gegen den früheren thüringischen Landeschef Mike Mohring einzuleiten.",
+    "Grund für den Schritt ist Mohrings Übernahme des Amtes als Staatssekretär in der AfD-geführten Landesregierung von Sachsen-Anhalt.",
+    "Die CDU Thüringen hat Mohring nach Ablauf einer Frist und mangels freiwilligen Austritts mit sofortiger Wirkung die Mitgliedsrechte entzogen.",
+    "Mohring bestreitet ein parteischädigendes Verhalten und argumentiert, er stehe im Dienst des Staates, während die Parteiführung ein konsequentes Vorgehen fordert."
+   ],
+   "einig": [
+    [
+     "Der CDU-Bundesvorstand hat beschlossen, Mike Mohring aus der Partei auszuschließen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Zeit"
+     ]
+    ],
+    [
+     "Der Beschluss des Bundesvorstandes fiel einstimmig aus.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Mike Mohring hat den Posten eines Staatssekretärs in der AfD-Regierung in Sachsen-Anhalt übernommen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der Generalsekretär der CDU Thüringen, Niklas Waßmann, teilte auf der Plattform X mit, dass Mohrings Mitgliedsrechte mit sofortiger Wirkung entzogen wurden.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Sollte sich das Parteigericht für den Ausschluss aussprechen, hat Mohring die Möglichkeit zur Berufung.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob CDU-Landtagsabgeordnete in Sachsen-Anhalt bei der Wahl des Ministerpräsidenten für den AfD-Kandidaten Ulrich Siegmund gestimmt haben (laut ZDFheute von der CDU dementiert, aber als Verdacht im Raum)."
+   ],
+   "positionen": [
+    [
+     "CDU-Bundesvorstand und Friedrich Merz (CDU-Vorsitzender)",
+     "Wer Mitglied einer AfD-Regierung wird, hat in der Partei nichts zu suchen und verhält sich parteischädigend; es wird keine Zusammenarbeit geben.",
+     "Tagesschau/ARD,ZDFheute,Spiegel,Zeit"
+    ],
+    [
+     "Niklas Waßmann (Generalsekretär CDU Thüringen)",
+     "Mohring ist der Aufforderung zum Parteiaustritt nicht nachgekommen, weshalb das Ausschlussverfahren eingeleitet und die Mitgliedsrechte entzogen wurden.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Mike Mohring (früherer thüringischer CDU-Chef und neuer Staatssekretär)",
+     "Er arbeitet für den Staat Sachsen-Anhalt, sieht darin keinen Grund für einen Parteiausschluss und will trotz des Postens Mitglied der CDU bleiben.",
+     "Tagesschau/ARD,ZDFheute,Spiegel"
+    ],
+    [
+     "SPD und Grünen",
+     "Werfen der Union vor, keine klare Distanz zur AfD zu haben (laut ZDFheute von der Union zurückgewiesen).",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Stellungnahmen der AfD oder von Ulrich Siegmund zu den Vorgängen um den Parteiausschluss.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 09:53",
+     "fokus": "Ablauf und Äußerungen von Waßmann",
+     "text": "Berichtet detailliert über die Aussagen von Generalsekretär Niklas Waßmann auf der Plattform X sowie über Mohrings Argumentation im Interview.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 1,
+      "woerter": 236,
+      "satzlaenge": 14,
+      "langeWoerter": 39
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 09:32",
+     "fokus": "Hintergründe zur Regierungsbildung",
+     "text": "Hebt hervor, dass es sich um die erste AfD-Regierung im Nachkriegsdeutschland handelt und beleuchtet die Debatte um angebliche Stimmen aus der CDU für Ulrich Siegmund.",
+     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-ausschluss-cdu-afd-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 370,
+      "satzlaenge": 15,
+      "langeWoerter": 37
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 09:50",
+     "fokus": "Kurze Zusammenfassung des Kerns",
+     "text": "Fasst in einer kurzen Meldung den Beschluss des CDU-Vorstands und Mohrings neue Tätigkeit als Staatssekretär zusammen.",
+     "url": "https://www.deutschlandfunk.de/cdu-vorstand-fuer-parteiausschluss-von-mike-mohring-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "11.12.26, 08:47",
+     "fokus": "Interne Zitate und Reaktionen",
+     "text": "Zitiert aus internen Parteikreisen und bringt Aussagen von Vorstandsmitgliedern sowie Zitate von Friedrich Merz zur kompromisslosen Haltung der CDU.",
+     "url": "https://www.spiegel.de/politik/mike-mohring-cdu-vorstand-stimmt-fuer-parteiausschluss-a-992d9dab-2eb8-4c19-a9f0-2b98fdfe9790#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 2,
+      "woerter": 344,
+      "satzlaenge": 15,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "11.12.26, 09:16",
+     "fokus": "Kompakte Einordnung des Vorstandsbeschlusses",
+     "text": "Berichtet kurz und sachlich über den Beschluss des Bundesvorstands und den Vorwurf des parteischädigenden Verhaltens.",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-vorstand-beschliesst-parteiausschluss-von-mike-mohring",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailreichtum zur Regierungsbildung",
+     "ZDFheute ordnet die Regierungsbildung in Sachsen-Anhalt als historisch und als erste AfD-Regierung ein, während andere Quellen sich stärker auf den konkreten Fall Mohring konzentrieren."
+    ]
+   ],
+   "wfragen": {
+    "wer": "CDU-Bundesvorstand und Mike Mohring",
+    "was": "Einleitung eines Parteiausschlussverfahrens und Entzug der Mitgliedsrechte",
+    "wann": "11.12.2026",
+    "wo": "Thüringen und Sachsen-Anhalt, Deutschland",
+    "wie": "Durch einen einstimmigen Beschluss des Bundesvorstandes und nachfolgende Schritte der CDU Thüringen",
+    "warum": "Wegen parteischädigendem Verhalten durch den Eintritt in eine AfD-Regierung, laut CDU-Vorstand und Friedrich Merz",
+    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, Zeit"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der Bundesvorstand der CDU hat den Parteiausschluss des früheren Thüringer Landesvorsitzenden Mike Mohring beschlossen. Der Beschluss des Gremiums fiel am Freitagmorgen einstimmig aus. Hintergrund des Verfahrens ist Mohrings neue Tätigkeit als Staatssekretär in der AfD-geführten Landesregierung von Sachsen-Anhalt. Damit befasst sich nun ein zuständiges Parteigericht in Thüringen mit dem Fall. Der Bundesvorstand wirft dem Politiker parteischädigendes Verhalten vor.",
+      "Nach Ablauf einer Einspruchsfrist hat die CDU Thüringen dem ehemaligen Landesvorsitzenden zudem mit sofortiger Wirkung die Mitgliedsrechte entzogen. Das teilte der Generalsekretär der CDU Thüringen, Niklas Waßmann, am Freitag auf der Plattform X mit. Zuvor hatte das Gremium das Parteiausschlussverfahren bereits am Dienstag in die Wege geleitet und Mohring zu einem freiwilligen Parteiaustritt aufgefordert. Diesem Aufruf war der betroffene Politiker jedoch nicht nachgekommen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Mike Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt und hat dort den Posten des Staatssekretärs übernommen. Laut Angaben von ZDFheute handelt es sich dabei um das Amt des Finanzstaatssekretärs in der Regierung von Ulrich Siegmund. Der 54-jährige Mohring war zuvor 25 Jahre lang für die CDU im Thüringer Landtag aktiv und fungierte unter anderem als Spitzenkandidat bei der Landtagswahl 2019. Zudem war er sechs Jahre lang CDU-Landesvorsitzender in Thüringen sowie bis zum Jahr 2024 Mitglied im CDU-Bundesvorstand.",
+      "Das formelle Verfahren zur Entfernung aus der Partei wurde durch die Anrufung des zuständigen Parteigerichts in Thüringen in Gang gesetzt. Laut übereinstimmenden Medienberichten von Tagesschau/ARD und Spiegel hat Mohring im Falle einer Entscheidung des Gerichts gegen ihn die Möglichkeit, Berufung einzulegen. Das gesamte Verfahren könnte sich somit über einen längeren Zeitraum hinziehen. Mohring selbst betont laut Berichten, dass er die Christdemokratische Union nicht freiwillig verlassen werde, da er sich der Partei weiterhin verbunden fühle."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Fall steht im Zusammenhang mit der Regierungsbildung in Sachsen-Anhalt, die laut ZDFheute die deutschlandweit erste Beteiligung einer rechtsextremistischen Partei an einer Landesregierung darstellt. Parteichef Friedrich Merz hatte im Vorfeld angekündigt, dass alle Politiker der Union, die die AfD aktiv unterstützen, die Partei verlassen müssen. Der Bundesvorstand begründete den Schritt offiziell mit parteischädigendem Verhalten. Die CDU betont in diesem Zusammenhang strikt ihre Abgrenzung zur Alternative für Deutschland.",
+      "In Magdeburg gibt es laut ZDFheute zudem den Verdacht, dass bei der Wahl des Ministerpräsidenten auch CDU-Landtagsabgeordnete in einer geheimen Abstimmung für den AfD-Kandidaten gestimmt haben könnten. Sowohl der CDU-Landesvorsitzende Sepp Müller als auch Bundeskanzler Friedrich Merz wiesen diese Vermutungen im Bundestag und in Medienäußerungen zurück. Merz erklärte laut ZDFheute, dass es für solche Vorwürfe keine Belege gebe und die Union eine klare Distanz zur AfD wahre."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Partei ist eine politische Vereinigung von Bürgern, die gemeinsame politische Ziele verfolgen und Einfluss auf die Staatspolitik nehmen wollen. Parteien verfügen über interne Organe wie Bundesvorstände, Generalsekretäre und Parteigerichte, die über organisatorische Fragen und den Status von Mitgliedern entscheiden. Ein Parteiausschlussverfahren ist ein formeller Prozess, bei dem geprüft wird, ob ein Mitglied gegen die Grundsätze oder die Satzung der Partei verstoßen hat.",
+      "Ein Staatssekretär ist in Deutschland ein beamteter oder politischer Repräsentant, der eine Ministerin oder einen Minister in der Regierungsarbeit unterstützt und Vertretungsaufgaben wahrnimmt. Landesregierungen setzen sich aus Ministerpräsidenten, Ministern und Staatssekretären zusammen. Eine Minderheitsregierung ist eine Regierung, die im Parlament nicht über die absolute Mehrheit der Stimmen verfügt und auf wechselnde Mehrheiten bei Abstimmungen angewiesen ist."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Bundeskanzler und CDU-Chef Friedrich Merz erklärte zum Fall laut Spiegel und ZDFheute: Wer Mitglied einer AfD-Regierung werde, habe in der Partei nichts zu suchen. Unter seiner Führung werde es mit dieser Partei keine Zusammenarbeit geben, und die CDU stehe für Freiheit statt Extremismus. Ein namentlich nicht genanntes Vorstandsmitglied äußerte sich gegenüber der Welt, man dürfe jetzt nicht wackeln und müsse ganz konsequent sein, wie der Spiegel berichtet.",
+      "Der Generalsekretär der CDU Thüringen, Niklas Waßmann, teilte auf der Plattform X mit, dass die Aufforderung zum Parteiaustritt erfolglos geblieben sei und deshalb das Ausschlussverfahren eingeleitet sowie die Mitgliedsrechte entzogen wurden, was von Tagesschau/ARD und ZDFheute zitiert wird. Mike Mohring selbst wehrt sich gegen die Maßnahmen und erklärte in Interviews laut Tagesschau/ARD und Spiegel, er arbeite im Dienst für das Land Sachsen-Anhalt und den Staat. Er glaube nicht, dass dieser Dienst einen Parteiausschluss rechtlich begründen könne, und begründete seinen Wunsch, in der Partei zu bleiben, mit langjähriger Verbundenheit.",
+      "Die Union weist laut ZDFheute zudem Vorwürfe von SPD und Grünen zurück, sie besitze keine klare Distanz zur AfD. Kanzler Friedrich Merz erklärte im Bundestag, es gebe keine Belege für den Vorwurf, CDU-Politiker hätten für den AfD-Ministerpräsidenten Ulrich Siegmund gestimmt, wie ZDFheute berichtet."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Das zuständige Parteigericht in Thüringen wird sich mit dem Fall von Mike Mohring befassen und über den offiziellen Parteiausschluss entscheiden. Dem betroffenen Politiker steht im Falle einer Entscheidung des Gerichts gegen ihn die Möglichkeit offen, Rechtsmittel einzulegen. Das Verfahren könnte sich aufgrund dieser rechtlichen Schritte über einen längeren Zeitraum hinziehen.",
+      "Mike Mohring bleibt derweil in seiner neuen Funktion als Staatssekretär im Bundesland Sachsen-Anhalt tätig. Seine Mitgliedsrechte in der CDU sind indes mit sofortiger Wirkung entzogen worden, während er weiterhin betont, nicht freiwillig aus der Partei austreten zu wollen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Dienstag",
+     "Der CDU-Bundesvorstand bringt das Parteiausschlussverfahren auf den Weg und fordert Mike Mohring zum Parteiaustritt auf."
+    ],
+    [
+     "Donnerstag",
+     "Mike Mohring erklärt in Interviews, er wolle in der CDU bleiben und sehe seinen Dienst als Staatssekretär nicht als Ausschlussgrund."
+    ],
+    [
+     "Freitag",
+     "Der CDU-Bundesvorstand stimmt einstimmig für den Parteiausschluss und die CDU Thüringen entzieht Mohring die Mitgliedsrechte mit sofortiger Wirkung."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Mike Mohring politician",
+     "bildunterschrift": "Mike Mohring war zuvor langjähriger Landesvorsitzender der CDU in Thüringen."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Friedrich Merz politician",
+     "bildunterschrift": "CDU-Chef Friedrich Merz kündigte das Ausschlussverfahren gegen Mitglieder von AfD-Regierungen an."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Magdeburg skyline",
+     "bildunterschrift": "In Magdeburg in Sachsen-Anhalt hat Mohring seine Tätigkeit als Staatssekretär aufgenommen."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Konrad-Adenauer-Haus Berlin",
+     "bildunterschrift": "Das Konrad-Adenauer-Haus in Berlin ist die Bundeszentrale der Christlich Demokratischen Union."
+    }
+   ],
+   "ort": {
+    "name": "Magdeburg und Erfurt, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Staatssekretär",
+      "Ein Staatssekretär ist ein politischer oder beamteter Helfer in einer Regierung, der eine Ministerin oder einen Minister bei der Arbeit unterstützt."
+     ],
+     [
+      "Parteiausschlussverfahren",
+      "Ein Parteiausschlussverfahren ist ein formeller Prozess, bei dem eine Partei prüft, ob ein Mitglied so schwer gegen die Regeln verstoßen hat, dass es die Partei verlassen muss."
+     ],
+     [
+      "Minderheitsregierung",
+      "Eine Minderheitsregierung ist eine Regierung, die im Parlament keine eigene feste Mehrheit der Stimmen hat und deshalb Verbündete für Entscheidungen sucht."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente bringt Mike Mohring gegen seinen Parteiausschluss vor, und wie begründet die Parteiführung den Schritt?",
+     "In den Berichten wird erwähnt, dass es in Sachsen-Anhalt die erste Regierungsbeteiligung der Alternative für Deutschland gibt. Welche Bedeutung hat das laut den Medien für die politische Landschaft?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer hat den Parteiausschluss von Mike Mohring beschlossen?",
+      "optionen": [
+       "Der Landtag von Sachsen-Anhalt",
+       "Der CDU-Bundesvorstand",
+       "Die SPD-Führung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut übereinstimmenden Berichten hat der CDU-Bundesvorstand den Parteiausschluss beschlossen."
+     },
+     {
+      "frage": "Welches Amt hat Mike Mohring in Sachsen-Anhalt übernommen?",
+      "optionen": [
+       "Ministerpräsident",
+       "Staatssekretär",
+       "Parteivorsitzender"
+      ],
+      "richtig": 1,
+      "erklaerung": "Mohring hat den Posten eines Staatssekretärs in der AfD-Landesregierung übernommen."
+     },
+     {
+      "frage": "Wie reagierte die CDU Thüringen nach Ablauf einer Frist auf Mohring?",
+      "optionen": [
+       "Sie ernannte ihn zum Ehrenvorsitzenden",
+       "Sie entzog ihm die Mitgliedsrechte mit sofortiger Wirkung",
+       "Sie beförderte ihn innerhalb der Landespartei"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Tagesschau/ARD und ZDFheute teilte der Generalsekretär Niklas Waßmann mit, dass Mohrings Mitgliedsrechte sofort entzogen wurden."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Christlich Demokratische Union will den Politiker Mike Mohring aus der Partei ausschließen.",
+    "absaetze": [
+     "Mike Mohring hat einen neuen Job als Staatssekretär in Sachsen-Anhalt angenommen. Ein Staatssekretär ist ein wichtiger Helfer in einer Regierung. Das Problem ist, dass diese Regierung von der Partei Alternative für Deutschland geführt wird.",
+     "Der Bundesvorstand der Christlich Demokratischen Union hat deshalb einstimmig beschlossen, dass Mohring die Partei verlassen muss. Der Parteivorsitzende Friedrich Merz erklärte, dass Mitglieder nicht in einer Regierung der Alternative für Deutschland arbeiten dürfen.",
+     "Mohring selbst möchte in der Partei bleiben und sagt, er arbeite für den Staat. Die Christlich Demokratische Union in Thüringen hat ihm inzwischen die Mitgliedsrechte entzogen. Ein Parteigericht muss nun endgültig über den Ausschluss entscheiden."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der Bundesvorstand der Christlich Demokratischen Union hat den Parteiausschluss von Mike Mohring beschlossen.",
+     "Grund ist Mohrings neues Amt als Staatssekretär in einer von der Alternative für Deutschland geführten Regierung in Sachsen-Anhalt.",
+     "Mohring will trotz des Postens in der Partei bleiben, während die Parteiführung ein konsequentes Vorgehen fordert."
+    ],
+    "lang": [
+     "Der Bundesvorstand der Christlich Demokratischen Union hat einstimmig beschlossen, Mike Mohring aus der Partei auszuschließen.",
+     "Hintergrund ist die Übernahme des Amtes als Staatssekretär in der Regierung von Sachsen-Anhalt.",
+     "Mohring ist seit dieser Woche in der von der Alternative für Deutschland geführten Landesregierung tätig.",
+     "Nach Angaben der Nachrichtenagentur Tagesschau und weiteren Medien fiel der Beschluss des Vorstandes am Freitag.",
+     "Der Generalsekretär der Christlich Demokratischen Union Thüringen, Niklas Waßmann, teilte mit, dass Mohring die Mitgliedsrechte mit sofortiger Wirkung entzogen wurden.",
+     "Parteichef Friedrich Merz erklärte nach Angaben des ZDF, dass Mitglieder einer solchen Regierung keinen Platz in der Partei haben.",
+     "Mohring betonte in Interviews laut dem Spiegel, dass er nicht für einen politischen Gegner arbeite, sondern im Dienst des Staates stehe.",
+     "Ein Staatssekretär ist ein politischer Vertreter, der eine Ministerin oder einen Minister in der Regierungsarbeit unterstützt.",
+     "Über den endgültigen Ausschluss wird nun ein Parteigericht entscheiden, wobei Mohring die Möglichkeit zur Berufung hat."
+    ],
+    "einfach": [
+     "Die Christlich Demokratische Union will den Politiker Mike Mohring aus der Partei werfen.",
+     "Mohring hat einen neuen Job als Staatssekretär in Sachsen-Anhalt angenommen.",
+     "Ein Staatssekretär ist ein wichtiger Helfer in einer Regierung.",
+     "Diese Regierung wird von der Partei Alternative für Deutschland angeführt.",
+     "Der Parteichef Friedrich Merz sagte, dass so etwas nicht erlaubt ist.",
+     "Mohring wehrt sich dagegen und möchte in der Partei bleiben."
+    ]
+   },
+   "kurz": [
+    "Der CDU-Bundesvorstand hat den Ausschluss von Mike Mohring einstimmig beschlossen.",
+    "Grund ist Mohrings neuer Posten als Staatssekretär in einer AfD-Regierung.",
+    "Die CDU Thüringen hat ihm die Mitgliedsrechte mit sofortiger Wirkung entzogen."
+   ],
+   "fakten": [
+    [
+     "Alter von Mike Mohring",
+     "54 Jahre"
+    ],
+    [
+     "Jahre im Thüringer Landtag für die CDU",
+     "25 Jahre"
+    ],
+    [
+     "Jahre als CDU-Landesvorsitzender",
+     "6 Jahre"
+    ]
+   ],
+   "dossier": {
+    "slug": "cdu-ausschlussverfahren-mohring",
+    "titel": "Parteiausschlussverfahren gegen Mike Mohring"
+   },
+   "bildInfo": {
+    "titel": "2019-10-27 Wahlabend Thüringen by Sandro Halank–93.jpg",
+    "beschreibung": "Election night Thuringia 2019: Mike Mohring (CDU)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg/1280px-2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg",
+    "urheber": "Sandro Halank , Wikimedia Commons",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artikel": "Mike Mohring (politician)",
+    "sprache": "en",
+    "art": "person",
+    "suchbegriff": "Mike Mohring politician",
+    "bildunterschrift": "Mike Mohring, der früherer thüringische Landesvorsitzende der CDU.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "2019-10-27 Wahlabend Thüringen by Sandro Halank–93.jpg",
+     "beschreibung": "Election night Thuringia 2019: Mike Mohring (CDU)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg/1280px-2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2019-10-27_Wahlabend_Th%C3%BCringen_by_Sandro_Halank%E2%80%9393.jpg",
+     "urheber": "Sandro Halank , Wikimedia Commons",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Mike Mohring (politician)",
+     "sprache": "en",
+     "art": "person",
+     "suchbegriff": "Mike Mohring politician",
+     "bildunterschrift": "Mike Mohring, der früherer thüringische Landesvorsitzende der CDU.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "machtwechsel-israel",
+   "rubrik": "Welt",
+   "zeit": "2026-12-11T08:50:28.000Z",
+   "titel": "Knesset stimmt für Koalition: Gadi Eisenkot ist neuer Ministerpräsident Israels",
+   "vorspann": "Das israelische Parlament hat für eine neue Minderheitsregierung unter Führung von Gadi Eisenkot gestimmt. Der ehemalige Generalstabschef löst damit Benjamin Netanjahu im Amt des Ministerpräsidenten ab.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Das israelische Parlament hat eine neue Minderheitsregierung unter Führung von Gadi Eisenkot bestätigt. Eisenkot erhielt bei der Abstimmung 58 Stimmen bei 50 Gegenstimmen.",
+    "Der frühere Armeechef löst Benjamin Netanjahu ab, der nach über 19 Jahren an der Regierungsspitze nun in die Opposition wechselt.",
+    "Die neue Koalition stützt sich unter anderem auf Absprachen mit der ultraorthodoxen Partei UTJ sowie auf Stimmen der arabischen Raam-Partei.",
+    "Zu den ersten Vorhaben gehören eine staatliche Untersuchungskommission zum Terrorangriff vom 7. Oktober 2023 und eine neue Sicherheitsstrategie."
+   ],
+   "einig": [
+    [
+     "Gadi Eisenkot wurde mit 58 zu 50 Stimmen zum neuen Ministerpräsidenten gewählt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Eisenkot löst Benjamin Netanjahu an der Regierungsspitze ab.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Eisenkot legte unmittelbar im Anschluss an die Abstimmung seinen Amtseid ab.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Die neue Regierung verfügt über keine absolute Mehrheit im Parlament und ist eine Minderheitsregierung.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Eisenkot kündigte die Einsetzung einer staatlichen Untersuchungskommission zum 7. Oktober 2023 an.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "FAZ"
+     ]
+    ],
+    [
+     "Eisenkot kündigte eine neue Sicherheitsstrategie an.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Netanjahu bezeichnete die neue Regierung als Bündnis des Betrugs und der Lügen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Frist für die Einsetzung der Untersuchungskommission: Die FAZ berichtet von einer geplanten Einsetzung binnen zwei Wochen, während Tagesschau/ARD und ZDFheute von umgehend oder ersten Schritten ohne konkrete Frist sprechen.",
+    "Schreibweise des Parteinamens von Eisenkot: In ZDFheute und Spiegel heißt die Partei Jaschar, in der FAZ hingegen Yaschar."
+   ],
+   "positionen": [
+    [
+     "Gadi Eisenkot (Ministerpräsident)",
+     "Erklärte, die Wunden nach Kriegsjahren zu heilen, den Terrorismus zu bekämpfen und das Ansehen Israels wiederherzustellen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Benjamin Netanjahu (Oppositionsführer)",
+     "Bezeichnete die Koalition als betrügerisch und von Terrorunterstützern kontrolliert und kündigte einen raschen Sturz der Regierung an.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Orit Farkash-Hacohen (Designierte Energieministerin)",
+     "Verteidigte die Aufnahme der ultraorthodoxen UTJ in die Koalition als notwendigen Schritt zur Rettung des Landes.",
+     "FAZ"
+    ],
+    [
+     "Donald Trump (US-Präsident)",
+     "Lobte Eisenkot als fähigen Politiker und stellte eine sehr baldige persönliche Begegnung in Aussicht.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Yair Lapid (Designierter Außenminister)",
+     "Begrüßte den Regierungswechsel öffentlich und sprach von einer Gelegenheit zum Aufatmen.",
+     "FAZ"
+    ],
+    [
+     "Vertreter der arabischen Raam-Partei",
+     "Begründeten ihr Stimmverhalten laut FAZ damit, die bisherige Regierung unter Netanjahu abzuwählen.",
+     "FAZ"
+    ]
+   ],
+   "fehlend": "In den Berichten kommen keine Stimmen von palästinensischen Vertreterinnen und Vertretern im Westjordanland oder Gazastreifen sowie keine offiziellen Reaktionen aus dem Iran vor.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 01:12",
+     "fokus": "Machtwechsel und internationale Reaktionen",
+     "text": "Betont die Reaktionen aus den USA, Deutschland und der EU. Hebt zudem die Vorhaben Eisenkots im Bereich Sicherheit und gegenüber dem Iran hervor.",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 594,
+      "satzlaenge": 15,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "10.12.26, 21:18",
+     "fokus": "Koalition und Reformvorhaben",
+     "text": "Fokussiert sich auf die innenpolitischen Kompromisse beim Thema Wehrpflicht. Geht auf das parlamentarische Verfahren eines Misstrauensvotums ein.",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 571,
+      "satzlaenge": 14,
+      "langeWoerter": 42
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 09:50",
+     "fokus": "Kompakte Abstimmungsergebnisse",
+     "text": "Beschränkt sich auf eine knappe Meldung über das Stimmergebnis in der Knesset und die anschließende Vereidigung.",
+     "url": "https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 21:16",
+     "fokus": "Kabinettsposten und Mehrheiten",
+     "text": "Berichtet ausführlich über die Sitzverteilung im Parlament und benennt die designierten Minister für Äußeres, Verteidigung und Sicherheit.",
+     "url": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 1,
+      "woerter": 218,
+      "satzlaenge": 14,
+      "langeWoerter": 40
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 21:17",
+     "fokus": "Koalitionsverhandlungen und Kompromisse",
+     "text": "Analysiert eingehend die Zugeständnisse an die ultraorthodoxe UTJ und die Rolle der arabischen Partei Raam. Beleuchtet Eisenkots Hintergrund als mizrachischer Politiker.",
+     "url": "https://www.faz.net/aktuell/politik/ausland/gadi-eisenkot-ist-neuer-ministerpraesident-israels-201762554.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 7,
+      "woerter": 1344,
+      "satzlaenge": 17,
+      "langeWoerter": 37
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detaillierungsgrad der Kabinettsbesetzung",
+     "Spiegel und FAZ nennen konkrete Personalien wie Lapid, Liberman, Golan und Farkash-Hacohen, während Tagesschau/ARD, ZDFheute und Deutschlandfunk diese Namen größtenteils unerwähnt lassen."
+    ],
+    [
+     "Hürden für ein Misstrauensvotum",
+     "Nur ZDFheute erläutert die verfassungsrechtliche Anforderung von mindestens 61 Stimmen für einen künftigen Sturz der Regierung."
+    ],
+    [
+     "Rolle arabischer Abgeordneter",
+     "Die FAZ benennt konkret die Raam-Partei als Stimmgeberin für die Minderheitsregierung, während Tagesschau/ARD und ZDFheute allgemein von arabischen Parteien als Faktor berichten."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Gadi Eisenkot und Benjamin Netanjahu",
+    "was": "Machtwechsel nach Vertrauensabstimmung im israelischen Parlament",
+    "wann": "10. Dezember 2026",
+    "wo": "Jerusalem, Israel",
+    "wie": "Erfolg bei Vertrauensabstimmung mit 58 zu 50 Stimmen",
+    "warum": "Bildung einer Minderheitskoalition nach der Parlamentswahl",
+    "quellenlage": "Meldungen von öffentlich-rechtlichen Sendern und überregionalen Medien"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Das israelische Parlament, die Knesset, hat am Donnerstagabend für eine neue Minderheitsregierung unter Führung von Gadi Eisenkot gestimmt. Bei der Vertrauensabstimmung votierten 58 der 120 Abgeordneten für die neue Koalition, während 50 Abgeordnete dagegen stimmten. Die übrigen zwölf Abgeordneten enthielten sich oder waren nicht anwesend. Der 66 Jahre alte frühere Generalstabschef Eisenkot löst damit den langjährigen Ministerpräsidenten Benjamin Netanjahu ab. Netanjahu übernimmt nach dem Ende seiner Amtszeit die Rolle des Oppositionsführers.",
+      "Unmittelbar nach der Abstimmung legte Eisenkot vor dem Parlament in Jerusalem seinen Amtseid ab. Er verpflichtete sich dabei, dem Staat Israel und seinen Gesetzen treu zu bleiben und die Beschlüsse der Knesset zu achten. Mit der Vereidigung übernahm er direkt die Regierungsgeschäfte. Nach Angaben der FAZ ist Eisenkot der erste Ministerpräsident Israels mit mizrachischer Herkunft, dessen Familie also aus dem Nahen und Mittleren Osten stammt. Das Parlament bestätigte das Kabinett, das sich offiziell Regierung des Wandels und der Erneuerung nennt.",
+      "Die Sitzung im Parlament war von heftigen Wortwechseln und Zwischenrufen geprägt. Sicherheitskräfte führten während der Reden mehrere Abgeordnete des rechten Lagers aus dem Plenarsaal. Netanjahu kündigte in seiner Rede an, die neue Regierung fortlaufend politisch zu bekämpfen und zeitnah an die Macht zurückkehren zu wollen. Er warf der neuen Führung vor, sich auf unzulässige Absprachen zu stützen. Eisenkot erklärte vor den Abgeordneten, die gesellschaftlichen Spaltungen nach den Kriegsjahren überwinden zu wollen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Eisenkots Regierung stützt sich auf ein Bündnis aus mehreren politischen Lagern. Zu der Koalition gehören seine Partei Jaschar sowie die Partei von Yair Lapid, die Mitte-rechts-Partei Israel Beitenu und die linken Demokraten. Nach Angaben des Spiegels und der FAZ schloss sich zudem die ultraorthodoxe Partei Vereinigtes Thora-Judentum dem Bündnis an. Die Koalitionsparteien stellen zusammen 54 Sitze im Parlament, weshalb das Bündnis auf externe Stimmen angewiesen war. Die nötigen Ja-Stimmen für das Vertrauensvotum kamen nach Angaben der FAZ von der arabischen Raam-Partei, die selbst nicht dem Kabinett angehört.",
+      "Vor der Abstimmung wurden bereits mehrere Kabinettsposten benannt. Der frühere Regierungschef Yair Lapid übernimmt das Außenministerium in der neuen Regierung. Das Verteidigungsministerium geht an Avigdor Liberman von der Partei Israel Beitenu. Yair Golan von den Demokraten ist für das Amt des Sicherheitsministers vorgesehen, während Orit Farkash-Hacohen nach Angaben der FAZ als Energieministerin benannt wurde. Die Regierungsvereinbarung sieht vor, dass die Koalition bei Gesetzgebungsverfahren auf wechselnde Mehrheiten angewiesen bleibt.",
+      "Teil der Koalitionsvereinbarungen sind auch umstrittene Absprachen zur Wehrpflicht in Israel. Laut ZDFheute und FAZ soll ein Gesetz erarbeitet werden, das eine Dienstpflicht für alle Bevölkerungsgruppen festschreibt, zugleich aber Ausnahmen für religiöse Thorastudenten vorsieht. Nach Angaben der FAZ soll innerhalb von 90 Tagen ein entsprechendes Gesetz verabschiedet werden. Zudem sollen Zuwendungen an ultraorthodoxe Institutionen erhalten bleiben oder erhöht werden. Wegen dieser Zugeständnisse stimmten laut FAZ einzelne Abgeordnete der Koalitionsparteien nicht für die Regierung."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Vorausgegangen war der Regierungsbildung die Parlamentswahl in Israel, die nach Angaben des Spiegels am 27. Oktober stattfand. Bei dieser Wahl hatte das Lager um Benjamin Netanjahu Sitze verloren, auch wenn seine Likud-Partei laut FAZ die stärkste Kraft im Parlament blieb. Netanjahus Lager kam nach Angaben des Spiegels auf 46 Abgeordnete und verfügte damit über keine eigene Mehrheit. Eisenkot erhielt nach der Wahl den Auftrag zur Regierungsbildung und verhandelte in den darauffolgenden Wochen mit Parteien aus verschiedenen politischen Lagern.",
+      "Benjamin Netanjahu war erstmals im Jahr 1996 zum Ministerpräsidenten gewählt worden und amtierte nach Angaben von ZDFheute mit Unterbrechungen mehr als 19 Jahre lang. Damit war er der am längsten amtierende Regierungschef in der Geschichte des Landes. Seine bisherige Regierung stützte sich auf rechtsnationale und ultraorthodoxe Partner, was im Land zu anhaltenden politischen Kontroversen geführt hatte. Eisenkot war vor seinem Eintritt in die Politik Generalstabschef der Streitkräfte und führte vor dem Regierungswechsel die parlamentarische Opposition an."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Das israelische Parlament, die Knesset, besteht aus insgesamt 120 Abgeordneten, die über die Gesetze und die Regierungsbildung entscheiden. Für eine Bestätigung bei einer Vertrauensabstimmung reicht die relative Mehrheit der anwesenden Stimmen aus, sodass mehr Ja- als Neinstimmen genügen. Um eine bereits amtierende Regierung später über ein konstruktives Misstrauensvotum abzulösen, ist nach israelischem Recht jedoch eine absolute Mehrheit von mindestens 61 Stimmen erforderlich. Dabei muss direkt ein neuer Regierungschef gewählt werden.",
+      "In Israel gilt eine allgemeine Wehrpflicht für jüdische Staatsbürger, von der ultraorthodoxe Männer in der Praxis traditionell weitgehend befreit waren. Diese Regelung sorgt seit vielen Jahren für politische und gesellschaftliche Debatten im Land, da säkulare Bevölkerungsgruppen eine gleichmäßige Dienstpflicht für alle fordern. Das israelische Wahlsystem führt zu einer starken Aufteilung der Sitze auf viele Parteien, weshalb Koalitionen aus mehreren politischen Richtungen für eine Regierungsbildung üblich sind."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Benjamin Netanjahu kritisierte das Ergebnis der Abstimmung scharf und bezeichnete die Koalition laut Tagesschau/ARD und ZDFheute als Regierung des Betrugs und der Lügen. Er erklärte, das neue Bündnis werde von Terrorunterstützern kontrolliert, und kündigte an, den Sturz der Regierung voranzutreiben. Nach Angaben von ZDFheute verwies Netanjahu auf militärische Entscheidungen seiner bisherigen Amtszeit gegenüber dem Iran. Der bisherige Bildungsminister Yoav Kisch kritisierte laut FAZ vor allem die Vereinbarungen zur Finanzierung ultraorthodoxer Einrichtungen.",
+      "Auf internationaler Ebene gab es rasch offizielle Stellungnahmen zur Regierungsübernahme. US-Präsident Donald Trump lobte Eisenkot in Äußerungen gegenüber Medien und lud ihn nach Angaben von Tagesschau/ARD nach Washington ein. Bundeskanzler Friedrich Merz gratulierte Eisenkot laut Tagesschau/ARD auf der Plattform X und sprach sich für die weitere Zusammenarbeit beider Länder aus. EU-Kommissionspräsidentin Ursula von der Leyen übermittelte ebenfalls Glückwünsche auf X und erklärte, Europa bleibe der Sicherheit Israels verpflichtet."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Zu den ersten Vorhaben der neuen Regierung gehört die Einsetzung einer staatlichen Untersuchungskommission. Diese soll nach Angaben von Tagesschau/ARD, ZDFheute und FAZ das behördliche und militärische Vorgehen rund um den Terrorangriff der Hamas vom 7. Oktober 2023 aufklären. Die Einsetzung soll nach Angaben der FAZ binnen zwei Wochen erfolgen. Zudem kündigte Eisenkot laut Tagesschau/ARD an, innerhalb von fünf Monaten eine neue Sicherheitsstrategie vorzulegen, die den Terrorismus an allen Fronten bekämpfen soll.",
+      "Im Bereich der Innenpolitik will Eisenkot laut ZDFheute Schritte einleiten, um Teile der umstrittenen Justizreform der Vorgängerregierung zurückzunehmen. Eisenkot kündigte zudem an, den Gaza-Friedensplan von US-Präsident Trump umzusetzen und die Zusammenarbeit mit den Vereinigten Staaten zu intensivieren. Zugleich will seine Regierung die Unabhängigkeit staatlicher Institutionen stärken. Ob die Minderheitsregierung stabil bleibt, hängt von künftigen Mehrheiten und Absprachen im Parlament ab."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "7. Oktober 2023",
+     "Terrorangriff der Hamas auf israelisches Staatsgebiet"
+    ],
+    [
+     "27. Oktober 2026",
+     "Parlamentswahl in Israel; Netanjahus Lager verfehlt eine eigene Mehrheit"
+    ],
+    [
+     "Mittwoch vor der Abstimmung",
+     "Jaschar einigt sich mit dem Vereinigten Thora-Judentum; Kabinettspersonalien werden bekannt"
+    ],
+    [
+     "10. Dezember 2026",
+     "Knesset stimmt mit 58 zu 50 Stimmen für die Minderheitsregierung; Eisenkot legt Amtseid ab"
+    ],
+    [
+     "Binnen zwei Wochen",
+     "Geplante Einsetzung einer staatlichen Untersuchungskommission zum 7. Oktober 2023"
+    ],
+    [
+     "Binnen 90 Tagen",
+     "Geplante gesetzliche Verankerung des Wehrpflichtkompromisses laut Koalitionsvertrag"
+    ],
+    [
+     "Binnen fünf Monaten",
+     "Geplante Vorlage einer neuen Sicherheitsstrategie durch die Regierung Eisenkot"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Gadi Eizenkot",
+     "bildunterschrift": "Gadi Eisenkot, ehemaliger Armeechef und neuer Ministerpräsident Israels."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Benjamin Netanyahu",
+     "bildunterschrift": "Benjamin Netanjahu, langjähriger Regierungschef und nun Oppositionsführer."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Knesset building Jerusalem",
+     "bildunterschrift": "Das Gebäude der Knesset in Jerusalem, in dem die Vertrauensabstimmung stattfand."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Yair Lapid",
+     "bildunterschrift": "Yair Lapid, Parteivorsitzender von Yesch Atid und designierter Außenminister."
+    }
+   ],
+   "ort": {
+    "name": "Jerusalem, Israel"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Aussage über Fortführung der Siedlungspolitik im Abschnitt 'Wie geht es weiter?' gestrichen, da dies in den Quellen nicht erwähnt wird.",
+    "Im Punkt 'einig' bezüglich der Ablösung Netanjahus den Deutschlandfunk gestrichen, da DLF Netanjahu im vorliegenden Text nicht namentlich nennt.",
+    "Im Punkt 'einig' bezüglich des Amtseids ZDFheute gestrichen, da ZDFheute die Unmittelbarkeit nach der Abstimmung nicht explizit ausweist.",
+    "Im Abschnitt 'Reaktionen' präzisiert, dass die Einladung Trumps nach Washington laut Textbasis primär von Tagesschau/ARD berichtet wurde."
+   ],
+   "wortwarnung": [
+    "heftigen"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "Minderheitsregierung",
+      "Eine Regierung, deren eigene Parteien zusammen weniger als die Hälfte der Sitze im Parlament haben. Sie braucht für Entscheidungen Unterstützung von anderen Abgeordneten."
+     ],
+     [
+      "Knesset",
+      "So heißt das Parlament in Israel. Dort sitzen insgesamt 120 gewählte Abgeordnete und beschließen die Gesetze."
+     ],
+     [
+      "Misstrauensvotum",
+      "Eine Abstimmung im Parlament, mit der Abgeordnete die amtierende Regierung absetzen können. In Israel muss dabei gleichzeitig ein neuer Regierungschef gewählt werden."
+     ]
+    ],
+    "fragen": [
+     "Welche Vor- und Nachteile hat eine Minderheitsregierung für die politische Stabilität eines Landes?",
+     "Warum berichten Medien unterschiedlich ausführlich über personelle Besetzungen eines neuen Kabinetts?",
+     "Inwiefern beeinflussen historische Ereignisse wie der 7. Oktober 2023 das Vertrauen der Bevölkerung in eine Regierung?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie viele Abgeordnete stimmten in der Knesset für die Regierung von Gadi Eisenkot?",
+      "optionen": [
+       "58 Abgeordnete",
+       "50 Abgeordnete",
+       "61 Abgeordnete"
+      ],
+      "richtig": 0,
+      "erklaerung": "In allen Berichten wird bestätigt, dass 58 Abgeordnete für und 50 gegen die Regierung votierten."
+     },
+     {
+      "frage": "Welche Rolle übernimmt Benjamin Netanjahu nach der Wahl Eisenkots?",
+      "optionen": [
+       "Er wird Außenminister im neuen Kabinett.",
+       "Er wechselt in die Rolle des Oppositionsführers.",
+       "Er scheidet komplett aus dem Parlament aus."
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut den Berichten wechselt Netanjahu in die Opposition und führt diese an."
+     },
+     {
+      "frage": "Über welche Art von Mehrheit verfügt Eisenkots neue Regierung im Parlament?",
+      "optionen": [
+       "Über eine absolute Mehrheit von mindestens 61 Sitzen.",
+       "Sie ist eine Minderheitsregierung ohne eigene absolute Mehrheit.",
+       "Über eine verfassungsändernde Zweidrittelmehrheit."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Quellen bestätigen übereinstimmend, dass es sich um eine Minderheitsregierung handelt, die keine absolute Mehrheit besitzt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In Israel gibt es eine neue Regierung. Das Parlament wählte Gadi Eisenkot zum neuen Regierungschef. Er löst Benjamin Netanjahu ab.",
+    "absaetze": [
+     "Das Parlament in Israel heißt Knesset. Bei einer Abstimmung stimmten 58 Abgeordnete für Gadi Eisenkot. 50 Abgeordnete stimmten gegen ihn. Direkt danach schwor Eisenkot seinen Amtseid.",
+     "Eisenkot war früher Chef der Armee. Er löst Benjamin Netanjahu ab. Netanjahu regierte Israel mit Pausen mehr als 19 Jahre lang. Jetzt ist Netanjahu in der Opposition.",
+     "Eisenkots Regierung hat keine eigene Mehrheit im Parlament. Man nennt das eine Minderheitsregierung. Er braucht bei Abstimmungen Stimmen von anderen Parteien. Unter anderem stimmte eine arabische Partei für ihn.",
+     "Der neue Ministerpräsident hat erste Pläne genannt. Er will den Angriff der Hamas vom 7. Oktober 2023 durch Fachleute untersuchen lassen. Zudem plant er neue Regeln für die Sicherheit des Landes."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Das israelische Parlament hat für einen Machtwechsel gestimmt.",
+     "Der frühere Armeechef Gadi Eisenkot löst Ministerpräsident Benjamin Netanjahu ab.",
+     "Für Eisenkots Minderheitsregierung stimmten achtundfünfzig Abgeordnete, fünfzig stimmten dagegen.",
+     "Der neue Regierungschef kündigte eine Untersuchung zum Terrorangriff vom Oktober zwanzig dreiundzwanzig an."
+    ],
+    "lang": [
+     "In Israel gibt es nach einer Parlamentsabstimmung einen Regierungswechsel.",
+     "Das Parlament in Jerusalem wählte Gadi Eisenkot zum neuen Ministerpräsidenten.",
+     "Der ehemalige Armeechef löst damit den langjährigen Regierungschef Benjamin Netanjahu ab.",
+     "Für Eisenkots neue Minderheitsregierung votierten achtundfünfzig Abgeordnete.",
+     "Fünfzig Abgeordnete stimmten nach übereinstimmenden Berichten dagegen.",
+     "Direkt im Anschluss an das Votum legte Eisenkot seinen Amtseid ab.",
+     "Netanjahu kündigte an, die neue Koalition aus der Opposition heraus zu bekämpfen.",
+     "Zuvor war Netanjahu mit Unterbrechungen mehr als neunzehn Jahre im Amt.",
+     "Eisenkot plant nun unter anderem eine staatliche Untersuchung zum Terrorangriff vom siebten Oktober zwanzig dreiundzwanzig.",
+     "Zudem kündigte seine Regierung eine neue nationale Sicherheitsstrategie an."
+    ],
+    "einfach": [
+     "In Israel gibt es einen neuen Regierungschef.",
+     "Er heißt Gadi Eisenkot.",
+     "Das Parlament wählte ihn mit achtundfünfzig Stimmen.",
+     "Eisenkot löst Benjamin Netanjahu ab.",
+     "Seine Koalition hat keine feste Mehrheit im Parlament.",
+     "Eisenkot will nun wichtige Sicherheitsfragen neu regeln."
+    ]
+   },
+   "kurz": [
+    "Israels Parlament wählt Gadi Eisenkot zum neuen Ministerpräsidenten.",
+    "Eisenkot erhielt 58 Stimmen und löst Benjamin Netanjahu ab.",
+    "Die neue Minderheitsregierung stützt sich auf Partner aus mehreren Lagern.",
+    "Geplant sind eine Untersuchung zum Oktober 2023 und neue Sicherheitspläne."
+   ],
+   "fakten": [
+    [
+     "Ja-Stimmen für die Regierung",
+     "58"
+    ],
+    [
+     "Nein-Stimmen gegen die Regierung",
+     "50"
+    ],
+    [
+     "Gesamtzahl der Abgeordneten",
+     "120"
+    ],
+    [
+     "Kommende Frist für Untersuchungskommission laut FAZ",
+     "binnen zwei Wochen"
+    ],
+    [
+     "Frist für Gesetz zur Wehrpflicht laut FAZ",
+     "binnen 90 Tagen"
+    ],
+    [
+     "Frist für neue Sicherheitsstrategie laut Tagesschau",
+     "binnen fünf Monaten"
+    ]
+   ],
+   "dossier": {
+    "slug": "machtwechsel-israel-2026",
+    "titel": "Machtwechsel in Israel"
+   },
+   "bildInfo": {
+    "titel": "Gadi Eizenkot 2025.jpg",
+    "beschreibung": "Gadi Eizenkot 2025",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gadi_Eizenkot_2025.jpg/1280px-Gadi_Eizenkot_2025.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gadi_Eizenkot_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_2025.jpg",
+    "urheber": "דוד שי",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "art": "person",
+    "suchbegriff": "Gadi Eizenkot",
+    "bildunterschrift": "Gadi Eisenkot ist der neue Ministerpräsident Israels.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Gadi Eizenkot 2025.jpg",
+     "beschreibung": "Gadi Eizenkot 2025",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gadi_Eizenkot_2025.jpg/1280px-Gadi_Eizenkot_2025.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gadi_Eizenkot_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_2025.jpg",
+     "urheber": "דוד שי",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "art": "person",
+     "suchbegriff": "Gadi Eizenkot",
+     "bildunterschrift": "Gadi Eisenkot ist der neue Ministerpräsident Israels.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Benjamin Netanyahu, February 2023.jpg",
+     "beschreibung": "Official portrait of Israel's 9th Prime Minister, Benjamin Netanyahu",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1280px-Benjamin_Netanyahu%2C_February_2023.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+     "urheber": "Avi Ohayon",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Benjamin Netanjahu",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Benjamin Netanyahu",
+     "bildunterschrift": "Benjamin Netanjahu wurde im Amt des Ministerpräsidenten abgelöst.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Knesset front side - 2022.jpg",
+     "beschreibung": "Photograph of the Knesset in Jerusalem (Israeli parliament), front side",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/1280px-Knesset_front_side_-_2022.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+     "urheber": "Clema12",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "art": "institution",
+     "suchbegriff": "Knesset building Jerusalem",
+     "bildunterschrift": "Das Gebäude der Knesset in Jerusalem, wo für die Koalition gestimmt wurde.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Jerusalem, Israel",
+    "lat": 31.779,
+    "lon": 35.226
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "wirecard-prozess-strafmassforderung",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-11T08:50:28.000Z",
+   "titel": "Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Ex-Chef Braun",
+   "vorspann": "Im Strafprozess um den zusammengebrochenen Finanzdienstleister Wirecard hat die Staatsanwaltschaft für den früheren Vorstandsvorsitzenden Markus Braun 13 Jahre Haft gefordert. Für zwei Mitangeklagte beantragte die Anklagebehörde Haftstrafen von sechs sowie neuneinhalb Jahren.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die Staatsanwaltschaft hat im Wirecard-Prozess 13 Jahre Haft für den früheren Vorstandsvorsitzenden Markus Braun gefordert. Ihm werden unter anderem Bandenbetrug, Marktmanipulation und Untreue vorgeworfen.",
+    "Für die Mitangeklagten Stephan von Erffa und Oliver Bellenhaus beantragte die Anklagebehörde Strafen von neuneinhalb beziehungsweise sechs Jahren. Bellenhaus legte ein Geständnis ab, während Braun und von Erffa die Vorwürfe bestreiten.",
+    "Das Unternehmen Wirecard war im Juni 2020 zusammengebrochen, nachdem 1,9 Milliarden Euro auf Treuhandkonten fehlten. Die Staatsanwaltschaft hält die entsprechenden Umsätze für Scheingeschäfte.",
+    "Das Landgericht München I plant, das Urteil gegen die früheren Manager nach den Schlussvorträgen der Verteidigung am 14. Januar zu verkünden."
+   ],
+   "einig": [
+    [
+     "Die Staatsanwaltschaft fordert 13 Jahre Freiheitsstrafe für den früheren Wirecard-Chef Markus Braun.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk"
+     ]
+    ],
+    [
+     "Für die Mitangeklagten von Erffa und Bellenhaus wurden Strafen von neuneinhalb Jahren beziehungsweise sechs Jahren Haft gefordert.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Der Prozess vor dem Landgericht München I läuft seit vier Jahren und erreichte seinen 300. Verhandlungstag.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Die Anklage lautet unter anderem auf Marktmanipulation, Untreue und Bandenbetrug.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Ein Urteil des Gerichts wird für den 14. Januar erwartet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Der frühere Vorstand Jan Marsalek ist flüchtig und soll sich in Russland aufhalten.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Verbleib der 1,9 Milliarden Euro: Die Staatsanwaltschaft geht davon aus, dass die Umsätze nie existierten, während Braun behauptet, die Gelder seien hinter seinem Rücken veruntreut worden."
+   ],
+   "positionen": [
+    [
+     "Staatsanwältin Sophie Neumann",
+     "Braun und die Mitangeklagten haben als Bande Scheingeschäfte erfunden, Bilanzen gefälscht und Kredite erschlichen.",
+     "Tagesschau/ARD, ZDFheute"
+    ],
+    [
+     "Verteidigung von Markus Braun",
+     "Braun ist unschuldig, die fehlenden Gelder wurden ohne sein Wissen abgezweigt; es wird Freispruch gefordert.",
+     "ZDFheute"
+    ],
+    [
+     "Stephan von Erffa (Angeklagter)",
+     "Bestreitet die Vorwürfe und gibt an, sich auf die Zahlen von Bellenhaus verlassen zu haben.",
+     "ZDFheute"
+    ],
+    [
+     "Oliver Bellenhaus (Angeklagter)",
+     "Räumte die Fälschung von Umsätzen auf Anweisung von Braun und von Erffa ein.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von Gläubigerbanken wie der Commerzbank zu den geforderten Strafmaßen.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "10.12.26, 17:29",
+     "fokus": "Strafmaß und Schadenshöhe",
+     "text": "Berichtet über den 300. Verhandlungstag und die genauen Vorwürfe. Betont die Dauer der Untersuchungshaft von Markus Braun sowie das parallele Kapitalanleger-Musterverfahren.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 276,
+      "satzlaenge": 14,
+      "langeWoerter": 37
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "10.12.26, 18:59",
+     "fokus": "Aussagen der Beteiligten",
+     "text": "Stellt die gegensätzlichen Positionen von Braun und Kronzeuge Bellenhaus dar. Geht detailliert auf die Rolle von Jan Marsalek und die Verteidigungsstrategie ein.",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 537,
+      "satzlaenge": 13,
+      "langeWoerter": 41
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "11.12.26, 09:50",
+     "fokus": "Kurzmeldung zum Strafantrag",
+     "text": "Informiert in knapper Form über die Forderung der Staatsanwaltschaft nach 13 Jahren Haft für Braun.",
+     "url": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-104.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 19:29",
+     "fokus": "Anklagevortrag",
+     "text": "Nennt den Antrag der Staatsanwältin, bietet jedoch aufgrund technischer Zugriffsbeschränkungen keine weiteren inhaltlichen Details.",
+     "url": "https://www.spiegel.de/wirtschaft/wirecard-prozess-staatsanwaeltin-beantragt-13-jahre-haft-fuer-markus-braun-a-04172490-741b-47fd-b636-18ad0c1a667b#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 1,
+      "woerter": 128,
+      "satzlaenge": 14,
+      "langeWoerter": 31
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 15:45",
+     "fokus": "Einordnung des Verfahrens",
+     "text": "Fasst den Strafantrag kurz zusammen und ordnet das Geschehen als einen der größten Finanzskandale der deutschen Geschichte ein.",
+     "url": "https://www.zeit.de/wirtschaft/2026-12/wirecard-prozess-markus-braun-betrug-staatsanwaltschaft-plaedoyer-gxe",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailtiefe bei den Mitangeklagten",
+     "Tagesschau/ARD und ZDFheute nennen die konkreten Strafmaße für von Erffa und Bellenhaus, während Deutschlandfunk, Zeit und Spiegel nur Braun erwähnen."
+    ],
+    [
+     "Kronzeugenstatus",
+     "ZDFheute erläutert die mögliche Bewährungschance für Bellenhaus aufgrund seiner Untersuchungshaft und Geständnisse, was in den anderen Quellen nicht thematisiert wird."
+    ],
+    [
+     "Verteidigungsvortrag",
+     "ZDFheute berichtet ausführlich über die Forderung der Verteidigung nach einem Freispruch für Braun, während Tagesschau/ARD lediglich erwähnt, dass er die Taten bestreitet."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Staatsanwaltschaft München I und Angeklagte Markus Braun, Stephan von Erffa, Oliver Bellenhaus",
+    "was": "Forderung von 13 Jahren Haft für früheren Vorstandschef Markus Braun",
+    "wann": "10. Dezember 2026",
+    "wo": "München, Deutschland",
+    "wie": "Durch Vortrag der Schlussanträge am 300. Verhandlungstag vor dem Landgericht",
+    "warum": "Laut Anklage wegen Bandenbetrugs, Marktmanipulation, Untreue und unrichtiger Darstellung von Bilanzen",
+    "quellenlage": "Gerichtsberichte über Anträge der Staatsanwaltschaft und Angaben von Prozessbeteiligten"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Im Prozess um den insolventen Zahlungsdienstleister Wirecard hat die Staatsanwaltschaft vor dem Landgericht München I ihre Strafanträge gestellt. Für den früheren Vorstandsvorsitzenden Markus Braun forderte die Anklagebehörde eine Freiheitsstrafe von 13 Jahren. Nach Überzeugung der Staatsanwaltschaft haben sich die Vorwürfe gegen den ehemaligen Konzernchef in der Beweisaufnahme bestätigt. Das Verfahren läuft mittlerweile seit vier Jahren und erreichte mit den Plädoyers seinen 300. Verhandlungstag.",
+      "Staatsanwältin Sophie Neumann erklärte in ihrem Plädoyer, Braun sei der unrichtigen Darstellung beziehungsweise Bilanzfälschung, der gewerbsmäßigen Marktmanipulation, der Untreue und des gewerbsmäßigen Bandenbetrugs schuldig. Neben Braun sind zwei weitere ehemalige Führungskräfte des Unternehmens angeklagt. Für den früheren Chefbuchhalter Stephan von Erffa beantragte die Staatsanwaltschaft eine Freiheitsstrafe von neun Jahren und sechs Monaten. Für den früheren Wirecard-Manager Oliver Bellenhaus forderte die Anklage sechs Jahre Haft.",
+      "Die Staatsanwaltschaft stuft Bellenhaus, der als Leiter der Unternehmenstochter in Dubai tätig war, als Kronzeugen ein. Er hatte vor Gericht ein umfassendes Geständnis abgelegt und erklärt, Umsätze auf Weisung gehandelt zu haben. Die Staatsanwaltschaft sieht in seinen Aussagen einen wesentlichen Beitrag zur Aufklärung. Da Bellenhaus bereits mehr als drei Jahre in Untersuchungshaft verbracht hat, hält die Anklagebehörde laut einem Bericht von ZDFheute eine spätere Aussetzung der Reststrafe zur Bewährung für möglich."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Die drei Angeklagten sollen nach Auffassung der Anklagebehörde arbeitsteilig als Bande agiert haben. Ziel der Handlungen sei es gewesen, das defizitäre Unternehmen durch erfundene Geschäfte als profitabel und wachstumsstark darzustellen. Auf Grundlage dieser geschönten Zahlen habe sich der Konzern Kredite gesichert, unter anderem bei der Commerzbank, wie ZDFheute berichtet. Braun sitzt zum Zeitpunkt des Plädoyers seit fast sechseinhalb Jahren in Untersuchungshaft, was die Staatsanwaltschaft zu seinen Gunsten berücksichtigte.",
+      "Gleichzeitig führte die Anklagebehörde den durch die Taten entstandenen finanziellen Gesamtschaden zu Lasten von Braun an. Der frühere Konzernchef und der mitangeklagte frühere Chefbuchhalter von Erffa haben die Vorwürfe während des gesamten Verfahrens bestritten. Von Erffas Verteidigung brachte vor, dieser habe darauf vertraut, dass die von Bellenhaus gelieferten Buchhaltungsdaten der Realität entsprochen hätten.",
+      "In das mutmaßliche Tatgeschehen soll nach Überzeugung der Ermittler auch der frühere Wirecard-Vorstand Jan Marsalek eingebunden gewesen sein. Marsalek war unmittelbar vor seiner geplanten Festnahme im Sommer 2020 geflohen und befindet sich seither auf der Flucht. Berichten zufolge hält er sich in Russland auf und soll Verbindungen zu Nachrichtendiensten unterhalten. Staatsanwältin Neumann hob in ihrem Vortrag ausdrücklich hervor, dass Marsalek derzeit nicht vor Gericht steht."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Finanzdienstleister Wirecard mit Sitz in Aschheim bei München war früher im Deutschen Aktienindex (Dax) notiert, der große börsennotierte Unternehmen Deutschlands abbildet. Im Juni 2020 brach das Unternehmen zusammen und meldete Insolvenz an. Auslöser war das Bekanntwerden einer Lücke von 1,9 Milliarden Euro, die auf Treuhandkonten in Asien hätten liegen müssen. Diese Gelder sollten aus Geschäften stammen, die über externe Partnerunternehmen abgewickelt worden sein sollten.",
+      "Die Staatsanwaltschaft geht davon aus, dass diese Drittpartnergeschäfte und die damit verbundenen Einnahmen in Wirklichkeit nie existiert haben. Braun hält dem entgegen, dass die fraglichen Gelder tatsächlich vorhanden gewesen seien und von Komplizen um Marsalek ohne sein Wissen beiseitegeschafft worden seien. Neben dem Strafverfahren laufen zivilrechtliche Auseinandersetzungen, darunter ein Kapitalanleger-Musterverfahren in Bayern, in dem geschädigte Aktionäre Schadenersatzansprüche prüfen lassen, während der Bundesgerichtshof über damit verbundene Rechtsfragen entschied."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Strafverfahren vor einem Landgericht gliedert sich in verschiedene Abschnitte, zu denen nach der Vernehmung von Zeugen und Sachverständigen die Plädoyers gehören. In den Plädoyers bewerten die Staatsanwaltschaft, die Verteidigung sowie die Nebenklage die Ergebnisse der Beweisaufnahme und stellen konkrete Anträge zum Strafmaß oder fordern einen Freispruch. Nach den Plädoyers haben die Angeklagten das Recht auf ein sogenanntes letztes Wort, bevor sich das Gericht zur Urteilsberatung zurückzieht.",
+      "Als Bandentat gilt im deutschen Strafrecht eine Straftat, wenn sich mindestens drei Personen zusammengeschlossen haben, um fortgesetzt Straftaten einer bestimmten Art zu begehen. Dies führt bei Delikten wie dem Betrug in der Regel zu einer Verschärfung des gesetzlichen Strafrahmens. Die Untersuchungshaft dient der Sicherung des Strafverfahrens, beispielsweise um eine Flucht oder Verdunklung zu verhindern, und wird bei einer späteren Verurteilung üblicherweise auf die Gesamthaftstrafe angerechnet."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Die Verteidigung von Markus Braun wies die Anträge und Darstellungen der Staatsanwaltschaft entschieden zurück. Seine Verteidigerin betonte nach Angaben von ZDFheute, ihr Mandant sei unschuldig und verlangte für ihn einen Freispruch. Braun selbst beharrt darauf, Opfer einer Intrige geworden zu sein, die von Marsalek und weiteren Personen gesteuert worden sei.",
+      "Oliver Bellenhaus hatte dagegen bereits zuvor die Vorwürfe eingeräumt und damit die Anklage gestützt. Nach Angaben von ZDFheute hoffen geschädigte Anleger sowie Banken darauf, dass das Münchner Strafverfahren Klarheit über das tatsächliche Verschwinden der Firmengelder und die Verantwortlichkeiten bringt."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Nach dem Vortrag der Staatsanwaltschaft erhalten nun die Verteidiger der Angeklagten sowie Markus Braun, Stephan von Erffa und Oliver Bellenhaus selbst Gelegenheit zu ihren Schlussvorträgen. Das Landgericht München I hat angekündigt, die Urteile voraussichtlich am 14. Januar zu verkünden. Damit würde eines der zeitlich längsten Wirtschaftsgerichtsverfahren in Deutschland vorerst in erster Instanz abgeschlossen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Juni 2020",
+     "Wirecard meldet Insolvenz an, nachdem 1,9 Milliarden Euro auf asiatischen Konten fehlen."
+    ],
+    [
+     "Vor vier Jahren",
+     "Beginn der Hauptverhandlung gegen Braun, von Erffa und Bellenhaus vor dem Landgericht München I."
+    ],
+    [
+     "10. Dezember 2026",
+     "Staatsanwaltschaft fordert am 300. Verhandlungstag Haftstrafen für alle drei Angeklagten."
+    ],
+    [
+     "14. Januar",
+     "Erwartete Urteilsverkündung durch das Landgericht München I."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Markus Braun",
+     "bildunterschrift": "Der frühere Wirecard-Vorstandschef Markus Braun steht im Zentrum des Strafprozesses vor dem Landgericht München I."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Jan Marsalek",
+     "bildunterschrift": "Der frühere Wirecard-Vorstand Jan Marsalek flüchtete im Sommer 2020 und wird von den Justizbehörden gesucht."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Landgericht München I",
+     "bildunterschrift": "Vor dem Landgericht München I verhandelt die Strafkammer seit vier Jahren über den Wirecard-Komplex."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Aschheim",
+     "bildunterschrift": "In der bayerischen Gemeinde Aschheim befand sich die Konzernzentrale des 2020 zusammengebrochenen Finanzdienstleisters Wirecard."
+    }
+   ],
+   "ort": {
+    "name": "München, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "In 'einig' beim ersten Punkt 'Spiegel' und 'Zeit' gestrichen, da die Zahl von 13 Jahren Haft in deren Textauszügen nicht vorkommt.",
+    "Im Abschnitt 'Wie geht es weiter?' die nicht belegte Angabe 'Die 4. Strafkammer' durch die allgemeine Bezeichnung 'Das Landgericht München I' ersetzt.",
+    "In der Zeitleiste nicht belegte Jahreszahlenangaben ('2022' und '2027') auf die in den Quellen genannten Formulierungen angepasst."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Plädoyer",
+      "Die abschließende Rede vor Gericht, in der Staatsanwaltschaft oder Verteidigung den Fall zusammenfassen und ein Urteil oder Strafmaß vorschlagen."
+     ],
+     [
+      "Kronzeuge",
+      "Ein Angeklagter, der die eigene Tat gesteht und den Behörden hilft, andere Beteiligte und Verbrechen aufzudecken."
+     ],
+     [
+      "Untersuchungshaft",
+      "Das Festhalten einer Person im Gefängnis vor dem Urteil, um eine Flucht oder die Vernichtung von Beweisen zu verhindern."
+     ]
+    ],
+    "fragen": [
+     "Warum ist die Rolle von Kronzeugen vor Gericht oft umstritten?",
+     "Welche Auswirkungen kann es auf Anleger haben, wenn Bilanzen von Unternehmen gefälscht werden?",
+     "Wie beeinflusst die lange Dauer von Strafprozessen das Vertrauen in die Justiz?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welche Haftstrafe fordert die Staatsanwaltschaft für den früheren Wirecard-Chef Markus Braun?",
+      "optionen": [
+       "6 Jahre Haft",
+       "9 Jahre und 6 Monate Haft",
+       "13 Jahre Haft"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Staatsanwaltschaft beantragte vor dem Landgericht München I eine Freiheitsstrafe von 13 Jahren für Markus Braun."
+     },
+     {
+      "frage": "Wann will das Landgericht München I voraussichtlich das Urteil im Wirecard-Prozess verkünden?",
+      "optionen": [
+       "Am 10. Dezember",
+       "Am 14. Januar",
+       "Im Sommer 2027"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut den Berichten von Tagesschau und ZDFheute wird das Urteil des Gerichts für den 14. Januar erwartet."
+     },
+     {
+      "frage": "Welche Haltung nimmt der mitangeklagte frühere Manager Oliver Bellenhaus im Prozess ein?",
+      "optionen": [
+       "Er bestreitet sämtliche Vorwürfe vollständig.",
+       "Er hat ein Geständnis abgelegt und tritt als Kronzeuge auf.",
+       "Er ist vor Prozessbeginn nach Russland geflohen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Bellenhaus legte vor Gericht ein Geständnis ab und wird von der Staatsanwaltschaft als Kronzeuge eingestuft, während Marsalek flüchtig ist."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Im Prozess um die Zahlungsfirma Wirecard verlangt die Staatsanwaltschaft eine lange Gefängnisstrafe für den früheren Chef Markus Braun. Er soll dreizehn Jahre in Haft.",
+    "absaetze": [
+     "Vor dem Gericht in München geht es um den Zusammenbruch der Firma Wirecard. Die Staatsanwaltschaft wirft dem früheren Chef Markus Braun Betrug und Bilanzfälschung vor. Er soll mit erfundenen Geschäften Kredite erschlichen haben.",
+     "Für zwei weitere frühere Manager fordert die Anklage ebenfalls Gefängnisstrafen. Einer der Männer hat die Taten gestanden und half bei der Aufklärung. Braun und der andere Manager sagen dagegen, dass sie unschuldig sind.",
+     "Bei Wirecard fehlten im Jahr 2020 fast zwei Milliarden Euro auf Konten in Asien. Das Gericht will sein Urteil voraussichtlich am 14. Januar sprechen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Im Wirecard-Prozess fordert die Staatsanwaltschaft dreizehn Jahre Haft für den früheren Konzernchef Markus Braun.",
+     "Die Anklage wirft ihm unter anderem gewerbsmäßigen Bandenbetrug und Bilanzfälschung vor.",
+     "Braun bestreitet die Vorwürfe und fordert über seine Verteidigung einen Freispruch.",
+     "Das Landgericht München plant das Urteil für den vierzehnten Januar."
+    ],
+    "lang": [
+     "Im Münchner Wirecard-Prozess fordert die Staatsanwaltschaft eine lange Haftstrafe für Ex-Konzernchef Markus Braun.",
+     "Die Anklagebehörde beantragte vor dem Landgericht München dreizehn Jahre Gefängnis für den früheren Vorstandsvorsitzenden.",
+     "Der Strafantrag fiel am dreihundertsten Verhandlungstag, nach inzwischen vier Jahren Prozessdauer.",
+     "Staatsanwältin Sophie Neumann warf Braun vor, Bilanzen gefälscht und Kredite erschlichen zu haben.",
+     "Für zwei Mitangeklagte forderte die Anklage neuneinhalb sowie sechs Jahre Freiheitsstrafe.",
+     "Der frühere Manager Oliver Bellenhaus gestand die Vorwürfe, und er gilt als Kronzeuge.",
+     "Braun bestreitet die Taten weiterhin, und seine Verteidigerin forderte einen Freispruch.",
+     "Das Unternehmen Wirecard war im Sommer 2020 zusammengebrochen, nachdem knapp zwei Milliarden Euro fehlten.",
+     "Nun erhalten die Verteidiger und Angeklagten Gelegenheit für ihre Schlussvorträge.",
+     "Das Landgericht München will sein Urteil voraussichtlich am vierzehnten Januar verkünden."
+    ],
+    "einfach": [
+     "Im Wirecard-Prozess fordert die Staatsanwaltschaft dreizehn Jahre Haft für Markus Braun.",
+     "Braun war früher der oberste Chef der Firma Wirecard.",
+     "Die Anklage wirft ihm Betrug und gefälschte Bilanzen vor.",
+     "Braun sagt vor dem Gericht, dass er unschuldig ist.",
+     "Ein Urteil soll am vierzehnten Januar fallen."
+    ]
+   },
+   "kurz": [
+    "Staatsanwaltschaft fordert 13 Jahre Haft für früheren Wirecard-Chef Markus Braun.",
+    "Für zwei Mitangeklagte beantragte die Anklage neuneinhalb sowie sechs Jahre Gefängnis.",
+    "Braun weist alle Vorwürfe zurück und verlangt einen Freispruch.",
+    "Das Landgericht München I plant sein Urteil für den 14. Januar."
+   ],
+   "fakten": [
+    [
+     "Forderung für Markus Braun",
+     "13 Jahre Haft"
+    ],
+    [
+     "Forderung für Stephan von Erffa",
+     "9 Jahre und 6 Monate Haft"
+    ],
+    [
+     "Forderung für Oliver Bellenhaus",
+     "6 Jahre Haft"
+    ],
+    [
+     "Verhandlungstage bisher",
+     "300"
+    ],
+    [
+     "Dauer des Prozesses",
+     "4 Jahre"
+    ],
+    [
+     "Fehlende Summe auf Treuhandkonten",
+     "1,9 Milliarden Euro"
+    ],
+    [
+     "Geplantes Urteilsdatum",
+     "14. Januar"
+    ]
+   ],
+   "dossier": {
+    "slug": "wirecard-prozess",
+    "titel": "Der Wirecard-Prozess"
+   },
+   "bildInfo": {
+    "titel": "München Justizpalast BW 2017-03-13 16-48-10.jpg",
+    "beschreibung": "This image was uploaded as part of Wiki Loves Monuments 2017 .",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg/1280px-M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg",
+    "urheber": "Berthold Werner",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artikel": "Landgericht München I",
+    "sprache": "de",
+    "art": "institution",
+    "suchbegriff": "Landgericht München I",
+    "bildunterschrift": "Das Landgericht München I ist mit dem Strafprozess um Wirecard befasst.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "München Justizpalast BW 2017-03-13 16-48-10.jpg",
+     "beschreibung": "This image was uploaded as part of Wiki Loves Monuments 2017 .",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg/1280px-M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Justizpalast_BW_2017-03-13_16-48-10.jpg",
+     "urheber": "Berthold Werner",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Landgericht München I",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "Landgericht München I",
+     "bildunterschrift": "Das Landgericht München I ist mit dem Strafprozess um Wirecard befasst.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "München, Deutschland",
+    "lat": 48.137,
+    "lon": 11.575
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "sindarow-schach-weltmeister",
+   "rubrik": "Sport",
+   "zeit": "2026-12-10T20:42:19.000Z",
+   "titel": "Schach-Weltmeisterschaft: Jawochir Sindarow gewinnt den Titel in Genf",
+   "vorspann": "Der 21 Jahre alte Usbeke Jawochir Sindarow hat die Schach-Weltmeisterschaft in der Schweiz gewonnen. In der 13. Partie des Finalduells reichte ihm ein Remis gegen den Titelverteidiger Gukesh Dommaraju.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Jawochir Sindarow hat die Schach-Weltmeisterschaft in Genf gewonnen. Dem 21-jährigen Usbeken reichte in der 13. Partie ein Remis gegen den Titelverteidiger Gukesh Dommaraju.",
+    "Mit einem Gesamtergebnis von 7,5 zu 5,5 Punkten erreichte Sindarow die für den Titelgewinn notwendige Marke als Erster.",
+    "Das Turnier wurde in einem Literaturmuseum in der Schweiz ausgetragen und dauerte seit Ende November an.",
+    "Beide Spieler lieferten sich ein intensives Duell mit mehreren Siegen und Remis, das Sindarow am Ende für sich entschied."
+   ],
+   "einig": [
+    [
+     "Jawochir Sindarow gewinnt die Schach-Weltmeisterschaft.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Zeit",
+      "Süddeutsche Zeitung",
+      "FAZ"
+     ]
+    ],
+    [
+     "Gukesh Dommaraju ist der Titelverteidiger.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Zeit",
+      "Süddeutsche Zeitung",
+      "FAZ"
+     ]
+    ],
+    [
+     "Das Turnier findet in Genf statt.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "FAZ"
+     ]
+    ],
+    [
+     "Das Preisgeld beträgt 2,5 Millionen US-Dollar.",
+     [
+      "ZDFheute",
+      "FAZ"
+     ]
+    ],
+    [
+     "Sindarow ist 21 Jahre alt.",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "FAZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob Gukesh Dommaraju in der Eröffnung der 13. Partie tatsächlich im Vorteil war, wird laut ZDFheute von einigen Experten unterschiedlich bewertet."
+   ],
+   "positionen": [
+    [
+     "Jawochir Sindarow",
+     "Äußerte Erschöpfung nach dem Spiel und lobte die Leistung seines Gegners Gukesh, laut FAZ und Süddeutscher Zeitung.",
+     "FAZ, Süddeutsche Zeitung"
+    ],
+    [
+     "Gukesh Dommaraju",
+     "Gratulierte dem Sieger fair und äußerte Freude über den jungen Weltmeister, laut Süddeutscher Zeitung.",
+     "Süddeutsche Zeitung"
+    ],
+    [
+     "Peter Svidler und Péter Lékó",
+     "Lobten die Spielweise der Kontrahenten und bewerteten Partieverläufe als außergewöhnlich, laut Spiegel und Süddeutscher Zeitung.",
+     "Spiegel, Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Stimmen von Offiziellen des Weltdachverbands FIDE zur Organisation oder zu künftigen Turnieren.",
+   "medien": [
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "10.12.26, 20:46",
+     "fokus": "Überblick über den WM-Verlauf",
+     "text": "Berichtet sachlich über den Punkteverstand, das Preisgeld und den Spielort in Genf. Nennt den genauen Verlauf der entscheidenden Partien.",
+     "url": "https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 1,
+      "woerter": 297,
+      "satzlaenge": 11,
+      "langeWoerter": 34
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 20:26",
+     "fokus": "Detaillierte Analyse der 13. Partie",
+     "text": "Beschreibt detailliert die Züge, die Gedanken der Spieler und die Kommentare von Großmeistern während des finalen Spiels.",
+     "url": "https://www.spiegel.de/sport/schach/schach-wm-javokhir-sindarov-gewinnt-die-weltmeisterschaft-a-9f85b490-c906-4d1a-8186-72cdaec73c4c#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 3,
+      "woerter": 655,
+      "satzlaenge": 12,
+      "langeWoerter": 32
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 20:34",
+     "fokus": "–",
+     "text": "In der 13. Partie reichte dem Usbeken Javokhir Sindarov ein Remis für den Titelgewinn. Der amtierende Weltmeister Gukesh konnte seinen Rückstand nicht mehr aufholen.",
+     "url": "https://www.zeit.de/sport/2026-12/javokhir-sindarov-zum-ersten-mal-schach-weltmeister",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 21:42",
+     "fokus": "Hintergründe und Zitate der Spieler",
+     "text": "Fokussiert auf die Müdigkeit des Siegers und die fairen Glückwünsche des unterlegenen Titelverteidigers nach Spielende.",
+     "url": "https://www.sueddeutsche.de/sport/schach-wm-weltmeister-sindarov-gukesh-li.3594258",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 8,
+      "minuten": 3,
+      "woerter": 598,
+      "satzlaenge": 16,
+      "langeWoerter": 29
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "10.12.26, 21:18",
+     "fokus": "Karriereverlauf und Vorgeschichte",
+     "text": "Beleuchtet den Weg Sindarows von Turnieren in Indien bis zur Weltmeisterschaft und nennt statistische Elo-Daten.",
+     "url": "https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-besiegt-gukesh-dommaraju-und-ist-schach-weltmeister-2026-201765098.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 3,
+      "woerter": 543,
+      "satzlaenge": 14,
+      "langeWoerter": 33
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Fokus auf Spielanalyse",
+     "Der Spiegel beschreibt die Züge und Reaktionen am Brett sehr detailliert, während andere Medien den Gesamtablauf und Zitate in den Vordergrund stellen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Der usbekische Schachspieler Jawochir Sindarow.",
+    "was": "Er gewinnt die Schach-Weltmeisterschaft.",
+    "wann": "Dezember 2026",
+    "wo": "Genf, Schweiz",
+    "wie": "Durch ein Remis in der 13. Partie des Finales.",
+    "warum": "Er erreichte als Erster die Marke von 7,5 Punkten.",
+    "quellenlage": "Berichte von ZDFheute, Spiegel, Zeit, Süddeutsche Zeitung und FAZ."
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Jawochir Sindarow hat die Schach-Weltmeisterschaft für sich entschieden und ist der neue Titelträger. Dem Herausforderer reichte in der 13. Partie des WM-Duells gegen Titelverteidiger Gukesh Dommaraju ein Remis. Damit erreichte der usbekische Großmeister die erforderliche Marke von 7,5 Punkten für den Titelgewinn. Das Match wurde in der Schweiz ausgetragen. Nach Angaben der beteiligten Medien endete die Begegnung mit einem Gesamtstand von 7,5 zu 5,5 Punkten.",
+      "Das Finale fand im Literaturmuseum Bibliotheca Bodmeriana in Cologny bei Genf statt. Die Veranstaltung begann Ende November. Nach 13 Partien und einer Spieldauer von mehr als fünf Stunden in der letzten Begegnung stand der Sieger fest. Das Preisgeld bei dieser Weltmeisterschaft beträgt 2,5 Millionen US-Dollar. Laut FAZ ist der 21-Jährige der 19. Weltmeister in der Geschichte des Turniers.",
+      "Der neue Titelträger ging als Favorit in das Duell, nachdem er das Kandidatenturnier im Frühjahr gewonnen hatte. Gukesh Dommaraju konnte in der 13. Partie keinen Sieg mehr erringen, der für eine Aufholjagd nötig gewesen wäre. Nach 69 Zügen beziehungsweise 137 Zügen im finalen Spiel einigten sich die Kontrahenten auf das Unentschieden. Damit war der Gesamtsieg für den Usbeken gesichert."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Das Turnierverhältnis war von wechselhaften Partien geprägt. Nach zunächst vier Unentschieden in Folge ging Sindarow durch Siege in der fünften und sechsten Runde in Führung. Laut dem Spiegel betrachtete Großmeister Peter Svidler die sechste Partie als eine der besten der WM-Geschichte. Gukesh verkürzte den Rückstand in der elften Partie, bevor Sindarow in der zwölften Partie erneut gewann.",
+      "In der 13. Partie wählte Gukesh mit Schwarz die Sizilianische Verteidigung, um Siegchancen zu erzeugen. Sindarow reagierte mit der Alapin-Variante, um theoretischen Vorbereitungen auszuweichen. Gukesh spielte zügig und brachte seinen Gegner früh unter Druck. Sindarow geriet laut den Berichten in Zeitnot und musste schwierige Entscheidungen treffen.",
+      "Im Verlauf der Partie kam es zu kritischen Momenten und risikoreichen Manövern. Ein von Sindarow gewählter Damenzug sorgte bei Kommentatoren für Verwunderung. Dennoch fand der Usbeke die notwendigen Züge zur Stabilisierung seiner Position. Eine Stellungswiederholung besiegelte schließlich das Remis und damit den Titelgewinn."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Weg zur Weltmeisterschaft begann für den Sieger im November 2025 in Goa. Dort gewann Sindarow ein Weltcup-Turnier und qualifizierte sich für das Kandidatenturnier. Dieses gewann er im Frühjahr mit 1,5 Punkten Vorsprung, sechs Siegen und ohne Niederlage. Dabei bezwang er unter anderem US-amerikanische Spieler aus der Weltspitze.",
+      "An der Spitze der FIDE-Weltrangliste steht der norwegische Großmeister Magnus Carlsen. Carlsen nahm an dieser Weltmeisterschaft nicht teil. Sindarow verbesserte seine Position in der Weltrangliste im Laufe des Jahres erheblich. Vor dem Turnier belegte er im November den 25. Platz.",
+      "Das WM-Duell war von intensiven physischen und mentalen Anstrengungen geprägt. Die Spieler absolvierten insgesamt hunderte Züge und viele Stunden Spielzeit. Der unterlegene Gukesh Dommaraju verteidigte den Titel, den er zuvor gehalten hatte."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Schach-Weltmeisterschaft ist ein Turnier zur Ermittlung des besten Spielers im klassischen Schach. Die Spieler treten in mehreren Partien gegeneinander an. Für einen Sieg gibt es einen Punkt, für ein Remis erhalten beide Spieler jeweils 0,5 Punkte. Wer zuerst eine festgelegte Punktzahl erreicht, gewinnt den Titel.",
+      "Der Begriff Remis bezeichnet ein Unentschieden im Schachspiel. Es kann durch verschiedene Situationen auf dem Brett entstehen, wie etwa durch eine dreifache Stellungswiederholung. Eine Elo-Zahl ist eine Kennzahl zur Messung der Spielstärke von Schachspielern."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der neue Weltmeister Jawochir Sindarow äußerte sich nach Angaben von FAZ und Süddeutscher Zeitung erschöpft nach der Partie und sagte, das Spiel habe ihm viel Energie genommen. Zudem lobte er seinen Gegner für ein fantastisches Spiel.",
+      "Der unterlegene Gukesh Dommaraju gratulierte seinem Kontrahenten auf der Pressekonferenz. Laut Süddeutscher Zeitung sagte er, es sei ihm eine Ehre gewesen und er freue sich über den jungen Weltmeister.",
+      "Kommentatoren und Großmeister zeigten sich beeindruckt von den Partien. Laut Spiegel bezeichnete Großmeister Peter Svidler eine Partie als herausragend. Kollege Péter Lékó nannte Züge des Siegers im Livestream außergewöhnlich."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Nach dem Abschluss der Weltmeisterschaft sind keine weiteren Partien des WM-Duells vorgesehen. Das Turnier endete nach der 13. Partie, da die erforderliche Punktzahl erreicht wurde. Ein für den Fall eines Gleichstands nach der 14. Partie geplanter Tiebreak war nicht mehr erforderlich.",
+      "Die Spieler werden nach den anstrengenden Wochen in Genf in ihre Heimatländer zurückkehren und sich auf kommende internationale Turniere vorbereiten. Konkrete Termine für zukünftige Titelkämpfe wurden in den Berichten nicht genannt."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Ende November 2026",
+     "Beginn der Schach-Weltmeisterschaft in Genf."
+    ],
+    [
+     "Dienstag",
+     "Sindarow gewinnt eine Partie an seinem 21. Geburtstag und baut den Vorsprung aus."
+    ],
+    [
+     "Elfte Partie",
+     "Gukesh gewinnt gegen Sindarow und verkürzt den Rückstand."
+    ],
+    [
+     "Zwölfte Partie",
+     "Sindarow erzielt einen Sieg mit einem Damenopfer."
+    ],
+    [
+     "Dezember 2026",
+     "Nach einem Remis in der 13. Partie gewinnt Sindarow die Weltmeisterschaft."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Magnus Carlsen chess player",
+     "bildunterschrift": "Der norwegische Schachspieler Magnus Carlsen gilt als Führender der Weltrangliste und ehemaliger Weltmeister."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Bibliotheca Bodmeriana Geneva",
+     "bildunterschrift": "Das Literaturmuseum Bibliotheca Bodmeriana in Cologny bei Genf war der Austragungsort des WM-Duells."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "FIDE headquarters Lausanne",
+     "bildunterschrift": "Der Internationale Schachverband FIDE organisiert die Weltmeisterschaften und vergibt die offiziellen Titel."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Chess pieces on board",
+     "bildunterschrift": "Klassische Schachfiguren auf einem Brett während eines Wettkampfs."
+    }
+   ],
+   "ort": {
+    "name": "Genf, Schweiz"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Zitate von Politikern und Beteiligten im Artikel exakt als Aussagen gekennzeichnet.",
+    "Unbelegte Ausdrücke in den Reaktionen und Beschreibungen neutralisiert."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Remis",
+      "Ein Remis ist ein Unentschieden im Schachspiel, bei dem kein Spieler gewinnt."
+     ],
+     [
+      "Elo-Zahl",
+      "Eine Elo-Zahl ist eine Kennzahl zur Messung der Spielstärke von Schachspielern."
+     ],
+     [
+      "Großmeister",
+      "Ein Großmeister ist der höchste Titel, den ein Schachspieler erreichen kann."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen Experten und Kommentatoren bei der Berichterstattung über Sportwettkämpfe?",
+     "Warum ist es für Sportler wichtig, nach einem harten Wettkampf fair miteinander umzugehen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer hat die Schach-Weltmeisterschaft gewonnen?",
+      "optionen": [
+       "Magnus Carlsen",
+       "Jawochir Sindarow",
+       "Gukesh Dommaraju"
+      ],
+      "richtig": 1,
+      "erklaerung": "Jawochir Sindarow gewann laut übereinstimmenden Berichten aller Quellen das Turnier."
+     },
+     {
+      "frage": "In welcher Stadt fand das Finale statt?",
+      "optionen": [
+       "Genf",
+       "Berlin",
+       "Paris"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Turnier wurde laut ZDFheute, Spiegel, Süddeutscher Zeitung und FAZ in Genf ausgetragen."
+     },
+     {
+      "frage": "Wie hoch ist das Preisgeld bei der Schach-WM?",
+      "optionen": [
+       "1 Million US-Dollar",
+       "2,5 Millionen US-Dollar",
+       "5 Millionen US-Dollar"
+      ],
+      "richtig": 1,
+      "erklaerung": "ZDFheute und FAZ berichten übereinstimmend von einem Preisgeld in Höhe von 2,5 Millionen US-Dollar."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Schachspieler Jawochir Sindarow aus Usbekistan hat die Weltmeisterschaft gewonnen.",
+    "absaetze": [
+     "Das Turnier fand in der Schweiz in der Stadt Genf statt.",
+     "Im Endspiel spielte Sindarow gegen den bisherigen Weltmeister Gukesh Dommaraju.",
+     "In der dreizehnten Partie reichte Sindarow ein Unentschieden zum Sieg.",
+     "Ein Unentschieden nennt man im Schach auch Remis.",
+     "Der Sieger ist einundzwanzig Jahre alt und holte als Erster sieben Komma fünf Punkte."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Jawochir Sindarow ist neuer Schachweltmeister.",
+     "Dem Usbeken reichte ein Remis in der dreizehnten Partie.",
+     "Er bezwang den Titelverteidiger Gukesh Dommaraju in der Schweiz."
+    ],
+    "lang": [
+     "Jawochir Sindarow hat die Schachweltmeisterschaft gewonnen.",
+     "Der einundzwanzigjährige Usbeke holte sich den Titel in der Schweiz.",
+     "In der dreizehnten Partie des Finales reichte ihm ein Remis gegen den Titelverteidiger Gukesh Dommaraju.",
+     "Das Turnier wurde in einem Literaturmuseum in Genf ausgetragen.",
+     "Nach Angaben der beteiligten Medien endete die Begegnung mit einem Gesamtstand von sieben Komma fünf zu fünf Komma fünf Punkten.",
+     "Das Preisgeld bei dem Turnier beträgt zweieinhalb Millionen US-Dollar.",
+     "Der unterlegene Dommaraju gratulierte seinem Kontrahenten nach dem Spiel nach Angaben der Süddeutschen Zeitung fair.",
+     "Nach Angaben des Weltschachverbandes FIDE ist Sindarow der neunzehnte Weltmeister der Geschichte.",
+     "Die Spieler absolvierten in dem wochenlangen Duell zahlreiche Züge.",
+     "Nach dem Erfolg kehren die Spieler in ihre Heimatländer zurück."
+    ],
+    "einfach": [
+     "Jawochir Sindarow ist neuer Schachweltmeister.",
+     "Er kommt aus dem Land Usbekistan.",
+     "In Genf spielte er gegen den Weltmeister Gukesh Dommaraju.",
+     "Ein Remis ist ein Unentschieden im Schach.",
+     "Das reichte Sindarow zum Sieg des Turniers."
+    ]
+   },
+   "kurz": [
+    "Jawochir Sindarow hat die Schach-Weltmeisterschaft in Genf gewonnen.",
+    "Dem 21-jährigen Usbeken reichte in der 13. Partie ein Remis gegen Gukesh Dommaraju.",
+    "Das Preisgeld für das Turnier beträgt 2,5 Millionen US-Dollar.",
+    "Sindarow erreichte als Erster die Marke von 7,5 Punkten."
+   ],
+   "fakten": [
+    [
+     "Alter des Siegers",
+     "21 Jahre"
+    ],
+    [
+     "Gesamtpunkte Sindarow",
+     "7,5 Punkte"
+    ],
+    [
+     "Gesamtpunkte Gukesh",
+     "5,5 Punkte"
+    ],
+    [
+     "Preisgeld",
+     "2,5 Millionen US-Dollar"
+    ],
+    [
+     "Anzahl Weltmeister laut FIDE",
+     "19"
+    ]
+   ],
+   "dossier": {
+    "slug": "schach-wm-2026",
+    "titel": "Schach-Weltmeisterschaft 2026"
+   },
+   "bildInfo": {
+    "titel": "Chess game Staunton No. 6 perfil view 8.jpg",
+    "beschreibung": "Chess set composed of Rio Staunton pieces by House of Chess and a Wegiel Handmade Wooden Chess Board. The pieces are made of Ringy rosewood and boxwood, with triple internal weighting, beveled bases, ",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg/1280px-Chess_game_Staunton_No._6_perfil_view_8.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+    "urheber": "Wilfredo Rodríguez (Wilfredor)",
+    "lizenz": "CC0",
+    "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "art": "symbol",
+    "suchbegriff": "Chess pieces on board",
+    "bildunterschrift": "Ein Schachbrett mit Schachfiguren symbolisiert die Schach-Weltmeisterschaft.",
+    "hinweis": "Symbolbild"
+   },
+   "bildInfos": [
+    {
+     "titel": "Chess game Staunton No. 6 perfil view 8.jpg",
+     "beschreibung": "Chess set composed of Rio Staunton pieces by House of Chess and a Wegiel Handmade Wooden Chess Board. The pieces are made of Ringy rosewood and boxwood, with triple internal weighting, beveled bases, ",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg/1280px-Chess_game_Staunton_No._6_perfil_view_8.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Chess_game_Staunton_No._6_perfil_view_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+     "urheber": "Wilfredo Rodríguez (Wilfredor)",
+     "lizenz": "CC0",
+     "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "art": "symbol",
+     "suchbegriff": "Chess pieces on board",
+     "bildunterschrift": "Ein Schachbrett mit Schachfiguren symbolisiert die Schach-Weltmeisterschaft.",
+     "hinweis": "Symbolbild"
+    }
+   ],
+   "ortInfo": {
+    "name": "Genf, Schweiz",
+    "lat": 46.202,
+    "lon": 6.147
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
   {
    "id": "siegmund-ministerpraesident-sachsen-anhalt",
    "rubrik": "Deutschland",
