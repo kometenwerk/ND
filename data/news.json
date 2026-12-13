@@ -1,9 +1,6 @@
 {
- "stand": "2026-12-12T19:31:04.265Z",
+ "stand": "2026-12-13T08:31:22.755Z",
  "gepusht": [
-  "binance-hackerangriff",
-  "wirtschaftswachstum-deutschland-q3",
-  "arbeitsmarktzahlen-oktober",
   "audi-gewinneinbruch-drittes-quartal",
   "un-artenschutzkonferenz-eriwan",
   "polen-verfassungsgericht-streit",
@@ -80,7 +77,10 @@
   "wirecard-prozess-strafmassforderung",
   "explosionen-sprengstofffabrik-serbien",
   "ruecktritt-regierung-belgien",
-  "puigdemont-rueckkehr-spanien"
+  "puigdemont-rueckkehr-spanien",
+  "g20-gipfel-florida-putin",
+  "us-shutdown-abgewendet",
+  "freihandelsabkommen-kanada-indien"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -91,11 +91,14 @@
   "wirecard-prozess-strafmassforderung",
   "explosionen-sprengstofffabrik-serbien",
   "ruecktritt-regierung-belgien",
-  "puigdemont-rueckkehr-spanien"
+  "puigdemont-rueckkehr-spanien",
+  "g20-gipfel-florida-putin",
+  "us-shutdown-abgewendet",
+  "freihandelsabkommen-kanada-indien"
  ],
  "wetter": {
-  "stand": "2026-12-12T19:31:04.265Z",
-  "morgenTag": "Sonntag",
+  "stand": "2026-12-13T08:31:22.755Z",
+  "morgenTag": "Montag",
   "orte": [
    {
     "name": "Hamburg",
@@ -105,77 +108,64 @@
     "jetzt": {
      "grad": 2,
      "code": 61,
-     "gefuehlt": 0,
-     "wind": 4,
-     "windAus": 79,
-     "feuchte": 87,
-     "druck": 1014,
+     "gefuehlt": -2,
+     "wind": 10,
+     "windAus": 151,
+     "feuchte": 96,
+     "druck": 1002,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 80,
-     "max": 6,
-     "min": 0,
-     "regen": 68,
-     "menge": 0.3,
-     "wind": 13,
-     "windAus": 282,
-     "uv": 0.8,
-     "auf": "08:27",
-     "unter": "16:00"
-    },
-    "morgen": {
      "datum": "2026-12-13",
      "code": 80,
      "max": 8,
      "min": 1,
      "regen": 100,
-     "menge": 13.2,
-     "wind": 16,
-     "windAus": 150,
-     "uv": 0.5,
+     "menge": 10.8,
+     "wind": 14,
+     "windAus": 125,
+     "uv": 0.7,
      "auf": "08:28",
      "unter": "15:59"
     },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 61,
+     "max": 8,
+     "min": 1,
+     "regen": 100,
+     "menge": 15,
+     "wind": 9,
+     "windAus": 196,
+     "uv": 0.1,
+     "auf": "08:29",
+     "unter": "16:00"
+    },
     "tage": [
-     {
-      "datum": "2026-12-12",
-      "code": 80,
-      "max": 6,
-      "min": 0,
-      "regen": 68,
-      "menge": 0.3,
-      "wind": 13,
-      "windAus": 282,
-      "uv": 0.8,
-      "auf": "08:27",
-      "unter": "16:00"
-     },
      {
       "datum": "2026-12-13",
       "code": 80,
       "max": 8,
       "min": 1,
       "regen": 100,
-      "menge": 13.2,
-      "wind": 16,
-      "windAus": 150,
-      "uv": 0.5,
+      "menge": 10.8,
+      "wind": 14,
+      "windAus": 125,
+      "uv": 0.7,
       "auf": "08:28",
       "unter": "15:59"
      },
      {
       "datum": "2026-12-14",
-      "code": 71,
-      "max": 7,
+      "code": 61,
+      "max": 8,
       "min": 1,
-      "regen": 96,
-      "menge": 9.6,
-      "wind": 7,
-      "windAus": 167,
-      "uv": 0.3,
+      "regen": 100,
+      "menge": 15,
+      "wind": 9,
+      "windAus": 196,
+      "uv": 0.1,
       "auf": "08:29",
       "unter": "16:00"
      },
@@ -183,38 +173,38 @@
       "datum": "2026-12-15",
       "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 95,
-      "menge": 8.5,
-      "wind": 15,
-      "windAus": 235,
-      "uv": 0.2,
+      "min": 8,
+      "regen": 85,
+      "menge": 7.5,
+      "wind": 14,
+      "windAus": 243,
+      "uv": 0.3,
       "auf": "08:29",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 10,
-      "min": 8,
-      "regen": 12,
+      "max": 9,
+      "min": 6,
+      "regen": 8,
       "menge": 0,
-      "wind": 15,
-      "windAus": 214,
-      "uv": 0.8,
+      "wind": 12,
+      "windAus": 212,
+      "uv": 0.7,
       "auf": "08:30",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-17",
-      "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 28,
-      "menge": 0.5,
-      "wind": 15,
-      "windAus": 199,
-      "uv": 0.8,
+      "code": 3,
+      "max": 7,
+      "min": 6,
+      "regen": 20,
+      "menge": 0.1,
+      "wind": 11,
+      "windAus": 191,
+      "uv": 0.7,
       "auf": "08:31",
       "unter": "16:00"
      },
@@ -223,159 +213,172 @@
       "code": 61,
       "max": 7,
       "min": 4,
-      "regen": 50,
-      "menge": 0.4,
+      "regen": 36,
+      "menge": 0.3,
       "wind": 11,
-      "windAus": 130,
-      "uv": 0.9,
+      "windAus": 132,
+      "uv": 0.6,
       "auf": "08:32",
       "unter": "16:00"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 61,
+      "max": 7,
+      "min": 3,
+      "regen": 56,
+      "menge": 3.1,
+      "wind": 15,
+      "windAus": 146,
+      "uv": 0.1,
+      "auf": "08:33",
+      "unter": "16:01"
      }
     ],
     "stunden": [
      {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 95
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 30
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 55
+     },
+     {
+      "zeit": "13:00",
+      "grad": 8,
+      "code": 80,
+      "regen": 75
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 80,
+      "regen": 78
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 80,
+      "regen": 83
+     },
+     {
+      "zeit": "16:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 53
+     },
+     {
+      "zeit": "17:00",
+      "grad": 3,
+      "code": 51,
+      "regen": 35
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "19:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 15
+     },
+     {
       "zeit": "20:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 51,
+      "regen": 3
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "02:00",
       "grad": 2,
       "code": 3,
       "regen": 18
      },
      {
-      "zeit": "21:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "22:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "23:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "01:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "03:00",
       "grad": 1,
-      "code": 61,
-      "regen": 100
+      "code": 3,
+      "regen": 43
      },
      {
       "zeit": "04:00",
-      "grad": 2,
+      "grad": 1,
       "code": 61,
-      "regen": 100
+      "regen": 55
      },
      {
       "zeit": "05:00",
       "grad": 1,
       "code": 61,
-      "regen": 100
+      "regen": 65
      },
      {
       "zeit": "06:00",
       "grad": 1,
       "code": 61,
-      "regen": 100
+      "regen": 83
      },
      {
       "zeit": "07:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "08:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "09:00",
       "grad": 2,
       "code": 61,
       "regen": 88
      },
      {
-      "zeit": "10:00",
+      "zeit": "08:00",
       "grad": 2,
-      "code": 80,
-      "regen": 65
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 43
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 53
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 65
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
       "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "15:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "17:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "18:00",
-      "grad": 2,
-      "code": 53,
-      "regen": 20
-     },
-     {
-      "zeit": "19:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 18
+      "regen": 88
      }
     ]
    },
@@ -385,78 +388,65 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 1,
-     "code": 2,
+     "grad": 0,
+     "code": 73,
      "gefuehlt": -3,
-     "wind": 11,
-     "windAus": 333,
-     "feuchte": 81,
-     "druck": 1011,
-     "niederschlag": 0,
-     "tag": 0
+     "wind": 9,
+     "windAus": 148,
+     "feuchte": 98,
+     "druck": 1004,
+     "niederschlag": 0.3,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 71,
-     "max": 3,
-     "min": 0,
-     "regen": 85,
-     "menge": 1,
-     "wind": 17,
-     "windAus": 291,
-     "uv": 1,
-     "auf": "08:07",
-     "unter": "15:52"
-    },
-    "morgen": {
      "datum": "2026-12-13",
-     "code": 80,
-     "max": 3,
+     "code": 73,
+     "max": 2,
      "min": -1,
      "regen": 100,
-     "menge": 11.8,
+     "menge": 8.8,
      "wind": 12,
-     "windAus": 129,
+     "windAus": 119,
      "uv": 0.2,
      "auf": "08:08",
      "unter": "15:52"
     },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 77,
+     "max": 2,
+     "min": -1,
+     "regen": 55,
+     "menge": 1.7,
+     "wind": 11,
+     "windAus": 217,
+     "uv": 1,
+     "auf": "08:09",
+     "unter": "15:52"
+    },
     "tage": [
      {
-      "datum": "2026-12-12",
-      "code": 71,
-      "max": 3,
-      "min": 0,
-      "regen": 85,
-      "menge": 1,
-      "wind": 17,
-      "windAus": 291,
-      "uv": 1,
-      "auf": "08:07",
-      "unter": "15:52"
-     },
-     {
       "datum": "2026-12-13",
-      "code": 80,
-      "max": 3,
+      "code": 73,
+      "max": 2,
       "min": -1,
       "regen": 100,
-      "menge": 11.8,
+      "menge": 8.8,
       "wind": 12,
-      "windAus": 129,
+      "windAus": 119,
       "uv": 0.2,
       "auf": "08:08",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-14",
-      "code": 61,
-      "max": 1,
+      "code": 77,
+      "max": 2,
       "min": -1,
-      "regen": 34,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 247,
+      "regen": 55,
+      "menge": 1.7,
+      "wind": 11,
+      "windAus": 217,
       "uv": 1,
       "auf": "08:09",
       "unter": "15:52"
@@ -465,11 +455,11 @@
       "datum": "2026-12-15",
       "code": 61,
       "max": 9,
-      "min": 1,
-      "regen": 80,
-      "menge": 4.1,
-      "wind": 12,
-      "windAus": 214,
+      "min": 2,
+      "regen": 94,
+      "menge": 6.3,
+      "wind": 10,
+      "windAus": 226,
       "uv": 0.2,
       "auf": "08:10",
       "unter": "15:52"
@@ -477,26 +467,26 @@
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 8,
-      "min": 5,
-      "regen": 28,
+      "max": 7,
+      "min": 3,
+      "regen": 9,
       "menge": 0,
-      "wind": 11,
-      "windAus": 210,
-      "uv": 0.8,
+      "wind": 10,
+      "windAus": 207,
+      "uv": 1,
       "auf": "08:11",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-17",
-      "code": 61,
-      "max": 7,
-      "min": 5,
-      "regen": 13,
-      "menge": 1.2,
-      "wind": 12,
-      "windAus": 194,
-      "uv": 0.9,
+      "code": 3,
+      "max": 5,
+      "min": 2,
+      "regen": 10,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 185,
+      "uv": 0.8,
       "auf": "08:12",
       "unter": "15:52"
      },
@@ -505,39 +495,118 @@
       "code": 45,
       "max": 6,
       "min": 4,
-      "regen": 26,
+      "regen": 28,
       "menge": 0,
       "wind": 13,
-      "windAus": 126,
-      "uv": 0.8,
+      "windAus": 127,
+      "uv": 0.9,
       "auf": "08:12",
+      "unter": "15:53"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 61,
+      "max": 7,
+      "min": 2,
+      "regen": 42,
+      "menge": 0.3,
+      "wind": 11,
+      "windAus": 151,
+      "uv": 0.2,
+      "auf": "08:13",
       "unter": "15:53"
      }
     ],
     "stunden": [
      {
+      "zeit": "09:00",
+      "grad": 0,
+      "code": 73,
+      "regen": 100
+     },
+     {
+      "zeit": "10:00",
+      "grad": 0,
+      "code": 73,
+      "regen": 100
+     },
+     {
+      "zeit": "11:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "12:00",
+      "grad": 1,
+      "code": 71,
+      "regen": 100
+     },
+     {
+      "zeit": "13:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "14:00",
+      "grad": 1,
+      "code": 55,
+      "regen": 93
+     },
+     {
+      "zeit": "15:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "16:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 78
+     },
+     {
+      "zeit": "17:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 83
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 73
+     },
+     {
       "zeit": "20:00",
       "grad": 1,
-      "code": 3,
-      "regen": 3
+      "code": 61,
+      "regen": 55
      },
      {
       "zeit": "21:00",
       "grad": 1,
-      "code": 2,
-      "regen": 3
+      "code": 61,
+      "regen": 43
      },
      {
       "zeit": "22:00",
-      "grad": 0,
-      "code": 2,
-      "regen": 0
+      "grad": 1,
+      "code": 61,
+      "regen": 18
      },
      {
       "zeit": "23:00",
       "grad": 0,
-      "code": 2,
-      "regen": 0
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "00:00",
@@ -547,117 +616,51 @@
      },
      {
       "zeit": "01:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
-      "regen": 0
+      "regen": 3
      },
      {
       "zeit": "02:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
       "regen": 3
      },
      {
       "zeit": "03:00",
-      "grad": 0,
+      "grad": -1,
       "code": 3,
-      "regen": 10
+      "regen": 3
      },
      {
       "zeit": "04:00",
-      "grad": 0,
+      "grad": -1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "06:00",
+      "grad": -1,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "07:00",
+      "grad": -1,
       "code": 3,
       "regen": 20
      },
      {
-      "zeit": "05:00",
-      "grad": 0,
-      "code": 71,
-      "regen": 43
-     },
-     {
-      "zeit": "06:00",
-      "grad": 0,
-      "code": 71,
-      "regen": 68
-     },
-     {
-      "zeit": "07:00",
-      "grad": 0,
-      "code": 71,
-      "regen": 93
-     },
-     {
       "zeit": "08:00",
-      "grad": 0,
-      "code": 71,
-      "regen": 98
-     },
-     {
-      "zeit": "09:00",
-      "grad": 1,
-      "code": 73,
-      "regen": 100
-     },
-     {
-      "zeit": "10:00",
-      "grad": 1,
-      "code": 73,
-      "regen": 100
-     },
-     {
-      "zeit": "11:00",
-      "grad": 1,
-      "code": 73,
-      "regen": 100
-     },
-     {
-      "zeit": "12:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "13:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "14:00",
-      "grad": 2,
-      "code": 80,
-      "regen": 85
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 80
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 53,
-      "regen": 88
-     },
-     {
-      "zeit": "17:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 95
-     },
-     {
-      "zeit": "18:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 83
-     },
-     {
-      "zeit": "19:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 63
+      "grad": -1,
+      "code": 3,
+      "regen": 23
      }
     ]
    },
@@ -667,65 +670,52 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
+     "grad": 3,
      "code": 61,
-     "gefuehlt": 1,
-     "wind": 15,
-     "windAus": 266,
-     "feuchte": 86,
-     "druck": 1002,
-     "niederschlag": 0,
-     "tag": 0
+     "gefuehlt": -1,
+     "wind": 14,
+     "windAus": 207,
+     "feuchte": 92,
+     "druck": 995,
+     "niederschlag": 0.4,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 61,
-     "max": 5,
-     "min": 1,
-     "regen": 68,
-     "menge": 1.2,
-     "wind": 15,
-     "windAus": 276,
-     "uv": 0.8,
-     "auf": "08:05",
-     "unter": "16:02"
-    },
-    "morgen": {
      "datum": "2026-12-13",
      "code": 80,
-     "max": 8,
+     "max": 7,
      "min": 2,
      "regen": 100,
-     "menge": 10.3,
-     "wind": 18,
-     "windAus": 252,
+     "menge": 9.8,
+     "wind": 16,
+     "windAus": 249,
      "uv": 0.8,
      "auf": "08:06",
      "unter": "16:02"
     },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 61,
+     "max": 7,
+     "min": 1,
+     "regen": 100,
+     "menge": 10,
+     "wind": 17,
+     "windAus": 270,
+     "uv": 0.1,
+     "auf": "08:07",
+     "unter": "16:02"
+    },
     "tage": [
-     {
-      "datum": "2026-12-12",
-      "code": 61,
-      "max": 5,
-      "min": 1,
-      "regen": 68,
-      "menge": 1.2,
-      "wind": 15,
-      "windAus": 276,
-      "uv": 0.8,
-      "auf": "08:05",
-      "unter": "16:02"
-     },
      {
       "datum": "2026-12-13",
       "code": 80,
-      "max": 8,
+      "max": 7,
       "min": 2,
       "regen": 100,
-      "menge": 10.3,
-      "wind": 18,
-      "windAus": 252,
+      "menge": 9.8,
+      "wind": 16,
+      "windAus": 249,
       "uv": 0.8,
       "auf": "08:06",
       "unter": "16:02"
@@ -733,52 +723,52 @@
      {
       "datum": "2026-12-14",
       "code": 61,
-      "max": 6,
+      "max": 7,
       "min": 1,
-      "regen": 71,
-      "menge": 5,
+      "regen": 100,
+      "menge": 10,
       "wind": 17,
-      "windAus": 274,
-      "uv": 0.2,
+      "windAus": 270,
+      "uv": 0.1,
       "auf": "08:07",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-15",
       "code": 61,
-      "max": 10,
+      "max": 9,
       "min": 6,
       "regen": 95,
-      "menge": 9,
+      "menge": 10,
       "wind": 11,
-      "windAus": 227,
-      "uv": 0.2,
+      "windAus": 240,
+      "uv": 0.1,
       "auf": "08:08",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 9,
-      "min": 5,
-      "regen": 11,
+      "max": 8,
+      "min": 4,
+      "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 204,
-      "uv": 0.7,
+      "wind": 7,
+      "windAus": 197,
+      "uv": 1.2,
       "auf": "08:09",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 9,
-      "min": 4,
+      "max": 8,
+      "min": 2,
       "regen": 5,
       "menge": 0,
-      "wind": 9,
-      "windAus": 176,
-      "uv": 0.9,
+      "wind": 8,
+      "windAus": 180,
+      "uv": 0.8,
       "auf": "08:10",
       "unter": "16:02"
      },
@@ -787,97 +777,32 @@
       "code": 3,
       "max": 7,
       "min": 4,
-      "regen": 5,
+      "regen": 7,
       "menge": 0,
       "wind": 6,
-      "windAus": 121,
-      "uv": 1,
+      "windAus": 122,
+      "uv": 1.1,
       "auf": "08:10",
+      "unter": "16:03"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 3,
+      "max": 8,
+      "min": 4,
+      "regen": 20,
+      "menge": 0.6,
+      "wind": 14,
+      "windAus": 176,
+      "uv": 0.5,
+      "auf": "08:11",
       "unter": "16:03"
      }
     ],
     "stunden": [
      {
-      "zeit": "20:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "21:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 60
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 23
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 3
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 25
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 55
-     },
-     {
-      "zeit": "06:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 80
-     },
-     {
-      "zeit": "07:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "08:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "09:00",
-      "grad": 3,
+      "grad": 2,
       "code": 61,
       "regen": 100
      },
@@ -891,53 +816,131 @@
       "zeit": "11:00",
       "grad": 4,
       "code": 61,
-      "regen": 90
+      "regen": 100
      },
      {
       "zeit": "12:00",
       "grad": 5,
-      "code": 80,
-      "regen": 63
+      "code": 61,
+      "regen": 70
      },
      {
       "zeit": "13:00",
       "grad": 6,
       "code": 3,
-      "regen": 15
+      "regen": 23
      },
      {
       "zeit": "14:00",
       "grad": 7,
       "code": 3,
-      "regen": 8
+      "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 38
+      "grad": 7,
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "16:00",
       "grad": 7,
       "code": 61,
-      "regen": 65
+      "regen": 63
      },
      {
       "zeit": "17:00",
       "grad": 7,
       "code": 61,
-      "regen": 80
+      "regen": 95
      },
      {
       "zeit": "18:00",
       "grad": 7,
       "code": 61,
-      "regen": 80
+      "regen": 85
      },
      {
       "zeit": "19:00",
       "grad": 7,
+      "code": 80,
+      "regen": 88
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 80,
+      "regen": 93
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 88
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "01:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 63
+     },
+     {
+      "zeit": "02:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 53
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 58
+     },
+     {
+      "zeit": "06:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 70
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 83
+     },
+     {
+      "zeit": "08:00",
+      "grad": 2,
       "code": 61,
       "regen": 93
      }
@@ -949,92 +952,79 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 3,
-     "code": 3,
-     "gefuehlt": 0,
-     "wind": 9,
-     "windAus": 185,
-     "feuchte": 78,
-     "druck": 1012,
+     "grad": 9,
+     "code": 51,
+     "gefuehlt": 5,
+     "wind": 21,
+     "windAus": 268,
+     "feuchte": 93,
+     "druck": 1004,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 51,
-     "max": 6,
-     "min": 3,
+     "datum": "2026-12-13",
+     "code": 61,
+     "max": 9,
+     "min": 4,
      "regen": 100,
-     "menge": 1,
-     "wind": 18,
-     "windAus": 259,
+     "menge": 6.3,
+     "wind": 23,
+     "windAus": 261,
      "uv": 0.9,
-     "auf": "08:25",
+     "auf": "08:26",
      "unter": "16:25"
     },
     "morgen": {
-     "datum": "2026-12-13",
-     "code": 55,
+     "datum": "2026-12-14",
+     "code": 53,
      "max": 9,
-     "min": 3,
-     "regen": 98,
-     "menge": 4.8,
-     "wind": 21,
-     "windAus": 259,
-     "uv": 0.7,
-     "auf": "08:26",
+     "min": 8,
+     "regen": 72,
+     "menge": 2.6,
+     "wind": 16,
+     "windAus": 252,
+     "uv": 0.4,
+     "auf": "08:27",
      "unter": "16:25"
     },
     "tage": [
      {
-      "datum": "2026-12-12",
-      "code": 51,
-      "max": 6,
-      "min": 3,
-      "regen": 100,
-      "menge": 1,
-      "wind": 18,
-      "windAus": 259,
-      "uv": 0.9,
-      "auf": "08:25",
-      "unter": "16:25"
-     },
-     {
       "datum": "2026-12-13",
-      "code": 55,
+      "code": 61,
       "max": 9,
-      "min": 3,
-      "regen": 98,
-      "menge": 4.8,
-      "wind": 21,
-      "windAus": 259,
-      "uv": 0.7,
+      "min": 4,
+      "regen": 100,
+      "menge": 6.3,
+      "wind": 23,
+      "windAus": 261,
+      "uv": 0.9,
       "auf": "08:26",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-14",
-      "code": 55,
+      "code": 53,
       "max": 9,
-      "min": 7,
-      "regen": 71,
-      "menge": 7.9,
-      "wind": 15,
-      "windAus": 251,
-      "uv": 0.5,
+      "min": 8,
+      "regen": 72,
+      "menge": 2.6,
+      "wind": 16,
+      "windAus": 252,
+      "uv": 0.4,
       "auf": "08:27",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-15",
       "code": 3,
-      "max": 11,
+      "max": 12,
       "min": 7,
-      "regen": 30,
+      "regen": 11,
       "menge": 0,
-      "wind": 13,
-      "windAus": 228,
-      "uv": 0.4,
+      "wind": 12,
+      "windAus": 227,
+      "uv": 1.2,
       "auf": "08:28",
       "unter": "16:26"
      },
@@ -1045,8 +1035,8 @@
       "min": 5,
       "regen": 2,
       "menge": 0,
-      "wind": 13,
-      "windAus": 174,
+      "wind": 16,
+      "windAus": 166,
       "uv": 1,
       "auf": "08:29",
       "unter": "16:26"
@@ -1054,174 +1044,187 @@
      {
       "datum": "2026-12-17",
       "code": 51,
-      "max": 10,
+      "max": 11,
       "min": 5,
-      "regen": 29,
-      "menge": 1.2,
+      "regen": 18,
+      "menge": 0.2,
       "wind": 18,
       "windAus": 180,
-      "uv": 1.1,
+      "uv": 0.5,
       "auf": "08:29",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-18",
-      "code": 51,
-      "max": 9,
+      "code": 53,
+      "max": 12,
       "min": 5,
-      "regen": 37,
-      "menge": 0.9,
-      "wind": 22,
-      "windAus": 164,
-      "uv": 0.6,
+      "regen": 41,
+      "menge": 4.8,
+      "wind": 21,
+      "windAus": 169,
+      "uv": 0.3,
       "auf": "08:30",
       "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 51,
+      "max": 8,
+      "min": 3,
+      "regen": 61,
+      "menge": 3,
+      "wind": 24,
+      "windAus": 159,
+      "uv": 0.4,
+      "auf": "08:31",
+      "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 1
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 29
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 55
-     },
-     {
-      "zeit": "04:00",
-      "grad": 5,
-      "code": 53,
-      "regen": 76
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 55,
-      "regen": 88
-     },
-     {
-      "zeit": "06:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 95
-     },
-     {
-      "zeit": "07:00",
-      "grad": 7,
-      "code": 55,
-      "regen": 98
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
-      "code": 53,
-      "regen": 98
-     },
-     {
       "zeit": "09:00",
       "grad": 9,
       "code": 51,
-      "regen": 93
+      "regen": 97
      },
      {
       "zeit": "10:00",
       "grad": 9,
       "code": 51,
-      "regen": 86
+      "regen": 90
      },
      {
       "zeit": "11:00",
       "grad": 9,
       "code": 3,
-      "regen": 75
+      "regen": 78
      },
      {
       "zeit": "12:00",
       "grad": 9,
-      "code": 51,
-      "regen": 60
+      "code": 3,
+      "regen": 62
      },
      {
       "zeit": "13:00",
       "grad": 9,
       "code": 3,
-      "regen": 47
+      "regen": 49
      },
      {
       "zeit": "14:00",
       "grad": 9,
-      "code": 3,
-      "regen": 37
+      "code": 51,
+      "regen": 42
      },
      {
       "zeit": "15:00",
       "grad": 8,
       "code": 51,
-      "regen": 28
+      "regen": 38
      },
      {
       "zeit": "16:00",
       "grad": 8,
-      "code": 3,
-      "regen": 20
+      "code": 51,
+      "regen": 33
      },
      {
       "zeit": "17:00",
       "grad": 8,
-      "code": 3,
-      "regen": 13
+      "code": 51,
+      "regen": 24
      },
      {
       "zeit": "18:00",
       "grad": 8,
       "code": 51,
-      "regen": 6
+      "regen": 14
      },
      {
       "zeit": "19:00",
       "grad": 8,
+      "code": 51,
+      "regen": 6
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
       "code": 3,
       "regen": 2
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 2
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 4
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 7
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 12
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "06:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "07:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "08:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 13
      }
     ]
    },
@@ -1232,65 +1235,52 @@
     "teil": "Westen",
     "jetzt": {
      "grad": 4,
-     "code": 3,
+     "code": 61,
      "gefuehlt": 1,
-     "wind": 10,
-     "windAus": 219,
-     "feuchte": 80,
-     "druck": 1008,
-     "niederschlag": 0,
-     "tag": 0
+     "wind": 13,
+     "windAus": 222,
+     "feuchte": 93,
+     "druck": 1001,
+     "niederschlag": 0.3,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 61,
-     "max": 7,
-     "min": 2,
-     "regen": 48,
-     "menge": 0,
-     "wind": 13,
-     "windAus": 235,
-     "uv": 1.3,
-     "auf": "08:14",
-     "unter": "16:22"
-    },
-    "morgen": {
      "datum": "2026-12-13",
      "code": 61,
      "max": 9,
-     "min": 2,
-     "regen": 98,
-     "menge": 4.2,
-     "wind": 14,
-     "windAus": 226,
-     "uv": 0.7,
+     "min": 3,
+     "regen": 100,
+     "menge": 2.8,
+     "wind": 16,
+     "windAus": 227,
+     "uv": 0.9,
      "auf": "08:15",
+     "unter": "16:22"
+    },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 61,
+     "max": 7,
+     "min": 5,
+     "regen": 88,
+     "menge": 4.1,
+     "wind": 11,
+     "windAus": 226,
+     "uv": 0.5,
+     "auf": "08:16",
      "unter": "16:22"
     },
     "tage": [
      {
-      "datum": "2026-12-12",
-      "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 48,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 235,
-      "uv": 1.3,
-      "auf": "08:14",
-      "unter": "16:22"
-     },
-     {
       "datum": "2026-12-13",
       "code": 61,
       "max": 9,
-      "min": 2,
-      "regen": 98,
-      "menge": 4.2,
-      "wind": 14,
-      "windAus": 226,
-      "uv": 0.7,
+      "min": 3,
+      "regen": 100,
+      "menge": 2.8,
+      "wind": 16,
+      "windAus": 227,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "16:22"
      },
@@ -1300,23 +1290,23 @@
       "max": 7,
       "min": 5,
       "regen": 88,
-      "menge": 6.4,
+      "menge": 4.1,
       "wind": 11,
       "windAus": 226,
-      "uv": 0.2,
+      "uv": 0.5,
       "auf": "08:16",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-15",
-      "code": 61,
+      "code": 3,
       "max": 9,
-      "min": 7,
-      "regen": 56,
-      "menge": 0.5,
-      "wind": 9,
-      "windAus": 219,
-      "uv": 1.2,
+      "min": 6,
+      "regen": 13,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 217,
+      "uv": 1.3,
       "auf": "08:17",
       "unter": "16:23"
      },
@@ -1325,11 +1315,11 @@
       "code": 3,
       "max": 8,
       "min": 5,
-      "regen": 2,
+      "regen": 0,
       "menge": 0,
-      "wind": 12,
-      "windAus": 212,
-      "uv": 1.2,
+      "wind": 7,
+      "windAus": 213,
+      "uv": 1.1,
       "auf": "08:18",
       "unter": "16:23"
      },
@@ -1338,152 +1328,87 @@
       "code": 61,
       "max": 8,
       "min": 5,
-      "regen": 15,
-      "menge": 1.8,
+      "regen": 14,
+      "menge": 0.1,
       "wind": 7,
-      "windAus": 195,
+      "windAus": 218,
       "uv": 1,
       "auf": "08:18",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
+      "code": 61,
       "max": 7,
       "min": 4,
-      "regen": 35,
-      "menge": 0,
+      "regen": 30,
+      "menge": 0.1,
       "wind": 9,
-      "windAus": 61,
-      "uv": 1,
+      "windAus": 64,
+      "uv": 0.7,
       "auf": "08:19",
       "unter": "16:23"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 80,
+      "max": 9,
+      "min": 4,
+      "regen": 71,
+      "menge": 2.6,
+      "wind": 12,
+      "windAus": 180,
+      "uv": 0.3,
+      "auf": "08:20",
+      "unter": "16:24"
      }
     ],
     "stunden": [
      {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 23
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 55
-     },
-     {
-      "zeit": "06:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "08:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 90
-     },
-     {
       "zeit": "09:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "10:00",
-      "grad": 4,
+      "grad": 5,
       "code": 61,
-      "regen": 75
+      "regen": 98
      },
      {
       "zeit": "11:00",
       "grad": 5,
       "code": 3,
-      "regen": 20
+      "regen": 35
      },
      {
       "zeit": "12:00",
       "grad": 6,
       "code": 3,
-      "regen": 8
+      "regen": 5
      },
      {
       "zeit": "13:00",
       "grad": 7,
       "code": 3,
-      "regen": 10
+      "regen": 13
      },
      {
       "zeit": "14:00",
-      "grad": 8,
+      "grad": 7,
       "code": 3,
-      "regen": 28
+      "regen": 40
      },
      {
       "zeit": "15:00",
-      "grad": 9,
+      "grad": 8,
       "code": 3,
-      "regen": 15
+      "regen": 30
      },
      {
       "zeit": "16:00",
-      "grad": 9,
+      "grad": 8,
       "code": 3,
       "regen": 18
      },
@@ -1491,19 +1416,97 @@
       "zeit": "17:00",
       "grad": 8,
       "code": 3,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "18:00",
       "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
       "code": 3,
       "regen": 3
      },
      {
-      "zeit": "19:00",
-      "grad": 7,
+      "zeit": "02:00",
+      "grad": 6,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 61,
       "regen": 5
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 18
+     },
+     {
+      "zeit": "07:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 15
+     },
+     {
+      "zeit": "08:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 35
      }
     ]
    },
@@ -1513,65 +1516,52 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 0,
-     "wind": 8,
-     "windAus": 212,
-     "feuchte": 77,
-     "druck": 992,
-     "niederschlag": 0,
-     "tag": 0
+     "grad": 6,
+     "code": 61,
+     "gefuehlt": 2,
+     "wind": 18,
+     "windAus": 221,
+     "feuchte": 80,
+     "druck": 985,
+     "niederschlag": 0.1,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 3,
-     "max": 6,
-     "min": 3,
-     "regen": 40,
-     "menge": 0,
-     "wind": 12,
-     "windAus": 254,
-     "uv": 1.1,
-     "auf": "08:06",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-13",
-     "code": 80,
+     "code": 61,
      "max": 9,
      "min": 2,
      "regen": 93,
-     "menge": 3.8,
-     "wind": 21,
-     "windAus": 235,
+     "menge": 1.6,
+     "wind": 19,
+     "windAus": 228,
      "uv": 0.4,
      "auf": "08:07",
      "unter": "16:26"
     },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 61,
+     "max": 8,
+     "min": 6,
+     "regen": 65,
+     "menge": 0.1,
+     "wind": 12,
+     "windAus": 242,
+     "uv": 0.9,
+     "auf": "08:08",
+     "unter": "16:26"
+    },
     "tage": [
      {
-      "datum": "2026-12-12",
-      "code": 3,
-      "max": 6,
-      "min": 3,
-      "regen": 40,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 254,
-      "uv": 1.1,
-      "auf": "08:06",
-      "unter": "16:26"
-     },
-     {
       "datum": "2026-12-13",
-      "code": 80,
+      "code": 61,
       "max": 9,
       "min": 2,
       "regen": 93,
-      "menge": 3.8,
-      "wind": 21,
-      "windAus": 235,
+      "menge": 1.6,
+      "wind": 19,
+      "windAus": 228,
       "uv": 0.4,
       "auf": "08:07",
       "unter": "16:26"
@@ -1579,25 +1569,25 @@
      {
       "datum": "2026-12-14",
       "code": 61,
-      "max": 7,
+      "max": 8,
       "min": 6,
-      "regen": 69,
-      "menge": 2.8,
+      "regen": 65,
+      "menge": 0.1,
       "wind": 12,
-      "windAus": 240,
-      "uv": 0.8,
+      "windAus": 242,
+      "uv": 0.9,
       "auf": "08:08",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-15",
-      "code": 61,
-      "max": 10,
-      "min": 5,
-      "regen": 46,
-      "menge": 0.4,
-      "wind": 5,
-      "windAus": 206,
+      "code": 3,
+      "max": 9,
+      "min": 4,
+      "regen": 20,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 199,
       "uv": 1.4,
       "auf": "08:09",
       "unter": "16:27"
@@ -1605,26 +1595,26 @@
      {
       "datum": "2026-12-16",
       "code": 45,
-      "max": 8,
-      "min": 2,
+      "max": 7,
+      "min": 3,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 182,
-      "uv": 1.4,
+      "wind": 5,
+      "windAus": 178,
+      "uv": 1.2,
       "auf": "08:10",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 10,
-      "min": 7,
-      "regen": 9,
+      "max": 11,
+      "min": 3,
+      "regen": 3,
       "menge": 0,
-      "wind": 7,
-      "windAus": 181,
-      "uv": 1.2,
+      "wind": 5,
+      "windAus": 180,
+      "uv": 0.7,
       "auf": "08:10",
       "unter": "16:27"
      },
@@ -1633,159 +1623,172 @@
       "code": 3,
       "max": 7,
       "min": 3,
-      "regen": 32,
+      "regen": 29,
       "menge": 0,
       "wind": 3,
-      "windAus": 139,
-      "uv": 1,
+      "windAus": 142,
+      "uv": 0.9,
       "auf": "08:11",
       "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 61,
+      "max": 10,
+      "min": 2,
+      "regen": 62,
+      "menge": 0.9,
+      "wind": 12,
+      "windAus": 188,
+      "uv": 0.4,
+      "auf": "08:12",
+      "unter": "16:28"
      }
     ],
     "stunden": [
      {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 45
-     },
-     {
-      "zeit": "08:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 48
-     },
-     {
       "zeit": "09:00",
       "grad": 6,
       "code": 61,
-      "regen": 80
+      "regen": 93
      },
      {
       "zeit": "10:00",
-      "grad": 7,
+      "grad": 6,
       "code": 61,
-      "regen": 93
+      "regen": 75
      },
      {
       "zeit": "11:00",
       "grad": 7,
       "code": 61,
-      "regen": 90
+      "regen": 78
      },
      {
       "zeit": "12:00",
-      "grad": 8,
+      "grad": 7,
       "code": 61,
-      "regen": 88
+      "regen": 85
      },
      {
       "zeit": "13:00",
-      "grad": 8,
+      "grad": 7,
       "code": 61,
-      "regen": 68
+      "regen": 83
      },
      {
       "zeit": "14:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 40
+      "grad": 8,
+      "code": 61,
+      "regen": 83
      },
      {
       "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 30
+      "grad": 8,
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "16:00",
       "grad": 9,
-      "code": 3,
-      "regen": 28
+      "code": 61,
+      "regen": 20
      },
      {
       "zeit": "17:00",
       "grad": 9,
       "code": 3,
-      "regen": 15
+      "regen": 23
      },
      {
       "zeit": "18:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 18
      },
      {
       "zeit": "19:00",
       "grad": 8,
       "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
       "regen": 5
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "04:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 28
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 38
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 45
      }
     ]
    },
@@ -1795,66 +1798,53 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 2,
-     "code": 3,
-     "gefuehlt": -2,
-     "wind": 12,
-     "windAus": 260,
-     "feuchte": 75,
-     "druck": 959,
+     "grad": 4,
+     "code": 61,
+     "gefuehlt": 0,
+     "wind": 11,
+     "windAus": 234,
+     "feuchte": 48,
+     "druck": 954,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-12",
-     "code": 85,
-     "max": 4,
-     "min": 1,
-     "regen": 75,
-     "menge": 0.9,
-     "wind": 19,
-     "windAus": 266,
-     "uv": 1.3,
-     "auf": "07:54",
-     "unter": "16:19"
-    },
-    "morgen": {
      "datum": "2026-12-13",
      "code": 61,
      "max": 6,
-     "min": 1,
+     "min": 0,
      "regen": 100,
-     "menge": 5.4,
-     "wind": 24,
-     "windAus": 256,
-     "uv": 0.2,
+     "menge": 2.4,
+     "wind": 21,
+     "windAus": 257,
+     "uv": 0.3,
      "auf": "07:55",
      "unter": "16:19"
     },
+    "morgen": {
+     "datum": "2026-12-14",
+     "code": 61,
+     "max": 6,
+     "min": 5,
+     "regen": 100,
+     "menge": 7.3,
+     "wind": 18,
+     "windAus": 264,
+     "uv": 0.2,
+     "auf": "07:56",
+     "unter": "16:20"
+    },
     "tage": [
-     {
-      "datum": "2026-12-12",
-      "code": 85,
-      "max": 4,
-      "min": 1,
-      "regen": 75,
-      "menge": 0.9,
-      "wind": 19,
-      "windAus": 266,
-      "uv": 1.3,
-      "auf": "07:54",
-      "unter": "16:19"
-     },
      {
       "datum": "2026-12-13",
       "code": 61,
       "max": 6,
-      "min": 1,
+      "min": 0,
       "regen": 100,
-      "menge": 5.4,
-      "wind": 24,
-      "windAus": 256,
-      "uv": 0.2,
+      "menge": 2.4,
+      "wind": 21,
+      "windAus": 257,
+      "uv": 0.3,
       "auf": "07:55",
       "unter": "16:19"
      },
@@ -1862,37 +1852,37 @@
       "datum": "2026-12-14",
       "code": 61,
       "max": 6,
-      "min": 4,
+      "min": 5,
       "regen": 100,
-      "menge": 13.2,
+      "menge": 7.3,
       "wind": 18,
-      "windAus": 265,
-      "uv": 0.4,
+      "windAus": 264,
+      "uv": 0.2,
       "auf": "07:56",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-15",
       "code": 61,
-      "max": 9,
-      "min": 3,
-      "regen": 97,
-      "menge": 4.2,
-      "wind": 12,
-      "windAus": 253,
-      "uv": 1.5,
+      "max": 8,
+      "min": 2,
+      "regen": 83,
+      "menge": 1.4,
+      "wind": 15,
+      "windAus": 250,
+      "uv": 1.4,
       "auf": "07:57",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-16",
       "code": 45,
-      "max": 6,
-      "min": 1,
+      "max": 4,
+      "min": -1,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 183,
+      "wind": 3,
+      "windAus": 146,
       "uv": 1.4,
       "auf": "07:57",
       "unter": "16:20"
@@ -1900,13 +1890,13 @@
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 9,
-      "min": 2,
-      "regen": 5,
+      "max": 5,
+      "min": 1,
+      "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 135,
-      "uv": 1.1,
+      "wind": 5,
+      "windAus": 144,
+      "uv": 0.9,
       "auf": "07:58",
       "unter": "16:20"
      },
@@ -1915,127 +1905,62 @@
       "code": 3,
       "max": 12,
       "min": 2,
-      "regen": 21,
+      "regen": 9,
       "menge": 0,
       "wind": 16,
-      "windAus": 144,
-      "uv": 1,
+      "windAus": 145,
+      "uv": 1.3,
+      "auf": "07:59",
+      "unter": "16:21"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 3,
+      "max": 10,
+      "min": 4,
+      "regen": 28,
+      "menge": 0,
+      "wind": 16,
+      "windAus": 179,
+      "uv": 0.7,
       "auf": "07:59",
       "unter": "16:21"
      }
     ],
     "stunden": [
      {
-      "zeit": "20:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "08:00",
+      "zeit": "09:00",
       "grad": 4,
       "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 33
+      "regen": 55
      },
      {
       "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 80
+      "grad": 4,
+      "code": 61,
+      "regen": 88
      },
      {
       "zeit": "11:00",
       "grad": 6,
       "code": 61,
-      "regen": 90
+      "regen": 95
      },
      {
       "zeit": "12:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "13:00",
       "grad": 5,
       "code": 61,
-      "regen": 100
+      "regen": 98
      },
      {
       "zeit": "14:00",
-      "grad": 6,
+      "grad": 5,
       "code": 61,
       "regen": 98
      },
@@ -2043,44 +1968,122 @@
       "zeit": "15:00",
       "grad": 6,
       "code": 61,
-      "regen": 78
+      "regen": 93
      },
      {
       "zeit": "16:00",
       "grad": 6,
       "code": 61,
-      "regen": 58
+      "regen": 83
      },
      {
       "zeit": "17:00",
       "grad": 6,
-      "code": 3,
-      "regen": 35
+      "code": 61,
+      "regen": 63
      },
      {
       "zeit": "18:00",
       "grad": 6,
-      "code": 3,
-      "regen": 25
+      "code": 61,
+      "regen": 30
      },
      {
       "zeit": "19:00",
       "grad": 6,
+      "code": 61,
+      "regen": 48
+     },
+     {
+      "zeit": "20:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 60
+     },
+     {
+      "zeit": "21:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 45
+     },
+     {
+      "zeit": "22:00",
+      "grad": 6,
       "code": 3,
-      "regen": 28
+      "regen": 43
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "06:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 38
+     },
+     {
+      "zeit": "07:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 63
+     },
+     {
+      "zeit": "08:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 68
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 3 und 7 Grad.",
-   "Die Vorhersage für morgen, Sonntag: im Norden und Osten Regenschauer, im Süden und Westen leichter Regen.",
-   "Die Temperaturen erreichen dann 3 bis 9 Grad.",
+   "Heute liegen die Höchstwerte zwischen 2 und 9 Grad.",
+   "Die Vorhersage für morgen, Montag, im ganzen Land: leichter Regen.",
+   "Die Temperaturen erreichen dann 2 bis 9 Grad.",
    "Am wärmsten wird es in Köln mit 9 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Sonntag",
+   "tag": "Montag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2089,19 +2092,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 13.2
+       "regen": 15
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 13.9
+       "grad": 5,
+       "regen": 6.3
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 15.1
+       "grad": 6,
+       "regen": 3.9
       }
      ]
     },
@@ -2111,20 +2114,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 3,
-       "regen": 11.8
+       "grad": 2,
+       "regen": 1.7
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
-       "regen": 14.2
+       "grad": 1,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 1,
-       "regen": 9.7
+       "regen": 1.7
       }
      ]
     },
@@ -2134,20 +2137,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 10.3
+       "grad": 7,
+       "regen": 10
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 13.2
+       "grad": 5,
+       "regen": 5.3
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 10.6
+       "grad": 7,
+       "regen": 5.5
       }
      ]
     },
@@ -2164,13 +2167,13 @@
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 5.3
+       "regen": 1.9
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 5.1
+       "grad": 8,
+       "regen": 2.8
       }
      ]
     },
@@ -2180,20 +2183,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 4.2
+       "grad": 7,
+       "regen": 4.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 3.3
+       "grad": 8,
+       "regen": 3.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 3.7
+       "grad": 7,
+       "regen": 1.9
       }
      ]
     },
@@ -2203,20 +2206,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 3.8
+       "grad": 8,
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 8,
-       "regen": 1.5
+       "regen": 1.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 4.5
+       "grad": 7,
+       "regen": 0.5
       }
      ]
     },
@@ -2227,27 +2230,37 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 5.4
+       "regen": 7.3
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 4.5
+       "grad": 5,
+       "regen": 8.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 4,
-       "regen": 5.2
+       "grad": 5,
+       "regen": 3
       }
      ]
     }
    ],
-   "spanneGrad": 4,
-   "uneinigRegen": null,
+   "spanneGrad": 3,
+   "uneinigRegen": {
+    "ort": "Berlin",
+    "nass": [
+     "ICON",
+     "ECMWF"
+    ],
+    "trocken": [
+     "GFS"
+    ]
+   },
    "saetze": [
-    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 1 und 5 Grad."
+    "Für Hamburg gehen die Modelle am weitesten auseinander: zwischen 5 und 8 Grad.",
+    "Und in Berlin erwartet ICON und ECMWF Regen, GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2321,7 +2334,7 @@
    {
     "k": "Herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs Uhr vom Samstag,",
     "d": "87bc03f1a7.mp3",
-    "l": 11.0,
+    "l": 11,
     "s": [
      0.25,
      2.59,
@@ -2458,6 +2471,1321 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "g20-gipfel-florida-putin",
+   "rubrik": "Welt",
+   "zeit": "2026-12-13T08:28:25.000Z",
+   "titel": "US-Präsident Trump kündigt virtuelle G20-Teilnahme von Russlands Präsident Putin an",
+   "vorspann": "Der russische Präsident Wladimir Putin wird nach Angaben von US-Präsident Donald Trump per Videoschalte am bevorstehenden G20-Gipfel in Florida teilnehmen. Der ukrainische Staatschef Wolodymyr Selenskyj ist zu dem Treffen der Industrie- und Schwellenländer nicht eingeladen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "US-Präsident Donald Trump hat angekündigt, dass Russlands Präsident Wladimir Putin per Videoschalte am G20-Gipfel in Florida teilnehmen wird.",
+    "Eine persönliche Anreise Putins war bereits ausgeschlossen; die russische Delegation wird vor Ort von Außenminister Sergej Lawrow geführt.",
+    "Der ukrainische Präsident Wolodymyr Selenskyj ist nicht eingeladen und kritisierte diese Entscheidung in einem Interview.",
+    "Im Vorfeld des Gipfels verständigten sich Russland und die Ukraine auf befristete Feuerpausen über die Feiertage rund um den Jahreswechsel."
+   ],
+   "einig": [
+    [
+     "Putin wird nach Angaben von Trump virtuell am G20-Gipfel in Florida teilnehmen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Russlands Delegation wird vor Ort von Außenminister Sergej Lawrow geleitet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der ukrainische Präsident Selenskyj ist zum Treffen nicht eingeladen und zeigte sich bei Sky News frustriert.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Europäische Staats- und Regierungschefs wollen die Anliegen der Ukraine beim Gipfel ansprechen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die G20 tagt am Montag und Dienstag im US-Bundesstaat Florida; Deutschland ist Mitglied.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Trump und Selenskyj telefonierten am Freitag; Trump beklagte das Fehlen eines Friedensabkommens und forderte dessen Unterzeichnung.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Selenskyj stimmte von Trump vorgeschlagenen Waffenruhen zu; ein großer Gefangenenaustausch wird vorbereitet.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die Financial Times berichtete von einem angespannten Verlauf des Gesprächs zwischen Trump und Selenskyj; das Weiße Haus schwieg dazu.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob Putin tatsächlich per Video teilnimmt, da es aus Moskau laut Tagesschau/ARD und ZDFheute zunächst keine Bestätigung gab.",
+    "Ob das Telefonat zwischen Trump und Selenskyj positiv war (Aussage Trump laut Tagesschau/ARD und Spiegel) oder angespannt verlief (Bericht Financial Times laut denselben Quellen).",
+    "Ob die vorgeschlagene Waffenruhe vom 24. bis 26. Dezember zustande kommt; laut Spiegel wird sie derzeit geprüft."
+   ],
+   "positionen": [
+    [
+     "Donald Trump (US-Präsident)",
+     "Erklärte, Putin werde per Zoom teilnehmen und bei dem Treffen arbeiten; forderte Selenskyj auf, ein Friedensabkommen zu unterzeichnen.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Wolodymyr Selenskyj (Präsident der Ukraine)",
+     "Kritisierte seine Nichteinladung, da die Ukraine damit nicht im Mittelpunkt stehe; stimmte Feiertags-Waffenruhen zu.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Europäische Staats- und Regierungschefs",
+     "Wollen Anliegen der Ukraine bei den Beratungen zur Sprache bringen; kritisierten laut Tagesschau/ARD den Ausschluss Südafrikas und die Einladung Putins.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Regierung Südafrikas und Fachleute",
+     "Weisen Trumps Vorwurf eines Völkermords an weißen Bauern als Grund für den G20-Ausschluss vehement zurück.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Eine offizielle Stellungnahme der russischen Regierung zur angekündigten Video-Teilnahme Putins; eine Stellungnahme des Weißen Hauses zum Bericht der Financial Times.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "13.12.26, 09:28",
+     "fokus": "Gipfel-Organisation und Kritik",
+     "text": "Berichtet ausführlich über Trumps Aussagen, Selenskyjs Kritik an der Ausladung sowie über den Ausschluss Südafrikas. Erwähnt auch die Reaktionen europäischer Politiker.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 420,
+      "satzlaenge": 14,
+      "langeWoerter": 37
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "13.12.26, 04:23",
+     "fokus": "Trumps Ankündigung zu Putin",
+     "text": "Konzentriert sich knapp auf die Zuschaltung Putins via Zoom und die russische Delegation unter Lawrow. Hebt ebenfalls Selenskyjs Nichteinladung und die Reaktionen aus Europa hervor.",
+     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-putin-videokonferenz-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 286,
+      "satzlaenge": 14,
+      "langeWoerter": 36
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "13.12.26, 03:33",
+     "fokus": "Diplomatische Details und Feuerpausen",
+     "text": "Nennt konkrete Daten zu den vereinbarten Waffenstillständen über die Feiertage und den Reuters-Bericht zu Putins Abwesenheit. Thematisiert zudem die Redeankündigung für US-Vizepräsident JD Vance.",
+     "url": "https://www.spiegel.de/ausland/waldimir-putin-nimmt-laut-donald-trump-virtuell-an-g20-gipfel-teil-a-50757647-283a-4c24-9ac3-038574d1b15b#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 2,
+      "woerter": 446,
+      "satzlaenge": 14,
+      "langeWoerter": 35
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Welt",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "13.12.26, 07:40",
+     "fokus": "Schwerpunktverschiebung beim Gipfel",
+     "text": "Betont in einer kurzen Meldung den Veranstaltungsort in Trumps Golfhotel. Stellt fest, dass der Ukraine-Krieg bei dem Treffen nur eine Nebenrolle spielen soll.",
+     "url": "https://www.welt.de/politik/ausland/video6b1e3617d86eb1fbaaa18708/g20-gipfel-in-miami-trump-laedt-putin-ein-selenskyj-bleibt-aussen-vor.html",
+     "video": true,
+     "lesbar": null,
+     "traeger": "WeltN24 GmbH, gehört zur Axel Springer SE",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Umfang der Berichterstattung",
+     "Tagesschau/ARD, ZDFheute und Spiegel berichten sehr ausführlich, während Welt nur eine kurze Notiz mit Fokus auf das Golfhotel und veränderte Prioritäten liefert."
+    ],
+    [
+     "Details zu den Waffenruhen",
+     "Spiegel nennt als einzige Quelle genaue Uhrzeiten und Tage für die geplanten Feuerpausen rund um Silvester und orthodoxe Weihnachten sowie den US-Vorschlag für den 24. bis 26. Dezember."
+    ],
+    [
+     "Ausschluss Südafrikas",
+     "Wird ausschließlich von Tagesschau/ARD thematisiert, inklusive der Begründung Trumps und der Zurückweisung durch Fachleute und die südafrikanische Regierung."
+    ]
+   ],
+   "wfragen": {
+    "wer": "US-Präsident Donald Trump und Russlands Präsident Wladimir Putin",
+    "was": "Ankündigung einer Video-Zuschaltung Putins zum G20-Gipfel",
+    "wann": "Vor dem Gipfel am kommenden Montag und Dienstag",
+    "wo": "Florida, Vereinigte Staaten",
+    "wie": "Per Videokonferenzdienst Zoom soll Putin zugeschaltet werden",
+    "warum": "noch unklar",
+    "quellenlage": "Aussagen von US-Präsident Donald Trump, ukrainischer Staatschef, Medienberichte"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der russische Präsident Wladimir Putin wird nach Angaben von US-Präsident Donald Trump per Videoschalte am bevorstehenden G20-Gipfel teilnehmen. Das kündigte Trump am Samstag vor Journalisten am Flughafen in West Palm Beach im US-Bundesstaat Florida an. Putin werde bei dem Gipfeltreffen arbeiten und über den Dienst Zoom zugeschaltet sein, erklärte der US-Präsident. Eine persönliche Anreise des russischen Staatschefs war bereits zuvor ausgeschlossen worden. Aus Moskau gab es zunächst keine Bestätigung für eine Teilnahme per Video.",
+      "Das Treffen der Gruppe führender Industrie- und Schwellenländer, kurz G20, findet am Montag und Dienstag in Florida statt. Die Welt berichtete ergänzend, dass der Gipfel in Trumps Golfhotel veranstaltet werde. Vor Ort soll Russland durch eine Delegation unter der Leitung von Außenminister Sergej Lawrow vertreten werden. Dies hatten vorab auch zwei mit dem Vorgang vertraute Personen gegenüber der Nachrichtenagentur Reuters bestätigt, wie der Spiegel berichtete. Der ukrainische Staatschef Wolodymyr Selenskyj erhielt keine Einladung zu diesem Treffen.",
+      "Die Nicht-Einladung der Ukraine sorgte im Vorfeld für politische Diskussionen unter den Teilnehmerstaaten. In einem am Samstag ausgestrahlten Interview mit dem britischen Sender Sky News äußerte sich Selenskyj frustriert über diese Entscheidung. Mehrere europäische Staats- und Regierungschefs planen Diplomaten zufolge dennoch, die Lage der Ukraine bei den Beratungen anzusprechen. Aus Kreisen der US-Regierung verlautete ebenfalls, dass der Krieg in der Ukraine Gegenstand von Gesprächen sein werde."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Trump äußerte sich am Samstag vor Reportern auch zu seinen Gesprächen mit den Staatschefs beider Kriegsparteien. Er zeigte sich zuversichtlich, dass der russische Präsident den seit fast fünf Jahren andauernden Konflikt nicht weiter verschärfen werde. Auf die Frage eines Journalisten nach möglichen Eskalationen erklärte Trump laut Spiegel, Putin werde damit aufhören. Angesprochen auf russische Angriffe vom vorangegangenen Freitag betonte der US-Präsident, dieser Krieg müsse aufhören.",
+      "Bereits am Freitag hatte Trump ein Telefonat mit dem ukrainischen Präsidenten Selenskyj geführt und dieses anschließend positiv bewertet. Gleichzeitig drängte der US-Präsident nach eigener Darstellung darauf, dass Selenskyj ein Friedensabkommen unterschreiben müsse. Trump begründete dies mit der Angabe, dass durch die Kämpfe jeden Monat 25.000 Menschen getötet würden. Selenskyj teilte seinerseits auf der Plattform X mit, er habe Vorschlägen für befristete Feuerpausen zugestimmt. Zudem werde nach US-Vermittlung der größte Gefangenenaustausch des Krieges vorbereitet.",
+      "Über den genauen Ton des Telefonats gibt es unterschiedliche Schilderungen. Die Zeitung Financial Times berichtete, das Gespräch zwischen Trump und Selenskyj sei angespannt gewesen. Dem Bericht zufolge warf Trump dem ukrainischen Präsidenten vor, Friedensbemühungen zu behindern, und drängte ihn zu direkten Verhandlungen in Moskau. Das Weiße Haus äußerte sich nach Angaben von Tagesschau/ARD und Spiegel zunächst nicht zu diesem Bericht. Selenskyj teilte laut Tagesschau/ARD mit, dass er unter bestimmten Bedingungen diese Frage in einem Referendum zur Abstimmung stellen würde."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Dem G20-Gipfel gingen Verhandlungen über zeitlich begrenzte Waffenstillstände während der kommenden Feiertage voraus. Am Freitag gab Trump nach einem Gespräch mit Putin entsprechende Vereinbarungen bekannt. Später bestätigten sowohl die Regierung in Moskau als auch die Regierung in Kyjiw, dass sie einer Feuerpause rund um den Jahreswechsel sowie um das orthodoxe Weihnachtsfest zugestimmt haben. Die Feuerpausen sollen nach Angaben des Kreml vom 31. Dezember um 00.01 Uhr bis zum 2. Januar sowie vom 6. Januar um 00.01 Uhr bis zum 8. Januar gelten.",
+      "Zusätzlich bat die US-Regierung laut Trump um eine weitere Feuerpause im Zeitraum vom 24. bis zum 26. Dezember. Dieser Vorschlag wird nach Angaben von Trump derzeit von beiden Konfliktparteien geprüft. Trotz dieser Absprachen bleibt die langfristige Aussicht auf eine Waffenruhe nach Berichten von Tagesschau/ARD weiterhin vage.",
+      "Die Auswahl der Teilnehmer für das Treffen in Florida sorgte auch an anderer Stelle für diplomatische Spannungen. Trump schloss die Republik Südafrika von dem Gipfeltreffen aus. Er begründete diesen Ausschluss laut Tagesschau/ARD mit dem unbelegten Vorwurf, im Land finde ein Völkermord an weißen Bauern statt. Die südafrikanische Regierung und Fachleute weisen diesen Vorwurf vehement zurück. Europäische Regierungen kritisierten den Ausschluss Südafrikas sowie die Einladung an Putin, unternahmen jedoch keine gemeinsamen Schritte gegen diese Entscheidungen."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Gruppe der 20, kurz G20, ist ein informeller Zusammenschluss wichtiger Industrie- und Schwellenländer. Zu den Mitgliedern gehören unter anderem die USA, Russland und Deutschland. Bei den Gipfeltreffen beraten die Staats- und Regierungschefs über internationale Wirtschaftsfragen und globale politische Themen.",
+      "Der jeweilige Gastgeber des Gipfels übernimmt die Präsidentschaft und legt die organisatorischen Schwerpunkte des Treffens fest. Dazu gehört auch die Einladung von Teilnehmern. Da die G20 keine formelle Organisation mit Gesetzgebungskraft ist, fassen die Teilnehmer keine völkerrechtlich bindenden Gesetze, sondern stimmen ihr politisches Handeln miteinander ab."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der ukrainische Präsident Wolodymyr Selenskyj übte deutliche Kritik an seinem Ausschluss vom Treffen in Florida. In dem Interview mit dem Sender Sky News erklärte er, dass das Fehlen einer Einladung für die Ukraine bedeute, dass das Land nicht im Mittelpunkt der Agenda stehe. Wenn dies der Fall sei, stehe die Ukraine nach seiner Auffassung auch nicht im Fokus der weltweiten Tagesordnung.",
+      "Mehrere europäische Staats- und Regierungschefs kündigten an, das Thema Ukraine trotz der Abwesenheit Selenskyjs auf die Tagesordnung zu setzen. Sie äußerten zudem Kritik an der Einladung von Wladimir Putin und dem Ausschluss Südafrikas. Zugleich wird in Berichten über die Haltung europäischer Staaten diskutiert, wie der deutsche Bundeskanzler im Verhältnis zu US-Präsident Trump agieren kann."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Der G20-Gipfel beginnt am Montag im US-Bundesstaat Florida und dauert bis Dienstag an. US-Vizepräsident JD Vance soll laut Spiegel vor den versammelten Delegationen sprechen. Inwieweit der geplante Gefangenenaustausch und die Feiertags-Feuerpausen vor dem Jahreswechsel umgesetzt werden, hängt von den weiteren Schritten beider Kriegsparteien ab."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Freitag",
+     "Trump spricht mit Putin und Selenskyj; Ankündigung und Bestätigung von Feiertags-Feuerpausen."
+    ],
+    [
+     "Samstag",
+     "Trump erklärt in West Palm Beach, Putin werde per Zoom am G20-Gipfel teilnehmen."
+    ],
+    [
+     "Montag und Dienstag",
+     "Geplanter G20-Gipfel führender Industrie- und Schwellenländer in Florida."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump kündigte die virtuelle Teilnahme Putins am G20-Gipfel in Florida an."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Vladimir Putin",
+     "bildunterschrift": "Der russische Präsident Wladimir Putin soll nach US-Angaben per Videokonferenz zugeschaltet werden."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Volodymyr Zelenskyy",
+     "bildunterschrift": "Der ukrainische Präsident Wolodymyr Selenskyj ist zum G20-Treffen nicht eingeladen worden."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Sergey Lavrov",
+     "bildunterschrift": "Der russische Außenminister Sergej Lawrow leitet die Delegation seines Landes vor Ort in Florida."
+    }
+   ],
+   "ort": {
+    "name": "Florida, Vereinigte Staaten"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Das ungenaue Datum '13. Dezember 2026' im Feld 'wann' wurde durch den relativen Bezug zum Gipfel ('Vor dem Gipfel am kommenden Montag und Dienstag') ersetzt, da die Berichte keine Jahresangabe im Fließtext stützen.",
+    "Im Abschnitt 'Zum Verständnis' wurden nicht in den Quellen erwähnte Details über die Zusammensetzung der G20 (wie Erwähnung der Afrikanischen Union) gestrichen.",
+    "Die Angabe im Hintergrund zur Dauer des Konflikts seit Februar 2022 wurde entfernt, da der Spiegel von einem seit fast fünf Jahren andauernden Konflikt spricht und der Beginn 2022 nicht in den Texten steht.",
+    "Zwei gedoppelte Zeitleisteneinträge vom Freitag wurden zu einem sachlichen Eintrag zusammengefasst."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "G20",
+      "Die G20 ist eine Gruppe von wichtigen Industrie- und Schwellenländern. Ihre Regierungschefs treffen sich regelmäßig, um über Weltwirtschaft und Politik zu beraten."
+     ],
+     [
+      "Waffenruhe",
+      "Eine zeitlich oder örtlich begrenzte Vereinbarung zwischen Kriegsparteien, für eine Weile nicht aufeinander zu schießen."
+     ],
+     [
+      "Referendum",
+      "Eine Volksabstimmung, bei der die Bürgerinnen und Bürger eines Landes direkt über ein bestimmtes Gesetz oder eine politische Frage abstimmen."
+     ]
+    ],
+    "fragen": [
+     "Warum ist es für ein Land im Krieg bedeutsam, bei internationalen Gipfeltreffen vertreten zu sein?",
+     "Aus welchen Gründen geben Regierungen oft erst spät bekannt, ob Staatschefs an Konferenzen teilnehmen?",
+     "Wie neutral können Medien berichten, wenn Aussagen beteiligter Politiker über Verhandlungen widersprüchlich sind?"
+    ],
+    "quiz": [
+     {
+      "frage": "Auf welchem Weg soll Wladimir Putin laut Donald Trump am Gipfel teilnehmen?",
+      "optionen": [
+       "Durch eine persönliche Reise nach Florida",
+       "Über eine Videoschalte per Zoom",
+       "Ausschließlich durch schriftliche Grußworte"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut US-Präsident Trump soll Putin per Zoom virtuell zugeschaltet werden."
+     },
+     {
+      "frage": "Wer leitet die russische Delegation vor Ort in Florida?",
+      "optionen": [
+       "Außenminister Sergej Lawrow",
+       "Präsident Wladimir Putin",
+       "US-Vizepräsident JD Vance"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut übereinstimmenden Medienberichten reist Außenminister Sergej Lawrow als Leiter der russischen Delegation an."
+     },
+     {
+      "frage": "Welche Reaktion zeigte der ukrainische Präsident Selenskyj auf seine Nichteinladung?",
+      "optionen": [
+       "Er lobte die Entscheidung als diplomatisch klug",
+       "Er äußerte sich in einem Fernsehinterview frustriert",
+       "Er sagte seine Teilnahme freiwillig ab"
+      ],
+      "richtig": 1,
+      "erklaerung": "Selenskyj äußerte sich laut Berichten im Sender Sky News frustriert darüber, dass die Ukraine nicht eingeladen wurde."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In den USA treffen sich wichtige Regierungschefs aus aller Welt zum G20-Gipfel. Donald Trump hat erklärt, dass Wladimir Putin per Video dabei sein wird.",
+    "absaetze": [
+     "In Florida in den USA findet am Montag und Dienstag ein großes Politik-Treffen statt. Es heißt G20-Gipfel. US-Präsident Donald Trump sagte vor Reportern, dass Russlands Präsident Wladimir Putin per Videokonferenz mitarbeiten wird. Eine offizielle Bestätigung aus Moskau gibt es dafür noch nicht. Vor Ort leitet der russische Außenminister Sergej Lawrow die Delegation.",
+     "Der Präsident der Ukraine, Wolodymyr Selenskyj, ist zu dem Gipfel nicht eingeladen. In einem Fernseh-Interview sagte er, dass er darüber verärgert ist. Er findet, dass die Ukraine auf der weltweiten Tagesordnung ganz oben stehen muss. Politiker aus Europa wollen über den Krieg in der Ukraine trotzdem bei dem Treffen sprechen.",
+     "Vor dem Gipfel haben die Ukraine und Russland über kurze Pausen bei den Kämpfen verhandelt. Beide Seiten stimmten kurzen Feuerpausen an den Feiertagen rund um Silvester und Anfang Januar zu. Außerdem soll es den bisher größten Austausch von Gefangenen geben. Ob die Waffen danach dauerhaft schweigen, ist noch unklar."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Russlands Präsident Wladimir Putin wird laut US-Präsident Donald Trump am G20-Gipfel teilnehmen.",
+     "Die Zuschaltung soll per Videokonferenz erfolgen.",
+     "Der ukrainische Präsident Wolodymyr Selenskyj ist zu dem Treffen in Florida nicht eingeladen.",
+     "Europäische Politiker wollen den Krieg in der Ukraine trotzdem beim Gipfel ansprechen."
+    ],
+    "lang": [
+     "Russlands Präsident Wladimir Putin wird nach Angaben der USA am kommenden G20-Gipfel teilnehmen.",
+     "US-Präsident Donald Trump erklärte am Samstag, Putin werde per Videoschalte an den Beratungen mitwirken.",
+     "Das Treffen führender Wirtschaftsmächte findet am Montag und Dienstag im Bundesstaat Florida statt.",
+     "Aus Moskau liegt bisher keine offizielle Bestätigung für eine Teilnahme per Video vor.",
+     "Russlands Delegation vor Ort leitet Außenminister Sergej Lawrow.",
+     "Der ukrainische Staatschef Wolodymyr Selenskyj erhielt keine Einladung zu diesem Gipfel.",
+     "In einem Interview zeigte sich Selenskyj frustriert über diesen Ausschluss.",
+     "Europäische Regierungsvertreter kündigten an, die Lage in der Ukraine bei dem Treffen anzusprechen.",
+     "Im Vorfeld einigten sich beide Kriegsparteien auf zeitlich begrenzte Feuerpausen über die Feiertage.",
+     "Zudem bereiten Vermittler nach Angaben Selenskyjs den größten Gefangenenaustausch des Krieges vor."
+    ],
+    "einfach": [
+     "In Florida treffen sich bald wichtige Politiker aus der ganzen Welt.",
+     "US-Präsident Donald Trump lud auch Russlands Präsident Wladimir Putin ein.",
+     "Putin reist nicht an, soll aber per Video mitreden.",
+     "Der Präsident der Ukraine heißt Wolodymyr Selenskyj.",
+     "Selenskyj ist zu diesem Treffen nicht eingeladen und ärgert sich darüber.",
+     "Beide Länder stimmten kurzen Pausen bei den Kämpfen an Feiertagen zu."
+    ]
+   },
+   "kurz": [
+    "Trump kündigt virtuelle Teilnahme Putins am G20-Gipfel in Florida an.",
+    "Der ukrainische Präsident Selenskyj ist zum Gipfel nicht eingeladen.",
+    "Russland und die Ukraine vereinbaren befristete Feuerpausen über Silvester und Weihnachten.",
+    "Europäische Staaten wollen den Ukraine-Krieg beim Gipfel dennoch ansprechen."
+   ],
+   "fakten": [
+    [
+     "Feuerpause Silvester",
+     "31. Dezember 00.01 Uhr bis 2. Januar"
+    ],
+    [
+     "Feuerpause Weihnachten",
+     "6. Januar 00.01 Uhr bis 8. Januar"
+    ],
+    [
+     "US-Vorschlag Feuerpause",
+     "24. bis 26. Dezember"
+    ],
+    [
+     "Opferzahl laut Trump",
+     "25.000 Getötete pro Monat"
+    ]
+   ],
+   "dossier": {
+    "slug": "g20-gipfel-florida",
+    "titel": "G20-Gipfel in Florida"
+   },
+   "bildInfo": {
+    "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "urheber": "Daniel Torok",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "artikel": "Donald Trump",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Donald Trump",
+    "bildunterschrift": "US-Präsident Donald Trump kündigte die virtuelle Teilnahme von Russlands Präsident Wladimir Putin am G20-Gipfel an.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+     "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+     "urheber": "Daniel Torok",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Donald Trump",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump kündigte die virtuelle Teilnahme von Russlands Präsident Wladimir Putin am G20-Gipfel an.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Владимир Путин (18-06-2023) (cropped).jpg",
+     "beschreibung": "Russian President Vladimir Putin congratulates medics and veterans of the Russian healthcare system on Medical Worker Day, at Moscow's Kremlin, Russia.",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%2818-06-2023%29_%28cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_%2818-06-2023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D1%83%D1%82%D0%B8%D0%BD_(18-06-2023)_(cropped).jpg",
+     "urheber": "Пресс-служба Президента РФ",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "artikel": "Wladimir Wladimirowitsch Putin",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Vladimir Putin",
+     "bildunterschrift": "Russlands Präsident Wladimir Putin soll nach US-Angaben per Videoschalte am Treffen teilnehmen.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Volodymyr Zelensky Official portrait.jpg",
+     "beschreibung": "Official portrait of Volodymyr Zelenskyy .",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Volodymyr_Zelensky_Official_portrait.jpg/1280px-Volodymyr_Zelensky_Official_portrait.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Volodymyr_Zelensky_Official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg",
+     "urheber": "http://www.president.gov.ua/",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "art": "person",
+     "suchbegriff": "Volodymyr Zelenskyy",
+     "bildunterschrift": "Der ukrainische Präsident Wolodymyr Selenskyj wird im Kontext des bevorstehenden Gipfels genannt.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "us-shutdown-abgewendet",
+   "rubrik": "Welt",
+   "zeit": "2026-12-13T08:07:09.000Z",
+   "titel": "US-Kongress verabschiedet Übergangshaushalt und wendet Stillstand ab",
+   "vorspann": "In den Vereinigten Staaten haben Kongress und Präsident einen vorübergehenden Stillstand der Regierungsgeschäfte abgewendet. Ein neu unterzeichnetes Übergangsbudget sichert die Finanzierung der Behörden bis zum 19. März.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Der US-Kongress hat ein Übergangsbudget verabschiedet, um eine Haushaltssperre vor Weihnachten abzuwenden.",
+    "Präsident Donald Trump hat das entsprechende Gesetz inzwischen unterzeichnet, wie das Weiße Haus mitteilte.",
+    "Die Finanzierung der meisten Regierungsgeschäfte ist damit bis zum 19. März gesichert.",
+    "Zuvor hatten Streitigkeiten über Ausgaben und politische Vorhaben wiederholt zu Verzögerungen geführt."
+   ],
+   "einig": [
+    [
+     "Der Kongress hat ein Übergangsbudget verabschiedet und damit einen Shutdown abgewendet.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "Die Finanzierung der Regierungsgeschäfte ist bis zum 19. März gesichert.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "Präsident Donald Trump hat das Gesetz unterzeichnet.",
+     [
+      "Deutschlandfunk",
+      "ORF"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob die streitenden Parteien bis zum 19. März einen dauerhaften Haushalt finden werden."
+   ],
+   "positionen": [
+    [
+     "Republikaner im Senat",
+     "Versuchten zunächst, zusätzliche Mittel für den Iran-Krieg und Landwirte in das Gesetz aufzunehmen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Demokraten",
+     "Lehnten die zusätzlichen Ausgabenwünsche der Republikaner ab.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Präsident Donald Trump",
+     "Drohte im Vorfeld bei einem Shutdown mit Truppenabzügen und dem Ende der Ukraine-Hilfen.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Stimmen von Vertretern der Demokraten oder unabhängigen Experten zur Einigung.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "12.12.26, 04:46",
+     "fokus": "Hintergründe und innenpolitische Details",
+     "text": "Die Tagesschau berichtet ausführlich über die Vorhaben der Republikaner, die Haltung der Demokraten und die politischen Folgen. Zudem werden frühere Äußerungen Trumps zu Truppenabzügen genannt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 371,
+      "satzlaenge": 17,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "13.12.26, 09:07",
+     "fokus": "Kurzmeldung zur Unterzeichnung",
+     "text": "Der Deutschlandfunk fasst das Kernereignis kurz und prägnant zusammen: Die Abwendung des Shutdowns durch die Unterschrift des Präsidenten.",
+     "url": "https://www.deutschlandfunk.de/shutdown-abgewendet-trump-unterschreibt-uebergangshaushalt-106.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "ORF",
+     "typ": "öffentlich-rechtlich (Österreich)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "12.12.26, 21:55",
+     "fokus": "Folgen eines Shutdowns an Flughäfen",
+     "text": "Der ORF beleuchtet besonders die konkreten Auswirkungen eines Stillstands auf den Flugverkehr und die Bezahlung von Fluglotsen. Zudem wird auf die polarisierten politischen Verhältnisse eingegangen.",
+     "url": "https://orf.at/stories/3450879/",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 1,
+      "woerter": 197,
+      "satzlaenge": 14,
+      "langeWoerter": 37
+     },
+     "traeger": "Österreichischer Rundfunk, Stiftung öffentlichen Rechts",
+     "finanzierung": "Haushaltsabgabe",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Ausführlichkeit",
+     "Während die Tagesschau viele Details zu den Verhandlungen und Drohungen liefert, beschränken sich Deutschlandfunk und ORF auf Kernfakten zur Unterzeichnung und den Ablauf im Kongress."
+    ]
+   ],
+   "wfragen": {
+    "wer": "US-Kongress, Senat, Repräsentantenhaus und Präsident Donald Trump",
+    "was": "Verabschiedung und Unterzeichnung eines Übergangshaushalts",
+    "wann": "12. Dezember 2026",
+    "wo": "Washington, USA",
+    "wie": "Durch Zustimmung beider Kongresskammern und die Unterschrift des Präsidenten",
+    "warum": "Zur Vermeidung eines behördlichen Stillstands vor Weihnachten, laut Tagesschau/ARD und ORF",
+    "quellenlage": "Meldungen von Tagesschau/ARD, Deutschlandfunk und ORF"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "In den Vereinigten Staaten hat der Kongress eine drohende Haushaltssperre in letzter Sekunde verhindert. Nach dem Repräsentantenhaus stimmte am Freitag auch der Senat für ein entsprechendes Übergangsbudget. Der zuständige Präsident Donald Trump hat das Gesetz nach Angaben des Weißen Hauses unterzeichnet. Damit ist die Finanzierung der Regierungsgeschäfte vorerst gesichert.",
+      "Durch den Beschluss ist ein sogenannter Government Shutdown abgewendet worden. Ein solcher Stillstand hätte zu geschlossenen Behörden, Parks und Museen geführt. Auch Personalengpässe und erhebliche Probleme im Flugverkehr wären die Folge gewesen. Die Beteiligten wollten diese Auswirkungen so kurz vor den Weihnachtsfeiertagen verhindern.",
+      "Der nun in Kraft getretene Übergangshaushalt deckt die Ausgaben der meisten Regierungsgeschäfte bis zum neunzehnten März ab. Lediglich für wenige Bereiche wie die Legislative, militärische Bauvorhaben und Veteranenangelegenheiten wurde die Finanzierung für das gesamte Budgetjahr bewilligt. Das US-Budgetjahr läuft regulär jeweils Ende September aus."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der Gesetzentwurf enthält neben der reinen Budgetverlängerung auch institutionelle Änderungen. Laut der Tagesschau/ARD überträgt das Gesetz dem US-Präsidenten Donald Trump die Kontrolle über das US-Urheberrechtsamt. Dies stellt einen Vorteil für Unternehmen im Bereich der Künstlichen Intelligenz dar, die sich eine liberalere Regelung des geistigen Eigentums wünschen.",
+      "Die Republikaner im Senat hatten laut Tagesschau/ARD zunächst versucht, einen weitreichenden Mega-Haushalt durchzusetzen. Sie wollten eine Reihe von Vorhaben vor Jahresende in das Ausgabengesetz integrieren. Dazu gehörten zusätzliche Finanzmittel für den Iran-Krieg sowie ein Hilfspaket für Landwirte, die unter gestiegenen Diesel-Preisen leiden.",
+      "Diese Vorhaben stießen jedoch auf den Widerstand der Demokraten. Die Demokraten werden ab Januar eine deutliche Mehrheit in beiden Kongresskammern innehaben. Daher lehnten sie die entsprechenden Ergänzungen der Republikaner ab. Letztlich einigten sich die Parteien auf den begrenzten Übergangshaushalt."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "In den Vereinigten Staaten verhandeln Republikaner und Demokraten regelmäßig über die Finanzierung des Staates. Das Ringen um das Folgebudget wird häufig genutzt, um parteipolitische Interessen durchzusetzen. Immer wieder kommt es vor, dass sich die Parteien nicht rechtzeitig auf eine Anschlussfinanzierung einigen können.",
+      "Seit der Rückkehr von Donald Trump in das Präsidentenamt im Januar zweitausendfünfundzwanzig kam es laut Tagesschau/ARD bereits dreimal zu einem vorübergehenden Stillstand der Regierungsgeschäfte. Die Ursachen lagen in Streitigkeiten über die harte Einwanderungspolitik des Präsidenten, geplante Ausgabenkürzungen und die Kosten im Gesundheitswesen.",
+      "Der vorangegangene Stillstand im vergangenen Herbst dauerte nach Angaben der Tagesschau/ARD dreiundvierzig Tage lang und war damit der längste in der Geschichte des Landes. Dieses Ereignis wurde von Beobachtern als Ausdruck stark polarisierter politischer Verhältnisse unter der Regierung Trump gewertet."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein sogenannter Government Shutdown ist ein vorübergehender Stillstand von Teilen der Regierungsgeschäfte in den USA. Er tritt ein, wenn der Kongress kein neues Budget verabschiedet und der Präsident dieses nicht unterzeichnet. In der Folge müssen Behörden ihre Arbeit einschränken oder ganz einstellen, sofern sie nicht als absolut notwendig eingestuft werden.",
+      "Während eines Shutdowns erhalten viele staatliche Angestellte vorübergehend kein Gehalt. Auch öffentlich betriebene Einrichtungen wie Nationalparks und Museen bleiben für Besucher geschlossen. An Flughäfen kann es zu Einschränkungen kommen, da Beschäftigte im Sicherheitsdienst oder in der Flugüberwachung ohne Bezahlung arbeiten müssen oder ausfallen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Vor der Verabschiedung des Haushalts hatte Präsident Donald Trump im Falle eines anhaltenden Stillstands drastische Schritte in Aussicht gestellt. Laut Tagesschau/ARD drohte er damit, amerikanische Truppen aus Asien, Europa einschließlich der Ukraine und der NATO sowie aus Afrika und anderen Weltregionen abzuziehen. Zudem wollte er nach eigenen Angaben die Unterstützung für die Ukraine einstellen.",
+      "Nach der Annahme des Übergangsbudgets durch den Kongress signalisierte Präsident Donald Trump umgehend seine Zustimmung. Er machte deutlich, dass er das Gesetz rasch durch seine Unterschrift in Kraft setzen werde. Das Weiße Haus bestätigte schließlich die erfolgte Unterzeichnung."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Finanzierung der betroffenen Regierungsgeschäfte ist durch das neue Gesetz bis zum neunzehnten März des kommenden Jahres gesichert. Bis zu diesem Zeitpunkt müssen sich Republikaner und Demokraten auf einen neuen Haushalt oder eine weitere Verlängerung einigen. Andernfalls droht nach Ablauf der Frist erneut ein Stillstand der Regierungsgeschäfte."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Freitag",
+     "Der Senat stimmt nach dem Repräsentantenhaus mehrheitlich für den Übergangshaushalt."
+    ],
+    [
+     "Gestern",
+     "Das Weiße Haus teilt mit, dass der US-Präsident das Gesetz unterzeichnet hat."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump official portrait",
+     "bildunterschrift": "US-Präsident Donald Trump unterzeichnete das Übergangsgesetz zur Vermeidung eines behördlichen Stillstands."
+    },
+    {
+     "art": "building",
+     "suchbegriff": "United States Capitol building Washington DC",
+     "bildunterschrift": "Das Kapitol in Washington, wo der US-Kongress über den Haushalt verhandelte."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "The White House Washington DC",
+     "bildunterschrift": "Das Weiße Haus teilte die Unterzeichnung des Übergangsbudgets durch den Präsidenten mit."
+    }
+   ],
+   "ort": {
+    "name": "Washington, USA"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Zahlen im Fließtext als Wörter ausgeschrieben gemäß den Sprechregeln für Videos und einheitliche Formatierung."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Government Shutdown",
+      "Ein behördlicher Stillstand in den USA, der eintritt, wenn kein Haushaltsgesetz verabschiedet wird."
+     ],
+     [
+      "Übergangshaushalt",
+      "Ein zeitlich begrenzter Finanzierungsplan, der die Arbeit von staatlichen Behörden vorübergehend sichert."
+     ]
+    ],
+    "fragen": [
+     "Welche Folgen kann ein behördlicher Stillstand für die Bürgerinnen und Bürger in den USA haben?",
+     "Warum nutzen Parteien in den USA Haushaltsverhandlungen häufig für politische Forderungen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Bis zu welchem Datum ist die Finanzierung durch den neuen Übergangshaushalt gesichert?",
+      "optionen": [
+       "19. März",
+       "31. Dezember",
+       "30. September"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Tagesschau/ARD und ORF sichert das Gesetz die Finanzierung bis zum 19. März."
+     },
+     {
+      "frage": "Wer hat das Gesetz nach der Zustimmung des Kongresses unterzeichnet?",
+      "optionen": [
+       "Der Vizepräsident",
+       "Der US-Präsident Donald Trump",
+       "Der Parlamentspräsident"
+      ],
+      "richtig": 1,
+      "erklaerung": "Nach Angaben des Weißen Hauses und des ORF hat Präsident Donald Trump das Gesetz unterzeichnet."
+     },
+     {
+      "frage": "Welches Problem konnte durch das Gesetz kurz vor Weihnachten abgewendet werden?",
+      "optionen": [
+       "Ein Kriegseintritt",
+       "Ein Government Shutdown",
+       "Eine Neuwahl des Senats"
+      ],
+      "richtig": 1,
+      "erklaerung": "Tagesschau/ARD und ORF berichten, dass ein behördlicher Stillstand oder Shutdown abgewendet wurde."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In den Vereinigten Staaten haben Kongress und Präsident einen Stillstand der Regierung abgewendet.",
+    "absaetze": [
+     "Ein Übergangshaushalt sichert die Arbeit der Behörden bis zum neunzehnten März.",
+     "Das Repräsentantenhaus und der Senat stimmten dem Gesetz am Freitag zu.",
+     "US-Präsident Donald Trump hat das Gesetz nach Angaben des Weißen Hauses unterzeichnet.",
+     "Ein Stillstand der Regierung kurz vor Weihnachten ist damit vom Tisch.",
+     "Behörden und Flughäfen können wie gewohnt weiterarbeiten."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der US-Kongress hat ein Übergangsbudget verabschiedet und einen Regierungsstillstand verhindert.",
+     "US-Präsident Donald Trump hat das Gesetz nach Angaben des Weißen Hauses unterzeichnet.",
+     "Die Finanzierung der Behörden ist damit bis zum neunzehnten März gesichert."
+    ],
+    "lang": [
+     "In den Vereinigten Staaten hat der Kongress eine drohende Haushaltssperre in letzter Sekunde verhindert.",
+     "Nach dem Repräsentantenhaus stimmte am Freitag auch der Senat für ein Übergangsbudget.",
+     "Damit ist ein behördlicher Stillstand kurz vor Weihnachten abgewendet worden.",
+     "Der US-Präsident Donald Trump hat das Gesetz nach Angaben des Weißen Hauses unterzeichnet.",
+     "Die Finanzierung der meisten Regierungsgeschäfte ist nun bis zum neunzehnten März gesichert.",
+     "Die Demokraten und Republikaner stritten zuvor über Ausgaben und politische Vorhaben.",
+     "Nach Angaben der Tagesschau versuchten die Republikaner zunächst, zusätzliche Mittel für den Iran-Krieg durchzusetzen.",
+     "Ein solcher Stillstand hätte zu geschlossenen Behörden und Problemen an Flughäfen geführt.",
+     "Bis zum neunzehnten März müssen sich die Parteien nun auf einen dauerhaften Haushalt einigen."
+    ],
+    "einfach": [
+     "In Amerika gab es fast einen Stillstand der Regierung.",
+     "Der Kongress hat nun ein neues Gesetz beschlossen.",
+     "Der Präsident Donald Trump hat das Gesetz unterzeichnet.",
+     "Deshalb arbeiten die Behörden bis zum März normal weiter.",
+     "Ein Chaos an den Flughäfen ist damit verhindert worden."
+    ]
+   },
+   "kurz": [
+    "Der US-Kongress hat ein Übergangsbudget verabschiedet, um einen behördlichen Stillstand zu verhindern.",
+    "US-Präsident Donald Trump hat das entsprechende Gesetz nach Angaben des Weißen Hauses unterzeichnet.",
+    "Die Finanzierung der Regierungsgeschäfte ist damit bis zum neunzehnten März gesichert."
+   ],
+   "fakten": [
+    [
+     "Datum des Übergangshaushalts",
+     "19. März"
+    ],
+    [
+     "Länge des vorherigen Shutdowns",
+     "43 Tage"
+    ]
+   ],
+   "dossier": {
+    "slug": "us-haushalt-shutdown",
+    "titel": "Haushaltskrise und Regierungsstillstand in den USA"
+   },
+   "bildInfo": {
+    "titel": "President-Donald-Trump-Official-Presidential-Portrait.png",
+    "beschreibung": "Official portrait of Donald Trump's second term as president.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/President-Donald-Trump-Official-Presidential-Portrait.png/1280px-President-Donald-Trump-Official-Presidential-Portrait.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/President-Donald-Trump-Official-Presidential-Portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:President-Donald-Trump-Official-Presidential-Portrait.png",
+    "urheber": "Daniel Torok",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "art": "person",
+    "suchbegriff": "Donald Trump official portrait",
+    "bildunterschrift": "US-Präsident Donald Trump unterzeichnete den Übergangshaushalt zur Abwendung des Regierungsstillstands.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "President-Donald-Trump-Official-Presidential-Portrait.png",
+     "beschreibung": "Official portrait of Donald Trump's second term as president.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/President-Donald-Trump-Official-Presidential-Portrait.png/1280px-President-Donald-Trump-Official-Presidential-Portrait.png",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/President-Donald-Trump-Official-Presidential-Portrait.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:President-Donald-Trump-Official-Presidential-Portrait.png",
+     "urheber": "Daniel Torok",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "art": "person",
+     "suchbegriff": "Donald Trump official portrait",
+     "bildunterschrift": "US-Präsident Donald Trump unterzeichnete den Übergangshaushalt zur Abwendung des Regierungsstillstands.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "South facade of the White House, Washington DC, as seen from the Washington Monument.jpg",
+     "beschreibung": "South facade of the White House, Washington DC, as seen from the Washington Monument. The White House is the official residence and principal workplace of the President of the United States. Located a",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg/1280px-South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+     "urheber": "Ad Meskens",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "art": "institution",
+     "suchbegriff": "The White House Washington DC",
+     "bildunterschrift": "Das Weiße Haus in Washington, D.C., ist der offizielle Amts- und Regierungssitz des US-Präsidenten.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Washington, USA",
+    "lat": 38.895,
+    "lon": -77.036
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "freihandelsabkommen-kanada-indien",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-13T06:47:00.000Z",
+   "titel": "Kanada und Indien vereinbaren Freihandelsabkommen vor G20-Gipfel",
+   "vorspann": "Kanada und Indien haben kurz vor dem G20-Gipfel in den USA ein gemeinsames Freihandelsabkommen beschlossen. Durch den Vertrag sollen mehr als 95 Prozent der Zölle im gegenseitigen Handel gesenkt werden oder ganz wegfallen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Kanada und Indien haben in Ottawa ein Freihandelsabkommen beschlossen, durch das über 95 Prozent der Zölle gesenkt oder abgeschafft werden sollen.",
+    "Das Abkommen erfolgt vor dem Hintergrund der Zollpolitik von US-Präsident Donald Trump, durch die beide Staaten unter Druck stehen.",
+    "Die Annäherung folgt auf diplomatische Spannungen, die vor zwei Jahren nach der Tötung eines kanadischen Sikh-Aktivisten entstanden waren.",
+    "Das G20-Gipfeltreffen findet am Montag und Dienstag unter Leitung der USA in Miami statt, während die USA parallel mit Indien verhandeln."
+   ],
+   "einig": [
+    [
+     "Kanada und Indien haben ein Freihandelsabkommen vereinbart, das über 95 Prozent der Zölle senkt oder abschafft.",
+     [
+      "Spiegel",
+      "FAZ",
+      "ORF"
+     ]
+    ],
+    [
+     "Das Abkommen wurde von Kanadas Regierungschef Mark Carney und Indiens Premierminister Narendra Modi bekanntgegeben.",
+     [
+      "Spiegel",
+      "FAZ",
+      "ORF"
+     ]
+    ],
+    [
+     "Beide Staaten stehen vor dem Hintergrund der US-Zollpolitik unter Druck und suchen nach neuen Partnern.",
+     [
+      "Spiegel",
+      "FAZ",
+      "ORF"
+     ]
+    ],
+    [
+     "Die USA verhandeln derzeit weiterhin mit Indien über ein eigenes bilaterales Handelsabkommen.",
+     [
+      "Spiegel",
+      "FAZ",
+      "ORF"
+     ]
+    ],
+    [
+     "Vor zwei Jahren wiesen Kanada und Indien nach dem Mord an einem Sikh-Aktivisten gegenseitig Diplomaten aus.",
+     [
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Das G20-Gipfeltreffen findet unter Leitung von Donald Trump am Montag und Dienstag in Miami statt.",
+     [
+      "Spiegel",
+      "FAZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Der genaue Zeitpunkt des Inkrafttretens des Abkommens zwischen Kanada und Indien wird in den Berichten nicht genannt.",
+    "Ob die Verhandlungen zwischen den USA und Indien beim G20-Gipfel tatsächlich zu einem unterschriftsreifen Abschluss führen, ist laut US-Regierungskreisen noch offen."
+   ],
+   "positionen": [
+    [
+     "Mark Carney (Premierminister Kanadas)",
+     "Betont die Notwendigkeit zur Diversifizierung der Partner und erklärt, die alte Welt komme nicht zurück; Kanada und Indien bauten eine neue auf.",
+     "Spiegel, FAZ, ORF"
+    ],
+    [
+     "Narendra Modi (Premierminister Indiens)",
+     "Gab gemeinsam mit Kanadas Regierungschef Mark Carney nach den Verhandlungen in Ottawa den Abschluss des Freihandelsabkommens bekannt.",
+     "Spiegel, FAZ, ORF"
+    ],
+    [
+     "Justin Trudeau (Ehemaliger Premierminister Kanadas)",
+     "Warf 2023 der indischen Regierung vor, für die gezielte Tötung eines Sikh-Aktivisten verantwortlich zu sein.",
+     "Spiegel, FAZ"
+    ],
+    [
+     "Regierung Indiens (Neu-Delhi)",
+     "Wies die Vorwürfe einer Verantwortung für die Tötung des Sikh-Aktivisten im Juni 2023 zurück.",
+     "Spiegel, FAZ"
+    ],
+    [
+     "Hochrangiger US-Regierungsbeamter",
+     "Berichtete von vielen positiven Gesprächen mit Indien und stellte einen weitgehenden Abschluss beim G20-Gipfel in Aussicht.",
+     "Spiegel, FAZ"
+    ]
+   ],
+   "fehlend": "Vertreter der kanadischen und indischen Wirtschaftsverbände, Oppositionsparteien beider Länder sowie Vertreter der Sikh-Gemeinschaft kommen in den Berichten nicht zu Wort.",
+   "medien": [
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "13.12.26, 07:47",
+     "fokus": "Bilateraler Pakt und Vorgeschichte",
+     "text": "Das Magazin betont den diplomatischen Tiefpunkt von 2023 nach dem Mord an einem Sikh-Aktivisten und schildert die Rolle der US-Zollpolitik.",
+     "url": "https://www.spiegel.de/ausland/kanada-und-indien-schliessen-freihandelsabkommen-a-d3b7362c-6032-4e95-bb85-9a37f01c0de5#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 310,
+      "satzlaenge": 14,
+      "langeWoerter": 35
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "13.12.26, 04:11",
+     "fokus": "Handelspolitik und US-Druck",
+     "text": "Die Zeitung beschreibt die wirtschaftliche Lage beider Staaten und berichtet über die laufenden Verhandlungen der USA mit Indien.",
+     "url": "https://www.faz.net/aktuell/wirtschaft/kanada-und-indien-schliessen-freihandelsabkommen-accg-201770665.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 355,
+      "satzlaenge": 13,
+      "langeWoerter": 35
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "ORF",
+     "typ": "öffentlich-rechtlich (Österreich)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "13.12.26, 07:23",
+     "fokus": "Kurzüberblick zum Abkommen",
+     "text": "Der Sender konzentriert sich auf die Eckpunkte des Zollabbaus und das Zitat von Carney zur Diversifizierung der Partner.",
+     "url": "https://orf.at/stories/3450886/",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 146,
+      "satzlaenge": 13,
+      "langeWoerter": 33
+     },
+     "traeger": "Österreichischer Rundfunk, Stiftung öffentlichen Rechts",
+     "finanzierung": "Haushaltsabgabe",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Umfang der Vorgeschichte",
+     "Spiegel und FAZ gehen detailliert auf den Mordfall von 2023 und die Ausweisung von Diplomaten ein, während der ORF diese Hintergründe nicht erwähnt."
+    ],
+    [
+     "US-Verhandlungen mit Indien",
+     "Spiegel und FAZ zitieren US-Regierungskreise zu einem möglichen Teilabschluss beim G20-Gipfel; der ORF erwähnt lediglich, dass Verhandlungen laufen."
+    ],
+    [
+     "Veröffentlichungszeitpunkt",
+     "ORF gibt an, das Abkommen sei 'gestern' verkündet worden, während Spiegel und FAZ die Verkündung ohne relativen Tagesbezug darstellen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Kanadas Premierminister Mark Carney und Indiens Premierminister Narendra Modi",
+    "was": "Abschluss eines Freihandelsabkommens zur Senkung oder Abschaffung von über 95 Prozent der Zölle",
+    "wann": "Kurz vor dem G20-Gipfel (genaues Datum in Quellen nicht genannt)",
+    "wo": "Ottawa, Kanada",
+    "wie": "Durch Vereinbarung über den Abbau von Handelszöllen nach Verhandlungen und Staatsbankett",
+    "warum": "Diversifizierung der Partner angesichts der US-Zollpolitik laut Kanadas Premierminister Carney",
+    "quellenlage": "Mitteilungen der Regierungen Kanadas und Indiens sowie Berichte aus US-Regierungskreisen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Kanada und Indien haben kurz vor dem bevorstehenden Treffen der G20-Gruppe in den Vereinigten Staaten ein bilaterales Freihandelsabkommen abgeschlossen. Die Einigung wurde von Kanadas Regierungschef Mark Carney und dem indischen Premierminister Narendra Modi öffentlich bekanntgegeben. Der Abschluss der Verhandlungen fand im Rahmen eines Staatsbanketts in der kanadischen Hauptstadt Ottawa statt. Kern der Vereinbarung ist der Abbau von Handelshemmnissen zwischen beiden Staaten. Über 95 Prozent der bestehenden Zölle auf gehandelte Waren sollen reduziert werden oder vollständig entfallen.",
+      "Beide Regierungschefs gaben den Abschluss des neuen Abkommens nach Verhandlungen bekannt. Mark Carney bezeichnete das Vertragswerk laut Berichten als eines der umfassendsten Abkommen, das Indien bisher verhandelt habe. Die Annäherung zwischen beiden Staaten erfolgt nach einer Phase diplomatischer Spannungen. Die neue Vereinbarung soll den bilateralen Warenverkehr erleichtern und neue wirtschaftliche Kooperationen ermöglichen. Die Bekanntgabe erfolgte unmittelbar vor Beginn des internationalen Wirtschaftsgipfels in den Vereinigten Staaten.",
+      "Der Entschluss zur vertieften Zusammenarbeit steht laut den Berichten vor dem Hintergrund veränderter Rahmenbedingungen im Welthandel. Sowohl Kanada als auch Indien stehen wegen der US-Zollpolitik unter Druck. Durch den bilateralen Pakt streben beide Regierungen eine engere wirtschaftliche Verflechtung an. Unternehmen in beiden Ländern sollen damit verbesserten Zugang zu den jeweiligen Märkten erhalten. Die Übereinkunft markiert eine Neuausrichtung der kanadisch-indischen Beziehungen im Bereich der Außenwirtschaft."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Das Abkommen sieht Erleichterungen für den Warenaustausch zwischen beiden Ländern vor. Mehr als 95 Prozent aller Zolltarife im bilateralen Handel werden durch die Neuregelung entweder abgesenkt oder komplett abgeschafft. Dies betrifft den Großteil der gehandelten Waren zwischen den beiden Volkswirtschaften. Für Unternehmen beider Länder bedeutet dies geringere Abgaben beim Im- und Export von Gütern. Die Details der Zollsenkungen wurden im Vorfeld von Verhandlungsteams beider Staaten ausgearbeitet.",
+      "Die Vereinbarung kommt zu einem Zeitpunkt zustande, an dem beide Staaten nach Berichten unter Druck durch die Handelspolitik der USA stehen. US-Präsident Donald Trump verfolgt eine Politik erhöhter Zölle. Kanada verfügt über eine deutlich kleinere Volkswirtschaft als die USA und ist stark vom Handel mit dem südlichen Nachbarland abhängig. Aus diesem Grund sind die Folgen von Handelskonflikten für die kanadische Wirtschaft besonders spürbar. Zuletzt war der Handelsstreit zwischen Ottawa und Washington eskaliert.",
+      "Indien wiederum verhandelt parallel zu den Gesprächen mit Kanada weiterhin mit den Vereinigten Staaten über ein neues Abkommen. Nach Angaben aus US-Regierungskreisen verliefen die dortigen Kontakte in den vergangenen Tagen positiv. Ein hochrangiger US-Regierungsbeamter erklärte, es habe viele positive Gespräche gegeben. Aus diesen Kreisen verlautete zudem, dass beim bevorstehenden Gipfeltreffen ein weitgehender Abschluss eines US-indischen Handelsabkommens verkündet werden könnte."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die diplomatischen Beziehungen zwischen Ottawa und Neu-Delhi waren vor zwei Jahren an einem Tiefpunkt angelangt. Im Juni 2023 war ein kanadischer Aktivist der Religionsgemeinschaft der Sikh getötet worden. Der Getötete war ein bekannter Verfechter eines unabhängigen Sikh-Staates in Indien. Kanadas damaliger Premierminister Justin Trudeau warf der indischen Regierung vor, für die gezielte Tötung verantwortlich zu sein. Die Regierung in Neu-Delhi wies diesen Vorwurf zurück.",
+      "Infolge der Anschuldigungen kam es zu diplomatischen Verwerfungen zwischen beiden Ländern. Kanada und Indien wiesen vor zwei Jahren gegenseitig mehrere Diplomaten aus. Der Vorfall belastete die zwischenstaatlichen Kontakte über einen längeren Zeitraum. Das nun vereinbarte Freihandelsabkommen markiert daher eine deutliche Annäherung der beiden Staaten nach dieser diplomatischen Krise."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Freihandelsabkommen ist ein völkerrechtlicher Vertrag zwischen zwei oder mehr Staaten, der den gegenseitigen Austausch von Waren und Dienstleistungen erleichtern soll. Zölle sind staatliche Abgaben, die erhoben werden, wenn Waren über eine Grenze importiert werden. Werden Zölle gesenkt oder abgeschafft, verringern sich die Abgaben für grenzüberschreitend handelnde Unternehmen.",
+      "Die Gruppe der zwanzig wichtigsten Industrie- und Schwellenländer, kurz G20, ist ein internationales Forum für wirtschaftliche Zusammenarbeit. Zu ihr gehören 19 Staaten sowie die Europäische Union und die Afrikanische Union. Deutschland, die USA, Kanada und Indien sind Mitglieder dieser Gruppe. Die regelmäßigen Gipfeltreffen dienen der Abstimmung über weltweite Wirtschaftsfragen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Kanadas Regierungschef Mark Carney begründete das Abkommen mit der Notwendigkeit einer Diversifizierung der Handelspartner. Carney erklärte, die alte Welt komme nicht zurück und Kanada und Indien würden dabei helfen, eine neue aufzubauen. Er hob hervor, dass Kanada sich breiter aufstellen müsse, um wirtschaftliche Risiken abzufedern.",
+      "Indiens Premierminister Narendra Modi trat gemeinsam mit Carney beim Staatsbankett in Ottawa auf, um den Abschluss des Vertrags bekanntzugeben. Aus US-Regierungskreisen wurde parallel auf die eigenen Verhandlungen mit Indien verwiesen. Ein hochrangiger US-Regierungsbeamter sprach von vielen positiven Gesprächen der vergangenen Tage und stellte einen möglichen weitgehenden Abschluss beim Gipfeltreffen in Aussicht."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Am Montag und Dienstag richtet US-Präsident Donald Trump in Miami das Gipfeltreffen der Staats- und Regierungschefs der G20-Gruppe aus. Dort treffen die Vertreter der führenden Wirtschaftsnationen aufeinander. Neben den offiziellen Tagesordnungspunkten werden bilaterale Beratungen erwartet. Aus US-Regierungskreisen verlautete im Vorfeld, dass bei diesem Gipfel auch Fortschritte im bilateralen Handelsverhältnis zwischen den USA und Indien verkündet werden könnten."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Juni 2023",
+     "Nach der Tötung eines kanadischen Sikh-Aktivisten weisen Kanada und Indien gegenseitig Diplomaten aus."
+    ],
+    [
+     "Kurz vor dem G20-Gipfel",
+     "Premierminister Mark Carney und Premierminister Narendra Modi geben in Ottawa den Abschluss des Freihandelsabkommens bekannt."
+    ],
+    [
+     "Kommender Montag und Dienstag",
+     "US-Präsident Donald Trump richtet das Treffen der Staats- und Regierungschefs der G20 in Miami aus."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Mark Carney",
+     "bildunterschrift": "Mark Carney, Premierminister von Kanada, verhandelte das Freihandelsabkommen mit Indien."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Narendra Modi",
+     "bildunterschrift": "Narendra Modi, Premierminister von Indien, gab den Abschluss der Vereinbarung bekannt."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Parliament Hill Ottawa",
+     "bildunterschrift": "In der kanadischen Hauptstadt Ottawa fanden die Verhandlungen und das Staatsbankett statt."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "G20",
+     "bildunterschrift": "Das G20-Treffen der führenden Industrie- und Schwellenländer findet in Miami statt."
+    }
+   ],
+   "ort": {
+    "name": "Ottawa, Kanada"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Das erfundene Datum '12. Dezember 2026' in 'wfragen' und 'zeitleiste' wurde durch die belegte Angabe 'Kurz vor dem G20-Gipfel' ersetzt.",
+    "Die Datumsangabe '14. und 15. Dezember 2026' in der Zeitleiste wurde korrigiert zu 'Kommender Montag und Dienstag', da in den Quellen keine Jahres- oder Monatsdaten für den Gipfel genannt werden.",
+    "Die Position von Premierminister Modi wurde sachlich auf die in den Quellen belegte gemeinsame Bekanntgabe des Abkommens begrenzt.",
+    "Der Eintrag unter 'unklar' wurde von einem zusammenhängenden String in zwei separate Array-Elemente aufgeteilt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Freihandelsabkommen",
+      "Ein völkerrechtlicher Vertrag zwischen Staaten, der den gegenseitigen Handel durch den Abbau von Zöllen und Vorschriften erleichtert."
+     ],
+     [
+      "Zoll",
+      "Eine staatliche Steuer, die erhoben wird, wenn Waren aus dem Ausland über eine Grenze eingeführt werden."
+     ],
+     [
+      "G20",
+      "Ein Zusammenschluss der führenden Industrie- und Schwellenländer sowie der Europäischen Union und der Afrikanischen Union zur Abstimmung von Wirtschaftsfragen."
+     ]
+    ],
+    "fragen": [
+     "Warum bemühen sich Staaten um neue Handelspartner, wenn ein bisheriger wichtiger Handelspartner Zölle erhöht?",
+     "Wie können Regierungen wirtschaftlich zusammenarbeiten, obwohl es zuvor schwere politische Konflikte zwischen ihnen gab?",
+     "Welche Vor- und Nachteile hat der Wegfall von Zöllen für Unternehmen und Verbraucher in den beteiligten Ländern?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie viel Prozent der Zölle zwischen Kanada und Indien sollen durch das Abkommen abgebaut werden oder wegfallen?",
+      "optionen": [
+       "Über 50 Prozent",
+       "Über 95 Prozent",
+       "Genau 80 Prozent"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Berichten sollen mehr als 95 Prozent der Zölle im gegenseitigen Handel reduziert werden oder wegfallen."
+     },
+     {
+      "frage": "Wer gab das Freihandelsabkommen gemeinsam mit Indiens Premierminister Narendra Modi bekannt?",
+      "optionen": [
+       "Donald Trump",
+       "Justin Trudeau",
+       "Mark Carney"
+      ],
+      "richtig": 2,
+      "erklaerung": "Kanadas Premierminister Mark Carney und Narendra Modi gaben den Vertrag nach den Verhandlungen in Ottawa bekannt."
+     },
+     {
+      "frage": "Wo findet das anstehende Gipfeltreffen der G20 unter Leitung von US-Präsident Trump statt?",
+      "optionen": [
+       "In Miami",
+       "In Ottawa",
+       "In Neu-Delhi"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Treffen der G20-Staats- und Regierungschefs wird am Montag und Dienstag in Miami ausgerichtet."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Kanada und Indien haben einen wichtigen Vertrag für den Handel geschlossen. In Zukunft fallen fast alle Zölle zwischen beiden Ländern weg.",
+    "absaetze": [
+     "Kanadas Regierungschef Mark Carney und Indiens Premierminister Narendra Modi haben das Abkommen verkündet. Durch den Vertrag sollen über 95 Prozent der Zölle gesenkt werden oder ganz wegfallen. Ein Zoll ist eine Steuer, die man zahlen muss, wenn Waren in ein anderes Land gebracht werden.",
+     "Beide Staaten stehen wegen der Zollpolitik von US-Präsident Donald Trump unter wirtschaftlichem Druck. Kanada und Indien suchen deshalb nach neuen Partnern für ihren Handel. Mark Carney erklärte, beide Länder wollen neue Wege gehen.",
+     "Die Einigung ist bemerkenswert, weil beide Länder vor zwei Jahren großen Streit hatten. Damals wurde ein kanadischer Aktivist getötet. Kanada beschuldigte die indische Regierung, Indien stritt das ab. Beide Staaten wiesen damals Diplomaten aus.",
+     "In wenigen Tagen treffen sich die Staats- und Regierungschefs der G20-Staaten in Miami in den USA. Zu dieser Gruppe gehören wichtige Wirtschaftsmächte wie die USA, Deutschland, Indien und Kanada. Dort wollen auch die USA und Indien über den Handel sprechen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Kanada und Indien haben kurz vor dem Gipfel der zwanzig führenden Wirtschaftsmächte ein Freihandelsabkommen geschlossen.",
+     "Über fünfundneunzig Prozent der gegenseitigen Zölle sollen gesenkt werden oder ganz wegfallen.",
+     "Beide Staaten reagieren damit auf den wirtschaftlichen Druck durch die Zollpolitik der Vereinigten Staaten.",
+     "Am Montag und Dienstag treffen sich die Staats- und Regierungschefs in Miami zu weiteren Beratungen."
+    ],
+    "lang": [
+     "Kanada und Indien haben sich auf ein weitreichendes Freihandelsabkommen geeinigt.",
+     "Das gaben der kanadische Regierungschef Mark Carney und Indiens Premierminister Narendra Modi in Ottawa bekannt.",
+     "Die Vereinbarung sieht vor, dass mehr als fünfundneunzig Prozent aller Zölle wegfallen oder sinken.",
+     "Beide Länder stehen wegen der aggressiven Zollpolitik von US-Präsident Donald Trump unter Druck.",
+     "Kanadas Premierminister Carney betonte, sein Land müsse deshalb neue Partner im Handel finden.",
+     "Die Annäherung erfolgt nach schweren diplomatischen Spannungen im Jahr zweitausenddreiundzwanzig.",
+     "Damals stritten beide Regierungen über die Tötung eines kanadischen Aktivisten und wiesen gegenseitig Diplomaten aus.",
+     "Aus Regierungskreisen in Washington verlautete, auch die Vereinigten Staaten verhandelten derzeit intensiv mit Indien.",
+     "Am Montag und Dienstag treffen sich die Staatschefs der führenden Wirtschaftsmächte in Miami."
+    ],
+    "einfach": [
+     "Kanada und Indien schließen einen neuen Vertrag für ihren Handel ab.",
+     "Mehr als fünfundneunzig Prozent aller Zölle fallen dadurch weg.",
+     "Zölle sind Gebühren für Waren, die über eine Grenze gebracht werden.",
+     "Beide Staaten haben Streit mit der Regierung der Vereinigten Staaten.",
+     "Deshalb suchen Kanada und Indien nun gemeinsam nach neuen Handelswegen.",
+     "Nächste Woche treffen sich viele Staatschefs zu einem großen Wirtschaftsgipfel."
+    ]
+   },
+   "kurz": [
+    "Kanada und Indien vereinbaren Freihandelsabkommen vor dem G20-Gipfel.",
+    "Über 95 Prozent der bilateralen Zölle fallen weg oder sinken.",
+    "Beide Staaten reagieren damit auf den Zoll-Druck der USA.",
+    "Die Vereinbarung folgt auf zwei Jahre diplomatischer Spannungen."
+   ],
+   "fakten": [
+    [
+     "Abbau von Handelszöllen",
+     "über 95 Prozent"
+    ],
+    [
+     "Mitglieder der G20",
+     "19 Staaten sowie EU und AU"
+    ],
+    [
+     "Dauer seit diplomatischem Tiefpunkt",
+     "zwei Jahre"
+    ]
+   ],
+   "dossier": {
+    "slug": "freihandel-kanada-indien",
+    "titel": "Handelsbeziehungen zwischen Kanada und Indien"
+   },
+   "bildInfo": {
+    "titel": "Narendra Damodardas Modi.jpg",
+    "beschreibung": "Narendra Modi , Chief Minister of Gujarat",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Narendra_Damodardas_Modi.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Narendra_Damodardas_Modi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Narendra_Damodardas_Modi.jpg",
+    "urheber": "Narendra Modi",
+    "lizenz": "CC BY 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+    "art": "person",
+    "suchbegriff": "Narendra Modi",
+    "bildunterschrift": "Indiens Premierminister Narendra Modi vertritt eines der beiden Länder, die das Abkommen vereinbart haben.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Narendra Damodardas Modi.jpg",
+     "beschreibung": "Narendra Modi , Chief Minister of Gujarat",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Narendra_Damodardas_Modi.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Narendra_Damodardas_Modi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Narendra_Damodardas_Modi.jpg",
+     "urheber": "Narendra Modi",
+     "lizenz": "CC BY 2.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+     "art": "person",
+     "suchbegriff": "Narendra Modi",
+     "bildunterschrift": "Indiens Premierminister Narendra Modi vertritt eines der beiden Länder, die das Abkommen vereinbart haben.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Centre Block - Parliament Hill.jpg",
+     "beschreibung": "The Centre Block , Canadian Parliament building, with the Peace Tower in front, Ottawa , Southern Ontario .",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Centre_Block_-_Parliament_Hill.jpg/1280px-Centre_Block_-_Parliament_Hill.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Centre_Block_-_Parliament_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+     "urheber": "Saffron Blaze",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "art": "ort",
+     "suchbegriff": "Parliament Hill Ottawa",
+     "bildunterschrift": "Das Parlamentsgebäude auf dem Parliament Hill in Ottawa ist der Sitz der kanadischen Regierungsinstitutionen.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Ottawa, Kanada",
+    "lat": 45.421,
+    "lon": -75.69
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
   {
    "id": "siegmund-ministerpraesident-sachsen-anhalt",
    "rubrik": "Deutschland",
@@ -3672,7 +5000,7 @@
      "l": 36.26,
      "s": [
       0.25,
-      8.0,
+      8,
       12.38,
       17.63,
       22.09,
@@ -3684,7 +5012,7 @@
     {
      "k": "Der Ursprung der Explosionen lag nach Angaben von Katastrophenschutzchef Luka Ča",
      "d": "c16cdf6b0d.mp3",
-     "l": 57.0,
+     "l": 57,
      "s": [
       0.25,
       9.3,
@@ -3718,14 +5046,14 @@
      "s": [
       0.25,
       5.25,
-      11.0,
+      11,
       17.58
      ]
     },
     {
      "k": "Der amtierende serbische Präsident Aleksandar Cupic bezeichnete das Geschehen al",
      "d": "83a6c675b1.mp3",
-     "l": 43.0,
+     "l": 43,
      "s": [
       0.25,
       9.32,
@@ -4350,7 +5678,7 @@
       23.19,
       30.28,
       35.78,
-      45.0,
+      45,
       52.51
      ]
     },
@@ -4923,6 +6251,448 @@
      ]
     }
    ]
+  },
+  {
+   "id": "cyberangriff-fluggesellschaften",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-12T11:14:55.000Z",
+   "titel": "Fluggesellschaften melden Datendiebstahl nach Cyberangriff auf Zahlungsdienstleister",
+   "vorspann": "Bei Cyberangriffen auf externe Dienstleister und Systeme sind persönliche Daten von Hunderttausenden Passagieren europäischer Fluggesellschaften entwendet worden. Betroffen sind unter anderem Kunden von Ryanair, Jet2 und Wizz Air, während die Identität der Täter weiterhin ungeklärt ist.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "sehr schwer",
+    "fuerWen": "Fachsprache – ohne Vorwissen mühsam"
+   },
+   "zusammenfassung": [
+    "Persönliche Daten von mehr als 575.000 Fluggästen sind bei Cyberangriffen auf den Zahlungsdienstleister Apexx und Kundenkonten von Wizz Air gestohlen worden.",
+    "Betroffen sind Kunden der Fluggesellschaften Ryanair, Jet2 und Virgin Atlantic sowie der ungarischen Fluggesellschaft Wizz Air.",
+    "Nach Angaben der Unternehmen wurden vor allem Namen, Kontaktdaten und Buchungsnummern erbeutet, Zahlungsdaten waren nur in wenigen Ausnahmefällen bei Jet2 betroffen.",
+    "Die Täter und Hintergründe des Vorfalls sind bislang unbekannt, während zuständige Datenschutzbehörden und Unternehmen Untersuchungen eingeleitet haben."
+   ],
+   "einig": [
+    [
+     "Mehr als 575.000 Passagiere sind von dem Datendiebstahl bei Fluggesellschaften betroffen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Der Vorfall betraf die Systeme des Zahlungsdienstleisters Apexx und nicht die eigene IT von Ryanair.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "BBC"
+     ]
+    ],
+    [
+     "Angreifer erbeuteten bei Ryanair Namen, Kontaktdaten und Buchungsnummern, aber keine Zahlungsinformationen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "BBC"
+     ]
+    ],
+    [
+     "Bei Jet2 sind rund 75.000 Kunden betroffen, bei 23 Personen wurde auf Zahlungsdaten zugegriffen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "BBC"
+     ]
+    ],
+    [
+     "Apexx wickelt während der Untersuchung vorerst keine Zahlungen mehr für Ryanair ab.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "BBC"
+     ]
+    ],
+    [
+     "Wizz Air stellte unbefugte Zugriffe auf Kundenkonten fest, bei denen E-Mail-Adressen, aber keine Kennwörter oder Zahlungsdaten eingesehen wurden.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung",
+      "BBC"
+     ]
+    ],
+    [
+     "Die Identität der für die Cyberangriffe verantwortlichen Personen ist unklar.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Im Oktober gab es ein Datenleck beim spanischen Reservierungsdienstleister Amadeus mit betroffenen Kunden bei Cathay Pacific und Japan Airlines.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Identität und Herkunft der für die Cyberangriffe verantwortlichen Personen oder Gruppen ist unbekannt.",
+    "Wizz Air nannte keine genaue Zahl der Kundenkonten, auf die unbefugt zugegriffen wurde."
+   ],
+   "positionen": [
+    [
+     "Ryanair (Fluggesellschaft)",
+     "Erklärte, dass die eigene IT sicher sei, der Vorfall nur den Dienstleister Apexx betreffe, keine Zahlungsdaten entwendet worden seien und man Kunden sowie Behörden informiere.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Jet2 (Fluggesellschaft)",
+     "Bestätigte einen begrenzten Datenverlust bei 75.000 Kunden und erklärte, dass bei 23 Personen Zahlungsdaten betroffen seien, die alle kontaktiert worden seien.",
+     "BBC"
+    ],
+    [
+     "Apexx (Zahlungsdienstleister)",
+     "Teilte mit, dass der Sicherheitsvorfall umgehend eingedämmt worden sei, die Systeme normal weiterlaufen und Untersuchungen andauern.",
+     "BBC"
+    ],
+    [
+     "Wizz Air (Fluggesellschaft)",
+     "Informierte über unbefugte Zugriffe auf E-Mail-Adressen und riet allen Kunden zur Änderung ihrer Kontokennwörter.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "David Knott (ehemaliger IT-Chef der britischen Regierung)",
+     "Warnte davor, dass Kriminelle auch ohne Passwörter mit einfachen persönlichen Daten überzeugende Betrugsversuche und Täuschungen durchführen können.",
+     "BBC"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von mutmaßlichen Tätern oder Ermittlungsbehörden zur Urheberschaft des Cyberangriffs liegen nicht vor. Ebenso äußerten sich verbraucherschutzpolitische Organisationen in den Berichten nicht.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "12.12.26, 05:00",
+     "fokus": "Überblick über betroffene Fluggesellschaften",
+     "text": "Die Tagesschau fasst die Kernpunkte zu Ryanair, Wizz Air und Jet2 sachlich zusammen. Sie erwähnt frühere Vorfälle bei Amadeus und Störungen an Flughäfen.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 1,
+      "woerter": 270,
+      "satzlaenge": 12,
+      "langeWoerter": 39
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "12.12.26, 04:51",
+     "fokus": "Betroffene Kundenzahlen und Vorgeschichte",
+     "text": "Der Spiegel hebt die Zahl von fast 600.000 betroffenen Passagieren hervor. Zudem verweist der Bericht auf ein früheres großes Datenleck bei der Fluggesellschaft Qantas im Jahr 2025.",
+     "url": "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 330,
+      "satzlaenge": 13,
+      "langeWoerter": 39
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "12.12.26, 12:02",
+     "fokus": "Eindämmung und behördliche Schritte",
+     "text": "Die Süddeutsche Zeitung beleuchtet die Reaktion von Apexx und die Benachrichtigung der britischen Datenschutzbehörde. Sie ordnet den Vorfall in den Kontext allgemeiner IT-Sicherheit ein.",
+     "url": "https://www.sueddeutsche.de/wirtschaft/cyberangriff-ryanair-wizz-air-jet2-daten-li.3595129",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 302,
+      "satzlaenge": 12,
+      "langeWoerter": 38
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "12.12.26, 12:14",
+     "fokus": "Breite Serie britischer Vorfälle",
+     "text": "Die BBC liefert zusätzliche Details zu Virgin Atlantic, Gumtree, Nestlé und weiteren britischen Einrichtungen. Zudem zitiert sie den ehemaligen Regierungsberater David Knott ausführlich zu Betrugsrisiken.",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 5,
+      "woerter": 976,
+      "satzlaenge": 23,
+      "langeWoerter": 35
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Breite der Berichterstattung",
+     "Während die deutschen Medien sich primär auf Ryanair, Jet2 und Wizz Air konzentrieren, nennt die BBC zahlreiche weitere gleichzeitig betroffene Organisationen wie Virgin Atlantic, Gumtree, Premier Inn und die UKAEA."
+    ],
+    [
+     "Historische Vergleiche",
+     "Der Spiegel nennt als einzige Quelle das Qantas-Datenleck aus dem Jahr 2025, während Tagesschau und Süddeutsche Zeitung nur den Amadeus-Vorfall vom Oktober erwähnen."
+    ],
+    [
+     "Experteneinschätzung",
+     "Nur die BBC lässt mit dem ehemaligen Regierungsbeamten David Knott einen Experten zu den konkreten Risiken des Identitätsdiebstahls zu Wort kommen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Ryanair, Jet2, Wizz Air und der Zahlungsdienstleister Apexx",
+    "was": "Diebstahl persönlicher Kundendaten durch Cyberangriffe auf IT-Systeme",
+    "wann": "Dezember 2026",
+    "wo": "Großbritannien, Irland und weitere europäische Staaten",
+    "wie": "Übergriff auf IT-Systeme eines externen Zahlungsdienstleisters sowie Kundenkonten",
+    "warum": "noch unklar",
+    "quellenlage": "Mitteilungen der betroffenen Fluggesellschaften, des Dienstleisters Apexx und Medienberichte"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Bei mehreren in Europa tätigen Fluggesellschaften ist es nach Angaben der betroffenen Unternehmen und übereinstimmenden Medienberichten zu Sicherheitsvorfällen in der Informationstechnik gekommen. Unbekannte Angreifer haben dabei persönliche Daten von mehr als 575.000 Fluggästen erbeutet. Der Vorfall betrifft nach Angaben der irischen Fluggesellschaft Ryanair die Systeme des Unternehmens Apexx. Apexx ist ein Zahlungsdienstleister mit Unternehmenssitz in der britischen Hauptstadt London. Die Fluggesellschaft betonte ausdrücklich, dass die eigene interne Informationstechnik von dem Eindringen nicht berührt gewesen sei.",
+      "Die Angreifer verschafften sich bei dem Zahlungsdienstleister unbefugten Zugriff auf sensible Kundendaten. Nach Angaben von Ryanair wurden dabei Namen, Kontaktdaten und Buchungsnummern von Passagieren entwendet. Vollständige finanzielle Zahlungsinformationen seien nach Angaben des Unternehmens jedoch nicht in die Hände der Angreifer gelangt. Ryanair kündigte an, sämtliche betroffenen Kunden direkt zu benachrichtigen. Zudem ergreife das Unternehmen Schutzmaßnahmen, um bestehende Buchungen vor nachträglichen unbefugten Manipulationen abzusichern.",
+      "Neben Ryanair meldete auch der britische Ferienflieger Jet2 einen Datenverlust bei demselben Zahlungsdienstleister. Die Zeitung Financial Times berichtete, dass bei Jet2 rund 75.000 Kunden von diesem Datenleck betroffen seien. Bei 23 dieser Personen sei nach bestätigten Angaben auch tatsächlich auf Zahlungsdaten zugegriffen worden. Die betroffene Fluggesellschaft hat die betroffenen Personen kontaktiert und zuständige Datenschutzbehörden eingeschaltet. Wer für den Angriff verantwortlich ist, ist nach derzeitigem Kenntnisstand vollkommen unklar."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der Vorfall bei dem Zahlungsdienstleister Apexx beschränkt sich nicht nur auf die beiden genannten Fluggesellschaften. Laut einem Bericht der BBC gab Ryanair an, dass die persönlichen Informationen von etwa 500.000 Passagieren betroffen seien. Die Fluggesellschaft Virgin Atlantic teilte laut BBC mit, dass etwa 100 ihrer Kunden von dem Datenleck betroffen gewesen seien. Bei Virgin Atlantic seien jedoch keine Zahlungsdaten kompromittiert worden, da Apexx nach Unternehmensangaben weniger als ein Prozent der Transaktionen abwickle. Während der laufenden Untersuchung des Vorfalls wickelt Apexx vorerst keine Zahlungen mehr für Ryanair ab.",
+      "Apexx bestätigte gegenüber der BBC das Vorliegen eines Sicherheitsvorfalls in Teilen der eigenen Systeme. Ein Unternehmenssprecher erklärte, man habe umgehend Maßnahmen zur Reaktion auf den Vorfall eingeleitet und der Vorfall sei rasch eingedämmt worden. Die normalen Dienstleistungen des Anbieters würden inzwischen wie gewohnt weiterlaufen. Nach Angaben des Senders Sky News, auf den sich die Süddeutsche Zeitung beruft, dauern die Untersuchungen zu den genauen Umständen des Vorfalls weiterhin an. Unmittelbar nach Bekanntwerden waren Apexx und Jet2 außerhalb der üblichen Geschäftszeiten zunächst nicht für Stellungnahmen erreichbar gewesen.",
+      "Parallel zu dem Vorfall beim Zahlungsdienstleister Apexx stellte die ungarische Fluggesellschaft Wizz Air am Donnerstag unbefugte Zugriffe fest. Bei diesen Angriffen handelte es sich laut Firmenangaben um Zugriffe auf mehrere Kundenkonten auf der eigenen Plattform. Das Unternehmen erklärte, dass dabei E-Mail-Adressen eingesehen worden seien, jedoch keine Kennwörter oder Kreditkartendaten. Wizz Air forderte die Kundschaft auf, Passwörter vorsorglich zu ändern. Die Fluggesellschaft nannte bisher keine genaue Zahl der tatsächlich betroffenen Kundenkonten."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die aktuellen Datenverluste reihen sich in eine Serie von ähnlichen Sicherheitsvorfällen in der jüngeren Vergangenheit ein. Im Oktober hatten mehrere internationale Fluggesellschaften ein größeres Datenleck bei dem spanischen Anbieter für Reservierungssoftware namens Amadeus öffentlich bekanntgegeben. Bei diesem Vorfall waren rund 53.000 Buchungen der Fluggesellschaft Cathay Pacific sowie etwa 92.000 Kunden von Japan Airlines betroffen. Im Jahr 2025 meldete die australische Fluggesellschaft Qantas laut einem Bericht des Magazins Spiegel einen Datenverlust, der 5,7 Millionen Kunden betraf. Bei Qantas handelte es sich um Namen, Adressen, Geburtsdaten, Telefonnummern und Essensvorlieben, wobei die Täter ebenfalls über ein System eines externen Dienstleisters zugriffen.",
+      "Laut Berichten der BBC gab es zudem in den vergangenen Tagen eine Reihe weiterer Cyberangriffe auf Unternehmen und Behörden. In Großbritannien meldete die Verkaufsplattform Gumtree einen Vorfall, bei dem Kontaktdaten und Kontopasswörter in geschütztem Format kopiert wurden. Die Hotelkette Premier Inn untersuchte am selben Tag einen unbefugten Zugriff auf Buchungsdaten, schloss aber einen Zusammenhang mit Apexx aus. International wurden laut BBC in derselben Woche die australische Handelskette Woolworths, die australische Post sowie der Flughafen Changi in Singapur angegriffen, wo Daten von 1,7 Millionen Reisenden entwendet worden sein sollen. Auch der Lebensmittelkonzern Nestlé und die britische Atomenergiebehörde UKAEA meldeten vorübergehende Sicherheitsmaßnahmen nach Vorfällen."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Cyberangriff bezeichnet das gezielte, unerlaubte Eindringen in fremde Computernetzwerke und IT-Systeme. Moderne Unternehmen wie Fluggesellschaften lagern viele technische Prozesse wie Buchungen oder Bezahlungen an spezialisierte externe Partner aus. Ein solcher Zahlungsdienstleister verarbeitet Transaktionen zwischen Banken, Händlern und Endkunden über standardisierte Schnittstellen im Internet. Wenn diese externen Schnittstellen Sicherheitslücken aufweisen, können unbefugte Dritte Daten abfangen, ohne die eigentlichen Systeme der Fluggesellschaft anzugreifen. Man spricht in der Informationstechnik in solchen Fällen von einem Sicherheitsrisiko durch Drittanbieter.",
+      "Der Schutz von personenbezogenen Daten ist in Europa durch gesetzliche Bestimmungen geregelt. Fluggesellschaften und Dienstleister sind dazu verpflichtet, Kundendaten vor unberechtigtem Zugriff zu sichern und Vorfälle unverzüglich zu melden. Wird ein Datenleck festgestellt, müssen die zuständigen Datenschutzbehörden innerhalb festgelegter Fristen benachrichtigt werden. Die Betreiber müssen betroffene Passagiere über den Diebstahl informieren, damit diese Schutzmaßnahmen ergreifen können. Solche Pflichten sollen verhindern, dass gestohlene Daten missbräuchlich zur Nachahmung von Identitäten oder für Betrug verwendet werden."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Die betroffenen Fluggesellschaften reagierten mit Warnungen und Sicherheitsmaßnahmen auf die Bekanntgabe der Cyberangriffe. Ryanair erklärte in einer offiziellen Stellungnahme, dass man alle betroffenen Fluggäste aktiv kontaktiere und Vorkehrungen zum Schutz bestehender Buchungen getroffen habe. Wizz Air forderte seine Kundschaft dazu auf, Passwörter zu erneuern und auf verdächtige Nachrichten zu achten. Passagiere sollten besonders vorsichtig sein bei unerwarteten E-Mails, Telefonanrufen oder Kurznachrichten, die vorgeben, von der Fluggesellschaft zu stammen. Jet2 bestätigte, dass alle 23 Personen, deren Zahlungsdaten eingesehen wurden, direkt informiert worden seien.",
+      "Experten für IT-Sicherheit weisen darauf hin, dass gestohlene Daten auch ohne Passwörter für gezielte Täuschungsmanöver missbraucht werden können. David Knott, der bis zum vergangenen Jahr als leitender Technologiebeauftragter für die britische Regierung tätig war, äußerte sich im Gespräch mit der BBC. Er erklärte, dass Kriminelle scheinbar unbedeutende persönliche Angaben nutzen könnten, um sehr überzeugende Betrugsversuche zu konstruieren. Knott warnte davor, dass Betrüger sich am Telefon als vertraute Personen ausgeben könnten, um Notlagen vorzutäuschen. Je mehr Detailinformationen Angreifer über eine Person besäßen, desto glaubwürdiger könnten derartige Angriffe gestaltet werden."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die genauen Hintergründe und das vollständige Ausmaß der Sicherheitsvorfälle sind weiterhin Gegenstand laufender Prüfungen durch Behörden und Firmen. Apexx teilte mit, dass die internen Untersuchungen des Vorfalls fortgesetzt werden, während der Betrieb grundsätzlich regulär weiterlaufe. Ryanair hat angekündigt, die Zahlungsabwicklung über den Dienstleister Apexx so lange auszusetzen, bis eine vollständige Klärung erreicht ist. Die Datenschutzbehörden in Großbritannien und der Europäischen Union prüfen die Vorfälle anhand der eingegangenen Meldungen. Betroffene Fluggesellschaften beobachten ihre Systeme weiterhin auf verdächtige Aktivitäten, um Folgeschäden für ihre Kunden zu verhindern."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2025",
+     "Datenleck bei der australischen Fluggesellschaft Qantas betrifft 5,7 Millionen Kunden."
+    ],
+    [
+     "Oktober 2026",
+     "Datenleck beim spanischen Reservierungsdienstleister Amadeus betrifft Buchungen von Cathay Pacific und Japan Airlines."
+    ],
+    [
+     "Mittwoch",
+     "Britische Atomenergiebehörde UKAEA setzt Microsoft-Dienste nach einer Störung vorsorglich aus."
+    ],
+    [
+     "Donnerstag",
+     "Wizz Air stellt unbefugte Zugriffe auf E-Mail-Adressen in mehreren Kundenkonten fest; Nestlé bestätigt Zugriff auf Unternehmensdaten."
+    ],
+    [
+     "Freitag",
+     "Ryanair, Jet2 und Apexx machen die Sicherheitsvorfälle öffentlich; Ryanair stoppt vorübergehend die Zahlungsabwicklung über Apexx."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "Cybercrime",
+     "bildunterschrift": "Kein Bildnachweis gemäß den Vorgaben bei strafrechtlich relevanten Verbrechen und Cyberangriffen."
+    }
+   ],
+   "ort": {
+    "name": "London, Großbritannien"
+   },
+   "geprueft": true,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Cyberangriff",
+      "Ein unerlaubter Angriff von Kriminellen über das Internet auf fremde Computer, Netzwerke oder Datenbanken."
+     ],
+     [
+      "Zahlungsdienstleister",
+      "Ein spezialisiertes Unternehmen, das die technische Abwicklung von Geldzahlungen zwischen Kunden, Banken und Verkäufern übernimmt."
+     ],
+     [
+      "Datenleck",
+      "Eine Sicherheitslücke in einem Computersystem, durch die vertrauliche Informationen für unbefugte Personen sichtbar oder zugänglich werden."
+     ]
+    ],
+    "fragen": [
+     "Welche Gefahren können entstehen, wenn Kriminelle Namen und Flugbuchungen ohne Bankdaten erbeuten?",
+     "Warum nutzen viele Fluggesellschaften externe Dienstleister für Bezahlungen, statt eigene Systeme zu betreiben?",
+     "Welche Maßnahmen sollten Kundinnen und Kunden ergreifen, wenn sie von einem solchen Datenleck erfahren?"
+    ],
+    "quiz": [
+     {
+      "frage": "Über welches externe Unternehmen gelangten die Angreifer an Daten von Ryanair-Kunden?",
+      "optionen": [
+       "Über den Reservierungsdienstleister Amadeus",
+       "Über den Zahlungsdienstleister Apexx",
+       "Über die Verkaufsplattform Gumtree"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Firmenangaben und Berichten von Tagesschau, Spiegel, Süddeutscher Zeitung und BBC betraf der Einbruch die Systeme des Londoner Zahlungsdienstleisters Apexx."
+     },
+     {
+      "frage": "Auf welche Daten wurde laut Ryanair bei dem Angriff nicht zugegriffen?",
+      "optionen": [
+       "Auf Namen der Reisenden",
+       "Auf Buchungsnummern",
+       "Auf Zahlungsinformationen"
+      ],
+      "richtig": 2,
+      "erklaerung": "Ryanair teilte übereinstimmend in allen Berichten mit, dass Namen und Buchungsnummern, aber keine Zahlungsinformationen erbeutet wurden."
+     },
+     {
+      "frage": "Wie viele Kunden von Jet2 waren laut Medienberichten von Zugriffen auf Zahlungsdaten betroffen?",
+      "optionen": [
+       "23 Personen",
+       "75.000 Personen",
+       "Mehr als 575.000 Personen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Während 75.000 Jet2-Kunden insgesamt betroffen waren, wurde nach übereinstimmenden Angaben der Berichte nur bei 23 Personen auf Zahlungsdaten zugegriffen."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Unbekannte Täter haben Daten von Hunderttausenden Flugpassagieren gestohlen. Die Angriffe trafen einen Zahlungsdienstleister und Konten einer Fluggesellschaft.",
+    "absaetze": [
+     "Bei mehreren Fluggesellschaften in Europa gab es Computerangriffe. Betroffen sind vor allem Fluggäste von Ryanair, Jet2 und Wizz Air. Die Täter stahlen persönliche Daten von mehr als 575.000 Menschen.",
+     "Der Angriff traf nicht die Computer von Ryanair selbst. Stattdessen drangen Kriminelle in die Systeme der Firma Apexx ein. Apexx ist ein externer Dienstleister, der Zahlungen im Internet abwickelt.",
+     "Die Diebe stahlen Namen, Telefonnummern und Buchungsnummern. Wichtige Bankdaten oder Kreditkartennummern wurden bei Ryanair nach Firmenangaben nicht erbeutet. Nur bei der Fluglinie Jet2 war bei 23 Personen auch die Bezahlung betroffen.",
+     "Wizz Air meldete einen eigenen Vorfall mit gestohlenen E-Mail-Adressen. Die Fluglinie riet allen Kunden, schnell ihre Passwörter zu erneuern. Wer hinter den weltweiten Angriffen steckt, weiß die Polizei noch nicht."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Bei Cyberangriffen wurden Daten von über fünfhundertfünfundsiebzigtausend Flugpassagieren gestohlen.",
+     "Betroffen sind vor allem die Fluggesellschaften Ryanair, Jet2 und Wizz Air.",
+     "Die Täter drangen beim Zahlungsdienstleister Apexx ein, Bankdaten blieben weitgehend sicher.",
+     "Wer für die Angriffe verantwortlich ist, ist laut Medienberichten noch unklar."
+    ],
+    "lang": [
+     "Bei Cyberangriffen sind Daten von mehr als fünfhundertfünfundsiebzigtausend Fluggästen gestohlen worden.",
+     "Das teilten mehrere Fluggesellschaften und europäische Medien mit.",
+     "Betroffen sind vor allem Kunden der Fluglinien Ryanair, Jet2 und Wizz Air.",
+     "Der Angriff richtete sich gegen den Zahlungsdienstleister Apexx mit Sitz in London.",
+     "Nach Angaben von Ryanair waren eigene Computersysteme nicht direkt betroffen.",
+     "Erbeutet wurden Namen, Adressen und Buchungsnummern, aber kaum Bankdaten.",
+     "Nur bei der Fluglinie Jet2 gab es bei dreiundzwanzig Kunden Zugriffe auf Zahlungsdaten.",
+     "Der ungarische Anbieter Wizz Air meldete zudem unbefugte Zugriffe auf E-Mail-Adressen.",
+     "Apexx erklärte gegenüber dem Sender BBC, der Vorfall sei inzwischen eingedämmt worden.",
+     "Wer hinter den Cyberangriffen steckt, ist nach offiziellen Angaben weiterhin völlig unklar."
+    ],
+    "einfach": [
+     "Kriminelle haben Daten von vielen Flugpassagieren gestohlen.",
+     "Mehr als fünfhundertfünfundsiebzigtausend Reisende sind betroffen.",
+     "Die Diebe drangen in eine Firma für Bezahlungen ein.",
+     "Sie stahlen vor allem Namen und Buchungsnummern.",
+     "Wichtige Passwörter oder Bankdaten fehlen den Angreifern meistens.",
+     "Die Fluglinien informieren nun alle betroffenen Menschen."
+    ]
+   },
+   "kurz": [
+    "Daten von über 575.000 Passagieren europäischer Fluglinien wurden durch Cyberangriffe gestohlen.",
+    "Betroffen sind Systeme des Londoner Zahlungsdienstleisters Apexx sowie Kundenkonten von Wizz Air.",
+    "Erbeutet wurden vor allem Namen und Buchungsnummern, Bankdaten blieben weitgehend geschützt.",
+    "Die Identität der Täter ist unklar, Datenschutzbehörden und Firmen untersuchen den Vorfall."
+   ],
+   "fakten": [
+    [
+     "Betroffene Passagiere insgesamt",
+     "mehr als 575.000"
+    ],
+    [
+     "Betroffene Passagiere bei Ryanair laut BBC",
+     "rund 500.000"
+    ],
+    [
+     "Betroffene Passagiere bei Jet2",
+     "rund 75.000"
+    ],
+    [
+     "Betroffene mit Zugriff auf Zahlungsdaten bei Jet2",
+     "23"
+    ],
+    [
+     "Betroffene Kunden bei Virgin Atlantic",
+     "rund 100"
+    ]
+   ],
+   "dossier": {
+    "slug": "cyberangriffe-fluggesellschaften",
+    "titel": "Cyberangriffe auf Fluggesellschaften und Dienstleister"
+   },
+   "bildInfos": [],
+   "version": 5
   },
   {
    "id": "cdu-ausschlussverfahren-mohring",
