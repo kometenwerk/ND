@@ -81,7 +81,7 @@ Einschränkungen der kostenlosen Gemini-Stufe:
 - **Sound-Paket** in `radio/sound` (Sound-Logo, Nachrichten-Opener, Betten, Wetter-/Verkehrs-Sounder, Trenner) – neu bauen nur mit `radio/sound_bauen.py`.
 - **Aussprache:** `radio/aussprache.json` (Wort → so, wie es klingen soll). Die KI schlägt für fremde Namen in den Nachrichten selbst Aussprache-Hilfen vor. Stimmen-Test: Actions → „OMNIVIA Radio – Stimmen-Test“.
 - **Verkehr** zur vollen und halben Stunde aus den Autobahn-Meldungen (Kopie von OMNIVIA Karten); dringende Meldungen kommen über das nächste Lied.
-- Gesprochenes und `sendeplan.json` liegen im Zweig **radio-ton**, die Musik im Zweig **radio-musik** (`radio_musik.py`, einmal pro Woche). Mit dem Geheimnis **JAMENDO_CLIENT_ID** (kostenlos auf devportal.jamendo.com) kommen Pop/Elektro-Songs mit Gesang von Jamendo, sonst Pop/Elektro über Openverse. Lied sperren: `radio/musik-sperre.json`.
+- Gesprochenes und `sendeplan.json` liegen im Zweig **radio-ton**, die Musik im Zweig **radio-musik** (`radio_musik.py`, einmal pro Woche, Ziel ~190 Lieder): freie Creative-Commons-Musik über Openverse (inkl. „nur nicht-kommerziell“, ohne „ND“), ccMixter und Internet Archive (Netlabels); mit dem Geheimnis **JAMENDO_CLIENT_ID** zusätzlich Jamendo direkt. Lied sperren: `radio/musik-sperre.json`.
 - Die App (`radio-live.js`, Reiter 📻 Radio) rechnet aus der Uhrzeit aus, was gerade läuft – alle hören dasselbe zur selben Zeit.
 
 ## Dateien

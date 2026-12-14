@@ -278,7 +278,7 @@
           <li><b>🎵 Musik am Stück</b> um 13, 17 und 20 Uhr.</li>
           <li>Alle hören dasselbe zur selben Zeit, wie bei einem echten Sender. Läuft rund um die Uhr, solange die App offen ist.</li>
         </ul>
-        <p class="meta">Mia, Jonas und die Nachrichtenstimme sind Computerstimmen (KI) – die Texte schreibt eine KI aus geprüften Infos. Musik mit freien Creative-Commons-Lizenzen (Jamendo, Openverse) · Wetter: Open-Meteo · Verkehr: Autobahn GmbH des Bundes · Heute vor: Wikipedia.</p>
+        <p class="meta">Mia, Jonas und die Nachrichtenstimme sind Computerstimmen (KI) – die Texte schreibt eine KI aus geprüften Infos. Musik mit freien Creative-Commons-Lizenzen (Openverse, ccMixter, Internet Archive, Jamendo), teils nur für nicht-kommerzielle Nutzung – OMNIVIA Radio ist kostenlos und ohne Werbung · Wetter: Open-Meteo · Verkehr: Autobahn GmbH des Bundes · Heute vor: Wikipedia.</p>
         ${lieder.length ? `<details class="rl-musik"><summary>Musik im Sendeplan (${lieder.length})</summary><ul>${lieder.map(y => `<li><b>${esc(y.titel)}</b> – ${esc(y.kuenstler || "")} · ${y.quelle ? `<a href="${esc(y.quelle)}" target="_blank" rel="noopener">Quelle</a>` : ""} ${y.lizenz_url ? `<a href="${esc(y.lizenz_url)}" target="_blank" rel="noopener">${esc(y.lizenz)}</a>` : esc(y.lizenz || "")}</li>`).join("")}</ul></details>` : ""}
       </section>`;
     el.querySelector(".rl-play").onclick = () => (spielt ? R.aus() : R.ein());
