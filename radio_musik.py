@@ -135,10 +135,13 @@ def main():
     (MUSIK / "m").mkdir(exist_ok=True)
     sperre = set(json.loads((ROOT / "radio/musik-sperre.json").read_text("utf8")).get("gesperrt", [])) if (ROOT / "radio/musik-sperre.json").exists() else set()
     alt = json.loads((MUSIK / "musik.json").read_text("utf8")).get("lieder", []) if (MUSIK / "musik.json").exists() else []
+    # Lieder, die im aktuellen Sendeplan stehen, dürfen noch nicht gelöscht werden (sonst gäbe es Stille)
+    plan = ROOT / "radio-ton-plan.json"
+    im_plan = {x.get("d") for x in json.loads(plan.read_text("utf8")).get("plan", [])} if plan.exists() else set()
     passt = lambda m: m.get("quelle") == "jamendo-api" or (m.get("stil") in SUCHEN and not NICHT_STIL.search(m.get("titel", "")))
     lieder = [m for m in alt if m["id"] not in sperre and passt(m) and (MUSIK / m["datei"]).exists()]
     for m in alt:
-        if (m["id"] in sperre or not passt(m)) and (MUSIK / m["datei"]).exists():
+        if (m["id"] in sperre or not passt(m)) and (MUSIK / m["datei"]).exists() and m["datei"] not in im_plan:
             (MUSIK / m["datei"]).unlink()
             log(f"{'Gesperrt' if m['id'] in sperre else 'Passt nicht zum Senderstil'} – entfernt: {m['titel']}")
     schon = {m["id"] for m in lieder} | sperre
@@ -212,7 +215,7 @@ def main():
     # Übrig gebliebene Dateien ohne Eintrag löschen
     gebraucht = {m["datei"] for m in lieder}
     for f in (MUSIK / "m").glob("*.mp3"):
-        if f"m/{f.name}" not in gebraucht:
+        if f"m/{f.name}" not in gebraucht and f"m/{f.name}" not in im_plan:
             f.unlink()
     (MUSIK / "musik.json").write_text(json.dumps({"stand": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "hinweis": "Freie Musik von Jamendo (jamendo.com) und über Openverse (openverse.org) mit Creative-Commons-Lizenzen. "

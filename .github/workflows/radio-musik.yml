@@ -32,6 +32,7 @@ jobs:
           mkdir -p radio-musik
           if git fetch -q --depth=1 origin radio-musik; then git archive FETCH_HEAD | tar -x -C radio-musik; fi
           echo "Vorhandene Lieder: $(ls radio-musik/m 2>/dev/null | wc -l)"
+          if git fetch -q --depth=1 origin radio-ton; then git show FETCH_HEAD:sendeplan.json > radio-ton-plan.json || true; fi
 
       - name: Neue Musik suchen
         run: |

@@ -9,6 +9,9 @@ on:
   schedule:
     - cron: "35 * * * *"
   workflow_dispatch:
+  workflow_run:   # gleich nach dem Musik-Lauf neu planen (neue Lieder, gelöschte Lieder raus)
+    workflows: ["OMNIVIA Radio – Musik"]
+    types: [completed]
 
 permissions:
   contents: write
