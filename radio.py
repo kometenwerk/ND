@@ -245,7 +245,8 @@ def apps_liste():
 class Musik:
     def __init__(self, zuletzt):
         # Nur die Liste wird gebraucht – die Lieder selbst liegen im Zweig radio-musik
-        self.lieder = [m for m in json_lesen(MUSIK / "musik.json", {}).get("lieder", []) if m.get("datei") and m.get("dauer")]
+        gesperrt = set(json_lesen(DATEN / "musik-sperre.json", {}).get("gesperrt", []))
+        self.lieder = [m for m in json_lesen(MUSIK / "musik.json", {}).get("lieder", []) if m.get("datei") and m.get("dauer") and m.get("id") not in gesperrt]
         self.zuletzt = dict(zuletzt)   # datei -> Zeit, wann zuletzt gespielt
         log(f"Musik-Bibliothek: {len(self.lieder)} Lieder")
 
