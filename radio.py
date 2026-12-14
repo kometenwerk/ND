@@ -385,7 +385,13 @@ def radio_nachrichten(haupt):
                      "Schreib aus diesen Meldungen Radionachrichten zum Vorlesen. Regeln: je Meldung 2 bis 3 kurze, klare Sätze, "
                      "das Wichtigste zuerst, nur Fakten aus dem Text (nichts erfinden), völlig neutral, keine Wertung, keine Abkürzungen. "
                      "Gib genau eine Meldung pro Zeile aus, in derselben Reihenfolge, ohne Nummern.\n\n" + liste, 1500)
-        zeilen = [z.strip(" -•*0123456789.") for z in antwort.splitlines() if len(z.strip()) > 30]
+        if isinstance(antwort, (list, tuple)):
+            roh = [str(z.get("text") if isinstance(z, dict) else z) for z in antwort]
+        elif isinstance(antwort, dict):
+            roh = [str(z) for z in (antwort.get("meldungen") or list(antwort.values()))]
+        else:
+            roh = str(antwort).splitlines()
+        zeilen = [z.strip(" -•*0123456789.") for z in roh if len(str(z).strip()) > 30]
         if len(zeilen) >= max(2, len(haupt) - 2):
             meldungen = [sprechbar(z) for z in zeilen[: len(haupt)]]
             log(f"Radio-Nachrichten von der KI ({len(meldungen)})")
