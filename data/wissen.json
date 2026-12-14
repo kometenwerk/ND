@@ -1,6 +1,156 @@
 {
- "stand": "2026-12-13T08:31:22.755Z",
+ "stand": "2026-12-14T15:33:31.101Z",
  "stuecke": [
+  {
+   "id": "wie-funktioniert-eigentlich-eine-mondfinsternis",
+   "zeit": "2026-12-14T15:40:27.094Z",
+   "bereich": "Weltall",
+   "titel": "Wie funktioniert eigentlich eine Mondfinsternis?",
+   "vorspann": "Bei einer Mondfinsternis durchquert der Mond den Schatten der Erde im Weltraum. Dieses astronomische Ereignis ist überall dort zu sehen, wo gerade Nacht ist.",
+   "artikel": [
+    {
+     "ueberschrift": "Worum es geht",
+     "absaetze": [
+      "Eine Mondfinsternis kann nur eintreten, wenn Sonne, Erde und Mond hinreichend genau auf einer Linie liegen. Von der Erde aus gesehen stehen sich Sonne und Mond gegenüber, und es ist Vollmond. Sichtbar ist das Ereignis überall dort, wo der Mond zur Zeit über dem Horizont steht. Dabei wird zwischen verschiedenen Arten wie Kernschattenfinsternissen und Halbschattenfinsternissen unterschieden. Umgangssprachlich ist mit einer Mondfinsternis in der Regel eine Kernschattenfinsternis gemeint.",
+      "Halbschattenfinsternisse sind dagegen wenig auffällig und werden nur in der Astronomie mitgezählt. Bei einer totalen Mondfinsternis tritt der Mond vollständig in den Kernschatten der Erde ein. Die genaue Dauer einer totalen Mondfinsternis hängt von der aktuellen Entfernung des Mondes ab und beträgt maximal ungefähr eine Stunde und sechsundvierzig Minuten. Dabei bleibt der Mond durch langwellige rote Lichtanteile mit einem braun-rötlichen Farbton schwach sichtbar."
+     ]
+    },
+    {
+     "ueberschrift": "So funktioniert es",
+     "absaetze": [
+      "Der Mond bewegt sich auf einer Bahn, die gegenüber der Ekliptik geneigt ist. Nur wenn sich der Mond bei Vollmond nahe an einem der beiden Schnittpunkte befindet, die als Mondknoten bezeichnet werden, kann eine Finsternis stattfinden. Nach sechs Lunationen, die etwas weniger als ein halbes Jahr dauern, zeigt die Knotenlinie wieder zur Sonne. Die Distanz zum Knoten entscheidet darüber, ob es zu einer totalen oder partiellen Finsternis kommt.",
+      "Für die Helligkeit und Färbung des Kernschattens gibt es die Danjon-Skala mit Werten von null bis vier. Ein Wert von null beschreibt eine sehr dunkle Finsternis, bei der der Mond fast unsichtbar ist. Ein Wert von vier steht für eine sehr helle kupferrote oder orange Finsternis. Die Magnitude misst die Eindringtiefe des Mondes in den Erdschatten."
+     ]
+    },
+    {
+     "ueberschrift": "Woher wir das wissen",
+     "absaetze": [
+      "Bereits die Griechen der Antike interpretierten die gebogene Linie des Kernschattens auf der Mondoberfläche als Schattenwurf der Erde. Daraus schlossen sie aus ihrem kreisförmigen Schatten, dass die Erde eine Kugel ist. Die Voraussage von Finsternisterminen gehört zu den schwierigeren astronomischen Aufgaben, da zahlreiche periodisch schwankende Einflüsse zu berücksichtigen sind. Eine exakte Lösung für dieses Mehr-Körper-Problem ist wegen der gegenseitigen Beeinflussung der Körper nicht möglich, sondern erfolgt nur durch eine Annäherung über numerische Verfahren."
+     ]
+    },
+    {
+     "ueberschrift": "Was noch offen ist",
+     "absaetze": [
+      "Der Schattenwurf der Erde stimmt nicht genau mit dem geometrischen Modell überein, da die Sonne auch außerhalb ihrer als Sonnenscheibe erscheinenden Photosphäre eine gewisse veränderliche Helligkeit hat und die Brechung des Sonnenlichts in der Erdatmosphäre bei der Berechnung vernachlässigt wird."
+     ]
+    }
+   ],
+   "fakten": [
+    [
+     "Durchschnittliche Kernschattenfinsternisse pro Jahrhundert",
+     "154"
+    ],
+    [
+     "Durchschnittliche Halbschattenfinsternisse pro Jahrhundert",
+     "88"
+    ],
+    [
+     "Maximale Dauer einer totalen Mondfinsternis",
+     "1 Stunde und 46 Minuten"
+    ]
+   ],
+   "begriffe": [
+    [
+     "Mondknoten",
+     "Einer der beiden gedachten Schnittpunkte von Ekliptikebene und Mondbahn."
+    ],
+    [
+     "Danjon-Skala",
+     "Eine Skala zur Kennzeichnung der beobachteten Helligkeit und Färbung des Mondes bei einer totalen Finsternis."
+    ]
+   ],
+   "quiz": [
+    {
+     "frage": "Wann kann eine Mondfinsternis eintreten?",
+     "optionen": [
+      "Nur bei Neumond",
+      "Nur bei Vollmond",
+      "Jederzeit im Monat"
+     ],
+     "richtig": 1,
+     "erklaerung": "Eine Mondfinsternis kann nur bei Vollmond eintreten, wenn Sonne, Erde und Mond auf einer Linie liegen."
+    }
+   ],
+   "video": [
+    "Während einer Mondfinsternis durchquert der Mond den Schatten der Erde.",
+    "Dieses Ereignis kann nur eintreten, wenn Sonne, Erde und Mond auf einer Linie stehen.",
+    "Es ist dann immer Vollmond auf der Erde.",
+    "Man unterscheidet zwischen Kernschattenfinsternissen und Halbschattenfinsternissen.",
+    "Der Mond bleibt auch im Kernschatten oft als roter Mond sichtbar.",
+    "Das liegt daran, dass Sonnenlicht durch die Erdatmosphäre gebrochen wird.",
+    "Bereits die antiken Griechen nutzten den Erdschatten als Beweis für die Kugelform der Erde.",
+    "Die exakte Voraussage der Finsternisse ist für die Astronomie eine schwere Aufgabe."
+   ],
+   "bild": {
+    "art": "symbol",
+    "suchbegriff": "Mondfinsternis",
+    "bildunterschrift": "Eine Mondfinsternis entsteht, wenn der Mond durch den Schatten der Erde wandert."
+   },
+   "quelle": {
+    "titel": "Mondfinsternis",
+    "url": "https://de.wikipedia.org/wiki/Mondfinsternis",
+    "lizenz": "CC BY-SA 4.0"
+   },
+   "woerter": 367,
+   "bildInfos": [
+    {
+     "titel": "Jsnell - Eclipse montage (by).jpg",
+     "beschreibung": "Eclipse montage. Digital overlay in Photoshop, because, well, it's digital, so it had to be done that way. But in the style of the old film multi-exposure shots of yore.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jsnell_-_Eclipse_montage_%28by%29.jpg/1280px-Jsnell_-_Eclipse_montage_%28by%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Jsnell_-_Eclipse_montage_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Jsnell_-_Eclipse_montage_(by).jpg",
+     "urheber": "Jason Snell from Mill Valley, CA",
+     "lizenz": "CC BY 2.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+     "artikel": "Mondfinsternis",
+     "sprache": "de",
+     "art": "symbol",
+     "hinweis": "Bild aus der Wikipedia",
+     "bildunterschrift": "Eine Mondfinsternis entsteht, wenn der Mond durch den Schatten der Erde wandert."
+    },
+    {
+     "titel": "Blutmond.27.7.2018.nach.Austritt.aus.Kernschatten.jpg",
+     "beschreibung": "Lunar eclipse of 27 July 2018 , end of red moon phase (21:19:23 UTC = 23:19:23 local time UTC+2), Berlin, Germany. The shadow of planet earth with a blue sun ray stripe between the dark red moon surfa",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Blutmond.27.7.2018.nach.Austritt.aus.Kernschatten.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Blutmond.27.7.2018.nach.Austritt.aus.Kernschatten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Blutmond.27.7.2018.nach.Austritt.aus.Kernschatten.jpg",
+     "urheber": "Bautsch",
+     "lizenz": "CC0",
+     "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "art": "symbol",
+     "hinweis": "Bild aus der Wikipedia",
+     "bildunterschrift": "Lunar eclipse of 27 July 2018 , end of red moon phase (21:19:23 UTC = 23:19:23 local time UTC+2), Berlin, Germany. The shadow of planet earth with a blue sun ray stripe between the dark red moon surfa"
+    },
+    {
+     "titel": "Finsternis1.jpg",
+     "beschreibung": "Finsternis-Konstellationen zwischen Erde, Mond und Sonne: Konstellationen 1 und 4 für Mondfinsternisse , 2 und 3 für Sonnenfinsternisse",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Finsternis1.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Finsternis1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Finsternis1.jpg",
+     "urheber": "Ben-Zin at de.wikipedia",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "art": "symbol",
+     "hinweis": "Bild aus der Wikipedia",
+     "bildunterschrift": "Finsternis-Konstellationen zwischen Erde, Mond und Sonne: Konstellationen 1 und 4 für Mondfinsternisse , 2 und 3 für Sonnenfinsternisse"
+    }
+   ],
+   "bildInfo": {
+    "titel": "Jsnell - Eclipse montage (by).jpg",
+    "beschreibung": "Eclipse montage. Digital overlay in Photoshop, because, well, it's digital, so it had to be done that way. But in the style of the old film multi-exposure shots of yore.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jsnell_-_Eclipse_montage_%28by%29.jpg/1280px-Jsnell_-_Eclipse_montage_%28by%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Jsnell_-_Eclipse_montage_%28by%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Jsnell_-_Eclipse_montage_(by).jpg",
+    "urheber": "Jason Snell from Mill Valley, CA",
+    "lizenz": "CC BY 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artikel": "Mondfinsternis",
+    "sprache": "de",
+    "art": "symbol",
+    "hinweis": "Bild aus der Wikipedia",
+    "bildunterschrift": "Eine Mondfinsternis entsteht, wenn der Mond durch den Schatten der Erde wandert."
+   }
+  },
   {
    "id": "wie-entsteht-eigentlich-eine-supernova",
    "zeit": "2026-12-13T08:41:04.310Z",
@@ -6540,186 +6690,6 @@
     "art": "symbol",
     "hinweis": "Bild aus der Wikipedia",
     "bildunterschrift": "Eine alte Tontafel mit Keilschriftzeichen."
-   }
-  },
-  {
-   "id": "wie-entsteht-eigentlich-ein-regenbogen",
-   "zeit": "2026-10-25T19:45:08.772Z",
-   "bereich": "Erde und Klima",
-   "titel": "Wie entsteht eigentlich ein Regenbogen?",
-   "vorspann": "Ein Regenbogen ist ein farbiges Lichtband am Himmel. Er entsteht durch Sonnenlicht in Regentropfen.",
-   "artikel": [
-    {
-     "ueberschrift": "Worum es geht",
-     "absaetze": [
-      "Ein Regenbogen erscheint als kreisbogenförmiges farbiges Lichtband in einem Regenschauer. Die Sonne muss diesen Schauer beschienen, während der Beobachter zwischen Sonne und Regenwand steht. Der Farbverlauf zeigt die Farben des sichtbaren Sonnenspektrums. Dazu gehören die verschiedenen Spektralfarben.",
-      "Bei sehr hellem Himmel vor der Regenwolke ist manchmal ein zweiter Bogen sichtbar. Das ist der Nebenregenbogen. Er liegt über dem kräftigen Hauptregenbogen und ist lichtschwächer. Seine Farbfolge ist genau umgekehrt."
-     ]
-    },
-    {
-     "ueberschrift": "So funktioniert es",
-     "absaetze": [
-      "Sonnenlicht ist eine Mischung verschiedener Anteile des Lichtspektrums. Wenn dieses Licht in einen kugelförmigen Wassertropfen eintritt, wird es gebrochen. Kurzwellige Anteile werden dabei stärker abgelenkt als langwellige Anteile. Im Inneren des Tropfens wird das Licht zusätzlich an der Rückwand reflektiert.",
-      "Beim Hauptregenbogen findet diese Reflexion einmal statt. Das Licht verlässt den Tropfen wieder und wird in verschiedene Farben zerlegt. Rotes Licht wird dabei unter einem anderen Winkel zurückgeworfen als blaues Licht. Das rote Licht kommt aus Tropfen in einem Winkel von rund 42 Grad.",
-      "Der Nebenregenbogen entsteht, wenn das Licht zweimal im Inneren des Tropfens reflektiert wird. Durch die zweimalige Reflexion ist dieser Bogen dunkler. Auch der Weg des Lichts ändert sich dadurch so, dass sich die Reihenfolge der Farben umkehrt."
-     ]
-    },
-    {
-     "ueberschrift": "Woher wir das wissen",
-     "absaetze": [
-      "Der Strahlengang im Wassertropfen lässt sich mit physikalischen Gesetzen berechnen. Dazu gehören das Brechungsgesetz und Formeln für den Eintrittswinkel des Lichts. Auch der Brechungsindex des Wassers spielt dabei eine wichtige Rolle."
-     ]
-    }
-   ],
-   "fakten": [
-    [
-     "Winkel für rotes Licht",
-     "42 Grad"
-    ],
-    [
-     "Winkel für blaues Licht",
-     "40 Grad"
-    ]
-   ],
-   "begriffe": [
-    [
-     "Hauptregenbogen",
-     "Der helle Regenbogen, der durch einmalige Reflexion des Lichts in den Wassertropfen entsteht."
-    ],
-    [
-     "Nebenregenbogen",
-     "Ein blasserer Regenbogen über dem Hauptregenbogen, bei dem das Licht zweimal im Tropfen reflektiert wurde."
-    ]
-   ],
-   "quiz": [
-    {
-     "frage": "Wie oft wird das Licht im Wassertropfen beim Hauptregenbogen reflektiert?",
-     "optionen": [
-      "Einmal",
-      "Zweimal",
-      "Dreimal"
-     ],
-     "richtig": 0,
-     "erklaerung": "Der Hauptregenbogen kommt laut Artikel durch einmalige Reflexion in den Tropfen zustande."
-    }
-   ],
-   "video": [
-    "Ein Regenbogen ist ein farbiges Lichtband am Himmel.",
-    "Er zeigt sich bei Regen und Sonnenschein.",
-    "Das Sonnenlicht trifft dabei auf Wassertropfen.",
-    "Im Inneren der Tropfen wird das Licht gebrochen.",
-    "Zudem wird das Licht an der Tropfenrückwand reflektiert.",
-    "Durch diese Vorgänge wird das weiße Licht in Farben zerlegt.",
-    "Rotes Licht ist außen und blaues Licht innen zu sehen.",
-    "Der Hauptregenbogen entsteht durch eine einmalige Reflexion im Tropfen."
-   ],
-   "bild": {
-    "art": "symbol",
-    "suchbegriff": "Regenbogen",
-    "bildunterschrift": "Ein Regenbogen zeigt die Farben des Sonnenspektrums als bogenförmiges Lichtband am Himmel."
-   },
-   "quelle": {
-    "titel": "Regenbogen",
-    "url": "https://de.wikipedia.org/wiki/Regenbogen",
-    "lizenz": "CC BY-SA 4.0"
-   },
-   "woerter": 220,
-   "bildInfos": [
-    {
-     "titel": "Double-alaskan-rainbow.jpg",
-     "beschreibung": "Full featured double rainbow in Wrangell-St. Elias National Park, Alaska.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Double-alaskan-rainbow.jpg/1280px-Double-alaskan-rainbow.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Double-alaskan-rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
-     "urheber": "Eric Rolph at English Wikipedia",
-     "lizenz": "CC BY-SA 2.5",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-     "artikel": "Regenbogen",
-     "sprache": "de",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "Ein Regenbogen zeigt die Farben des Sonnenspektrums als bogenförmiges Lichtband am Himmel."
-    },
-    {
-     "titel": "Bad nauheim p 003.jpg",
-     "beschreibung": "Rainbows im Kurpark Bad Nauheim",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bad_nauheim_p_003.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bad_nauheim_p_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Bad_nauheim_p_003.jpg",
-     "urheber": "Peng ( talk ) 13:55, 15 August 2012 (UTC)",
-     "lizenz": "CC0",
-     "lizenzUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "Rainbows im Kurpark Bad Nauheim"
-    },
-    {
-     "titel": "Caumasee Rainbow.jpg",
-     "beschreibung": "After a thunderstorm millions of small particles from the woods around form a layer on Lake Cauma that shape the lake surface three-dimensional to reflect the morning sun. On the right side you see a ",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Caumasee_Rainbow.jpg/1280px-Caumasee_Rainbow.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Caumasee_Rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Caumasee_Rainbow.jpg",
-     "urheber": "Mukitil",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "After a thunderstorm millions of small particles from the woods around form a layer on Lake Cauma that shape the lake surface three-dimensional to reflect the morning sun. On the right side you see a "
-    },
-    {
-     "titel": "Circular rainbow.jpg",
-     "beschreibung": "A circular rainbow (with faint double rainbow) captured on video while skydiving.",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Circular_rainbow.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Circular_rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Circular_rainbow.jpg",
-     "urheber": "Steve Kaufman",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "A circular rainbow (with faint double rainbow) captured on video while skydiving."
-    },
-    {
-     "titel": "Descartes Rainbow.png",
-     "beschreibung": "René Descartes’ sketch of how a rainbow is formed",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Descartes_Rainbow.png/1280px-Descartes_Rainbow.png",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Descartes_Rainbow.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Descartes_Rainbow.png",
-     "urheber": "René Descartes",
-     "lizenz": "Public domain",
-     "lizenzUrl": "",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "René Descartes’ sketch of how a rainbow is formed"
-    },
-    {
-     "titel": "Double-Rainbow.jpg",
-     "beschreibung": "A double rainbow fotografed in Karlsruhe on July 22, 2011.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Double-Rainbow.jpg/1280px-Double-Rainbow.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Double-Rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Double-Rainbow.jpg",
-     "urheber": "User:LeonardoWeiss",
-     "lizenz": "CC BY 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
-     "art": "symbol",
-     "hinweis": "Bild aus der Wikipedia",
-     "bildunterschrift": "A double rainbow fotografed in Karlsruhe on July 22, 2011."
-    }
-   ],
-   "bildInfo": {
-    "titel": "Double-alaskan-rainbow.jpg",
-    "beschreibung": "Full featured double rainbow in Wrangell-St. Elias National Park, Alaska.",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Double-alaskan-rainbow.jpg/1280px-Double-alaskan-rainbow.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Double-alaskan-rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
-    "urheber": "Eric Rolph at English Wikipedia",
-    "lizenz": "CC BY-SA 2.5",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "artikel": "Regenbogen",
-    "sprache": "de",
-    "art": "symbol",
-    "hinweis": "Bild aus der Wikipedia",
-    "bildunterschrift": "Ein Regenbogen zeigt die Farben des Sonnenspektrums als bogenförmiges Lichtband am Himmel."
    }
   }
  ]
