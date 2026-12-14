@@ -468,6 +468,7 @@ class Planer:
         self.wetter_kurz = wetter_text(True)
         self.items = []
         self.ende = None   # Ende der Hauptspur
+        self.stunde_t = None  # zu welcher Stunde ein Teil gehört (damit beim Neuplanen nichts doppelt kommt)
 
     def letzte(self):
         return next((x for x in reversed(self.items) if not x.get("o")), None)
@@ -479,7 +480,7 @@ class Planer:
         t = self.ende - ueberlapp
         if ueberlapp and vor:
             vor["fo"] = max(vor.get("fo", 0), ueberlapp)
-        x = {"t": round(t, 2), "l": l, "d": d, "art": art, "titel": titel, "fi": fi, "fo": fo, **mehr}
+        x = {"t": round(t, 2), "l": l, "d": d, "art": art, "titel": titel, "fi": fi, "fo": fo, "h": self.stunde_t, **mehr}
         self.items.append(x)
         self.ende = t + l
         return x
@@ -513,7 +514,7 @@ class Planer:
         if l > lied["l"] - 25:
             return
         self.items.append({"t": round(lied["t"] + lied["l"] - l - 2.5, 2), "l": l, "d": d, "art": "moderation", "titel": titel,
-                           "o": 1, "fi": 0, "fo": 0.2, "text": sprechbar(text)})
+                           "o": 1, "fi": 0, "fo": 0.2, "h": lied.get("h"), "text": sprechbar(text)})
 
     def musik_bis(self, ende, kennungen=("id1", "id3", "id5"), moderieren=True):
         rnd = random.Random(int(ende))
@@ -534,6 +535,7 @@ class Planer:
 
     def stunde(self, h0):
         start, h = h0.timestamp(), h0.hour
+        self.stunde_t = int(start)
         if self.ende is None or self.ende < start - 120:
             self.ende = start
         ende = start + 3600
@@ -609,7 +611,8 @@ def main():
     alt = json_lesen(TON / "sendeplan.json", {})
     naechste = jetzt.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1)
     altplan = alt.get("plan", []) if alt.get("version") == 2 else []
-    behalten = [x for x in altplan if x["t"] < naechste.timestamp() and x["t"] + x["l"] > jetzt.timestamp() - 2 * 3600]
+    # Behalten: alles, was zu einer Stunde VOR der nächsten vollen Stunde gehört (auch wenn es erst kurz danach endet)
+    behalten = [x for x in altplan if x.get("h", x["t"]) < naechste.timestamp() and x["t"] + x["l"] > jetzt.timestamp() - 2 * 3600]
     zuletzt = {x["d"]: x["t"] for x in altplan if x.get("art") == "musik"}
     if not behalten:
         log("Kein passender alter Plan – fange mit der aktuellen Stunde an.")
