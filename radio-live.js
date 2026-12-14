@@ -17,7 +17,7 @@
   const uhr = t => new Date(t * 1000).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
   const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
 
-  let plan = null, basis = {}, planGeholt = 0, an = false, i = -1, ton = null, seiteEl = null, notfall = null, warte = null;
+  let plan = null, basis = {}, planGeholt = 0, an = false, seiteEl = null, notfall = null;
   const horcher = new Set();
 
   async function planHolen(zwingend) {
@@ -25,87 +25,141 @@
     try {
       const r = await fetch(QUELLE + (QUELLE.includes("?") ? "&" : "?") + "t=" + Math.floor(jetzt() / 300), { cache: "no-store" });
       const d = await r.json();
-      plan = d.plan || []; basis = d.basis || {}; planGeholt = jetzt();
+      plan = (d.plan || []).sort((a, b) => a.t - b.t); basis = d.basis || {}; planGeholt = jetzt();
     } catch (e) { if (!plan) plan = []; }
     melden();
     return plan;
   }
-  function jetztIndex() {
-    const n = jetzt();
-    if (!plan) return -1;
-    for (let k = 0; k < plan.length; k++) if (plan[k].t <= n && n < plan[k].t + plan[k].l) return k;
-    const kommt = plan.findIndex(x => x.t > n);
-    return kommt;   // in einer Lücke: das Nächste (oder -1, wenn der Plan zu Ende ist)
-  }
   const url = x => (basis[x.d.split("/")[0] === "m" ? "m" : "s"] || "") + x.d;
-  const laeuft = () => (plan && i >= 0 ? plan[i] : null);
+  // Was läuft gerade auf der Hauptspur (nicht die Stimme drüber)?
+  function laeuft() {
+    if (!plan) return null;
+    const n = jetzt();
+    let best = null;
+    for (const x of plan) { if (x.t > n) break; if (!x.o && n < x.t + x.l) best = x; }
+    return best;
+  }
+  const planEnde = () => plan && plan.length ? Math.max(...plan.map(x => x.t + x.l)) : 0;
 
-  function player() {
-    if (ton) return ton;
-    ton = new Audio();
-    ton.preload = "auto";
-    ton.addEventListener("ended", weiter);
-    ton.addEventListener("error", () => { if (an) setTimeout(weiter, 800); });
-    ton.addEventListener("timeupdate", () => melden(true));
-    ton.addEventListener("play", () => melden());
-    ton.addEventListener("pause", () => melden());
-    // Hängt der Ton (z. B. schlechtes Netz), alle 30 Sekunden wieder an die Uhrzeit angleichen
-    setInterval(() => {
-      const x = laeuft();
-      if (!an || !x || ton.paused || notfall) return;
-      const soll = jetzt() - x.t;
-      if (soll > x.l + 2) weiter();
-      else if (Math.abs(ton.currentTime - soll) > 8) ton.currentTime = Math.max(0, soll);
-    }, 30000);
-    return ton;
+  // ---------- Mischpult ----------
+  // Mehrere Kanäle wie an einem echten Pult: das Nächste wird vorgeladen, Lieder werden überblendet,
+  // und während eine Stimme über der Musik läuft, wird die Musik leiser („Ducking“).
+  let ctx = null, kanaele = [], takt = null;
+  const STILL = (() => { // winzige stille WAV-Datei zum Freischalten der Kanäle auf dem iPhone
+    const n = 800, b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
+    const s = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+    s(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); s(8, "WAVE"); s(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 16000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); s(36, "data"); v.setUint32(40, n * 2, true);
+    let bin = ""; new Uint8Array(b).forEach(c => bin += String.fromCharCode(c)); return "data:audio/wav;base64," + btoa(bin);
+  })();
+
+  function pultBauen() {
+    if (kanaele.length) return;
+    try { ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch { ctx = null; }
+    for (let k = 0; k < 4; k++) {
+      const el = new Audio();
+      el.crossOrigin = "anonymous";
+      el.preload = "auto";
+      const kanal = { el, item: null, gestartet: false, gain: null };
+      if (ctx) {
+        try { const q = ctx.createMediaElementSource(el); kanal.gain = ctx.createGain(); q.connect(kanal.gain).connect(ctx.destination); } catch { kanal.gain = null; }
+      }
+      el.addEventListener("error", () => { if (kanal.item) { kanal.item._kaputt = true; freigeben(kanal); } });
+      // Freischalten (muss im Tipp passieren, sonst bleibt es auf dem iPhone stumm)
+      el.src = STILL; el.play().then(() => el.pause()).catch(() => {});
+      kanaele.push(kanal);
+    }
+  }
+  function lautstaerke(kanal, g) {
+    g = Math.max(0, Math.min(1, g));
+    if (kanal.gain && ctx) kanal.gain.gain.setTargetAtTime(g, ctx.currentTime, 0.06);
+    else kanal.el.volume = g;
+  }
+  function freigeben(kanal) {
+    try { kanal.el.pause(); } catch {}
+    kanal.item = null; kanal.gestartet = false;
+  }
+
+  function tick() {
+    if (!an || !plan) return;
+    const n = jetzt();
+    if (planEnde() - n < 900 && n - planGeholt > 60) planHolen(true);
+    if (!plan.length || n > planEnde() + 1) { if (!notfall) notfallMusik(); return; }
+    if (notfall) { notfall = null; kanaele.forEach(k => { k.el.onended = null; freigeben(k); }); }
+    // Aufräumen: Fertiges freigeben
+    for (const k of kanaele) if (k.item && n > k.item.t + k.item.l + 0.3) freigeben(k);
+    // Vorladen: alles, was in den nächsten 8 Sekunden beginnt oder gerade läuft
+    for (const x of plan) {
+      if (x.t > n + 8) break;
+      if (n >= x.t + x.l || x._kaputt || kanaele.some(k => k.item === x)) continue;
+      const frei = kanaele.find(k => !k.item);
+      if (!frei) break;
+      frei.item = x; frei.gestartet = false;
+      frei.el.src = url(x); frei.el.load();
+      lautstaerke(frei, 0);
+    }
+    const stimmeDrueber = plan.some(o => o.o && o.t <= n && n < o.t + o.l);
+    for (const k of kanaele) {
+      const x = k.item; if (!x) continue;
+      const soll = n - x.t;
+      if (!k.gestartet && soll >= -0.05) {
+        k.gestartet = true;
+        const los = () => {
+          const s = jetzt() - x.t;
+          if (s > 0.25) { try { k.el.currentTime = s; } catch {} }
+          k.el.play().catch(() => {});
+        };
+        if (k.el.readyState >= 1) los(); else k.el.addEventListener("loadedmetadata", los, { once: true });
+        if (!x.o) mediaSession(x);
+        melden();
+      }
+      if (!k.gestartet) continue;
+      // Hängt ein Lied (schlechtes Netz), wieder an die Uhrzeit angleichen
+      if (!k.el.paused && x.l > 20 && Math.abs(k.el.currentTime - soll) > 2.5 && k.el.readyState >= 3) { try { k.el.currentTime = soll; } catch {} }
+      let g = 1;
+      if (x.fi && soll < x.fi) g = Math.max(0, soll / x.fi);
+      if (x.fo && soll > x.l - x.fo) g = Math.min(g, Math.max(0, (x.l - soll) / x.fo));
+      if (x.art === "musik" && stimmeDrueber) g *= 0.3;
+      if (x.o) g *= 1.0;
+      lautstaerke(k, g);
+    }
   }
 
   async function spielen() {
-    clearTimeout(warte);
-    await planHolen(i < 0 || !plan || jetztIndex() > plan.length - 4);
-    const k = jetztIndex();
-    if (k < 0) return notfallMusik();
-    notfall = null;
-    i = k;
-    const x = plan[i], p = player();
-    const ab = jetzt() - x.t;
-    if (ab < -0.5) {   // Lücke im Plan: kurz warten
-      warte = setTimeout(spielen, Math.min(15000, -ab * 1000));
-      melden();
-      return;
-    }
-    p.src = url(x);
-    const setzen = () => { const s = jetzt() - x.t; if (s > 0.7 && s < x.l) try { p.currentTime = s; } catch {} };
-    p.addEventListener("loadedmetadata", setzen, { once: true });
-    p.play().catch(() => { an = false; melden(); });
-    mediaSession(x);
+    pultBauen();
+    if (ctx && ctx.state === "suspended") ctx.resume().catch(() => {});
+    await planHolen(!plan || planEnde() - jetzt() < 900);
+    clearInterval(takt);
+    takt = setInterval(tick, 200);
+    tick();
     melden();
-  }
-  function weiter() {
-    if (!an) return;
-    if (notfall) return notfallMusik();
-    spielen();
   }
 
   // Ist der Sendeplan aus irgendeinem Grund zu Ende: einfach Musik aus der Bibliothek
   async function notfallMusik() {
-    if (!notfall) {
-      try {
-        const b = basis.m || QUELLE.replace(/radio-ton\/sendeplan\.json.*$/, "radio-musik/");
-        const d = await (await fetch(b + "musik.json", { cache: "no-store" })).json();
-        notfall = { b, lieder: (d.lieder || []).sort(() => Math.random() - 0.5), k: -1 };
-      } catch { notfall = { b: "", lieder: [], k: -1 }; }
-    }
-    if (!notfall.lieder.length) { an = false; melden(); return; }
-    notfall.k = (notfall.k + 1) % notfall.lieder.length;
-    const m = notfall.lieder[notfall.k];
-    i = -1;
-    const p = player();
-    p.src = notfall.b + m.datei;
-    p.play().catch(() => { an = false; melden(); });
-    mediaSession({ titel: m.titel, kuenstler: m.kuenstler, art: "musik" });
-    melden();
+    kanaele.forEach(freigeben);
+    try {
+      const b = basis.m || QUELLE.replace(/radio-ton\/sendeplan\.json.*$/, "radio-musik/");
+      const d = await (await fetch(b + "musik.json", { cache: "no-store" })).json();
+      notfall = { b, lieder: (d.lieder || []).sort(() => Math.random() - 0.5), k: -1 };
+    } catch { notfall = { b: "", lieder: [], k: -1 }; }
+    const weiter = () => {
+      if (!an || !notfall || !notfall.lieder.length) return;
+      notfall.k = (notfall.k + 1) % notfall.lieder.length;
+      const m = notfall.lieder[notfall.k], k = kanaele[0];
+      k.item = null; k.el.src = notfall.b + m.datei; lautstaerke(k, 1);
+      k.el.onended = weiter;
+      k.el.play().catch(() => {});
+      mediaSession({ titel: m.titel, kuenstler: m.kuenstler, art: "musik" });
+      melden();
+    };
+    weiter();
   }
+  function jetztLaeuft() {
+    if (notfall && notfall.k >= 0) { const m = notfall.lieder[notfall.k]; return { art: "musik", titel: m.titel, kuenstler: m.kuenstler, t: null }; }
+    return laeuft();
+  }
+  const spieltGerade = () => an && kanaele.some(k => k.gestartet && !k.el.paused) || (an && notfall);
 
   function mediaSession(x) {
     if (!("mediaSession" in navigator)) return;
@@ -142,16 +196,16 @@
 
   function miniZeichnen() {
     if (!mini) {
-      if (!an && !(ton && ton.src)) return;
+      if (!an) return;
       mini = document.createElement("div");
       mini.className = "radio-mini";
       mini.innerHTML = `<button type="button" class="rm-knopf" aria-label="Radio an oder aus"></button><a class="rm-text" href="#/radio"><b></b><small></small></a><button type="button" class="rm-zu" aria-label="Radio ausschalten und Leiste schließen">✕</button>`;
-      mini.querySelector(".rm-knopf").onclick = () => (an && ton && !ton.paused ? R.aus() : R.ein());
+      mini.querySelector(".rm-knopf").onclick = () => (an ? R.aus() : R.ein());
       mini.querySelector(".rm-zu").onclick = () => { R.aus(); mini.remove(); mini = null; document.body.classList.remove("radio-mini-an"); };
       document.body.appendChild(mini);
       document.body.classList.add("radio-mini-an");
     }
-    const x = jetztLaeuft(), spielt = an && ton && !ton.paused;
+    const x = jetztLaeuft(), spielt = spieltGerade();
     mini.querySelector(".rm-knopf").textContent = spielt ? "❚❚" : "▶";
     mini.querySelector(".rm-knopf").setAttribute("aria-pressed", String(!!spielt));
     mini.querySelector("b").textContent = (spielt ? "🔴 LIVE · " : "📻 ") + (x ? x.titel : "OMNIVIA Radio");
@@ -169,13 +223,14 @@
   }
 
   function seiteZeichnen() {
-    const el = seiteEl, x = jetztLaeuft(), spielt = an && ton && !ton.paused;
+    const el = seiteEl, x = jetztLaeuft(), spielt = an;
     if (!plan) { el.innerHTML = `<section class="block"><h2>📻 OMNIVIA Radio</h2><p class="empty">Sendeplan wird geladen …</p></section>`; return; }
     const n = jetzt();
-    const kommt = plan.filter(y => y.t > n && !["jingle", "moderation"].includes(y.art));
+    const kommt = plan.filter(y => y.t > n && !y.o && !["jingle", "moderation"].includes(y.art));
     const highlights = kommt.filter(y => y.art !== "musik").slice(0, 8);
     const lieder = []; const schon = new Set();
     plan.forEach(y => { if (y.art === "musik" && !schon.has(y.d)) { schon.add(y.d); lieder.push(y); } });
+    const stimme = plan.find(o => o.o && o.t <= n && n < o.t + o.l);
     const leer = !plan.length || plan[plan.length - 1].t + plan[plan.length - 1].l < n;
     el.innerHTML = `
       <section class="radio-live ${spielt ? "an" : ""}">
@@ -187,6 +242,7 @@
           <span>${esc(wer(x))}${x && x.art === "musik" && x.lizenz ? ` · <a href="${esc(x.quelle || x.lizenz_url || "#")}" target="_blank" rel="noopener">${esc(x.lizenz)}</a>` : ""}</span>
           ${x && x.t ? `<div class="rl-balken"><i></i></div><span class="rl-zeit"></span>` : ""}
         </div>
+        ${stimme ? `<p class="rl-drueber">🎙️ ${esc(stimme.text || "")}</p>` : ""}
         ${x && x.text ? `<details class="rl-text"><summary>Zum Mitlesen</summary><p>${esc(x.text)}</p></details>` : ""}
       </section>
       ${leer ? `<p class="empty">Der Sendeplan ist gerade leer – dann läuft einfach Musik aus der Bibliothek.</p>` : ""}
@@ -226,6 +282,7 @@
   .rl-balken i{display:block;height:100%;width:0;background:#ff8a3c;transition:width .9s linear}
   .rl-zeit{font-size:.78rem!important;font-variant-numeric:tabular-nums}
   .rl-text{grid-column:1/-1;font-size:.92rem}
+  .rl-drueber{grid-column:1/-1;margin:0;font-size:.9rem;background:rgba(255,255,255,.12);border-radius:10px;padding:6px 10px}
   .rl-text summary{cursor:pointer;opacity:.85}
   .rl-liste{list-style:none;padding:0;margin:0}
   .rl-liste li{display:grid;grid-template-columns:3.2em 1.6em 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
@@ -252,12 +309,19 @@
       await planHolen();
       if (seiteEl === el) seiteZeichnen();
       clearInterval(R._uhr);
-      R._uhr = setInterval(() => { if (seiteEl && document.body.contains(seiteEl)) { if (!an) seiteZeichnen(); else fortschritt(); } else clearInterval(R._uhr); }, 5000);
+      let zuletztGezeichnet = null;
+      R._uhr = setInterval(() => {
+        if (!seiteEl || !document.body.contains(seiteEl)) return clearInterval(R._uhr);
+        const x = laeuft(), o = plan && plan.find(y => y.o && y.t <= jetzt() && jetzt() < y.t + y.l);
+        const key = (x && x.d) + "|" + (o && o.d) + "|" + an;
+        if (key !== zuletztGezeichnet) { zuletztGezeichnet = key; seiteZeichnen(); } else fortschritt();
+      }, 1000);
     },
-    ein() { an = true; player(); if (ton.src && ton.paused && laeuft() && jetzt() < laeuft().t + laeuft().l) { const s = jetzt() - laeuft().t; try { ton.currentTime = s; } catch {} ton.play().catch(() => {}); } else spielen(); melden(); },
-    aus() { an = false; clearTimeout(warte); if (ton) ton.pause(); melden(); },
+    ein() { an = true; spielen(); melden(); },
+    aus() { an = false; clearInterval(takt); kanaele.forEach(freigeben); if (notfall) { notfall = null; } melden(); },
     an: () => an,
     beiAenderung: f => horcher.add(f),
-    _quelle: QUELLE
+    _quelle: QUELLE,
+    _pult: () => kanaele.map(k => ({ art: k.item && k.item.art, o: k.item && k.item.o, an: k.gestartet && !k.el.paused, g: k.gain ? +k.gain.gain.value.toFixed(2) : +k.el.volume.toFixed(2), pos: +k.el.currentTime.toFixed(1) }))
   };
 })();

@@ -32,13 +32,13 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .stimmen
-          key: piper-stimmen-radio-v1
+          key: piper-stimmen-radio-v2
 
       - name: Bisherigen Sendeplan und Musikliste holen
         run: |
           mkdir -p radio-ton radio-musik
           if git fetch -q --depth=1 origin radio-ton; then git archive FETCH_HEAD | tar -x -C radio-ton; fi
-          if git fetch -q --depth=1 origin radio-musik; then git show FETCH_HEAD:musik.json > radio-musik/musik.json || true; fi
+          if git fetch -q --depth=1 origin radio-musik:refs/remotes/origin/radio-musik; then git show origin/radio-musik:musik.json > radio-musik/musik.json || true; fi
           echo "Gesprochene Teile: $(ls radio-ton/s 2>/dev/null | wc -l)"
 
       - name: Sendung planen und einsprechen
@@ -47,6 +47,12 @@ jobs:
           python3 -m pip install --quiet --upgrade pip
           python3 -m pip install --quiet piper-tts
           python3 radio.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASIS: ${{ vars.OPENAI_BASIS }}
+          OPENAI_MODELL: ${{ vars.OPENAI_MODELL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       - name: Senden (Zweig radio-ton)
         run: |
