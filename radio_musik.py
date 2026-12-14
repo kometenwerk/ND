@@ -15,6 +15,7 @@ import random
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -43,12 +44,19 @@ def lizenz_ok(e):
 
 def suchen(q):
     url = "https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode(
-        {"q": q, "license": "cc0,by,pdm", "category": "music", "page_size": 40, "mature": "false"})
-    try:
-        return json.loads(holen(url, 30)).get("results", [])
-    except Exception as e:
-        log(f"  Suche „{q}“ ging nicht: {e}")
-        return []
+        {"q": q, "license": "cc0,by,pdm", "category": "music", "page_size": 20})
+    for versuch in range(3):
+        try:
+            return json.loads(holen(url, 30)).get("results", [])
+        except urllib.error.HTTPError as e:
+            log(f"  Suche „{q}“: {e}")
+            if e.code != 429:
+                return []
+            time.sleep(40 * (versuch + 1))   # Openverse ohne Anmeldung: nur wenige Suchen pro Minute
+        except Exception as e:
+            log(f"  Suche „{q}“ ging nicht: {e}")
+            return []
+    return []
 
 
 def dauer(datei):
@@ -120,7 +128,7 @@ def main():
             neu_hier += 1
             log(f"  ✓ {titel} – {kuenstler} ({lizenz}, {l:.0f} s)")
             time.sleep(1)
-        time.sleep(2)
+        time.sleep(12)
 
     # Übrig gebliebene Dateien ohne Eintrag löschen
     gebraucht = {m["datei"] for m in lieder}
