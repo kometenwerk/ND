@@ -33,6 +33,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -715,7 +716,7 @@ def moderation(h0, show, r, fakt, wissen, hv, app, gruss):
             infos = {"uhrzeit": f"{h0.hour} Uhr", "sendung": show["name"], "begruessung": gruss.strip() or "keine besondere",
                      "raetsel": r, "fakt": fakt, "wissen_thema": wissen and wissen["titel"],
                      "heute_vor": hv and {"jahr": hv["jahr"], "text": hv["text"]}, "app": app and {"name": app["name"], "punkte": app.get("punkte", [])[:4]}}
-            antwort = ki(
+            frage = lambda: ki(
                 "Du schreibst Moderationen für OMNIVIA Radio, einen jungen Pop-Radiosender (so locker wie SWR3) für Jugendliche und Familien. "
                 f"Moderation: {rollen}. Gesprochenes Deutsch, kurze Sätze, natürlich und witzig, Hörer mit du ansprechen. "
                 "Keine Emojis, keine Abkürzungen, keine Zahlen als Ziffern außer Jahreszahlen, keine Songtitel, keine Nachrichten, keine Politik, "
@@ -733,6 +734,12 @@ def moderation(h0, show, r, fakt, wissen, hv, app, gruss):
                 "fakt: 2 bis 3 Zeilen, der Fakt genau wie in den Infos plus eine kurze Reaktion.\n"
                 "ecke: 2 bis 3 Zeilen über die App, nur mit den Infos, am Ende: kostenlos auf kometenwerk punkt github punkt io.\n"
                 "halb: 1 Zeile, höchstens 14 Wörter, nach den Kurznachrichten zur halben Stunde, leitet zum Lied über.", 2500)
+            try:
+                antwort = frage()
+            except Exception as e:   # KI kurz überlastet? Einmal kurz warten und nochmal
+                log(f"  KI für Moderation: zweiter Versuch ({str(e)[:80]})")
+                time.sleep(20)
+                antwort = frage()
             if isinstance(antwort, dict):
                 for k, v in antwort.items():
                     if k not in vorlage or not isinstance(v, list):
