@@ -372,7 +372,7 @@ def radio_nachrichten(haupt):
     """Macht aus den Heft-Meldungen kurze Radio-Meldungen (KI, nur mit den gegebenen Fakten). Wird aufgehoben."""
     if not haupt:
         return []
-    key = h12("n2", *[x.get("id") or x["titel"] for x in haupt], *[x.get("vorspann", "")[:60] for x in haupt])
+    key = h12("n3", *[x.get("id") or x["titel"] for x in haupt], *[x.get("vorspann", "")[:60] for x in haupt])
     cache = TON / f"cache/nachrichten_{key}.json"
     if cache.exists():
         return json_lesen(cache, [])
@@ -395,10 +395,10 @@ def radio_nachrichten(haupt):
         if len(zeilen) >= max(2, len(haupt) - 2):
             meldungen = [sprechbar(z) for z in zeilen[: len(haupt)]]
             log(f"Radio-Nachrichten von der KI ({len(meldungen)})")
+            cache.parent.mkdir(exist_ok=True)
+            cache.write_text(json.dumps(meldungen, ensure_ascii=False), "utf8")   # nur Gelungenes aufheben
     except Exception as e:
         log(f"KI für Nachrichten nicht da – nehme die Heft-Texte: {str(e)[:120]}")
-    cache.parent.mkdir(exist_ok=True)
-    cache.write_text(json.dumps(meldungen, ensure_ascii=False), "utf8")
     return meldungen
 
 
