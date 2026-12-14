@@ -612,7 +612,8 @@ def main():
     naechste = jetzt.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1)
     altplan = alt.get("plan", []) if alt.get("version") == 2 else []
     # Behalten: alles, was zu einer Stunde VOR der nächsten vollen Stunde gehört (auch wenn es erst kurz danach endet)
-    behalten = [x for x in altplan if x.get("h", x["t"]) < naechste.timestamp() and x["t"] + x["l"] > jetzt.timestamp() - 2 * 3600]
+    stunde_von = lambda x: x["h"] if x.get("h") else (int(x["t"] + 300) // 3600) * 3600   # ältere Pläne ohne „h“
+    behalten = [x for x in altplan if stunde_von(x) < naechste.timestamp() and x["t"] + x["l"] > jetzt.timestamp() - 2 * 3600]
     zuletzt = {x["d"]: x["t"] for x in altplan if x.get("art") == "musik"}
     if not behalten:
         log("Kein passender alter Plan – fange mit der aktuellen Stunde an.")
