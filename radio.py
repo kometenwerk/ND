@@ -132,10 +132,23 @@ def sprechbar(text):
     return t if not t or t[-1] in ".!?" else t + "."
 
 
+# Aussprache: feste Liste (radio/aussprache.json) + was die KI für fremde Namen in den Nachrichten vorschlägt
+AUSSPRACHE = dict(json_lesen(DATEN / "aussprache.json", {}).get("woerter", {}))
+# Buchstaben, die die deutsche Computerstimme nicht kennt → so, wie man sie spricht
+UMSCHRIFT = {"č": "tsch", "ć": "tsch", "Č": "Tsch", "Ć": "Tsch", "š": "sch", "ś": "sch", "Š": "Sch", "Ś": "Sch", "ž": "sch", "ź": "sch", "ż": "sch",
+             "Ž": "Sch", "Ż": "Sch", "ř": "rsch", "Ř": "Rsch", "ł": "w", "Ł": "W", "ñ": "nj", "ø": "ö", "Ø": "Ö", "å": "o", "Å": "O", "ı": "i",
+             "ğ": "", "ş": "sch", "Ş": "Sch", "ç": "tsch", "Ç": "Tsch", "ě": "je", "ň": "nj", "ď": "dj", "ť": "tj", "đ": "dsch", "Đ": "Dsch",
+             "ő": "ö", "ű": "ü", "ã": "an", "õ": "on", "ë": "e", "ï": "i", "é": "e", "è": "e", "ê": "e", "á": "a", "à": "a", "â": "a",
+             "í": "i", "ì": "i", "ó": "o", "ò": "o", "ô": "o", "ú": "u", "ù": "u", "û": "u", "ý": "i"}
+
+
 def fuer_piper(text):
-    """Kleine Aussprache-Hilfen nur für die Computerstimme."""
+    """Aussprache-Hilfen nur für die Computerstimme (der Text in der App bleibt richtig geschrieben)."""
     t = sprechbar(text)
-    t = re.sub(r"\bOMNIVIA\b", "Omnivia", t)
+    for wort in sorted(AUSSPRACHE, key=len, reverse=True):
+        if wort and AUSSPRACHE[wort] and wort != AUSSPRACHE[wort]:
+            t = re.sub(r"(?<!\w)" + re.escape(wort) + r"(?!\w)", AUSSPRACHE[wort], t)
+    t = "".join(UMSCHRIFT.get(c, c) for c in t)
     t = re.sub(r"\bA ?(\d{1,3})\b", lambda m: "A " + m.group(1), t)
     return t
 
@@ -273,7 +286,7 @@ class Sprecher:
         if sid is not None:
             kw["speaker_id"] = sid
         pcm = b"".join(c.audio_int16_bytes for c in voice.synthesize(fuer_piper(text), SynthesisConfig(**kw)))
-        kette = ("aexciter=amount=2:drive=6:freq=3500," if dumpf else "") + self.KETTE
+        kette = self.KETTE
         p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", str(voice.config.sample_rate), "-ac", "1", "-i", "pipe:0",
                             "-af", kette, "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"], input=pcm, capture_output=True, timeout=300)
         a = np.frombuffer(p.stdout, np.float32).copy()
@@ -510,10 +523,12 @@ def radio_nachrichten(haupt):
     """Macht aus den Heft-Meldungen kurze Radio-Meldungen (KI, nur mit den gegebenen Fakten). Wird aufgehoben."""
     if not haupt:
         return []
-    key = h12("n3", *[x.get("id") or x["titel"] for x in haupt], *[x.get("vorspann", "")[:60] for x in haupt])
+    key = h12("n4", *[x.get("id") or x["titel"] for x in haupt], *[x.get("vorspann", "")[:60] for x in haupt])
     cache = TON / f"cache/nachrichten_{key}.json"
     if cache.exists():
-        return json_lesen(cache, [])
+        c = json_lesen(cache, {})
+        AUSSPRACHE.update({k: v for k, v in (c.get("aussprache") or {}).items() if k not in AUSSPRACHE})
+        return c.get("meldungen", [])
     meldungen = [sprechbar(x["titel"]) + " " + sprechbar(x.get("vorspann", "")) for x in haupt]
     try:
         sys.path.insert(0, str(ROOT))
@@ -522,11 +537,19 @@ def radio_nachrichten(haupt):
         antwort = ki("Du bist Nachrichtenredakteur bei OMNIVIA Radio, einem Radio für Jugendliche und Familien.",
                      "Schreib aus diesen Meldungen Radionachrichten zum Vorlesen. Regeln: je Meldung 2 bis 3 kurze, klare Sätze, "
                      "das Wichtigste zuerst, nur Fakten aus dem Text (nichts erfinden), völlig neutral, keine Wertung, keine Abkürzungen. "
-                     "Gib genau eine Meldung pro Zeile aus, in derselben Reihenfolge, ohne Nummern.\n\n" + liste, 1500)
+                     "Gib JSON zurück: {\"meldungen\": [eine Meldung pro Eintrag, in derselben Reihenfolge, ohne Nummern], "
+                     "\"aussprache\": {fremder Name oder schwieriges Wort genau wie im Text: so geschrieben, wie ein Deutscher es aussprechen soll}}. "
+                     "In aussprache alle nicht-deutschen Namen von Personen, Orten und Firmen (zum Beispiel \"De Wever\": \"De Weewer\", "
+                     "\"Barič\": \"Baritsch\", \"Macron\": \"Makrong\"). Deutsche Wörter nicht.\n\n" + liste, 2000)
+        neu_aus = {}
+        if isinstance(antwort, dict) and isinstance(antwort.get("aussprache"), dict):
+            neu_aus = {str(k).strip(): str(v).strip() for k, v in antwort["aussprache"].items()
+                       if 1 < len(str(k).strip()) <= 40 and 0 < len(str(v).strip()) <= 50 and not re.search(r"[<>{}\[\]]", str(v))}
+            AUSSPRACHE.update({k: v for k, v in neu_aus.items() if k not in AUSSPRACHE})
         if isinstance(antwort, (list, tuple)):
             roh = [str(z.get("text") if isinstance(z, dict) else z) for z in antwort]
         elif isinstance(antwort, dict):
-            roh = [str(z) for z in (antwort.get("meldungen") or list(antwort.values()))]
+            roh = [str(z.get("text") if isinstance(z, dict) else z) for z in (antwort.get("meldungen") or [])]
         else:
             roh = str(antwort).splitlines()
         zeilen = [z.strip(" -•*0123456789.") for z in roh if len(str(z).strip()) > 30]
@@ -534,7 +557,9 @@ def radio_nachrichten(haupt):
             meldungen = [sprechbar(z) for z in zeilen[: len(haupt)]]
             log(f"Radio-Nachrichten von der KI ({len(meldungen)})")
             cache.parent.mkdir(exist_ok=True)
-            cache.write_text(json.dumps(meldungen, ensure_ascii=False), "utf8")   # nur Gelungenes aufheben
+            cache.write_text(json.dumps({"meldungen": meldungen, "aussprache": neu_aus}, ensure_ascii=False), "utf8")   # nur Gelungenes aufheben
+            if neu_aus:
+                log(f"  Aussprache-Hilfen: {neu_aus}")
     except Exception as e:
         log(f"KI für Nachrichten nicht da – nehme die Heft-Texte: {str(e)[:120]}")
     return meldungen
