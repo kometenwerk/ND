@@ -1,0 +1,263 @@
+// OMNIVIA Radio im Nachrichten-Heft – rund um die Uhr, nach Sendeplan.
+// Der Sendeplan (radio.py, Zweig radio-ton) sagt für jede Sekunde, was läuft. Der Player rechnet aus
+// der Uhrzeit aus, wo er einsteigen muss – so hören alle dasselbe zur selben Zeit, wie bei einem echten Sender.
+(function () {
+  "use strict";
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const QUELLE = (() => {
+    try { const q = new URLSearchParams(location.search).get("radio"); if (q && /^https?:\/\/(localhost|127\.0\.0\.1)[:/]/.test(q)) return q; } catch {}
+    const h = location.hostname;
+    const owner = h.endsWith(".github.io") ? h.split(".")[0] : "kometenwerk";
+    const seg = location.pathname.split("/").filter(Boolean)[0];
+    const repo = h.endsWith(".github.io") && seg && !seg.includes(".") ? seg : "ND";
+    return `https://raw.githubusercontent.com/${owner}/${repo}/radio-ton/sendeplan.json`;
+  })();
+  const SYM = { nachrichten: "📰", wetter: "🌦️", musik: "🎵", wissen: "💡", raetsel: "🧩", fakt: "🤓", heute: "📅", ecke: "🚀", moderation: "🎙️", jingle: "📻", show: "🎶" };
+  const jetzt = () => Date.now() / 1000;
+  const uhr = t => new Date(t * 1000).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+  const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+  let plan = null, basis = {}, planGeholt = 0, an = false, i = -1, ton = null, seiteEl = null, notfall = null, warte = null;
+  const horcher = new Set();
+
+  async function planHolen(zwingend) {
+    if (!zwingend && plan && jetzt() - planGeholt < 600) return plan;
+    try {
+      const r = await fetch(QUELLE + (QUELLE.includes("?") ? "&" : "?") + "t=" + Math.floor(jetzt() / 300), { cache: "no-store" });
+      const d = await r.json();
+      plan = d.plan || []; basis = d.basis || {}; planGeholt = jetzt();
+    } catch (e) { if (!plan) plan = []; }
+    melden();
+    return plan;
+  }
+  function jetztIndex() {
+    const n = jetzt();
+    if (!plan) return -1;
+    for (let k = 0; k < plan.length; k++) if (plan[k].t <= n && n < plan[k].t + plan[k].l) return k;
+    const kommt = plan.findIndex(x => x.t > n);
+    return kommt;   // in einer Lücke: das Nächste (oder -1, wenn der Plan zu Ende ist)
+  }
+  const url = x => (basis[x.d.split("/")[0] === "m" ? "m" : "s"] || "") + x.d;
+  const laeuft = () => (plan && i >= 0 ? plan[i] : null);
+
+  function player() {
+    if (ton) return ton;
+    ton = new Audio();
+    ton.preload = "auto";
+    ton.addEventListener("ended", weiter);
+    ton.addEventListener("error", () => { if (an) setTimeout(weiter, 800); });
+    ton.addEventListener("timeupdate", () => melden(true));
+    ton.addEventListener("play", () => melden());
+    ton.addEventListener("pause", () => melden());
+    // Hängt der Ton (z. B. schlechtes Netz), alle 30 Sekunden wieder an die Uhrzeit angleichen
+    setInterval(() => {
+      const x = laeuft();
+      if (!an || !x || ton.paused || notfall) return;
+      const soll = jetzt() - x.t;
+      if (soll > x.l + 2) weiter();
+      else if (Math.abs(ton.currentTime - soll) > 8) ton.currentTime = Math.max(0, soll);
+    }, 30000);
+    return ton;
+  }
+
+  async function spielen() {
+    clearTimeout(warte);
+    await planHolen(i < 0 || !plan || jetztIndex() > plan.length - 4);
+    const k = jetztIndex();
+    if (k < 0) return notfallMusik();
+    notfall = null;
+    i = k;
+    const x = plan[i], p = player();
+    const ab = jetzt() - x.t;
+    if (ab < -0.5) {   // Lücke im Plan: kurz warten
+      warte = setTimeout(spielen, Math.min(15000, -ab * 1000));
+      melden();
+      return;
+    }
+    p.src = url(x);
+    const setzen = () => { const s = jetzt() - x.t; if (s > 0.7 && s < x.l) try { p.currentTime = s; } catch {} };
+    p.addEventListener("loadedmetadata", setzen, { once: true });
+    p.play().catch(() => { an = false; melden(); });
+    mediaSession(x);
+    melden();
+  }
+  function weiter() {
+    if (!an) return;
+    if (notfall) return notfallMusik();
+    spielen();
+  }
+
+  // Ist der Sendeplan aus irgendeinem Grund zu Ende: einfach Musik aus der Bibliothek
+  async function notfallMusik() {
+    if (!notfall) {
+      try {
+        const b = basis.m || QUELLE.replace(/radio-ton\/sendeplan\.json.*$/, "radio-musik/");
+        const d = await (await fetch(b + "musik.json", { cache: "no-store" })).json();
+        notfall = { b, lieder: (d.lieder || []).sort(() => Math.random() - 0.5), k: -1 };
+      } catch { notfall = { b: "", lieder: [], k: -1 }; }
+    }
+    if (!notfall.lieder.length) { an = false; melden(); return; }
+    notfall.k = (notfall.k + 1) % notfall.lieder.length;
+    const m = notfall.lieder[notfall.k];
+    i = -1;
+    const p = player();
+    p.src = notfall.b + m.datei;
+    p.play().catch(() => { an = false; melden(); });
+    mediaSession({ titel: m.titel, kuenstler: m.kuenstler, art: "musik" });
+    melden();
+  }
+
+  function mediaSession(x) {
+    if (!("mediaSession" in navigator)) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: x.titel, artist: x.kuenstler || "OMNIVIA Radio", album: "OMNIVIA Radio · live",
+        artwork: [{ src: "icon-512.png", sizes: "512x512", type: "image/png" }] });
+      navigator.mediaSession.setActionHandler("play", () => R.ein());
+      navigator.mediaSession.setActionHandler("pause", () => R.aus());
+    } catch {}
+  }
+
+  // ---------- Anzeige ----------
+  let mini = null, letztesMelden = 0;
+  function melden(nurZeit) {
+    if (nurZeit && Date.now() - letztesMelden < 900) return;
+    letztesMelden = Date.now();
+    miniZeichnen();
+    if (seiteEl && document.body.contains(seiteEl)) {
+      if (nurZeit) fortschritt(); else seiteZeichnen();
+    }
+    horcher.forEach(f => { try { f(); } catch {} });
+  }
+  function jetztLaeuft() {
+    if (notfall && notfall.k >= 0) { const m = notfall.lieder[notfall.k]; return { art: "musik", titel: m.titel, kuenstler: m.kuenstler, t: null }; }
+    const x = laeuft() || (plan ? plan[jetztIndex()] : null);
+    return x || null;
+  }
+  function wer(x) {
+    if (!x) return "";
+    if (x.art === "musik") return x.kuenstler || "";
+    if (x.art === "jingle") return "OMNIVIA Radio";
+    return "mit Thorsten";
+  }
+
+  function miniZeichnen() {
+    if (!mini) {
+      if (!an && !(ton && ton.src)) return;
+      mini = document.createElement("div");
+      mini.className = "radio-mini";
+      mini.innerHTML = `<button type="button" class="rm-knopf" aria-label="Radio an oder aus"></button><a class="rm-text" href="#/radio"><b></b><small></small></a><button type="button" class="rm-zu" aria-label="Radio ausschalten und Leiste schließen">✕</button>`;
+      mini.querySelector(".rm-knopf").onclick = () => (an && ton && !ton.paused ? R.aus() : R.ein());
+      mini.querySelector(".rm-zu").onclick = () => { R.aus(); mini.remove(); mini = null; document.body.classList.remove("radio-mini-an"); };
+      document.body.appendChild(mini);
+      document.body.classList.add("radio-mini-an");
+    }
+    const x = jetztLaeuft(), spielt = an && ton && !ton.paused;
+    mini.querySelector(".rm-knopf").textContent = spielt ? "❚❚" : "▶";
+    mini.querySelector(".rm-knopf").setAttribute("aria-pressed", String(!!spielt));
+    mini.querySelector("b").textContent = (spielt ? "🔴 LIVE · " : "📻 ") + (x ? x.titel : "OMNIVIA Radio");
+    mini.querySelector("small").textContent = x ? wer(x) : "";
+    mini.hidden = /^#\/radio/.test(location.hash);
+  }
+  addEventListener("hashchange", () => { if (mini) mini.hidden = /^#\/radio/.test(location.hash); });
+
+  function fortschritt() {
+    const x = laeuft(), b = seiteEl.querySelector(".rl-balken i"), z = seiteEl.querySelector(".rl-zeit");
+    if (!x || !b) return;
+    const s = Math.min(x.l, Math.max(0, jetzt() - x.t));
+    b.style.width = (100 * s / x.l).toFixed(1) + "%";
+    if (z) z.textContent = zeit(s) + " / " + zeit(x.l);
+  }
+
+  function seiteZeichnen() {
+    const el = seiteEl, x = jetztLaeuft(), spielt = an && ton && !ton.paused;
+    if (!plan) { el.innerHTML = `<section class="block"><h2>📻 OMNIVIA Radio</h2><p class="empty">Sendeplan wird geladen …</p></section>`; return; }
+    const n = jetzt();
+    const kommt = plan.filter(y => y.t > n && !["jingle", "moderation"].includes(y.art));
+    const highlights = kommt.filter(y => y.art !== "musik").slice(0, 8);
+    const lieder = []; const schon = new Set();
+    plan.forEach(y => { if (y.art === "musik" && !schon.has(y.d)) { schon.add(y.d); lieder.push(y); } });
+    const leer = !plan.length || plan[plan.length - 1].t + plan[plan.length - 1].l < n;
+    el.innerHTML = `
+      <section class="radio-live ${spielt ? "an" : ""}">
+        <div class="rl-kopf"><span class="rl-live">${spielt ? "🔴 LIVE" : "📻 LIVE"}</span><span>OMNIVIA Radio · rund um die Uhr</span></div>
+        <button type="button" class="rl-play" aria-pressed="${spielt}" aria-label="${spielt ? "Radio pausieren" : "Radio einschalten"}">${spielt ? "❚❚" : "▶"}</button>
+        <div class="rl-jetzt">
+          <small>${spielt ? "Läuft gerade" : leer ? "Gleich geht's los" : "Läuft gerade – tipp auf Play"}</small>
+          <b>${x ? (SYM[x.art] || "🎙️") + " " + esc(x.titel) : "OMNIVIA Radio"}</b>
+          <span>${esc(wer(x))}${x && x.art === "musik" && x.lizenz ? ` · <a href="${esc(x.quelle || x.lizenz_url || "#")}" target="_blank" rel="noopener">${esc(x.lizenz)}</a>` : ""}</span>
+          ${x && x.t ? `<div class="rl-balken"><i></i></div><span class="rl-zeit"></span>` : ""}
+        </div>
+        ${x && x.text ? `<details class="rl-text"><summary>Zum Mitlesen</summary><p>${esc(x.text)}</p></details>` : ""}
+      </section>
+      ${leer ? `<p class="empty">Der Sendeplan ist gerade leer – dann läuft einfach Musik aus der Bibliothek.</p>` : ""}
+      <section class="block"><h2>Gleich im Radio</h2>
+        <ol class="rl-liste">${kommt.slice(0, 6).map(y => `<li><time>${uhr(y.t)}</time><span>${SYM[y.art] || "🎙️"}</span><span><b>${esc(y.titel)}</b>${y.art === "musik" ? `<small>${esc(y.kuenstler || "")}</small>` : ""}</span></li>`).join("") || `<li class="empty">Bald mehr.</li>`}</ol>
+      </section>
+      ${highlights.length ? `<section class="block"><h2>Die nächsten Stunden</h2><ol class="rl-liste">${highlights.map(y => `<li><time>${uhr(y.t)}</time><span>${SYM[y.art] || "🎙️"}</span><span><b>${esc(y.titel)}</b></span></li>`).join("")}</ol></section>` : ""}
+      <section class="block"><h2>So funktioniert das Radio</h2>
+        <ul class="rl-info">
+          <li><b>📰 Nachrichten</b> zur vollen Stunde, kurz zur halben – dieselben geprüften Meldungen wie hier im Heft.</li>
+          <li><b>🧩 Rätsel der Stunde</b>, <b>💡 Warum eigentlich?</b>, <b>📅 Heute vor … Jahren</b> und <b>🤓 Schon gewusst?</b></li>
+          <li><b>🎵 Musik am Stück</b> um 13, 17 und 20 Uhr – und nachts <b>OMNIVIA Nachtmusik</b>.</li>
+          <li>Alle hören dasselbe zur selben Zeit, wie bei einem echten Sender. Läuft rund um die Uhr, solange die App offen ist.</li>
+        </ul>
+        <p class="meta">Alle Stimmen sind Computerstimmen. Musik mit freien Lizenzen über Openverse · Wetter: Open-Meteo · Heute vor: Wikipedia.</p>
+        ${lieder.length ? `<details class="rl-musik"><summary>Musik im Sendeplan (${lieder.length})</summary><ul>${lieder.map(y => `<li><b>${esc(y.titel)}</b> – ${esc(y.kuenstler || "")} · ${y.quelle ? `<a href="${esc(y.quelle)}" target="_blank" rel="noopener">Quelle</a>` : ""} ${y.lizenz_url ? `<a href="${esc(y.lizenz_url)}" target="_blank" rel="noopener">${esc(y.lizenz)}</a>` : esc(y.lizenz || "")}</li>`).join("")}</ul></details>` : ""}
+      </section>`;
+    el.querySelector(".rl-play").onclick = () => (spielt ? R.aus() : R.ein());
+    fortschritt();
+  }
+
+  // Stil (passt sich den Farben des Hefts an)
+  const st = document.createElement("style");
+  st.textContent = `
+  .radio-live{background:linear-gradient(135deg,#9f1239,#4c0519);color:#fff;border-radius:16px;padding:18px;margin:16px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center}
+  .radio-live .rl-kopf{grid-column:1/-1;display:flex;gap:10px;align-items:center;font-family:var(--head);font-size:.85rem;opacity:.9}
+  .rl-live{background:rgba(255,255,255,.18);border-radius:999px;padding:2px 10px;font-weight:700}
+  .radio-live.an .rl-live{background:#fff;color:#9f1239}
+  .rl-play{width:72px;height:72px;border-radius:50%;border:0;background:#ff8a3c;color:#fff;font-size:1.7rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  .rl-play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .rl-jetzt{min-width:0}
+  .rl-jetzt small{display:block;opacity:.8;font-family:var(--head);font-size:.8rem}
+  .rl-jetzt b{display:block;font-family:var(--head);font-size:1.15rem;line-height:1.3}
+  .rl-jetzt span{font-size:.9rem;opacity:.9}
+  .rl-jetzt a{color:#fff}
+  .rl-balken{height:5px;background:rgba(255,255,255,.25);border-radius:9px;margin:8px 0 2px;overflow:hidden}
+  .rl-balken i{display:block;height:100%;width:0;background:#ff8a3c;transition:width .9s linear}
+  .rl-zeit{font-size:.78rem!important;font-variant-numeric:tabular-nums}
+  .rl-text{grid-column:1/-1;font-size:.92rem}
+  .rl-text summary{cursor:pointer;opacity:.85}
+  .rl-liste{list-style:none;padding:0;margin:0}
+  .rl-liste li{display:grid;grid-template-columns:3.2em 1.6em 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .rl-liste time{font-family:var(--head);font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+  .rl-liste small{display:block;color:var(--muted)}
+  .rl-info{padding-left:1.1em}
+  .rl-info li{margin-bottom:6px}
+  .rl-musik{margin-top:10px;font-size:.9rem}
+  .rl-musik summary{cursor:pointer;font-weight:600}
+  .radio-mini{position:fixed;left:8px;right:8px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:59;display:flex;align-items:center;gap:10px;background:#9f1239;color:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 6px 20px rgba(0,0,0,.3);max-width:720px;margin:0 auto}
+  .radio-mini[hidden]{display:none}
+  .radio-mini .rm-knopf{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:#ff8a3c;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+  .radio-mini .rm-text{flex:1;min-width:0;color:#fff;text-decoration:none;line-height:1.25}
+  .radio-mini .rm-text b,.radio-mini .rm-text small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .radio-mini .rm-text small{opacity:.85;font-size:.8rem}
+  .radio-mini .rm-zu{flex:none;border:0;background:transparent;color:#fff;font-size:1.1rem;width:36px;height:36px;cursor:pointer}
+  body.radio-mini-an{padding-bottom:calc(128px + env(safe-area-inset-bottom))}`;
+  document.head.appendChild(st);
+
+  const R = window.RADIO = {
+    async seite(el) {
+      seiteEl = el;
+      seiteZeichnen();
+      await planHolen();
+      if (seiteEl === el) seiteZeichnen();
+      clearInterval(R._uhr);
+      R._uhr = setInterval(() => { if (seiteEl && document.body.contains(seiteEl)) { if (!an) seiteZeichnen(); else fortschritt(); } else clearInterval(R._uhr); }, 5000);
+    },
+    ein() { an = true; player(); if (ton.src && ton.paused && laeuft() && jetzt() < laeuft().t + laeuft().l) { const s = jetzt() - laeuft().t; try { ton.currentTime = s; } catch {} ton.play().catch(() => {}); } else spielen(); melden(); },
+    aus() { an = false; clearTimeout(warte); if (ton) ton.pause(); melden(); },
+    an: () => an,
+    beiAenderung: f => horcher.add(f),
+    _quelle: QUELLE
+  };
+})();

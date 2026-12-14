@@ -1,0 +1,49 @@
+name: OMNIVIA Radio – Musik
+
+# Füllt einmal pro Woche die Musik-Bibliothek mit freier Musik (CC0 / CC BY) über Openverse auf.
+# Lieder sperren: radio/musik-sperre.json
+
+on:
+  schedule:
+    - cron: "17 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: omnivia-radio-musik
+  cancel-in-progress: false
+
+jobs:
+  musik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Vorhandene Musik holen
+        run: |
+          mkdir -p radio-musik
+          if git fetch -q --depth=1 origin radio-musik; then git archive FETCH_HEAD | tar -x -C radio-musik; fi
+          echo "Vorhandene Lieder: $(ls radio-musik/m 2>/dev/null | wc -l)"
+
+      - name: Neue Musik suchen
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          python3 radio_musik.py
+
+      - name: Speichern (Zweig radio-musik)
+        run: |
+          cd radio-musik
+          git init -q -b radio-musik
+          git config user.name "nachrichten-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf "Musik für OMNIVIA Radio – freie Lizenzen (CC0, Public Domain, CC BY). Liste mit Namen und Lizenzen: musik.json\n" > LIESMICH.txt
+          git add -A
+          git commit -qm "OMNIVIA Radio Musik $(date '+%d.%m.%Y')"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" radio-musik:radio-musik

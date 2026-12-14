@@ -1,0 +1,60 @@
+name: OMNIVIA Radio
+
+# Plant jede Stunde die nächsten 3 Stunden OMNIVIA Radio (radio.py) und spricht die Texte ein.
+# Gesprochenes + Sendeplan liegen im Zweig „radio-ton“, die Musik im Zweig „radio-musik“.
+# Die App spielt alles nach Uhrzeit ab – wie ein echter Sender, rund um die Uhr.
+
+on:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: omnivia-radio
+  cancel-in-progress: false
+
+jobs:
+  planen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Stimme zwischenspeichern
+        continue-on-error: true
+        uses: actions/cache@v4
+        with:
+          path: .stimmen
+          key: piper-stimmen-radio-v1
+
+      - name: Bisherigen Sendeplan und Musikliste holen
+        run: |
+          mkdir -p radio-ton radio-musik
+          if git fetch -q --depth=1 origin radio-ton; then git archive FETCH_HEAD | tar -x -C radio-ton; fi
+          if git fetch -q --depth=1 origin radio-musik; then git show FETCH_HEAD:musik.json > radio-musik/musik.json || true; fi
+          echo "Gesprochene Teile: $(ls radio-ton/s 2>/dev/null | wc -l)"
+
+      - name: Sendung planen und einsprechen
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          python3 -m pip install --quiet --upgrade pip
+          python3 -m pip install --quiet piper-tts
+          python3 radio.py
+
+      - name: Senden (Zweig radio-ton)
+        run: |
+          cd radio-ton
+          git init -q -b radio-ton
+          git config user.name "nachrichten-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf "OMNIVIA Radio: Sendeplan und gesprochene Teile. Wird jede Stunde neu geschrieben.\n" > LIESMICH.txt
+          git add -A
+          git commit -qm "OMNIVIA Radio $(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M')"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" radio-ton:radio-ton

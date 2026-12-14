@@ -74,6 +74,12 @@ Einschränkungen der kostenlosen Gemini-Stufe:
 
 **Recht:** Die App gibt Inhalte in eigenen Worten wieder und verlinkt auf die Originale. Wer sie über die eigene Klasse hinaus öffentlich macht, sollte Urheberrecht, Leistungsschutzrecht der Presseverlage, Impressumspflicht und Datenschutz rechtlich prüfen lassen.
 
+## OMNIVIA Radio (rund um die Uhr)
+
+- **Jede Stunde** plant `radio.py` die nächsten 3 Stunden: Nachrichten aus `data/news.json` zur vollen Stunde, Kurz-Nachrichten zur halben, Wetter, Rätsel der Stunde (`radio/raetsel.json`), Warum eigentlich? (`data/wissen.json`), Heute vor … Jahren (Wikipedia), Schon gewusst? (`radio/fakten.json`), OMNIVIA-Ecke, Musik am Stück (13, 17, 20 Uhr) und nachts OMNIVIA Nachtmusik.
+- Gesprochenes und `sendeplan.json` liegen im Zweig **radio-ton**, die Musik im Zweig **radio-musik** (`radio_musik.py`, einmal pro Woche, freie Musik mit CC0/CC-BY-Lizenz über Openverse). Lied sperren: `radio/musik-sperre.json`.
+- Die App (`radio-live.js`, Reiter 📻 Radio) rechnet aus der Uhrzeit aus, was gerade läuft – alle hören dasselbe zur selben Zeit.
+
 ## Dateien
 | Datei | Zweck |
 |---|---|

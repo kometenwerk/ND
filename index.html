@@ -1208,12 +1208,14 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <main class="wrap" id="app" tabindex="-1"></main>
 <nav class="tableiste" aria-label="Hauptbereiche">
   <a href="#/" data-t="heft"><span>📰</span>Heft</a>
+  <a href="#/radio" data-t="radio"><span>📻</span>Radio</a>
   <a href="#/videos" data-t="videos"><span>▶</span>Videos</a>
   <a href="#/wissen" data-t="wissen"><span>💡</span>Wissen</a>
   <a href="#/archiv" data-t="archiv"><span>🔍</span>Suche</a>
   <a href="#/merkliste" data-t="merkliste"><span>★</span>Merkliste</a>
   <a href="#/mehr" data-t="mehr"><span>☰</span>Mehr</a>
 </nav>
+<script src="radio-live.js"></script>
 <footer class="wrap">Zusammenfassungen von einer KI in eigenen Worten, keine Übernahme von Originaltexten. Für alle Einzelheiten gilt der verlinkte Originalbericht.</footer>
 
 <script>
@@ -1226,7 +1228,7 @@ const APPS = {
     name: "Nachrichten-Heft", zusatz: "· neutral", farbe: "#0D2B55", symbol: "📰",
     start: "#/", manifest: "manifest.webmanifest",
     kurz: "Nachrichten-Heft", symbolDatei: "apple-touch-icon.png",
-    leiste: [["#/", "heft", "📰", "Heft"], ["#/videos", "videos", "▶", "Videos"],
+    leiste: [["#/", "heft", "📰", "Heft"], ["#/radio", "radio", "📻", "Radio"], ["#/videos", "videos", "▶", "Videos"],
              ["#/archiv", "archiv", "🔍", "Suche"], ["#/merkliste", "merkliste", "★", "Merkliste"],
              ["#/mehr", "mehr", "☰", "Mehr"]]
   },
@@ -2022,6 +2024,12 @@ function wetterModelleSeite(){
 }
 
 // ================= Die Podcast-App =================
+// OMNIVIA Radio – rund um die Uhr (radio-live.js, Sendeplan aus radio.py)
+function radioSeite(){
+  const app = document.getElementById("app");
+  if (window.RADIO) window.RADIO.seite(app);
+  else app.innerHTML = `<section class="block"><h2>📻 OMNIVIA Radio</h2><p class="empty">Das Radio lädt nicht. Bist du online?</p></section>`;
+}
 function podcastSeite(){
   document.getElementById("rubNav").hidden = true;
   const f = PODCAST_FOLGEN;
@@ -4407,6 +4415,7 @@ function route(){
   else if (h.startsWith("#/wetter")) wetterSeite();
   else if (h.startsWith("#/podcast")) podcastSeite();
   else if (h.startsWith("#/abo")) aboSeite();
+  else if (h.startsWith("#/radio")) radioSeite();
   else if (h.startsWith("#/uneinig")) uneinigSeite();
   else if (h.startsWith("#/mehr")) mehrSeite();
   else if (MODUS === "wetter") wetterSeite();
@@ -4423,6 +4432,7 @@ function tabsMarkieren(){
     : h.startsWith("#/wetter-modelle") ? "modelle"
     : h.startsWith("#/wetter") ? "wetter"
     : h.startsWith("#/abo") ? "abo"
+    : h.startsWith("#/radio") ? "radio"
     : h.startsWith("#/podcast") ? "podcast"
     : h.startsWith("#/doku") ? (MODUS === "wissen" ? "doku" : "wissen")
     : h.startsWith("#/videos") || h.startsWith("#/video/") ? "videos"
