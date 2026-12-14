@@ -88,7 +88,7 @@
       if (ctx) {
         try { const q = ctx.createMediaElementSource(el); kanal.gain = ctx.createGain(); q.connect(kanal.gain).connect(summe || ctx.destination); } catch { kanal.gain = null; }
       }
-      el.addEventListener("error", () => { if (kanal.item) { kanal.item._kaputt = true; freigeben(kanal); } });
+      el.addEventListener("error", () => { if (kanal.item) { kanal.item._kaputt = true; freigeben(kanal); if (jetzt() - planGeholt > 60) planHolen(true); } });
       // Freischalten (muss im Tipp passieren, sonst bleibt es auf dem iPhone stumm)
       el.src = STILL; el.play().then(() => el.pause()).catch(() => {});
       kanaele.push(kanal);
@@ -107,7 +107,8 @@
   function tick() {
     if (!an || !plan) return;
     const n = jetzt();
-    if (planEnde() - n < 900 && n - planGeholt > 60) planHolen(true);
+    // Plan regelmäßig neu holen (neue Stunden, dringende Verkehrsmeldungen, ersetzte Lieder)
+    if ((planEnde() - n < 900 && n - planGeholt > 60) || n - planGeholt > 480) { planGeholt = n; planHolen(true); }
     if (!plan.length || n > planEnde() + 1) { if (!notfall) notfallMusik(); return; }
     if (notfall) { notfall = null; kanaele.forEach(k => { k.el.onended = null; freigeben(k); }); }
     // Aufräumen: Fertiges freigeben

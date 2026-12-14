@@ -1038,6 +1038,14 @@ def main():
     musik = Musik(zuletzt)
     studio = Studio(sp)
     p = Planer(studio, musik, jetzt)
+    # Lieder, die es nicht mehr gibt (Musik-Lauf hat sie entfernt), durch andere ersetzen – sonst gäbe es Stille
+    da = {m["datei"]: m for m in musik.lieder}
+    for x in behalten:
+        if x.get("art") == "musik" and x["d"] not in da and musik.lieder:
+            m = max(musik.lieder, key=lambda m: (m["dauer"] >= x["l"], -abs(m["dauer"] - x["l"])))
+            x.update(d=m["datei"], titel=m["titel"], kuenstler=m["kuenstler"], lizenz=m.get("lizenz", ""), lizenz_url=m.get("lizenz_url", ""),
+                     quelle=m.get("quelle_url", ""), l=min(x["l"], m["dauer"]), fo=max(x.get("fo", 0), 3.0))
+            log(f"  Ersetzt (nicht mehr in der Bibliothek): {x['titel']}")
     p.items = list(behalten)
     haupt = [x for x in behalten if not x.get("o")]
     p.ende = (haupt[-1]["t"] + haupt[-1]["l"]) if haupt else None
