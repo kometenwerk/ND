@@ -12,7 +12,16 @@
     const repo = h.endsWith(".github.io") && seg && !seg.includes(".") ? seg : "ND";
     return `https://raw.githubusercontent.com/${owner}/${repo}/radio-ton/sendeplan.json`;
   })();
-  const SYM = { nachrichten: "📰", wetter: "🌦️", musik: "🎵", wissen: "💡", raetsel: "🧩", fakt: "🤓", heute: "📅", ecke: "🚀", moderation: "🎙️", jingle: "📻", show: "🎶" };
+  const SYM = { nachrichten: "📰", wetter: "🌦️", verkehr: "🚗", musik: "🎵", wissen: "💡", raetsel: "🧩", fakt: "🤓", heute: "📅", ecke: "🚀", moderation: "🎙️", jingle: "📻", show: "🎶" };
+  // Sendungen (wie in radio.py)
+  function sendung(t) {
+    const h = new Date(t * 1000).getHours();
+    if (h >= 22 || h < 6) return "OMNIVIA Nachtmusik";
+    if (h < 10) return "Der Morgen mit Mia und Jonas";
+    if (h < 15) return "Jonas am Mittag";
+    if (h < 19) return "Mia und Jonas am Nachmittag";
+    return "Der Abend mit Mia";
+  }
   const jetzt = () => Date.now() / 1000;
   const uhr = t => new Date(t * 1000).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
   const zeit = s => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
@@ -44,7 +53,7 @@
   // ---------- Mischpult ----------
   // Mehrere Kanäle wie an einem echten Pult: das Nächste wird vorgeladen, Lieder werden überblendet,
   // und während eine Stimme über der Musik läuft, wird die Musik leiser („Ducking“).
-  let ctx = null, kanaele = [], takt = null;
+  let ctx = null, kanaele = [], takt = null, summe = null;
   const STILL = (() => { // winzige stille WAV-Datei zum Freischalten der Kanäle auf dem iPhone
     const n = 800, b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
     const s = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
@@ -56,13 +65,28 @@
   function pultBauen() {
     if (kanaele.length) return;
     try { ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch { ctx = null; }
+    // Sendersound-Regler: wie der Klangprozessor eines echten Senders – etwas Bass und Glanz,
+    // dann ein Kompressor, der alles gleich dicht macht, und ein Begrenzer gegen Übersteuern.
+    if (ctx) {
+      try {
+        const bass = ctx.createBiquadFilter(); bass.type = "lowshelf"; bass.frequency.value = 110; bass.gain.value = 2.5;
+        const glanz = ctx.createBiquadFilter(); glanz.type = "highshelf"; glanz.frequency.value = 8500; glanz.gain.value = 2;
+        const komp = ctx.createDynamicsCompressor();
+        komp.threshold.value = -22; komp.knee.value = 12; komp.ratio.value = 3.5; komp.attack.value = 0.008; komp.release.value = 0.25;
+        const auf = ctx.createGain(); auf.gain.value = 1.45;
+        const grenze = ctx.createDynamicsCompressor();
+        grenze.threshold.value = -2; grenze.knee.value = 0; grenze.ratio.value = 20; grenze.attack.value = 0.002; grenze.release.value = 0.08;
+        bass.connect(glanz).connect(komp).connect(auf).connect(grenze).connect(ctx.destination);
+        summe = bass;
+      } catch { summe = ctx.destination; }
+    }
     for (let k = 0; k < 4; k++) {
       const el = new Audio();
       el.crossOrigin = "anonymous";
       el.preload = "auto";
       const kanal = { el, item: null, gestartet: false, gain: null };
       if (ctx) {
-        try { const q = ctx.createMediaElementSource(el); kanal.gain = ctx.createGain(); q.connect(kanal.gain).connect(ctx.destination); } catch { kanal.gain = null; }
+        try { const q = ctx.createMediaElementSource(el); kanal.gain = ctx.createGain(); q.connect(kanal.gain).connect(summe || ctx.destination); } catch { kanal.gain = null; }
       }
       el.addEventListener("error", () => { if (kanal.item) { kanal.item._kaputt = true; freigeben(kanal); } });
       // Freischalten (muss im Tipp passieren, sonst bleibt es auf dem iPhone stumm)
@@ -155,10 +179,6 @@
     };
     weiter();
   }
-  function jetztLaeuft() {
-    if (notfall && notfall.k >= 0) { const m = notfall.lieder[notfall.k]; return { art: "musik", titel: m.titel, kuenstler: m.kuenstler, t: null }; }
-    return laeuft();
-  }
   const spieltGerade = () => an && kanaele.some(k => k.gestartet && !k.el.paused) || (an && notfall);
 
   function mediaSession(x) {
@@ -184,14 +204,13 @@
   }
   function jetztLaeuft() {
     if (notfall && notfall.k >= 0) { const m = notfall.lieder[notfall.k]; return { art: "musik", titel: m.titel, kuenstler: m.kuenstler, t: null }; }
-    const x = laeuft() || (plan ? plan[jetztIndex()] : null);
-    return x || null;
+    return laeuft();
   }
   function wer(x) {
     if (!x) return "";
     if (x.art === "musik") return x.kuenstler || "";
-    if (x.art === "jingle") return "OMNIVIA Radio";
-    return "mit Thorsten";
+    if (x.art === "jingle") return "OMNIVIA Radio · " + sendung(x.t);
+    return x.wer || "OMNIVIA Radio";
   }
 
   function miniZeichnen() {
@@ -234,7 +253,7 @@
     const leer = !plan.length || plan[plan.length - 1].t + plan[plan.length - 1].l < n;
     el.innerHTML = `
       <section class="radio-live ${spielt ? "an" : ""}">
-        <div class="rl-kopf"><span class="rl-live">${spielt ? "🔴 LIVE" : "📻 LIVE"}</span><span>OMNIVIA Radio · rund um die Uhr</span></div>
+        <div class="rl-kopf"><span class="rl-live">${spielt ? "🔴 LIVE" : "📻 LIVE"}</span><span>OMNIVIA Radio · ${esc(sendung(jetzt()))}</span></div>
         <button type="button" class="rl-play" aria-pressed="${spielt}" aria-label="${spielt ? "Radio pausieren" : "Radio einschalten"}">${spielt ? "❚❚" : "▶"}</button>
         <div class="rl-jetzt">
           <small>${spielt ? "Läuft gerade" : leer ? "Gleich geht's los" : "Läuft gerade – tipp auf Play"}</small>
@@ -242,7 +261,7 @@
           <span>${esc(wer(x))}${x && x.art === "musik" && x.lizenz ? ` · <a href="${esc(x.quelle || x.lizenz_url || "#")}" target="_blank" rel="noopener">${esc(x.lizenz)}</a>` : ""}</span>
           ${x && x.t ? `<div class="rl-balken"><i></i></div><span class="rl-zeit"></span>` : ""}
         </div>
-        ${stimme ? `<p class="rl-drueber">🎙️ ${esc(stimme.text || "")}</p>` : ""}
+        ${stimme ? `<p class="rl-drueber">🎙️ <b>${esc(stimme.wer || "")}</b> ${esc((stimme.text || "").replace(/^(Mia|Jonas): /, ""))}</p>` : ""}
         ${x && x.text ? `<details class="rl-text"><summary>Zum Mitlesen</summary><p>${esc(x.text)}</p></details>` : ""}
       </section>
       ${leer ? `<p class="empty">Der Sendeplan ist gerade leer – dann läuft einfach Musik aus der Bibliothek.</p>` : ""}
@@ -252,12 +271,13 @@
       ${highlights.length ? `<section class="block"><h2>Die nächsten Stunden</h2><ol class="rl-liste">${highlights.map(y => `<li><time>${uhr(y.t)}</time><span>${SYM[y.art] || "🎙️"}</span><span><b>${esc(y.titel)}</b></span></li>`).join("")}</ol></section>` : ""}
       <section class="block"><h2>So funktioniert das Radio</h2>
         <ul class="rl-info">
-          <li><b>📰 Nachrichten</b> zur vollen Stunde, kurz zur halben – dieselben geprüften Meldungen wie hier im Heft.</li>
-          <li><b>🧩 Rätsel der Stunde</b>, <b>💡 Warum eigentlich?</b>, <b>📅 Heute vor … Jahren</b> und <b>🤓 Schon gewusst?</b></li>
-          <li><b>🎵 Musik am Stück</b> um 13, 17 und 20 Uhr – und nachts <b>OMNIVIA Nachtmusik</b>.</li>
+          <li><b>📰 Nachrichten, Wetter und 🚗 Verkehr</b> pünktlich zur vollen Stunde, kurz zur halben – dieselben geprüften Meldungen wie hier im Heft, Staus von den Autobahnen im Südwesten. Dringende Meldungen (z. B. Falschfahrer) sofort.</li>
+          <li><b>🎙️ Die Sendungen:</b> 6–10 Uhr Der Morgen mit Mia und Jonas · 10–15 Uhr Jonas am Mittag · 15–19 Uhr Mia und Jonas am Nachmittag · 19–22 Uhr Der Abend mit Mia · nachts OMNIVIA Nachtmusik.</li>
+          <li><b>🧩 Rätsel der Stunde</b>, <b>💡 Warum eigentlich?</b>, <b>📅 Heute vor … Jahren</b>, <b>🤓 Schon gewusst?</b> und die <b>🚀 OMNIVIA-Ecke</b>.</li>
+          <li><b>🎵 Musik am Stück</b> um 13, 17 und 20 Uhr.</li>
           <li>Alle hören dasselbe zur selben Zeit, wie bei einem echten Sender. Läuft rund um die Uhr, solange die App offen ist.</li>
         </ul>
-        <p class="meta">Alle Stimmen sind Computerstimmen. Musik mit freien Lizenzen über Openverse · Wetter: Open-Meteo · Heute vor: Wikipedia.</p>
+        <p class="meta">Mia, Jonas und die Nachrichtenstimme sind Computerstimmen (KI) – die Texte schreibt eine KI aus geprüften Infos. Musik mit freien Creative-Commons-Lizenzen (Jamendo, Openverse) · Wetter: Open-Meteo · Verkehr: Autobahn GmbH des Bundes · Heute vor: Wikipedia.</p>
         ${lieder.length ? `<details class="rl-musik"><summary>Musik im Sendeplan (${lieder.length})</summary><ul>${lieder.map(y => `<li><b>${esc(y.titel)}</b> – ${esc(y.kuenstler || "")} · ${y.quelle ? `<a href="${esc(y.quelle)}" target="_blank" rel="noopener">Quelle</a>` : ""} ${y.lizenz_url ? `<a href="${esc(y.lizenz_url)}" target="_blank" rel="noopener">${esc(y.lizenz)}</a>` : esc(y.lizenz || "")}</li>`).join("")}</ul></details>` : ""}
       </section>`;
     el.querySelector(".rl-play").onclick = () => (spielt ? R.aus() : R.ein());

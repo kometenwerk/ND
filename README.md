@@ -77,7 +77,10 @@ Einschränkungen der kostenlosen Gemini-Stufe:
 ## OMNIVIA Radio (rund um die Uhr)
 
 - **Jede Stunde** plant `radio.py` die nächsten 3 Stunden: Nachrichten aus `data/news.json` zur vollen Stunde, Kurz-Nachrichten zur halben, Wetter, Rätsel der Stunde (`radio/raetsel.json`), Warum eigentlich? (`data/wissen.json`), Heute vor … Jahren (Wikipedia), Schon gewusst? (`radio/fakten.json`), OMNIVIA-Ecke, Musik am Stück (13, 17, 20 Uhr) und nachts OMNIVIA Nachtmusik.
-- Gesprochenes und `sendeplan.json` liegen im Zweig **radio-ton**, die Musik im Zweig **radio-musik** (`radio_musik.py`, einmal pro Woche, freie Musik mit CC0/CC-BY-Lizenz über Openverse). Lied sperren: `radio/musik-sperre.json`.
+- **Sendungen:** 6–10 Der Morgen mit Mia und Jonas · 10–15 Jonas am Mittag · 15–19 Mia und Jonas am Nachmittag · 19–22 Der Abend mit Mia · 22–6 OMNIVIA Nachtmusik. Die Moderationen (auch kleine Dialoge) schreibt die KI pro Stunde; ein paar Gespräche am Tag spricht die natürliche Gemini-Stimme.
+- **Sound-Paket** in `radio/sound` (Sound-Logo, Nachrichten-Opener, Betten, Wetter-/Verkehrs-Sounder, Trenner) – neu bauen nur mit `radio/sound_bauen.py`.
+- **Verkehr** zur vollen und halben Stunde aus den Autobahn-Meldungen (Kopie von OMNIVIA Karten); dringende Meldungen kommen über das nächste Lied.
+- Gesprochenes und `sendeplan.json` liegen im Zweig **radio-ton**, die Musik im Zweig **radio-musik** (`radio_musik.py`, einmal pro Woche). Mit dem Geheimnis **JAMENDO_CLIENT_ID** (kostenlos auf devportal.jamendo.com) kommen Pop/Elektro-Songs mit Gesang von Jamendo, sonst Pop/Elektro über Openverse. Lied sperren: `radio/musik-sperre.json`.
 - Die App (`radio-live.js`, Reiter 📻 Radio) rechnet aus der Uhrzeit aus, was gerade läuft – alle hören dasselbe zur selben Zeit.
 
 ## Dateien

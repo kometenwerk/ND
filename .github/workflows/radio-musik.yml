@@ -1,6 +1,7 @@
 name: OMNIVIA Radio – Musik
 
-# Füllt einmal pro Woche die Musik-Bibliothek mit freier Musik (CC0 / CC BY) über Openverse auf.
+# Füllt einmal pro Woche die Musik-Bibliothek auf: mit Jamendo-Schlüssel (Geheimnis JAMENDO_CLIENT_ID) Pop/Elektro
+# mit Gesang von Jamendo, sonst Pop/Elektro über Openverse.
 # Lieder sperren: radio/musik-sperre.json
 
 on:
@@ -36,6 +37,8 @@ jobs:
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
           python3 radio_musik.py
+        env:
+          JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
 
       - name: Speichern (Zweig radio-musik)
         run: |
@@ -43,7 +46,7 @@ jobs:
           git init -q -b radio-musik
           git config user.name "nachrichten-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          printf "Musik für OMNIVIA Radio – freie Lizenzen (CC0, Public Domain, CC BY). Liste mit Namen und Lizenzen: musik.json\n" > LIESMICH.txt
+          printf "Musik für OMNIVIA Radio – freie Creative-Commons-Lizenzen. Liste mit Namen und Lizenzen: musik.json\n" > LIESMICH.txt
           git add -A
           git commit -qm "OMNIVIA Radio Musik $(date '+%d.%m.%Y')"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" radio-musik:radio-musik

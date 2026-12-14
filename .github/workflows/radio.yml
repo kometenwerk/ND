@@ -1,6 +1,7 @@
 name: OMNIVIA Radio
 
 # Plant jede Stunde die nächsten 3 Stunden OMNIVIA Radio (radio.py) und spricht die Texte ein.
+# Sound-Paket: radio/sound (gebaut mit radio/sound_bauen.py). Verkehr: Kopie von OMNIVIA Karten.
 # Gesprochenes + Sendeplan liegen im Zweig „radio-ton“, die Musik im Zweig „radio-musik“.
 # Die App spielt alles nach Uhrzeit ab – wie ein echter Sender, rund um die Uhr.
 
@@ -32,7 +33,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .stimmen
-          key: piper-stimmen-radio-v2
+          key: piper-stimmen-radio-v3
 
       - name: Bisherigen Sendeplan und Musikliste holen
         run: |
@@ -45,7 +46,7 @@ jobs:
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
           python3 -m pip install --quiet --upgrade pip
-          python3 -m pip install --quiet piper-tts
+          python3 -m pip install --quiet piper-tts numpy
           python3 radio.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
