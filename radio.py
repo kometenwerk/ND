@@ -830,7 +830,7 @@ class Planer:
         if ziel is not None:
             self.auf_punkt(ziel)
         if voll:
-            alle = " … ".join(self.meldungen) if self.meldungen else "Gerade gibt es keine neuen Meldungen."
+            alle = " ".join(self.meldungen) if self.meldungen else "Gerade gibt es keine neuen Meldungen."
             text = f"OMNIVIA Radio, die Nachrichten. Es ist {ZAHL[h]} Uhr. {alle} Alle Hintergründe und Quellen findest du im Nachrichten-Heft."
             wetter = self.wetter
             verkehr = self.verkehr and self.verkehr["text"]
@@ -1045,7 +1045,7 @@ def main():
             m = max(musik.lieder, key=lambda m: (m["dauer"] >= x["l"], -abs(m["dauer"] - x["l"])))
             x.update(d=m["datei"], titel=m["titel"], kuenstler=m["kuenstler"], lizenz=m.get("lizenz", ""), lizenz_url=m.get("lizenz_url", ""),
                      quelle=m.get("quelle_url", ""), l=min(x["l"], m["dauer"]), fo=max(x.get("fo", 0), 3.0))
-            log(f"  Ersetzt (nicht mehr in der Bibliothek): {x['titel']}")
+            log(f"  Ersetzt (nicht mehr in der Bibliothek) durch: {x['titel']}")
     p.items = list(behalten)
     haupt = [x for x in behalten if not x.get("o")]
     p.ende = (haupt[-1]["t"] + haupt[-1]["l"]) if haupt else None
