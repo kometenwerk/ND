@@ -97,6 +97,17 @@
       kanaele.push(kanal);
     }
   }
+  // iPhone: Ton über das Mischpult (WebAudio) wäre bei Stummschalter „lautlos“ stumm.
+  // Darum melden wir das Radio als Musik-Wiedergabe an (iOS 17+: audioSession) und spielen zusätzlich
+  // eine stille Endlos-Datei als normales <audio> – dann zählt es für ältere iPhones auch als Musik.
+  let stumm = null;
+  function musikModus(an) {
+    try { if (navigator.audioSession) navigator.audioSession.type = an ? "playback" : "auto"; } catch {}
+    try {
+      if (!stumm) { stumm = new Audio(STILL); stumm.loop = true; stumm.setAttribute("playsinline", ""); stumm.volume = 0.01; }
+      if (an) stumm.play().catch(() => {}); else stumm.pause();
+    } catch {}
+  }
   function lautstaerke(kanal, g) {
     g = Math.max(0, Math.min(1, g));
     if (kanal.gain && ctx) kanal.gain.gain.setTargetAtTime(g, ctx.currentTime, 0.06);
@@ -341,8 +352,8 @@
         if (key !== zuletztGezeichnet) { zuletztGezeichnet = key; seiteZeichnen(); } else fortschritt();
       }, 1000);
     },
-    ein() { an = true; spielen(); melden(); },
-    aus() { an = false; clearInterval(takt); kanaele.forEach(freigeben); if (notfall) { notfall = null; } melden(); },
+    ein() { an = true; musikModus(true); spielen(); melden(); },
+    aus() { an = false; clearInterval(takt); kanaele.forEach(freigeben); if (notfall) { notfall = null; } musikModus(false); melden(); },
     an: () => an,
     // Für Ansagen anderer Apps: Radio leiser (true) und wieder normal (false)
     ducken(ja) {
