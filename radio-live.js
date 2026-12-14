@@ -6,6 +6,8 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const QUELLE = (() => {
     try { const q = new URLSearchParams(location.search).get("radio"); if (q && /^https?:\/\/(localhost|127\.0\.0\.1)[:/]/.test(q)) return q; } catch {}
+    // Andere OMNIVIA-Apps (z. B. das Navi) können das Radio mit window.RADIO_REPO = "kometenwerk/ND" einbinden
+    if (window.RADIO_REPO && /^[\w.-]+\/[\w.-]+$/.test(window.RADIO_REPO)) return `https://raw.githubusercontent.com/${window.RADIO_REPO}/radio-ton/sendeplan.json`;
     const h = location.hostname;
     const owner = h.endsWith(".github.io") ? h.split(".")[0] : "kometenwerk";
     const seg = location.pathname.split("/").filter(Boolean)[0];
@@ -54,6 +56,7 @@
   // Mehrere Kanäle wie an einem echten Pult: das Nächste wird vorgeladen, Lieder werden überblendet,
   // und während eine Stimme über der Musik läuft, wird die Musik leiser („Ducking“).
   let ctx = null, kanaele = [], takt = null, summe = null;
+  let leise = 1;   // < 1, während eine andere Stimme spricht (z. B. eine Navi-Ansage)
   const STILL = (() => { // winzige stille WAV-Datei zum Freischalten der Kanäle auf dem iPhone
     const n = 800, b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
     const s = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
@@ -145,8 +148,7 @@
       if (x.fi && soll < x.fi) g = Math.max(0, soll / x.fi);
       if (x.fo && soll > x.l - x.fo) g = Math.min(g, Math.max(0, (x.l - soll) / x.fo));
       if (x.art === "musik" && stimmeDrueber) g *= 0.3;
-      if (x.o) g *= 1.0;
-      lautstaerke(k, g);
+      lautstaerke(k, g * leise);
     }
   }
 
@@ -172,7 +174,7 @@
       if (!an || !notfall || !notfall.lieder.length) return;
       notfall.k = (notfall.k + 1) % notfall.lieder.length;
       const m = notfall.lieder[notfall.k], k = kanaele[0];
-      k.item = null; k.el.src = notfall.b + m.datei; lautstaerke(k, 1);
+      k.item = null; k.el.src = notfall.b + m.datei; lautstaerke(k, leise);
       k.el.onended = weiter;
       k.el.play().catch(() => {});
       mediaSession({ titel: m.titel, kuenstler: m.kuenstler, art: "musik" });
@@ -215,6 +217,7 @@
   }
 
   function miniZeichnen() {
+    if (window.RADIO_OHNE_MINI) return;
     if (!mini) {
       if (!an) return;
       mini = document.createElement("div");
@@ -341,6 +344,13 @@
     ein() { an = true; spielen(); melden(); },
     aus() { an = false; clearInterval(takt); kanaele.forEach(freigeben); if (notfall) { notfall = null; } melden(); },
     an: () => an,
+    // Für Ansagen anderer Apps: Radio leiser (true) und wieder normal (false)
+    ducken(ja) {
+      leise = ja ? 0.2 : 1;
+      if (notfall && kanaele[0]) lautstaerke(kanaele[0], leise); else tick();
+    },
+    _leise: () => leise,
+    jetzt: () => jetztLaeuft(),
     beiAenderung: f => horcher.add(f),
     _quelle: QUELLE,
     _pult: () => kanaele.map(k => ({ art: k.item && k.item.art, o: k.item && k.item.o, an: k.gestartet && !k.el.paused, g: k.gain ? +k.gain.gain.value.toFixed(2) : +k.el.volume.toFixed(2), pos: +k.el.currentTime.toFixed(1) }))
