@@ -50,9 +50,28 @@ def schluessel(saetze):
     return " ".join(saetze)[:80]
 
 
+ORDINAL = ["", "ersten", "zweiten", "dritten", "vierten", "fünften", "sechsten", "siebten", "achten", "neunten", "zehnten",
+           "elften", "zwölften", "dreizehnten", "vierzehnten", "fünfzehnten", "sechzehnten", "siebzehnten", "achtzehnten", "neunzehnten",
+           "zwanzigsten", "einundzwanzigsten", "zweiundzwanzigsten", "dreiundzwanzigsten", "vierundzwanzigsten", "fünfundzwanzigsten",
+           "sechsundzwanzigsten", "siebenundzwanzigsten", "achtundzwanzigsten", "neunundzwanzigsten", "dreißigsten", "einunddreißigsten"]
+# Aussprache-Liste (dieselbe wie im Radio): Wort → so, wie es klingen soll
+try:
+    AUSSPRACHE = json.loads((ROOT / "radio" / "aussprache.json").read_text("utf8")).get("woerter", {})
+except Exception:
+    AUSSPRACHE = {}
+UMSCHRIFT = {"č": "tsch", "ć": "tsch", "Č": "Tsch", "š": "sch", "Š": "Sch", "ž": "sch", "Ž": "Sch", "ř": "rsch", "ł": "w", "Ł": "W",
+             "ñ": "nj", "ø": "ö", "å": "o", "ş": "sch", "ç": "tsch", "ğ": "", "ı": "i", "é": "e", "è": "e", "á": "a", "ó": "o", "í": "i", "ú": "u"}
+
+
 def sprechbar(text):
     """Kleine Aussprachehilfen, damit die Stimme nicht über Sonderzeichen stolpert."""
     t = str(text)
+    # Datum wie gesprochen: „dem 15. Dezember“ → „dem fünfzehnten Dezember“
+    t = re.sub(r"\b([1-9]|[12]\d|3[01])\.\s+(" + "|".join(MONATE) + r")\b", lambda m: f"{ORDINAL[int(m.group(1))]} {m.group(2)}", t)
+    for wort in sorted(AUSSPRACHE, key=len, reverse=True):
+        if wort and AUSSPRACHE[wort] and wort != AUSSPRACHE[wort]:
+            t = re.sub(r"(?<!\w)" + re.escape(wort) + r"(?!\w)", AUSSPRACHE[wort], t)
+    t = "".join(UMSCHRIFT.get(c, c) for c in t)
     t = t.replace("–", ",").replace("—", ",").replace("…", ".")
     t = t.replace("„", "").replace("“", "").replace("”", "").replace("»", "").replace("«", "").replace('"', "")
     t = re.sub(r"\(([^)]*)\)", r", \1,", t)
@@ -140,6 +159,19 @@ class Sprecher:
 
     def namen(self):
         return {k: v.get("name", "Computerstimme") for k, v in self.cfg.items()}
+
+    def geschlecht(self, schluessel):
+        return (self.cfg.get(schluessel) or self.cfg["standard"]).get("geschlecht", "m")
+
+    def hat_kollegin(self):
+        return "kollegin" in self.cfg
+
+    def fuer_meldung(self, n, art):
+        """Zwei Sprecher wie im Fernsehen: jede Meldung liest fest Thorsten oder Lena (stabil, damit nichts neu aufgenommen werden muss)."""
+        if not self.hat_kollegin() or re.sub(r"\d+$", "", art) not in ("lang", "kurz", "unklar", "tief"):
+            return self.schluessel(art)
+        h = int(hashlib.sha1(str(n.get("id") or n.get("titel") or "").encode("utf8")).hexdigest(), 16)
+        return "kollegin" if h % 2 else "standard"
 
 
 def mp3_schreiben(pcm, rate, ziel):
@@ -230,7 +262,9 @@ def ansage_saetze(jetzt_iso, sprecher):
     if d.tzinfo is None:
         d = d.replace(tzinfo=datetime.timezone.utc)
     d = d.astimezone(zone)
-    datum = f"{WOCHENTAGE[d.weekday()]}, {d.day}. {MONATE[d.month - 1]}"
+    # Genau so baut es auch index.html (segmenteBauen) – sonst findet die App die Aufnahme nicht.
+    datum = f"{WOCHENTAGE[d.weekday()]}, dem {d.day}. {MONATE[d.month - 1]}"
+    gruss = "Guten Morgen" if d.hour < 11 else ("Guten Tag" if d.hour < 18 else "Guten Abend")
     titel = ["Die Hauptausgabe", "Heft in hundert Sekunden", "Einfach erklärt", "Kurzmeldungen", "Der Wochenrückblick"]
     titel += [f"Die Ausgabe um {ZAHLWORT[h]} Uhr" for h in (6, 9, 12, 15, 18, 21)]
     titel += ["Deutschland", "Welt", "Wirtschaft", "Wissen und Klima", "Sport", "Region"]
@@ -239,9 +273,11 @@ def ansage_saetze(jetzt_iso, sprecher):
         # "Einfach erklärt" liest die zweite Stimme – wie eine eigene Sendung
         art = "begriff" if t == "Einfach erklärt" else "ansage"
         name = sprecher.name(sprecher.schluessel(art))
+        moderiert = (f"Es moderieren {sprecher.name('standard')} und {sprecher.name('kollegin')}, zwei KI-Figuren mit Computerstimmen."
+                     if sprecher.hat_kollegin() else f"Es moderiert {name}, eine KI-Figur mit Computerstimme.")
         # Genau dieselben Sätze stehen in index.html (ansage/outro) – sonst findet die App die Aufnahme nicht.
-        liste.append((art, ["Herzlich willkommen beim Nachrichten-Heft.", f"{t} vom {datum}.",
-                            f"Es moderiert {name}, eine KI-Figur mit Computerstimme."]))
+        liste.append((art, [f"{gruss} und herzlich willkommen beim Nachrichten-Heft.", f"{t} von {datum}.",
+                            moderiert]))
     liste.append(("ansage", ["Das war das Nachrichten-Heft.", "Alle Hintergründe und Quellen findest du in der App.",
                              "Danke fürs Zuschauen und bis zur nächsten Ausgabe."]))
     return liste
@@ -383,17 +419,18 @@ def main():
     gebraucht = set()
     neu = 0
 
-    def sichern(art, saetze, vorher):
+    def sichern(art, saetze, vorher, wer=None):
         """Vorhandene Aufnahme wiederverwenden oder neu erzeugen."""
         nonlocal neu, budget
         k = schluessel(saetze)
-        wer = sprecher.schluessel(art)
+        wer = wer or sprecher.schluessel(art)
+        extra = {"g": sprecher.geschlecht(wer), "w": sprecher.name(wer)}
         h = hashlib.sha1((sprecher.kennung(wer) + "|" + art + "|" + "\n".join(saetze)).encode("utf8")).hexdigest()[:10]
         name = f"{h}.mp3"
         alt = next((e for e in (vorher or []) if e.get("d") == name), None)
         if name in vorhanden and alt:
             gebraucht.add(name)
-            return {**alt, "k": k}
+            return {**alt, "k": k, **extra}
         woerter = sum(len(s.split()) for s in saetze)
         schaetzung = woerter / 2.6 + len(saetze) * 0.4
         if budget <= 0 or time.time() > frist:
@@ -408,20 +445,22 @@ def main():
         neu += 1
         gebraucht.add(name)
         log(f"  ♪ {art}: {dauer:.1f}s ({len(saetze)} Sätze, geschätzt {schaetzung:.0f}s)")
-        return {"k": k, "d": name, "l": dauer, "s": zeiten}
+        return {"k": k, "d": name, "l": dauer, "s": zeiten, **extra}
 
     # 1. Ansagen
     alteAnsagen = ((daten.get("ton") or {}).get("ansagen")) or []
     ansagen = []
     for art, saetze in ansage_saetze(daten.get("stand"), sprecher):
-        e = sichern(art, saetze, alteAnsagen)
+        # Die Verabschiedung spricht Lena, die Begrüßung Thorsten
+        ende = saetze and saetze[0].startswith("Das war das Nachrichten-Heft")
+        e = sichern(art, saetze, alteAnsagen, "kollegin" if ende and sprecher.hat_kollegin() else None)
         if e:
             ansagen.append(e)
 
     # 2. Nachrichten
     for n, art, saetze, _ in auftraege(daten, cfg):
         vorher = n.get("ton") or []
-        e = sichern(art, saetze, vorher)
+        e = sichern(art, saetze, vorher, sprecher.fuer_meldung(n, art))
         if e:
             rest = [x for x in vorher if x.get("k") != e["k"]]
             n["ton"] = rest + [e]

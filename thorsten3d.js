@@ -1,17 +1,19 @@
 // Thorsten – die gezeichnete KI-Figur des Nachrichten-Hefts (three.js).
+// Mit { art: "frau" } entsteht seine Kollegin Lena (Bob-Frisur, Blazer, Bluse, keine Krawatte).
 // Bewusst eine Animationsfilm-Figur, kein echter Mensch.
 // Gibt die Teile zurück, die das Studio bewegt: Kopf, Lider, Kiefer, Arm.
 
 export function thorstenBauen(THREE, opt = {}) {
+  const frau = opt.art === "frau";
   const krawattenFarbe = opt.krawatte || "#c8551f";
   const M = (farbe, extra = {}) => new THREE.MeshStandardMaterial({ color: farbe, roughness: .6, metalness: 0, ...extra });
-  const haut = M("#e7b48f", { roughness: .62, emissive: "#3a1408", emissiveIntensity: .07 });
-  const hautDunkel = M("#d9a07c", { roughness: .65 });
-  const haar = M("#3d2a1e", { roughness: .48 });
-  const anzug = M("#1d2a44", { roughness: .7 });
-  const anzugKante = M("#26365a", { roughness: .6 });
+  const haut = M(frau ? "#efc29f" : "#e7b48f", { roughness: .62, emissive: "#3a1408", emissiveIntensity: .07 });
+  const hautDunkel = M(frau ? "#e2ae8c" : "#d9a07c", { roughness: .65 });
+  const haar = M(frau ? "#6e4028" : "#3d2a1e", { roughness: .45 });
+  const anzug = M(frau ? "#1f5560" : "#1d2a44", { roughness: .7 });
+  const anzugKante = M(frau ? "#2a6b78" : "#26365a", { roughness: .6 });
   const hemd = M("#f3f5f9", { roughness: .8 });
-  const lippe = M("#b86e62", { roughness: .45 });
+  const lippe = M(frau ? "#c2566a" : "#b86e62", { roughness: .4 });
   const kugel = (r, m, a = 32, b = a) => new THREE.Mesh(new THREE.SphereGeometry(r, a, b), m);
 
   // Kugel verformen: f bekommt normierte Koordinaten und gibt neue zurück
@@ -80,7 +82,11 @@ export function thorstenBauen(THREE, opt = {}) {
     kopf.add(g);
     // Augenbraue: leicht gebogen
     const kurve = new THREE.QuadraticBezierCurve3(new THREE.Vector3(-.026, -.003, 0), new THREE.Vector3(0, .008, .004), new THREE.Vector3(.028, -.005, -.002));
-    const braue = new THREE.Mesh(new THREE.TubeGeometry(kurve, 12, .0045, 6), haar);
+    const braue = new THREE.Mesh(new THREE.TubeGeometry(kurve, 12, frau ? .0032 : .0045, 6), haar);
+    if (frau) {   // feiner Lidstrich über dem Auge
+      const strich = new THREE.Mesh(new THREE.TorusGeometry(.0245, .0022, 6, 20, Math.PI), M("#2a1a14", { roughness: .5 }));
+      strich.position.set(0, .002, .012); strich.scale.set(1, .75, .7); g.add(strich);
+    }
     braue.position.set(s * .054, .066, .152); braue.scale.x = s;
     kopf.add(braue);
     return { g, braue };
@@ -120,7 +126,20 @@ export function thorstenBauen(THREE, opt = {}) {
   // statt einer Tolle: der Pony fällt leicht zur Seite
   const pony = new THREE.Mesh(geformt(new THREE.SphereGeometry(1, 32, 16, 0, Math.PI * 2, 0, Math.PI * .5), (x, y, z) => [x * .12, y * .045, z * .07]), haar);
   pony.position.set(.025, .118, .105); pony.rotation.set(.55, 0, -.12);
-  kopf.add(kappe, hinten, pony, scheitel, kotL, kotR);
+  if (!frau) kopf.add(kappe, hinten, pony, scheitel, kotL, kotR);
+  else {
+    // Bob bis zum Kinn: volle Kappe, Hinterkopf, zwei Seitenteile, schräger Pony
+    kappe.scale.set(1.06, 1.05, 1.04);
+    hinten.scale.set(.172, .21, .165); hinten.position.set(0, -.03, -.05);
+    const seite = s => {
+      const t = kugel(1, haar, 32); t.scale.set(.038, .12, .1); t.position.set(s * .138, -.05, -.012); t.rotation.z = s * .1; return t;
+    };
+    const ponyF = new THREE.Mesh(geformt(new THREE.SphereGeometry(1, 32, 16, 0, Math.PI * 2, 0, Math.PI * .5), (x, y, z) => [x * .135, y * .05, z * .075]), haar);
+    ponyF.position.set(-.02, .122, .1); ponyF.rotation.set(.62, 0, .16);
+    // kleine Ohrstecker
+    const stecker = [-1, 1].map(s => { const k = kugel(.0065, M("#e6c76a", { metalness: .8, roughness: .25 }), 10); k.position.set(s * .15, -.045, .005); return k; });
+    kopf.add(kappe, hinten, seite(-1), seite(1), ponyF, ...stecker);
+  }
 
   // ---------- Hals, Kragen, Oberkörper
   const hals = new THREE.Mesh(new THREE.CylinderGeometry(.064, .074, .14, 24), haut); hals.position.y = 1.45;
@@ -165,7 +184,14 @@ export function thorstenBauen(THREE, opt = {}) {
   };
   const armL = arm(-1), armR = arm(1);
 
-  figur.add(rumpf, nacken, ...schultern, hemdV, ...kragen, knoten, krawatte, ...revers, tuch, hals, armL.g, armR.g, kopf);
+  if (frau) {
+    rumpf.scale.x = .92; schultern.forEach(k => { k.position.x *= .9; k.scale.set(1.05, .65, .9); });
+    hemdV.scale.set(1.25, .95, 1);
+    const kette = new THREE.Mesh(new THREE.TorusGeometry(.06, .0028, 6, 30, Math.PI), M("#e6c76a", { metalness: .8, roughness: .25 }));
+    kette.position.set(0, 1.37, .135); kette.rotation.set(-.35, 0, Math.PI);
+    const anhaenger = kugel(.009, M("#ff8a3c", { roughness: .3 }), 12); anhaenger.position.set(0, 1.305, .16);
+    figur.add(rumpf, nacken, ...schultern, hemdV, ...kragen, ...revers, kette, anhaenger, hals, armL.g, armR.g, kopf);
+  } else figur.add(rumpf, nacken, ...schultern, hemdV, ...kragen, knoten, krawatte, ...revers, tuch, hals, armL.g, armR.g, kopf);
   return { figur, kopf, lider, kiefer, mundInnen, zaehne, rumpf, schultern, augen, armR };
 }
 

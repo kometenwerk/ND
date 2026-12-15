@@ -210,10 +210,16 @@ export async function studioStarten(buehne, opt = {}) {
   set.add(tisch);
 
   // ---- Thorsten (gezeichnete Figur, siehe thorsten3d.js)
+  // ---- Thorsten und Lena (gezeichnete Figuren, siehe thorsten3d.js) – zwei Sprecher am Tisch
   const T = thorstenBauen(THREE, { krawatte: "#c8551f" });
   const thorsten = T.figur, kopf = T.kopf;
-  thorsten.position.set(-.9, 0, -.85);
+  thorsten.position.set(-1.3, 0, -.85); thorsten.rotation.y = .1;
   set.add(thorsten);
+  const L = thorstenBauen(THREE, { art: "frau" });
+  L.figur.position.set(-.5, 0, -.85); L.figur.rotation.y = -.1; L.figur.scale.setScalar(.96);
+  set.add(L.figur);
+  const FIGUREN = { thorsten: { T, blinzelBis: 0, naechstes: 2.5, mund: 0, gestik: 0 }, lena: { T: L, blinzelBis: 0, naechstes: 4.1, mund: 0, gestik: 0 } };
+  let aktiv = "thorsten";   // wer gerade spricht
 
   // ---- Kameras
   const wandMitte = new THREE.Vector3(); wand.getWorldPosition(wandMitte);
@@ -221,7 +227,8 @@ export async function studioStarten(buehne, opt = {}) {
   const wandAbstand = (WAND.h / 2) / Math.tan(THREE.MathUtils.degToRad(kamera.fov / 2)) / .9;
   const EINSTELLUNG = {
     total:  { pos: [0.1, 1.75, 5.2], ziel: [0.05, 1.45, -1.2] },
-    nah:    { pos: [-0.55, 1.62, 1.55], ziel: [-0.9, 1.55, -0.85] },
+    nah:    { pos: [-1.5, 1.62, 0.75], ziel: [-1.3, 1.55, -0.85] },
+    nahL:   { pos: [-0.3, 1.6, 0.72], ziel: [-0.5, 1.52, -0.85] },
     studio: { pos: [0.75, 1.68, 4.3], ziel: [0.3, 1.55, -1.3] },
     wand:   { pos: wandMitte.clone().addScaledVector(wandNormal, wandAbstand).toArray(), ziel: wandMitte.toArray() }
   };
@@ -229,6 +236,7 @@ export async function studioStarten(buehne, opt = {}) {
   const v3 = a => new THREE.Vector3(...a);
   let film = null, gewuenscht = null;
   function einstellung(art, schnitt) {
+    if (art === "nah" && aktiv === "lena") art = "nahL";
     if (film) { gewuenscht = [art, schnitt]; return; }
     if (art !== "abspann") renderer.toneMappingExposure = HELL;
     const e = EINSTELLUNG[art] || EINSTELLUNG.studio;
@@ -373,29 +381,33 @@ export async function studioStarten(buehne, opt = {}) {
     kamera.position.copy(zielPos); kamera.lookAt(zielBlick); kam.zielJetzt = zielBlick;
     }
 
-    // Sprechen, Atmen, Blinzeln, Blick
+    // Sprechen, Atmen, Blinzeln, Blick – für beide Figuren; nur wer dran ist, spricht
     const spricht = !!(opt.spricht && opt.spricht());
-    mundJetzt += (mundAuf(zeit, spricht) - mundJetzt) * Math.min(1, dt * 18);
-    T.kiefer.position.y = -.088 - mundJetzt * .01;
-    T.mundInnen.scale.y = .1 + mundJetzt * .55;
-    T.zaehne.visible = mundJetzt > .25;
-    const atmen = Math.sin(zeit * 1.6) * .006;
-    T.rumpf.scale.x = 1 + atmen; T.schultern.forEach(k => k.position.y = 1.33 + atmen);
-    if (zeit > naechstesBlinzeln) { blinzelBis = zeit + .14; naechstesBlinzeln = zeit + 2.5 + Math.random() * 3; }
-    const zu = zeit < blinzelBis ? Math.sin((blinzelBis - zeit) / .14 * Math.PI) : 0;
-    T.lider.forEach(l => l.rotation.x = LID_OFFEN + (LID_ZU - LID_OFFEN) * zu);
-    // Thorsten schaut in die Kamera – bei der Bildwand-Einstellung zur Wand
-    const ziel = kam.art === "wand" ? wandMitte : kamera.position;
-    kopf.getWorldPosition(blick);
-    const richtung = ziel.clone().sub(blick);
-    const dreh = Math.atan2(richtung.x, richtung.z), neig = -Math.atan2(richtung.y, Math.hypot(richtung.x, richtung.z));
-    kopf.rotation.y += (THREE.MathUtils.clamp(dreh, -.6, .6) + (spricht ? Math.sin(zeit * 1.3) * .05 : 0) - kopf.rotation.y) * Math.min(1, dt * 3);
-    kopf.rotation.x += (THREE.MathUtils.clamp(neig, -.25, .25) + (spricht ? Math.sin(zeit * 2.2) * .03 : 0) - kopf.rotation.x) * Math.min(1, dt * 3);
-    T.augen.forEach(a => a.braue.position.y = .066 + (spricht ? Math.max(0, Math.sin(zeit * .9)) * .006 : 0));
-    // ab und zu eine Handbewegung beim Sprechen
-    gestik += ((spricht && Math.sin(zeit * .45) > .55 ? 1 : 0) - gestik) * Math.min(1, dt * 2.5);
-    T.armR.unten.rotation.x = -gestik * .35 + Math.sin(zeit * 3) * gestik * .05;
-    T.armR.unten.rotation.y = gestik * .25;
+    for (const [name, F] of Object.entries(FIGUREN)) {
+      const X = F.T, sprichtF = spricht && aktiv === name;
+      F.mund += (mundAuf(zeit + (name === "lena" ? 1.7 : 0), sprichtF) - F.mund) * Math.min(1, dt * 18);
+      X.kiefer.position.y = -.088 - F.mund * .01;
+      X.mundInnen.scale.y = .1 + F.mund * .55;
+      X.zaehne.visible = F.mund > .25;
+      const atmen = Math.sin(zeit * 1.6 + (name === "lena" ? 1.1 : 0)) * .006;
+      X.rumpf.scale.x = (name === "lena" ? .92 : 1) + atmen; X.schultern.forEach(k => k.position.y = 1.33 + atmen);
+      if (zeit > F.naechstes) { F.blinzelBis = zeit + .14; F.naechstes = zeit + 2.5 + Math.random() * 3; }
+      const zu = zeit < F.blinzelBis ? Math.sin((F.blinzelBis - zeit) / .14 * Math.PI) : 0;
+      X.lider.forEach(l => l.rotation.x = LID_OFFEN + (LID_ZU - LID_OFFEN) * zu);
+      // Blick: wer spricht, schaut in die Kamera (bei der Bildwand zur Wand); der andere ab und zu zum Kollegen
+      const anderer = FIGUREN[name === "thorsten" ? "lena" : "thorsten"].T.kopf;
+      let ziel = kam.art === "wand" ? wandMitte : kamera.position;
+      if (!sprichtF && spricht && Math.sin(zeit * .35 + (name === "lena" ? 2 : 0)) > -.2) ziel = anderer.getWorldPosition(new THREE.Vector3());
+      X.kopf.getWorldPosition(blick);
+      const richtung = ziel.clone().sub(blick);
+      const dreh = Math.atan2(richtung.x, richtung.z) - X.figur.rotation.y, neig = -Math.atan2(richtung.y, Math.hypot(richtung.x, richtung.z));
+      X.kopf.rotation.y += (THREE.MathUtils.clamp(dreh, -.7, .7) + (sprichtF ? Math.sin(zeit * 1.3) * .05 : 0) - X.kopf.rotation.y) * Math.min(1, dt * 3);
+      X.kopf.rotation.x += (THREE.MathUtils.clamp(neig, -.25, .25) + (sprichtF ? Math.sin(zeit * 2.2) * .03 : 0) - X.kopf.rotation.x) * Math.min(1, dt * 3);
+      X.augen.forEach(a => a.braue.position.y = .066 + (sprichtF ? Math.max(0, Math.sin(zeit * .9)) * .006 : 0));
+      F.gestik += ((sprichtF && Math.sin(zeit * .45) > .55 ? 1 : 0) - F.gestik) * Math.min(1, dt * 2.5);
+      X.armR.unten.rotation.x = -F.gestik * .35 + Math.sin(zeit * 3) * F.gestik * .05;
+      X.armR.unten.rotation.y = F.gestik * .25;
+    }
 
     globus.rotation.y += dt * .12;
     saeulen.forEach((s, i) => { s.material.opacity = .35 + .25 * Math.sin(zeit * .8 + i); });
@@ -409,6 +421,14 @@ export async function studioStarten(buehne, opt = {}) {
 
   return {
     einstellung, introStarten, abspannStarten, countdown,
+    // Wer spricht gerade? "thorsten" oder "lena" – bei der Nah-Einstellung schwenkt die Kamera mit
+    sprecher(wer) {
+      wer = wer === "lena" ? "lena" : "thorsten";
+      if (wer === aktiv) return;
+      aktiv = wer;
+      if (kam.art === "nah" || kam.art === "nahL") einstellung("nah");
+    },
+    get sprecherJetzt() { return aktiv; },
     get filmArt() { return film ? film.art : null; },
     akzent(farbe) { try { akzent.set(farbe); kante.color.set(farbe); licht.material.color.set(farbe); leiste.material.color.set(farbe); } catch {} },
     stopp() {

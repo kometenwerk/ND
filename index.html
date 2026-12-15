@@ -3387,13 +3387,19 @@ function segmenteBauen(format, id){
   // die stammen aus dem letzten Lauf. Nähme man hier die Uhr, hieße es nach
   // Mitternacht "Freitag", während die Aufnahme "Donnerstag" sagt - die App
   // fände dann keine Tondatei und stünde stumm da.
-  const datum = berlin(DATEN.stand ? new Date(DATEN.stand) : new Date(),
-    { weekday:"long", day:"numeric", month:"long" });
+  const standZeit = DATEN.stand ? new Date(DATEN.stand) : new Date();
+  // Genau so baut es auch ton.py (ansage_saetze): „Dienstag, dem 15. Dezember“ – gesprochen „dem fünfzehnten Dezember“
+  const datum = `${berlin(standZeit, { weekday:"long" })}, dem ${berlin(standZeit, { day:"numeric" })}. ${berlin(standZeit, { month:"long" })}`;
+  const stundeStand = stundeBerlin(standZeit);
+  const gruss = stundeStand < 11 ? "Guten Morgen" : stundeStand < 18 ? "Guten Tag" : "Guten Abend";
   const gesprochen = { "Heft in 100 Sekunden":"Heft in hundert Sekunden", "Wissen & Klima":"Wissen und Klima", "Wochenrückblick":"Der Wochenrückblick" };
   const sprecherin = stimmeName(format);
   const ansage = titel => {
-    const s = ["Herzlich willkommen beim Nachrichten-Heft.", `${gesprochen[titel] || titel} vom ${datum}.`];
-    if (sprecherin) s.push(`Es moderiert ${sprecherin}, eine KI-Figur mit Computerstimme.`);
+    const s = [`${gruss} und herzlich willkommen beim Nachrichten-Heft.`, `${gesprochen[titel] || titel} von ${datum}.`];
+    const st = DATEN?.ton?.stimmen || {};
+    // Genau dieselben Sätze wie in ton.py (ansage_saetze)
+    if (st.kollegin) s.push(`Es moderieren ${st.standard || "Thorsten"} und ${st.kollegin}, zwei KI-Figuren mit Computerstimmen.`);
+    else if (sprecherin) s.push(`Es moderiert ${sprecherin}, eine KI-Figur mit Computerstimme.`);
     return s;
   };
   const intro = titel => ({ typ:"intro", titel, stimme:sprecherin, saetze:ansage(titel) });
@@ -3537,13 +3543,19 @@ const PLAYER = { studio:null, studioLauf:0, segs:[], si:0, ti:0, spielt:false, s
 function deutscheStimmen(){
   return (speechSynthesis?.getVoices?.() || []).filter(v => /^de/i.test(v.lang));
 }
+// Ersatzstimme vom Gerät: passend zur Figur, die gerade spricht (Thorsten männlich, Lena weiblich)
+const MAENNLICH = /markus|yannick|hans|martin|stefan|conrad|killian|florian|jonas|ralf|daniel|viktor|bernd|klaus|male|mann/i;
+const WEIBLICH = /anna|helena|petra|katja|marlene|vicki|hedda|amala|sandy|shelley|flo|eddy|grandma|female|frau|gisela|louisa|seraphina|tanja/i;
 function stimmeWaehlen(){
   const v = deutscheStimmen();
   let gewuenscht = null;
   try { gewuenscht = localStorage.getItem("heft-stimme"); } catch {}
-  if (gewuenscht){ const t = v.find(x => x.name === gewuenscht); if (t) return t; }
+  if (gewuenscht && PLAYER.wer !== "lena"){ const t = v.find(x => x.name === gewuenscht); if (t) return t; }
+  const frau = PLAYER.wer === "lena";
   const punkte = x => {
     let p = 0;
+    if (frau ? WEIBLICH.test(x.name) : MAENNLICH.test(x.name)) p += 10;
+    if (frau ? MAENNLICH.test(x.name) : WEIBLICH.test(x.name)) p -= 10;
     if (/de[-_]DE/i.test(x.lang)) p += 3;
     if (/natural|neural|premium|enhanced|online|wavenet|studio/i.test(x.name)) p += 6;
     if (/google/i.test(x.name)) p += 4;
@@ -3710,7 +3722,7 @@ function nachweiseHTML(){
   if (!liste.length) return "";
   return `<div class="tf auf tf-nachweise"><div class="tf-kopf">Bildnachweise</div>
     <p>Fotos von Wikimedia Commons:</p><ul>${liste.slice(0, 14).map(x => `<li>${x}</li>`).join("")}</ul>
-    <p class="tf-klein">Moderator Thorsten ist eine KI-Figur, die Stimme eine Computerstimme.</p></div>`;
+    <p class="tf-klein">Thorsten und Lena sind KI-Figuren, ihre Stimmen Computerstimmen.</p></div>`;
 }
 function playerSchliessen(){
   stopp(); tickerStopp(); studioStoppen();
@@ -4147,6 +4159,9 @@ function losSprechen(){
   clearInterval(PLAYER.wache);
   let e = null;
   try { e = tonEintrag(s); } catch { e = null; }
+  // Zwei Sprecher: wer liest diesen Abschnitt? (steht an der Aufnahme; ohne Aufnahme Thorsten, beim Abschied Lena)
+  PLAYER.wer = e ? (e.g === "w" ? "lena" : "thorsten") : (s.typ === "outro" && DATEN?.ton?.stimmen?.kollegin ? "lena" : "thorsten");
+  try { PLAYER.studio?.sprecher?.(PLAYER.wer); } catch {}
   try {
     if (e && AUDIO) tonSprechen(s, e, lauf); else geraetSprechen(s, lauf);
   } catch (err) {

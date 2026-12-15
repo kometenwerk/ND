@@ -289,14 +289,25 @@
      "de_DE-thorsten-high",
      "de_DE-thorsten-medium"
     ],
-    "name": "Thorsten"
+    "name": "Thorsten",
+    "geschlecht": "m"
    },
    "einfach": {
     "modell": [
      "de_DE-thorsten-high",
      "de_DE-thorsten-medium"
     ],
-    "name": "Thorsten"
+    "name": "Thorsten",
+    "geschlecht": "m"
+   },
+   "kollegin": {
+    "modell": [
+     "de_DE-kerstin-low",
+     "de_DE-ramona-low",
+     "de_DE-eva_k-x_low"
+    ],
+    "name": "Lena",
+    "geschlecht": "w"
    }
   },
   "zuordnung": {
@@ -309,7 +320,7 @@
    "einfach"
   ],
   "tief": true,
-  "budgetSekunden": 1500,
+  "budgetSekunden": 2400,
   "maxLaufzeitSekunden": 660
  },
  "wetter": true,
