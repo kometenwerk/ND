@@ -36,7 +36,7 @@ jobs:
 
       - name: Neue Musik suchen
         run: |
-          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          if ! command -v ffmpeg >/dev/null; then sudo rm -f /etc/apt/sources.list.d/*microsoft* /etc/apt/sources.list.d/*azure* 2>/dev/null; sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg || sudo apt-get install -y -qq --fix-missing ffmpeg; fi
           python3 radio_musik.py
         env:
           JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
