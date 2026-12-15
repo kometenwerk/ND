@@ -12,6 +12,7 @@
 
 const THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
 import { thorstenBauen, LID_OFFEN, LID_ZU } from "./thorsten3d.js";
+import { figurLaden } from "./figur3d.js";
 
 // ------------------------------------------------------------ reine Mathematik
 
@@ -220,6 +221,27 @@ export async function studioStarten(buehne, opt = {}) {
   set.add(L.figur);
   const FIGUREN = { thorsten: { T, blinzelBis: 0, naechstes: 2.5, mund: 0, gestik: 0 }, lena: { T: L, blinzelBis: 0, naechstes: 4.1, mund: 0, gestik: 0 } };
   let aktiv = "thorsten";   // wer gerade spricht
+  const kopfVon = name => FIGUREN[name].R ? FIGUREN[name].R.kopf : FIGUREN[name].T.kopf;
+
+  // Realistische Figuren (figuren/*.glb) nachladen; bis dahin – oder wenn es nicht klappt – bleiben die gezeichneten
+  const figurenBereit = opt.gezeichnet ? Promise.resolve(false) : Promise.all(["thorsten", "lena"].map(n => figurLaden(THREE, n)))
+    .then(([rt, rl]) => {
+      for (const [name, R, alt] of [["thorsten", rt, thorsten], ["lena", rl, L.figur]]) {
+        R.figur.position.set(alt.position.x, 0, -.9);
+        R.figur.rotation.y = alt.rotation.y;
+        set.add(R.figur); set.remove(alt);
+        FIGUREN[name].R = R;
+      }
+      szene.updateMatrixWorld(true);
+      // Nah-Einstellungen auf die echten Köpfe ausrichten
+      for (const [art, name, dx] of [["nah", "thorsten", -.2], ["nahL", "lena", .2]]) {
+        const k = FIGUREN[name].R.kopf.getWorldPosition(new THREE.Vector3());
+        EINSTELLUNG[art] = { pos: [k.x + dx, k.y + .02, k.z + 1.55], ziel: [k.x, k.y - .1, k.z] };
+      }
+      if (kam.art === "nah" || kam.art === "nahL") kam.nach = EINSTELLUNG[kam.art];
+      return true;
+    })
+    .catch(e => { console.warn("Realistische Figuren nicht geladen:", e); return false; });
 
   // ---- Kameras
   const wandMitte = new THREE.Vector3(); wand.getWorldPosition(wandMitte);
@@ -386,25 +408,28 @@ export async function studioStarten(buehne, opt = {}) {
     for (const [name, F] of Object.entries(FIGUREN)) {
       const X = F.T, sprichtF = spricht && aktiv === name;
       F.mund += (mundAuf(zeit + (name === "lena" ? 1.7 : 0), sprichtF) - F.mund) * Math.min(1, dt * 18);
+      if (zeit > F.naechstes) { F.blinzelBis = zeit + .14; F.naechstes = zeit + 2.5 + Math.random() * 3; }
+      const zu = zeit < F.blinzelBis ? Math.sin((F.blinzelBis - zeit) / .14 * Math.PI) : 0;
+      F.gestik += ((sprichtF && Math.sin(zeit * .45) > .55 ? 1 : 0) - F.gestik) * Math.min(1, dt * 2.5);
+      // Blick: wer spricht, schaut in die Kamera (bei der Bildwand zur Wand); der andere ab und zu zum Kollegen
+      let ziel = kam.art === "wand" ? wandMitte : kamera.position;
+      if (!sprichtF && spricht && Math.sin(zeit * .35 + (name === "lena" ? 2 : 0)) > -.2) ziel = kopfVon(name === "thorsten" ? "lena" : "thorsten").getWorldPosition(new THREE.Vector3());
+      if (F.R) {
+        F.R.animiere({ zeit, dt, mund: F.mund, zu, blick: ziel, gestik: F.gestik, spricht: sprichtF, haltung: "tisch", phase: name === "lena" ? 1.1 : 0 });
+        continue;
+      }
       X.kiefer.position.y = -.088 - F.mund * .01;
       X.mundInnen.scale.y = .1 + F.mund * .55;
       X.zaehne.visible = F.mund > .25;
       const atmen = Math.sin(zeit * 1.6 + (name === "lena" ? 1.1 : 0)) * .006;
       X.rumpf.scale.x = (name === "lena" ? .92 : 1) + atmen; X.schultern.forEach(k => k.position.y = 1.33 + atmen);
-      if (zeit > F.naechstes) { F.blinzelBis = zeit + .14; F.naechstes = zeit + 2.5 + Math.random() * 3; }
-      const zu = zeit < F.blinzelBis ? Math.sin((F.blinzelBis - zeit) / .14 * Math.PI) : 0;
       X.lider.forEach(l => l.rotation.x = LID_OFFEN + (LID_ZU - LID_OFFEN) * zu);
-      // Blick: wer spricht, schaut in die Kamera (bei der Bildwand zur Wand); der andere ab und zu zum Kollegen
-      const anderer = FIGUREN[name === "thorsten" ? "lena" : "thorsten"].T.kopf;
-      let ziel = kam.art === "wand" ? wandMitte : kamera.position;
-      if (!sprichtF && spricht && Math.sin(zeit * .35 + (name === "lena" ? 2 : 0)) > -.2) ziel = anderer.getWorldPosition(new THREE.Vector3());
       X.kopf.getWorldPosition(blick);
       const richtung = ziel.clone().sub(blick);
       const dreh = Math.atan2(richtung.x, richtung.z) - X.figur.rotation.y, neig = -Math.atan2(richtung.y, Math.hypot(richtung.x, richtung.z));
       X.kopf.rotation.y += (THREE.MathUtils.clamp(dreh, -.7, .7) + (sprichtF ? Math.sin(zeit * 1.3) * .05 : 0) - X.kopf.rotation.y) * Math.min(1, dt * 3);
       X.kopf.rotation.x += (THREE.MathUtils.clamp(neig, -.25, .25) + (sprichtF ? Math.sin(zeit * 2.2) * .03 : 0) - X.kopf.rotation.x) * Math.min(1, dt * 3);
       X.augen.forEach(a => a.braue.position.y = .066 + (sprichtF ? Math.max(0, Math.sin(zeit * .9)) * .006 : 0));
-      F.gestik += ((sprichtF && Math.sin(zeit * .45) > .55 ? 1 : 0) - F.gestik) * Math.min(1, dt * 2.5);
       X.armR.unten.rotation.x = -F.gestik * .35 + Math.sin(zeit * 3) * F.gestik * .05;
       X.armR.unten.rotation.y = F.gestik * .25;
     }
@@ -420,7 +445,7 @@ export async function studioStarten(buehne, opt = {}) {
   requestAnimationFrame(bild_);
 
   return {
-    einstellung, introStarten, abspannStarten, countdown,
+    einstellung, introStarten, abspannStarten, countdown, figurenBereit,
     // Wer spricht gerade? "thorsten" oder "lena" – bei der Nah-Einstellung schwenkt die Kamera mit
     sprecher(wer) {
       wer = wer === "lena" ? "lena" : "thorsten";
