@@ -287,7 +287,7 @@
       <section class="block"><h2>So funktioniert das Radio</h2>
         <ul class="rl-info">
           <li><b>📰 Nachrichten, Wetter und 🚗 Verkehr</b> pünktlich zur vollen Stunde, kurz zur halben – dieselben geprüften Meldungen wie hier im Heft, Staus von den Autobahnen im Südwesten. Dringende Meldungen (z. B. Falschfahrer) sofort.</li>
-          <li><b>🎙️ Die Sendungen:</b> 6–10 Uhr Der Morgen mit Mia und Jonas · 10–15 Uhr Jonas am Mittag · 15–19 Uhr Mia und Jonas am Nachmittag · 19–22 Uhr Der Abend mit Mia · nachts OMNIVIA Nachtmusik.</li>
+          <li><b>🎙️ Die Sendungen:</b> 6–10 Uhr Der Morgen mit Mia und Jonas · 10–15 Uhr Jonas am Mittag · 15–19 Uhr Mia und Jonas am Nachmittag · 19–22 Uhr Der Abend mit Mia · nachts OMNIVIA Nachtmusik – auch nachts Nachrichten, Wetter und Verkehr zur vollen und halben Stunde.</li>
           <li><b>🧩 Rätsel der Stunde</b>, <b>💡 Warum eigentlich?</b>, <b>📅 Heute vor … Jahren</b>, <b>🤓 Schon gewusst?</b> und die <b>🚀 OMNIVIA-Ecke</b>.</li>
           <li><b>🎵 Musik am Stück</b> um 13, 17 und 20 Uhr.</li>
           <li>Alle hören dasselbe zur selben Zeit, wie bei einem echten Sender. Läuft rund um die Uhr, solange die App offen ist.</li>

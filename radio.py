@@ -15,7 +15,8 @@ So klingt es wie ein echter Sender:
   - Alles auf dieselbe Lautstärke; im Player sorgt zusätzlich ein „Sendersound-Regler“ für dichten Klang.
 
 Sendungen: 6–10 Der Morgen mit Mia und Jonas · 10–15 Jonas am Mittag · 15–19 Mia und Jonas am Nachmittag
-· 19–22 Der Abend mit Mia · 22–6 OMNIVIA Nachtmusik. Musik am Stück um 13, 17 und 20 Uhr.
+· 19–22 Der Abend mit Mia · 22–6 OMNIVIA Nachtmusik
+(nachts: volle Nachrichten mit Wetter und Verkehr, Kurznachrichten zur halben Stunde, ein ruhiges Wissensstück). Musik am Stück um 13, 17 und 20 Uhr.
 
 Felder im Plan: t Start (Unix-Sekunden), l Länge, d Datei, fi/fo Ein-/Ausblenden (s), o=1 Stimme über Musik (duckt),
 h Stunde, zu der der Teil gehört, wer (wer spricht – für die Anzeige).
@@ -922,7 +923,7 @@ class Planer:
             pass
         return lied
 
-    def musik_bis(self, ende, kennungen=("id1", "id3", "id5"), moderieren=True):
+    def musik_bis(self, ende, kennungen=("id1", "id3", "id5"), moderieren=True, trenner=True):
         rnd = random.Random(int(ende))
         while ende - self.ende > 45:
             rest = ende - self.ende
@@ -931,7 +932,7 @@ class Planer:
             wahl = rnd.random()
             ansage = None
             if vor and vor["art"] == "musik" and rest > 150:
-                if wahl < 0.3:
+                if wahl < 0.3 and trenner:
                     self.sound("trenner")
                 elif wahl < 0.48 and kennungen:
                     self.kennung(rnd.choice(kennungen))
@@ -945,7 +946,7 @@ class Planer:
         # kleine Lücke bis zum Punkt mit Kennung bzw. Trenner füllen
         if ende - self.ende > 8 and kennungen:
             self.kennung(rnd.choice(kennungen))
-        if ende - self.ende > 6:
+        if ende - self.ende > 6 and trenner:
             self.sound("trenner")
 
     def _ansage(self, vor, rnd):
@@ -970,12 +971,21 @@ class Planer:
         rnd = random.Random(int(start))
         self.show = sendung(h, self.st.sp.hat_mia)
 
-        if not self.show:   # Nacht: kurze Nachrichten, dann Musik
-            self.block(h, voll=False, mit_verkehr="nacht", ziel=start)
+        if not self.show:   # Nacht: Nachrichten wie am Tag, ein ruhiges Wissensstück, sonst Nachtmusik
+            self.block(h, voll=True, ziel=start)
             self.kennung("nacht")
-            self.musik_bis(start + 1800, kennungen=("nacht",), moderieren=False)
+            self.lied()
+            stunde_nr = int(start) // 3600
+            if h % 2 == 0 and self.wissen:
+                w = self.wissen[(stunde_nr // 2 + 3) % len(self.wissen)]
+                self.wort([("Sprecher", f"Warum eigentlich? {w['titel']}. {w['text']}")], "wissen", "Warum eigentlich: " + w["titel"], bett="wissen", vorne="wissen")
+            elif self.fakten:
+                f = self.fakten[(stunde_nr + 11) % len(self.fakten)]
+                self.wort([("Sprecher", f"Schon gewusst? {f}")], "fakt", "Schon gewusst?", bett="wissen", vorne="trenner")
+            self.musik_bis(start + 1800, kennungen=("nacht",), moderieren=False, trenner=False)
+            self.block(h, voll=False, ziel=start + 1800)
             self.kennung("nacht")
-            return self.musik_bis(ende, kennungen=("nacht",), moderieren=False)
+            return self.musik_bis(ende, kennungen=("nacht",), moderieren=False, trenner=False)
 
         duo = len(self.show["leute"]) > 1
         r = self.raetsel[(int(start) // 3600) % len(self.raetsel)] if self.raetsel else None
