@@ -1,0 +1,54 @@
+name: Video-Stimmen (einmalig)
+
+# Spricht ein paar Sätze für ein Video ein (Thorsten + Mia, Piper) und legt sie kurz in den Zweig tmp-video-stimmen.
+# Wird danach wieder gelöscht.
+
+on:
+  workflow_dispatch:
+    inputs:
+      saetze:
+        description: "JSON-Liste [{id, stimme, text}]"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  sprechen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Einsprechen
+        env:
+          SAETZE: ${{ github.event.inputs.saetze }}
+        run: |
+          python3 -m pip install --quiet piper-tts
+          mkdir -p aus stimmen
+          python3 - <<'PY'
+          import json, os, wave
+          from pathlib import Path
+          from piper import PiperVoice
+          from piper.config import SynthesisConfig
+          from piper.download_voices import download_voice
+          MODELL = {"thorsten": ("de_DE-thorsten-high", 1.0), "mia": ("de_DE-kerstin-low", 0.95)}
+          geladen = {}
+          for s in json.loads(os.environ["SAETZE"]):
+              m, tempo = MODELL[s["stimme"]]
+              if m not in geladen:
+                  download_voice(m, Path("stimmen"))
+                  geladen[m] = PiperVoice.load(Path("stimmen") / f"{m}.onnx")
+              v = geladen[m]
+              with wave.open(f"aus/{s['id']}.wav", "wb") as w:
+                  v.synthesize_wav(s["text"], w, SynthesisConfig(length_scale=tempo, normalize_audio=True))
+              print("✓", s["id"])
+          PY
+      - name: Ablegen
+        run: |
+          cd aus
+          git init -q -b tmp-video-stimmen
+          git config user.name "video-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Video-Stimmen"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-video-stimmen
