@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T12:36:55.927Z",
+ "stand": "2026-12-15T19:26:29.150Z",
  "gepusht": [
   "audi-gewinneinbruch-drittes-quartal",
   "un-artenschutzkonferenz-eriwan",
@@ -95,8 +95,8 @@
   "freihandelsabkommen-kanada-indien"
  ],
  "wetter": {
-  "stand": "2026-12-14T15:33:31.101Z",
-  "morgenTag": "Dienstag",
+  "stand": "2026-12-15T19:26:29.150Z",
+  "morgenTag": "Mittwoch",
   "orte": [
    {
     "name": "Hamburg",
@@ -104,105 +104,92 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 4,
-     "code": 61,
-     "gefuehlt": 2,
-     "wind": 5,
-     "windAus": 141,
-     "feuchte": 99,
-     "druck": 1017,
-     "niederschlag": 0.2,
+     "grad": 11,
+     "code": 3,
+     "gefuehlt": 8,
+     "wind": 16,
+     "windAus": 236,
+     "feuchte": 93,
+     "druck": 1020,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 71,
-     "max": 8,
-     "min": 1,
-     "regen": 100,
-     "menge": 11.7,
-     "wind": 10,
-     "windAus": 163,
+     "datum": "2026-12-15",
+     "code": 80,
+     "max": 11,
+     "min": 8,
+     "regen": 98,
+     "menge": 0.6,
+     "wind": 16,
+     "windAus": 244,
      "uv": 0.2,
      "auf": "08:29",
      "unter": "16:00"
     },
     "morgen": {
-     "datum": "2026-12-15",
+     "datum": "2026-12-16",
      "code": 61,
      "max": 10,
-     "min": 8,
-     "regen": 93,
-     "menge": 5.6,
-     "wind": 17,
-     "windAus": 244,
-     "uv": 0.1,
-     "auf": "08:29",
+     "min": 7,
+     "regen": 3,
+     "menge": 0.1,
+     "wind": 19,
+     "windAus": 222,
+     "uv": 0.9,
+     "auf": "08:30",
      "unter": "16:00"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 71,
-      "max": 8,
-      "min": 1,
-      "regen": 100,
-      "menge": 11.7,
-      "wind": 10,
-      "windAus": 163,
+      "datum": "2026-12-15",
+      "code": 80,
+      "max": 11,
+      "min": 8,
+      "regen": 98,
+      "menge": 0.6,
+      "wind": 16,
+      "windAus": 244,
       "uv": 0.2,
       "auf": "08:29",
       "unter": "16:00"
      },
      {
-      "datum": "2026-12-15",
+      "datum": "2026-12-16",
       "code": 61,
       "max": 10,
-      "min": 8,
-      "regen": 93,
-      "menge": 5.6,
-      "wind": 17,
-      "windAus": 244,
-      "uv": 0.1,
-      "auf": "08:29",
-      "unter": "16:00"
-     },
-     {
-      "datum": "2026-12-16",
-      "code": 3,
-      "max": 10,
       "min": 7,
-      "regen": 5,
-      "menge": 0,
-      "wind": 20,
-      "windAus": 219,
-      "uv": 0.6,
+      "regen": 3,
+      "menge": 0.1,
+      "wind": 19,
+      "windAus": 222,
+      "uv": 0.9,
       "auf": "08:30",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-17",
-      "code": 61,
+      "code": 80,
       "max": 7,
-      "min": 5,
-      "regen": 40,
-      "menge": 3.5,
-      "wind": 15,
-      "windAus": 211,
-      "uv": 0.3,
+      "min": 6,
+      "regen": 20,
+      "menge": 0.6,
+      "wind": 17,
+      "windAus": 217,
+      "uv": 0.7,
       "auf": "08:31",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
-      "max": 7,
-      "min": 4,
-      "regen": 18,
-      "menge": 0.3,
-      "wind": 13,
-      "windAus": 129,
-      "uv": 0.5,
+      "code": 61,
+      "max": 8,
+      "min": 6,
+      "regen": 20,
+      "menge": 0.6,
+      "wind": 12,
+      "windAus": 134,
+      "uv": 0.8,
       "auf": "08:32",
       "unter": "16:00"
      },
@@ -210,173 +197,186 @@
       "datum": "2026-12-19",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 23,
-      "menge": 1.4,
-      "wind": 13,
-      "windAus": 144,
-      "uv": 0.4,
+      "min": 6,
+      "regen": 33,
+      "menge": 0.6,
+      "wind": 12,
+      "windAus": 140,
+      "uv": 0.9,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-20",
-      "code": 3,
-      "max": 8,
+      "code": 45,
+      "max": 7,
       "min": 5,
       "regen": 23,
-      "menge": 0.4,
-      "wind": 11,
-      "windAus": 144,
-      "uv": 0.5,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 115,
+      "uv": 0.6,
       "auf": "08:33",
+      "unter": "16:01"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 61,
+      "max": 6,
+      "min": 4,
+      "regen": 37,
+      "menge": 2.7,
+      "wind": 10,
+      "windAus": 256,
+      "uv": 0.1,
+      "auf": "08:34",
       "unter": "16:01"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "20:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
+      "grad": 11,
+      "code": 80,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 80,
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 98
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "02:00",
       "grad": 9,
-      "code": 61,
-      "regen": 83
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "03:00",
       "grad": 9,
-      "code": 61,
-      "regen": 85
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 9,
-      "code": 61,
-      "regen": 80
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 9,
-      "code": 61,
-      "regen": 80
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "06:00",
       "grad": 9,
       "code": 61,
-      "regen": 75
+      "regen": 0
      },
      {
       "zeit": "07:00",
       "grad": 9,
-      "code": 53,
-      "regen": 63
+      "code": 51,
+      "regen": 0
      },
      {
       "zeit": "08:00",
       "grad": 9,
-      "code": 61,
-      "regen": 43
+      "code": 53,
+      "regen": 0
      },
      {
       "zeit": "09:00",
       "grad": 9,
-      "code": 61,
-      "regen": 28
+      "code": 51,
+      "regen": 3
      },
      {
       "zeit": "10:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 20
+      "grad": 9,
+      "code": 51,
+      "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 15
+      "grad": 9,
+      "code": 51,
+      "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 10,
+      "grad": 9,
       "code": 61,
-      "regen": 15
+      "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 10,
+      "grad": 9,
       "code": 61,
-      "regen": 13
+      "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 10,
+      "grad": 9,
       "code": 61,
-      "regen": 18
+      "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 10,
+      "grad": 9,
       "code": 61,
-      "regen": 18
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -386,92 +386,79 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 1,
+     "grad": 10,
      "code": 61,
-     "gefuehlt": -2,
-     "wind": 5,
-     "windAus": 141,
-     "feuchte": 96,
-     "druck": 1018,
-     "niederschlag": 0.1,
+     "gefuehlt": 8,
+     "wind": 12,
+     "windAus": 250,
+     "feuchte": 93,
+     "druck": 1020,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 71,
-     "max": 2,
-     "min": -1,
+     "datum": "2026-12-15",
+     "code": 61,
+     "max": 11,
+     "min": 2,
      "regen": 100,
-     "menge": 2.7,
-     "wind": 11,
-     "windAus": 247,
-     "uv": 1,
-     "auf": "08:09",
+     "menge": 5,
+     "wind": 13,
+     "windAus": 236,
+     "uv": 0.1,
+     "auf": "08:10",
      "unter": "15:52"
     },
     "morgen": {
-     "datum": "2026-12-15",
+     "datum": "2026-12-16",
      "code": 61,
      "max": 10,
-     "min": 2,
-     "regen": 100,
-     "menge": 10.2,
-     "wind": 12,
-     "windAus": 240,
-     "uv": 0.2,
-     "auf": "08:10",
+     "min": 5,
+     "regen": 3,
+     "menge": 0,
+     "wind": 15,
+     "windAus": 220,
+     "uv": 1,
+     "auf": "08:11",
      "unter": "15:52"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 71,
-      "max": 2,
-      "min": -1,
-      "regen": 100,
-      "menge": 2.7,
-      "wind": 11,
-      "windAus": 247,
-      "uv": 1,
-      "auf": "08:09",
-      "unter": "15:52"
-     },
-     {
       "datum": "2026-12-15",
       "code": 61,
-      "max": 10,
+      "max": 11,
       "min": 2,
       "regen": 100,
-      "menge": 10.2,
-      "wind": 12,
-      "windAus": 240,
-      "uv": 0.2,
+      "menge": 5,
+      "wind": 13,
+      "windAus": 236,
+      "uv": 0.1,
       "auf": "08:10",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-16",
-      "code": 3,
-      "max": 9,
-      "min": 4,
-      "regen": 8,
+      "code": 61,
+      "max": 10,
+      "min": 5,
+      "regen": 3,
       "menge": 0,
-      "wind": 12,
-      "windAus": 211,
-      "uv": 0.8,
+      "wind": 15,
+      "windAus": 220,
+      "uv": 1,
       "auf": "08:11",
       "unter": "15:52"
      },
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 7,
-      "min": 3,
-      "regen": 13,
+      "max": 9,
+      "min": 4,
+      "regen": 5,
       "menge": 0,
-      "wind": 11,
-      "windAus": 202,
-      "uv": 0.9,
+      "wind": 12,
+      "windAus": 199,
+      "uv": 1,
       "auf": "08:12",
       "unter": "15:52"
      },
@@ -479,186 +466,199 @@
       "datum": "2026-12-18",
       "code": 3,
       "max": 5,
-      "min": 3,
-      "regen": 10,
-      "menge": 0,
-      "wind": 11,
-      "windAus": 123,
-      "uv": 0.9,
+      "min": 2,
+      "regen": 8,
+      "menge": 0.4,
+      "wind": 10,
+      "windAus": 135,
+      "uv": 0.7,
       "auf": "08:12",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
+      "code": 45,
       "max": 7,
       "min": 3,
-      "regen": 13,
-      "menge": 0,
+      "regen": 19,
+      "menge": 0.2,
       "wind": 10,
       "windAus": 146,
-      "uv": 0.7,
+      "uv": 0.8,
       "auf": "08:13",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-20",
-      "code": 45,
-      "max": 8,
-      "min": 4,
+      "code": 61,
+      "max": 7,
+      "min": 3,
       "regen": 18,
-      "menge": 0.9,
-      "wind": 9,
-      "windAus": 119,
-      "uv": 0.9,
+      "menge": 0.8,
+      "wind": 7,
+      "windAus": 103,
+      "uv": 1,
       "auf": "08:14",
       "unter": "15:53"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 80,
+      "max": 6,
+      "min": 3,
+      "regen": 30,
+      "menge": 6.3,
+      "wind": 9,
+      "windAus": 248,
+      "uv": 0.4,
+      "auf": "08:14",
+      "unter": "15:54"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 1,
-      "code": 71,
-      "regen": 15
-     },
-     {
-      "zeit": "17:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "18:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "19:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 88
-     },
-     {
       "zeit": "20:00",
-      "grad": 1,
+      "grad": 10,
       "code": 61,
-      "regen": 95
+      "regen": 58
      },
      {
       "zeit": "21:00",
-      "grad": 1,
+      "grad": 10,
       "code": 61,
-      "regen": 100
+      "regen": 25
      },
      {
       "zeit": "22:00",
-      "grad": 2,
+      "grad": 10,
       "code": 61,
-      "regen": 100
+      "regen": 8
      },
      {
       "zeit": "23:00",
-      "grad": 2,
+      "grad": 11,
       "code": 61,
-      "regen": 93
+      "regen": 3
      },
      {
       "zeit": "00:00",
-      "grad": 2,
+      "grad": 10,
       "code": 61,
-      "regen": 100
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "02:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 98
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 95
+      "grad": 8,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 8,
-      "code": 61,
-      "regen": 78
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 60
+      "grad": 8,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 9,
-      "code": 51,
-      "regen": 48
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 9,
-      "code": 61,
-      "regen": 35
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 9,
-      "code": 61,
-      "regen": 25
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
      }
     ]
    },
@@ -668,66 +668,53 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 6,
-     "code": 61,
-     "gefuehlt": 4,
-     "wind": 5,
-     "windAus": 250,
-     "feuchte": 96,
-     "druck": 1008,
-     "niederschlag": 0.1,
+     "grad": 10,
+     "code": 3,
+     "gefuehlt": 8,
+     "wind": 12,
+     "windAus": 230,
+     "feuchte": 87,
+     "druck": 1012,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 61,
-     "max": 6,
-     "min": 2,
-     "regen": 100,
-     "menge": 6.5,
-     "wind": 15,
-     "windAus": 274,
-     "uv": 0.2,
-     "auf": "08:07",
-     "unter": "16:02"
-    },
-    "morgen": {
      "datum": "2026-12-15",
      "code": 61,
      "max": 10,
-     "min": 6,
+     "min": 7,
      "regen": 100,
-     "menge": 5.1,
+     "menge": 2.8,
      "wind": 13,
-     "windAus": 235,
-     "uv": 0.2,
+     "windAus": 233,
+     "uv": 0.1,
      "auf": "08:08",
+     "unter": "16:02"
+    },
+    "morgen": {
+     "datum": "2026-12-16",
+     "code": 3,
+     "max": 10,
+     "min": 5,
+     "regen": 0,
+     "menge": 0,
+     "wind": 14,
+     "windAus": 209,
+     "uv": 0.6,
+     "auf": "08:09",
      "unter": "16:02"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 61,
-      "max": 6,
-      "min": 2,
-      "regen": 100,
-      "menge": 6.5,
-      "wind": 15,
-      "windAus": 274,
-      "uv": 0.2,
-      "auf": "08:07",
-      "unter": "16:02"
-     },
-     {
       "datum": "2026-12-15",
       "code": 61,
       "max": 10,
-      "min": 6,
+      "min": 7,
       "regen": 100,
-      "menge": 5.1,
+      "menge": 2.8,
       "wind": 13,
-      "windAus": 235,
-      "uv": 0.2,
+      "windAus": 233,
+      "uv": 0.1,
       "auf": "08:08",
       "unter": "16:02"
      },
@@ -735,12 +722,12 @@
       "datum": "2026-12-16",
       "code": 3,
       "max": 10,
-      "min": 4,
+      "min": 5,
       "regen": 0,
       "menge": 0,
-      "wind": 10,
-      "windAus": 206,
-      "uv": 0.7,
+      "wind": 14,
+      "windAus": 209,
+      "uv": 0.6,
       "auf": "08:09",
       "unter": "16:02"
      },
@@ -748,199 +735,212 @@
       "datum": "2026-12-17",
       "code": 3,
       "max": 9,
-      "min": 3,
+      "min": 4,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 188,
-      "uv": 0.9,
+      "wind": 12,
+      "windAus": 196,
+      "uv": 1.2,
       "auf": "08:10",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
-      "max": 8,
+      "code": 61,
+      "max": 7,
       "min": 4,
-      "regen": 5,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 131,
-      "uv": 1.1,
+      "regen": 8,
+      "menge": 0.3,
+      "wind": 10,
+      "windAus": 154,
+      "uv": 0.9,
       "auf": "08:10",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
-      "max": 8,
-      "min": 4,
-      "regen": 5,
-      "menge": 0.6,
-      "wind": 9,
-      "windAus": 165,
-      "uv": 0.7,
+      "code": 3,
+      "max": 7,
+      "min": 5,
+      "regen": 13,
+      "menge": 0.3,
+      "wind": 7,
+      "windAus": 158,
+      "uv": 1,
       "auf": "08:11",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-20",
-      "code": 45,
+      "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 17,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 129,
-      "uv": 0.9,
+      "min": 5,
+      "regen": 20,
+      "menge": 1.4,
+      "wind": 7,
+      "windAus": 106,
+      "uv": 1.1,
       "auf": "08:12",
       "unter": "16:03"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 61,
+      "max": 7,
+      "min": 5,
+      "regen": 23,
+      "menge": 5.5,
+      "wind": 13,
+      "windAus": 241,
+      "uv": 0.3,
+      "auf": "08:12",
+      "unter": "16:04"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "20:00",
-      "grad": 6,
+      "grad": 10,
       "code": 61,
-      "regen": 100
+      "regen": 3
      },
      {
       "zeit": "21:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "grad": 8,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "grad": 8,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 8,
-      "code": 61,
-      "regen": 85
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 70
+      "grad": 7,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 70
+      "grad": 6,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 60
+      "grad": 6,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 38
+      "grad": 6,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 33
+      "grad": 6,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 23
+      "grad": 7,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 9,
-      "code": 3,
-      "regen": 18
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 15
+      "grad": 9,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 10,
-      "code": 3,
-      "regen": 18
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 10,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
       "code": 3,
-      "regen": 18
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 1,
+      "regen": 0
      }
     ]
    },
@@ -950,65 +950,52 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 9,
-     "code": 51,
-     "gefuehlt": 6,
+     "grad": 10,
+     "code": 3,
+     "gefuehlt": 8,
      "wind": 10,
-     "windAus": 227,
-     "feuchte": 91,
-     "druck": 1015,
-     "niederschlag": 0.1,
+     "windAus": 181,
+     "feuchte": 77,
+     "druck": 1019,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 55,
-     "max": 10,
-     "min": 7,
-     "regen": 100,
-     "menge": 4.6,
-     "wind": 15,
-     "windAus": 247,
-     "uv": 0.3,
-     "auf": "08:27",
-     "unter": "16:25"
-    },
-    "morgen": {
      "datum": "2026-12-15",
      "code": 3,
      "max": 12,
-     "min": 8,
-     "regen": 4,
+     "min": 10,
+     "regen": 19,
      "menge": 0,
-     "wind": 15,
-     "windAus": 218,
+     "wind": 14,
+     "windAus": 225,
      "uv": 1.2,
      "auf": "08:28",
      "unter": "16:26"
     },
+    "morgen": {
+     "datum": "2026-12-16",
+     "code": 3,
+     "max": 11,
+     "min": 7,
+     "regen": 0,
+     "menge": 0,
+     "wind": 17,
+     "windAus": 171,
+     "uv": 1.2,
+     "auf": "08:29",
+     "unter": "16:26"
+    },
     "tage": [
-     {
-      "datum": "2026-12-14",
-      "code": 55,
-      "max": 10,
-      "min": 7,
-      "regen": 100,
-      "menge": 4.6,
-      "wind": 15,
-      "windAus": 247,
-      "uv": 0.3,
-      "auf": "08:27",
-      "unter": "16:25"
-     },
      {
       "datum": "2026-12-15",
       "code": 3,
       "max": 12,
-      "min": 8,
-      "regen": 4,
+      "min": 10,
+      "regen": 19,
       "menge": 0,
-      "wind": 15,
-      "windAus": 218,
+      "wind": 14,
+      "windAus": 225,
       "uv": 1.2,
       "auf": "08:28",
       "unter": "16:26"
@@ -1017,51 +1004,51 @@
       "datum": "2026-12-16",
       "code": 3,
       "max": 11,
-      "min": 5,
+      "min": 7,
       "regen": 0,
       "menge": 0,
       "wind": 17,
-      "windAus": 172,
+      "windAus": 171,
       "uv": 1.2,
       "auf": "08:29",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-17",
-      "code": 51,
+      "code": 3,
       "max": 9,
-      "min": 4,
-      "regen": 16,
-      "menge": 0.3,
+      "min": 6,
+      "regen": 24,
+      "menge": 0,
       "wind": 17,
-      "windAus": 151,
-      "uv": 0.3,
+      "windAus": 158,
+      "uv": 0.7,
       "auf": "08:29",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
-      "max": 8,
+      "code": 51,
+      "max": 10,
       "min": 6,
-      "regen": 26,
-      "menge": 0,
+      "regen": 21,
+      "menge": 2.1,
       "wind": 16,
-      "windAus": 137,
-      "uv": 0.2,
+      "windAus": 134,
+      "uv": 0.8,
       "auf": "08:30",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-19",
-      "code": 53,
-      "max": 9,
+      "code": 3,
+      "max": 10,
       "min": 7,
-      "regen": 59,
-      "menge": 2.7,
-      "wind": 22,
-      "windAus": 170,
-      "uv": 0.3,
+      "regen": 41,
+      "menge": 0,
+      "wind": 19,
+      "windAus": 161,
+      "uv": 0.7,
       "auf": "08:31",
       "unter": "16:27"
      },
@@ -1069,52 +1056,41 @@
       "datum": "2026-12-20",
       "code": 51,
       "max": 10,
-      "min": 5,
-      "regen": 42,
+      "min": 6,
+      "regen": 18,
       "menge": 0.3,
-      "wind": 21,
-      "windAus": 144,
-      "uv": 0.5,
+      "wind": 16,
+      "windAus": 134,
+      "uv": 0.4,
       "auf": "08:31",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 51,
+      "max": 7,
+      "min": 5,
+      "regen": 48,
+      "menge": 1.9,
+      "wind": 11,
+      "windAus": 302,
+      "uv": 0.4,
+      "auf": "08:32",
       "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 98
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 95
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 82
-     },
-     {
       "zeit": "20:00",
-      "grad": 9,
-      "code": 55,
-      "regen": 56
+      "grad": 10,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
-      "regen": 23
+      "regen": 0
      },
      {
       "zeit": "22:00",
@@ -1136,39 +1112,39 @@
      },
      {
       "zeit": "01:00",
-      "grad": 10,
+      "grad": 9,
       "code": 3,
-      "regen": 4
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 10,
+      "grad": 9,
       "code": 3,
-      "regen": 4
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 10,
+      "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 10,
       "code": 3,
-      "regen": 2
+      "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 10,
       "code": 3,
-      "regen": 1
+      "regen": 0
      },
      {
       "zeit": "06:00",
       "grad": 10,
       "code": 3,
-      "regen": 1
+      "regen": 0
      },
      {
       "zeit": "07:00",
@@ -1196,7 +1172,7 @@
      },
      {
       "zeit": "11:00",
-      "grad": 11,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
@@ -1208,19 +1184,43 @@
      },
      {
       "zeit": "13:00",
-      "grad": 12,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 12,
+      "grad": 11,
       "code": 3,
       "regen": 0
      },
      {
+      "zeit": "14:00",
+      "grad": 11,
+      "code": 0,
+      "regen": 0
+     },
+     {
       "zeit": "15:00",
-      "grad": 12,
+      "grad": 11,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 11,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 10,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 9,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
       "code": 3,
       "regen": 0
      }
@@ -1232,78 +1232,65 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 8,
-     "code": 61,
-     "gefuehlt": 6,
-     "wind": 10,
-     "windAus": 224,
+     "grad": 9,
+     "code": 3,
+     "gefuehlt": 8,
+     "wind": 6,
+     "windAus": 204,
      "feuchte": 85,
-     "druck": 1011,
-     "niederschlag": 0.1,
+     "druck": 1015,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 61,
-     "max": 9,
-     "min": 7,
-     "regen": 85,
-     "menge": 3.5,
-     "wind": 13,
-     "windAus": 226,
-     "uv": 0.5,
-     "auf": "08:16",
-     "unter": "16:22"
-    },
-    "morgen": {
      "datum": "2026-12-15",
      "code": 61,
      "max": 10,
-     "min": 7,
-     "regen": 20,
-     "menge": 0.7,
+     "min": 8,
+     "regen": 15,
+     "menge": 0.2,
      "wind": 11,
-     "windAus": 215,
-     "uv": 1.3,
+     "windAus": 213,
+     "uv": 1.2,
      "auf": "08:17",
+     "unter": "16:23"
+    },
+    "morgen": {
+     "datum": "2026-12-16",
+     "code": 3,
+     "max": 9,
+     "min": 5,
+     "regen": 0,
+     "menge": 0,
+     "wind": 9,
+     "windAus": 209,
+     "uv": 1.3,
+     "auf": "08:18",
      "unter": "16:23"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 85,
-      "menge": 3.5,
-      "wind": 13,
-      "windAus": 226,
-      "uv": 0.5,
-      "auf": "08:16",
-      "unter": "16:22"
-     },
-     {
       "datum": "2026-12-15",
       "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 20,
-      "menge": 0.7,
+      "min": 8,
+      "regen": 15,
+      "menge": 0.2,
       "wind": 11,
-      "windAus": 215,
-      "uv": 1.3,
+      "windAus": 213,
+      "uv": 1.2,
       "auf": "08:17",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 8,
+      "max": 9,
       "min": 5,
       "regen": 0,
       "menge": 0,
       "wind": 9,
-      "windAus": 210,
+      "windAus": 209,
       "uv": 1.3,
       "auf": "08:18",
       "unter": "16:23"
@@ -1311,126 +1298,115 @@
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 7,
-      "min": 5,
-      "regen": 5,
+      "max": 8,
+      "min": 4,
+      "regen": 7,
       "menge": 0,
-      "wind": 8,
+      "wind": 9,
       "windAus": 210,
-      "uv": 0.6,
+      "uv": 0.8,
       "auf": "08:18",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
-      "max": 9,
+      "code": 61,
+      "max": 7,
       "min": 5,
-      "regen": 35,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 86,
-      "uv": 0.6,
+      "regen": 20,
+      "menge": 1.2,
+      "wind": 6,
+      "windAus": 87,
+      "uv": 0.9,
       "auf": "08:19",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-19",
-      "code": 80,
-      "max": 8,
-      "min": 5,
-      "regen": 42,
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "regen": 50,
       "menge": 3.6,
-      "wind": 8,
-      "windAus": 154,
-      "uv": 0.6,
+      "wind": 7,
+      "windAus": 148,
+      "uv": 1.1,
       "auf": "08:20",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-20",
       "code": 61,
-      "max": 8,
-      "min": 7,
-      "regen": 43,
-      "menge": 4,
-      "wind": 6,
-      "windAus": 120,
-      "uv": 0.9,
+      "max": 9,
+      "min": 6,
+      "regen": 27,
+      "menge": 3.1,
+      "wind": 5,
+      "windAus": 6,
+      "uv": 1,
       "auf": "08:20",
       "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 61,
+      "max": 8,
+      "min": 6,
+      "regen": 33,
+      "menge": 2.2,
+      "wind": 8,
+      "windAus": 220,
+      "uv": 0.6,
+      "auf": "08:21",
+      "unter": "16:25"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 23
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 43
-     },
-     {
       "zeit": "20:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 73
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 58
+      "grad": 9,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 20
+      "grad": 9,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 3
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
@@ -1443,67 +1419,91 @@
      {
       "zeit": "05:00",
       "grad": 7,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 7,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 6,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 8,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 8,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 8,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 7,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 9,
-      "code": 2,
+      "grad": 8,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 10,
-      "code": 2,
+      "grad": 8,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 10,
-      "code": 3,
+      "grad": 8,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 10,
+      "grad": 8,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 2,
       "regen": 0
      }
     ]
@@ -1514,78 +1514,65 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 8,
-     "code": 3,
-     "gefuehlt": 5,
-     "wind": 10,
-     "windAus": 246,
-     "feuchte": 67,
-     "druck": 995,
+     "grad": 9,
+     "code": 2,
+     "gefuehlt": 7,
+     "wind": 2,
+     "windAus": 180,
+     "feuchte": 77,
+     "druck": 998,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
-     "code": 61,
-     "max": 9,
-     "min": 7,
-     "regen": 35,
-     "menge": 0,
-     "wind": 12,
-     "windAus": 237,
-     "uv": 1.1,
-     "auf": "08:08",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-15",
-     "code": 61,
-     "max": 11,
+     "code": 3,
+     "max": 12,
      "min": 6,
      "regen": 10,
      "menge": 0,
      "wind": 10,
-     "windAus": 205,
-     "uv": 1.4,
+     "windAus": 209,
+     "uv": 1.2,
      "auf": "08:09",
+     "unter": "16:27"
+    },
+    "morgen": {
+     "datum": "2026-12-16",
+     "code": 45,
+     "max": 9,
+     "min": 3,
+     "regen": 0,
+     "menge": 0,
+     "wind": 6,
+     "windAus": 183,
+     "uv": 1.4,
+     "auf": "08:10",
      "unter": "16:27"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 35,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 237,
-      "uv": 1.1,
-      "auf": "08:08",
-      "unter": "16:26"
-     },
-     {
       "datum": "2026-12-15",
-      "code": 61,
-      "max": 11,
+      "code": 3,
+      "max": 12,
       "min": 6,
       "regen": 10,
       "menge": 0,
       "wind": 10,
-      "windAus": 205,
-      "uv": 1.4,
+      "windAus": 209,
+      "uv": 1.2,
       "auf": "08:09",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-16",
       "code": 45,
-      "max": 8,
-      "min": 4,
+      "max": 9,
+      "min": 3,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 174,
+      "wind": 6,
+      "windAus": 183,
       "uv": 1.4,
       "auf": "08:10",
       "unter": "16:27"
@@ -1593,199 +1580,212 @@
      {
       "datum": "2026-12-17",
       "code": 3,
-      "max": 11,
-      "min": 5,
-      "regen": 3,
+      "max": 12,
+      "min": 6,
+      "regen": 0,
       "menge": 0,
-      "wind": 8,
-      "windAus": 186,
-      "uv": 1.1,
+      "wind": 9,
+      "windAus": 187,
+      "uv": 1.3,
       "auf": "08:10",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-18",
-      "code": 3,
-      "max": 9,
-      "min": 4,
-      "regen": 16,
-      "menge": 0,
+      "code": 61,
+      "max": 8,
+      "min": 5,
+      "regen": 11,
+      "menge": 0.3,
       "wind": 4,
-      "windAus": 158,
+      "windAus": 160,
       "uv": 0.9,
       "auf": "08:11",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-19",
-      "code": 80,
-      "max": 9,
-      "min": 3,
-      "regen": 20,
-      "menge": 0.6,
-      "wind": 7,
-      "windAus": 186,
-      "uv": 0.8,
+      "code": 61,
+      "max": 10,
+      "min": 4,
+      "regen": 21,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 169,
+      "uv": 1.1,
       "auf": "08:12",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-20",
-      "code": 80,
-      "max": 8,
-      "min": 6,
-      "regen": 30,
-      "menge": 3,
-      "wind": 5,
-      "windAus": 205,
-      "uv": 0.5,
+      "code": 61,
+      "max": 7,
+      "min": 5,
+      "regen": 31,
+      "menge": 3.9,
+      "wind": 4,
+      "windAus": 194,
+      "uv": 1,
       "auf": "08:12",
       "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 3,
+      "max": 9,
+      "min": 4,
+      "regen": 40,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 210,
+      "uv": 0.5,
+      "auf": "08:13",
+      "unter": "16:29"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
       "zeit": "20:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 5
+      "grad": 9,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 15
+      "grad": 9,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 8,
-      "code": 3,
-      "regen": 35
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": 8,
-      "code": 61,
-      "regen": 30
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 10
+      "grad": 6,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 5
+      "grad": 5,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 8,
-      "code": 61,
+      "grad": 5,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 5,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 4,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 3,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 4,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 9,
-      "code": 3,
+      "grad": 5,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 10,
-      "code": 3,
+      "grad": 7,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 10,
-      "code": 3,
+      "grad": 8,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 11,
-      "code": 3,
+      "grad": 9,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 11,
-      "code": 3,
+      "grad": 9,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 6,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 6,
+      "code": 0,
       "regen": 0
      }
     ]
@@ -1796,65 +1796,52 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 6,
-     "code": 61,
+     "grad": 4,
+     "code": 1,
      "gefuehlt": 2,
-     "wind": 15,
-     "windAus": 258,
-     "feuchte": 82,
-     "druck": 963,
-     "niederschlag": 0.1,
+     "wind": 3,
+     "windAus": 148,
+     "feuchte": 88,
+     "druck": 966,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-14",
+     "datum": "2026-12-15",
      "code": 61,
-     "max": 6,
-     "min": 5,
+     "max": 10,
+     "min": 3,
      "regen": 100,
-     "menge": 4.9,
-     "wind": 18,
-     "windAus": 266,
-     "uv": 0.5,
-     "auf": "07:56",
+     "menge": 1.4,
+     "wind": 16,
+     "windAus": 246,
+     "uv": 1.4,
+     "auf": "07:57",
      "unter": "16:20"
     },
     "morgen": {
-     "datum": "2026-12-15",
-     "code": 61,
-     "max": 9,
-     "min": 3,
-     "regen": 93,
-     "menge": 1.9,
-     "wind": 14,
-     "windAus": 247,
+     "datum": "2026-12-16",
+     "code": 45,
+     "max": 10,
+     "min": 1,
+     "regen": 0,
+     "menge": 0,
+     "wind": 4,
+     "windAus": 172,
      "uv": 1.4,
      "auf": "07:57",
      "unter": "16:20"
     },
     "tage": [
      {
-      "datum": "2026-12-14",
-      "code": 61,
-      "max": 6,
-      "min": 5,
-      "regen": 100,
-      "menge": 4.9,
-      "wind": 18,
-      "windAus": 266,
-      "uv": 0.5,
-      "auf": "07:56",
-      "unter": "16:20"
-     },
-     {
       "datum": "2026-12-15",
       "code": 61,
-      "max": 9,
+      "max": 10,
       "min": 3,
-      "regen": 93,
-      "menge": 1.9,
-      "wind": 14,
-      "windAus": 247,
+      "regen": 100,
+      "menge": 1.4,
+      "wind": 16,
+      "windAus": 246,
       "uv": 1.4,
       "auf": "07:57",
       "unter": "16:20"
@@ -1862,25 +1849,25 @@
      {
       "datum": "2026-12-16",
       "code": 45,
-      "max": 5,
-      "min": 2,
+      "max": 10,
+      "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 145,
+      "wind": 4,
+      "windAus": 172,
       "uv": 1.4,
       "auf": "07:57",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-17",
-      "code": 45,
-      "max": 7,
+      "code": 3,
+      "max": 9,
       "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 171,
+      "wind": 4,
+      "windAus": 161,
       "uv": 1.2,
       "auf": "07:58",
       "unter": "16:20"
@@ -1888,200 +1875,213 @@
      {
       "datum": "2026-12-18",
       "code": 3,
-      "max": 7,
-      "min": 2,
+      "max": 10,
+      "min": 1,
       "regen": 0,
       "menge": 0,
-      "wind": 6,
-      "windAus": 104,
-      "uv": 1.2,
+      "wind": 7,
+      "windAus": 78,
+      "uv": 0.9,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-19",
       "code": 3,
-      "max": 7,
+      "max": 6,
       "min": 2,
-      "regen": 8,
+      "regen": 5,
       "menge": 0,
       "wind": 6,
-      "windAus": 291,
-      "uv": 1.1,
+      "windAus": 222,
+      "uv": 1.4,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-20",
-      "code": 3,
-      "max": 8,
+      "code": 80,
+      "max": 4,
       "min": 2,
-      "regen": 52,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 245,
-      "uv": 0.4,
+      "regen": 50,
+      "menge": 2.2,
+      "wind": 13,
+      "windAus": 267,
+      "uv": 1.1,
       "auf": "08:00",
       "unter": "16:21"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 45,
+      "max": 7,
+      "min": 0,
+      "regen": 54,
+      "menge": 0.2,
+      "wind": 10,
+      "windAus": 221,
+      "uv": 0.4,
+      "auf": "08:01",
+      "unter": "16:22"
      }
     ],
     "stunden": [
      {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 95
-     },
-     {
       "zeit": "20:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 95
+      "grad": 4,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 80
+      "grad": 4,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 88
+      "grad": 3,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 85
+      "grad": 3,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 78
+      "grad": 3,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 85
+      "grad": 2,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 88
+      "grad": 2,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 90
+      "grad": 1,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 93
+      "grad": 2,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 80
+      "grad": 2,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 48
+      "grad": 1,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 23
+      "grad": 1,
+      "code": 0,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 5
+      "grad": 1,
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 1,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
+      "grad": 5,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
+      "grad": 7,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 9,
-      "code": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 9,
-      "code": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 9,
-      "code": 3,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 8,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 5,
+      "code": 1,
       "regen": 0
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 2 und 10 Grad.",
-   "Die Vorhersage für morgen, Dienstag, im ganzen Land: leichter Regen.",
-   "Die Temperaturen erreichen dann 9 bis 12 Grad.",
-   "Am wärmsten wird es in Köln mit 12 Grad.",
+   "Heute liegen die Höchstwerte zwischen 10 und 12 Grad.",
+   "Die Vorhersage für morgen, Mittwoch: im Norden und Osten leichter Regen, im Süden und Westen neblig.",
+   "Die Temperaturen erreichen dann 9 bis 11 Grad.",
+   "Am wärmsten wird es in Köln mit 11 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Dienstag",
+   "tag": "Mittwoch",
    "orte": [
     {
      "name": "Hamburg",
@@ -2090,19 +2090,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 5.6
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 10,
-       "regen": 3.1
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 10,
-       "regen": 7.7
+       "regen": 0.3
       }
      ]
     },
@@ -2113,19 +2113,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 10.2
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 10.9
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 11
+       "regen": 0.2
       }
      ]
     },
@@ -2136,19 +2136,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 5.1
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 4
+       "grad": 10,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 9.2
+       "regen": -0.1
       }
      ]
     },
@@ -2158,20 +2158,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 11,
+       "grad": 12,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
+       "grad": 11,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 11,
-       "regen": 0.4
+       "grad": 10,
+       "regen": 0
       }
      ]
     },
@@ -2181,20 +2181,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 0.7
+       "grad": 9,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
+       "grad": 9,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 0.7
+       "grad": 8,
+       "regen": -0.1
       }
      ]
     },
@@ -2204,20 +2204,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 11,
+       "grad": 9,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
+       "grad": 10,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 0.1
+       "grad": 9,
+       "regen": 0
       }
      ]
     },
@@ -2227,28 +2227,28 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 1.9
+       "grad": 10,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 1.8
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 7,
-       "regen": 2
+       "regen": 0
       }
      ]
     }
    ],
-   "spanneGrad": 2,
+   "spanneGrad": 3,
    "uneinigRegen": null,
    "saetze": [
-    "Für Stuttgart gehen die Modelle am weitesten auseinander: zwischen 9 und 11 Grad."
+    "Für München gehen die Modelle am weitesten auseinander: zwischen 7 und 10 Grad."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2372,7 +2372,7 @@
    {
     "k": "Herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einundzwanzig Uhr vom ",
     "d": "08b12b26e8.mp3",
-    "l": 11.0,
+    "l": 11,
     "s": [
      0.25,
      2.7,
@@ -2462,142 +2462,70 @@
   {
    "id": "siegmund-ministerpraesident-sachsen-anhalt",
    "rubrik": "Deutschland",
-   "zeit": "2026-12-15T12:27:13.000Z",
-   "aktualisiert": "aktualisiert um 13:36 Uhr",
-   "titel": "Ministerpräsident Siegmund hält erste Regierungserklärung im Landtag von Sachsen-Anhalt",
-   "vorspann": "In Magdeburg hat Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund (AfD) seine erste Regierungserklärung abgegeben. Die Oppositionsfraktionen äußerten Kritik an den angekündigten Maßnahmen und der verhängten Haushaltssperre.",
+   "zeit": "2026-12-15T19:01:00.000Z",
+   "aktualisiert": "aktualisiert um 20:26 Uhr",
+   "titel": "Erste Regierungserklärung von Ministerpräsident Ulrich Siegmund im Landtag von Sachsen-Anhalt",
+   "vorspann": "Der neue Ministerpräsident Ulrich Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung abgegeben. Dabei kündigte er unter anderem die Einrichtung einer Koordinierungsstelle für Remigration an.",
    "eil": false,
    "verstaendlich": {
-    "stufe": "sehr schwer",
-    "fuerWen": "Fachsprache – ohne Vorwissen mühsam"
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
    },
    "zusammenfassung": [
-    "Ministerpräsident Ulrich Siegmund (AfD) hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung gehalten.",
-    "Zur Haushaltssicherung verteidigte Siegmund die verhängte Haushaltssperre.",
-    "Zu den Vorhaben der Landesregierung gehören eine Koordinierungsstelle Remigration, das Verbot von Gendersprache in Landesbehörden und die Kündigung der Rundfunkstaatsverträge.",
-    "Die Oppositionsparteien äußerten Kritik an den Plänen, während CDU und BSW punktuelle Gespräche in Sachfragen nicht ausschlossen."
+    "Ulrich Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung abgegeben und die Einrichtung einer Koordinierungsstelle für Remigration angekündigt.",
+    "Die Pläne der Minderheitsregierung stießen bei Oppositionsparteien, Wohlfahrtsverbänden und Medienorganisationen auf scharfe Kritik.",
+    "Gleichzeitig plant die Regierung Kürzungen im Haushalt und die Überprüfung von Strukturen in Verwaltung und Kultur.",
+    "Die Debatte im Landtag wird am Mittwoch mit weiteren Anträgen zur Medienpolitik und zu Studiengebühren fortgesetzt."
    ],
    "einig": [
     [
-     "Ulrich Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung gehalten.",
+     "Ulrich Siegmund hielt seine erste Regierungserklärung als Ministerpräsident im Landtag von Sachsen-Anhalt.",
      [
       "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Spiegel"
+      "BBC",
+      "taz"
      ]
     ],
     [
-     "Siegmund kündigte die Einrichtung einer Koordinierungsstelle Remigration in der Staatskanzlei an.",
+     "Die AfD-geführte Regierung kündigte die Einrichtung einer Koordinierungsstelle für Remigration an.",
      [
       "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Die AfD-geführte Landesregierung will Gendersprache in der Verwaltung untersagen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Der Landtag soll am Mittwoch über die Kündigung der Rundfunkstaatsverträge entscheiden.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Finanzminister Peter Kurth verhängte im Vorfeld eine Haushaltssperre für das Land.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Sven Schulze (CDU) kritisierte Siegmunds Haltung zu Protesten und wies Vorwürfe zur Haushaltslage zurück.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Katja Pähle (SPD) bezeichnete die Haushaltssperre als schwere Belastung für sozial Schwache.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Eva von Angern (Die Linke) sprach sich für den Erhalt des MDR aus und lehnte Hinterzimmergespräche ab.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Susan Sziborra-Seidlitz (Grüne) kritisierte Siegmunds Aussage über rechtschaffene Menschen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Thomas Schulze (BSW) erklärte die Bereitschaft zur Zusammenarbeit in Sachfragen, schloss aber einen Blankoscheck aus.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
+      "BBC",
+      "taz"
      ]
     ]
    ],
    "unklar": [
-    "Wie die künftige Krankenhausstruktur in Sachsen-Anhalt konkret ausgestaltet wird, blieb nach Siegmunds Rede offen (Quelle: Tagesschau/ARD)."
+    "Ob die Minderheitsregierung von Ulrich Siegmund dauerhaft stabile Mehrheiten im Landtag finden wird (Tagesschau/ARD, taz)."
    ],
    "positionen": [
     [
-     "Ulrich Siegmund (Ministerpräsident Sachsen-Anhalt, AfD)",
-     "Verteidigt laut Berichten die Haushaltssperre, kündigt eine Koordinierungsstelle Remigration sowie ein Genderverbot an und wirbt um sachbezogene Zusammenarbeit.",
-     "Tagesschau/ARD, ZDFheute, Spiegel, Deutschlandfunk"
+     "Ulrich Siegmund (Ministerpräsident, AfD)",
+     "Die Regierung will die Hand zur Zusammenarbeit ausstrecken, das 100-Tage-Programm umsetzen und eine Koordinierungsstelle für Remigration schaffen.",
+     "Tagesschau/ARD,BBC,taz"
     ],
     [
-     "Sven Schulze (Fraktionsvorsitzender CDU)",
-     "Kritisiert laut Berichten Siegmunds Umgang mit Demonstranten und Darstellungen zum Landesetat, zeigt sich aber gesprächsbereit bei Sachfragen.",
-     "Tagesschau/ARD, ZDFheute"
+     "Olaf Meister (Abgeordneter, Bündnis 90/Die Grünen)",
+     "Die Haushaltssperre ist desaströs, und die Regierung geht aus ideologischen Gründen gegen die Zivilgesellschaft vor.",
+     "Tagesschau/ARD"
     ],
     [
-     "Thomas Schulze (Fraktionsvorsitzender BSW)",
-     "Befürwortet laut Berichten Sachpolitik, lehnt eine Teilung der Bürger ab und betont die Oppositionsrolle seiner Fraktion.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Katja Pähle (Fraktionsvorsitzende SPD)",
-     "Kritisiert laut Berichten die Haushaltssperre als Belastung der Schwächsten und rügt die Personalpolitik der Staatskanzlei.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Eva von Angern (Fraktionsvorsitzende Die Linke)",
-     "Kündigt laut Berichten Einsatz für den Erhalt des MDR an und wirft der Landesregierung Versuche vor, Medien zu beeinflussen.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Susan Sziborra-Seidlitz (Fraktionsvorsitzende Bündnis 90/Die Grünen)",
-     "Kritisiert laut Berichten die Remigrationspläne und betont, die Menschenwürde gelte ausnahmslos für alle Bürger.",
-     "Tagesschau/ARD, ZDFheute"
+     "Katja Pähle (Fraktionsvorsitzende, SPD)",
+     "Die Regierung verharmlost personelle Verbindungen in die Neonaziszene und hat im Wahlkampf unrealistische Versprechungen gemacht.",
+     "taz"
     ]
    ],
-   "fehlend": "Vertreter der Kommunen sowie Stellungnahmen der betroffenen Vereine und Initiativen zu den angekündigten Kürzungen.",
+   "fehlend": "Stimmen aus der Wirtschaft zu den geplanten Investitionsvorhaben von Elon Musk im Detail.",
    "medien": [
     {
      "name": "Tagesschau/ARD",
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "15.12.26, 13:27",
-     "fokus": "Regierungserklärung und Fraktionsdebatte",
-     "text": "Der Bericht stellt die detaillierten Vorhaben dar.",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
+     "datum": "15.12.26, 19:59",
+     "fokus": "Umfassende Berichterstattung über Landtag und Reaktionen",
+     "text": "Die Tagesschau berichtet detailliert über die Debatte im Landtag, Reaktionen von Verbänden sowie bundesweite Umfragewerte der AfD.",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-kita-sparkurs,live-ticker-landtagssitzung-100.html",
      "video": false,
      "lesbar": {
       "stufe": "mittel",
@@ -2605,145 +2533,76 @@
       "klasse": 11,
       "minuten": 6,
       "woerter": 1258,
-      "satzlaenge": 14,
-      "langeWoerter": 42
+      "satzlaenge": 15,
+      "langeWoerter": 40
      },
      "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
      "finanzierung": "Rundfunkbeitrag",
      "publikumWert": 3.73
     },
     {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
      "stamm": true,
-     "datum": "15.12.26, 13:04",
-     "fokus": "Plenumsausgang",
-     "text": "ZDFheute legt den Schwerpunkt auf den parlamentarischen Schlagabtausch.",
-     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html",
+     "datum": "15.12.26, 18:02",
+     "fokus": "Internationale Einordnung der AfD-Regierung",
+     "text": "Die BBC beleuchtet die Wahl des rechtsextremen Ministerpräsidenten, die Pläne zur Remigration und die Reaktionen auf Bundesebene.",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
      "video": false,
      "lesbar": {
       "stufe": "mittel",
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 646,
+      "satzlaenge": 25,
+      "langeWoerter": 33
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    },
+    {
+     "name": "taz",
+     "typ": "Tageszeitung (Genossenschaft)",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "15.12.26, 20:01",
+     "fokus": "Protokollartige Details der Landtagssitzung",
+     "text": "Die taz schildert den Ablauf der Regierungserklärung und Zwischenrufe im Plenarsaal sehr detailliert aus journalistischer Beobachtung.",
+     "url": "https://taz.de/Ulrich-Siegmunds-Regierungserklaerung/!6238683/",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
       "minuten": 5,
-      "woerter": 1068,
-      "satzlaenge": 18,
-      "langeWoerter": 34
+      "woerter": 992,
+      "satzlaenge": 15,
+      "langeWoerter": 33
      },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "15.12.26, 13:18",
-     "fokus": "–",
-     "text": "Sachsen-Anhalts Ministerpräsident Siegmund hat in seiner ersten Regierungserklärung einen politischen Kurswechsel angekündigt und zugleich um Zusammenarbeit mit der Opposition geworben. Im Landtag in Magdeburg bekräftigte der AfD-Politiker, sein 100-Tage-Programm zügig umsetzen zu wollen.",
-     "url": "https://www.deutschlandfunk.de/ministerpraesident-siegmund-wirbt-im-landtag-um-zusammenarbeit-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "15.12.26, 12:57",
-     "fokus": "–",
-     "text": "Die neue AfD-Regierung in Sachsen-Anhalt hat viel vor. Das Problem: der spärliche Haushalt. Ministerpräsident Siegmund will nun sparen – und gleichzeitig das 100-Tage-Programm seiner Partei umsetzen.",
-     "url": "https://www.spiegel.de/politik/sachsen-anhalt-ministerpraesident-ulrich-siegmund-kuendigt-sparmassnahmen-an-a-53da3d52-b4e1-4002-ad61-f45d17288596#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 12,
-      "minuten": 1,
-      "woerter": 251,
-      "satzlaenge": 13,
-      "langeWoerter": 43
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Süddeutsche Zeitung",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "15.12.26, 12:20",
-     "fokus": "–",
-     "text": "Der rechtsextreme Ministerpräsident von der AfD kündigt im Landtag seine ersten Projekte an. Siegmunds Strategie wird klar, die Opposition reagiert scharf.",
-     "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-afd-ulrich-siegmund-regierungserklaerung-li.3591920",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 12,
-      "minuten": 1,
-      "woerter": 54,
-      "satzlaenge": 14,
-      "langeWoerter": 46
-     },
-     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
-     "finanzierung": "Abos und Werbung",
+     "traeger": "taz Verlags- und Vertriebs GmbH, getragen von der Genossenschaft taz eG (rund 23.000 Mitglieder)",
+     "finanzierung": "Genossenschaft, Abos, freiwillige Zahlungen",
      "publikumWert": null
     }
    ],
-   "unterschiede": [],
+   "unterschiede": [
+    [
+     "Fokus auf Plenaratmosphäre",
+     "Die taz schildert sehr detailreich bestimmte Zwischenrufe und die Körpersprache im Plenarsaal, während die BBC den Schwerpunkt auf die internationale Wahrnehmung der Remigrationspläne legt."
+    ]
+   ],
    "wfragen": {
-    "wer": "Ministerpräsident Ulrich Siegmund (AfD) und Abgeordnete des Landtags",
-    "was": "Erste Regierungserklärung und anschließende Debatte im Landesparlament",
-    "wann": "15. Dezember 2026",
-    "wo": "Magdeburg, Landtag von Sachsen-Anhalt",
-    "wie": "Durch Regierungserklärung, Beantwortung von Abgeordnetenfragen und Debattenbeiträge",
-    "warum": "Amtsantritt der neuen Landesregierung und Vorstellung der politischen Vorhaben",
-    "quellenlage": "Berichte öffentlich-rechtlicher Rundfunkanstalten und überregionaler Nachrichtenmedien"
+    "wer": "Ministerpräsident Ulrich Siegmund und der Landtag Sachsen-Anhalt",
+    "was": "Erste Regierungserklärung und Debatte über Haushaltslage und Vorhaben",
+    "wann": "2026-12-15",
+    "wo": "Magdeburg, Deutschland",
+    "wie": "In einer dreistündigen Landtagssitzung mit Redebeiträgen und Aussagen",
+    "warum": "Laut Siegmund zur Umsetzung des 100-Tage-Programms der AfD",
+    "quellenlage": "Tagesschau/ARD, BBC, taz"
    },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Im Landtag von Sachsen-Anhalt in Magdeburg hat Ministerpräsident Ulrich Siegmund von der AfD seine erste Regierungserklärung gehalten.",
-      "Der Regierungschef kündigte laut Berichten an, das hundert Tage Programm seiner Landesregierung zügig umzusetzen, und warb zugleich um eine parlamentarische Zusammenarbeit.",
-      "Er erklärte vor den Abgeordneten, das Land stehe vor erheblichen Veränderungen, und kündigte mehrere Vorhaben für die laufende Legislaturperiode an.",
-      "Im Anschluss an die Ansprache stellte sich Siegmund nach Angaben der Berichte einer Reihe von Nachfragen aus den verschiedenen Fraktionen."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Als einen Schwerpunkt seiner Ausführungen bezeichnete Siegmund laut Berichten die finanzielle Lage des Landeshaushalts.",
-      "Er verteidigte die zuvor vom parteilosen Finanzminister Peter Kurth verhängte Haushaltssperre.",
-      "Laut Siegmund sei die finanzielle Situation des Landes noch angespannter, als von seiner Partei in der Oppositionszeit angenommen worden sei.",
-      "Finanzminister Kurth hatte zuvor von einer rechnerischen Deckungslücke im Landesetat von fast zwei Milliarden Euro gesprochen."
-     ]
-    },
-    {
-     "ueberschrift": "Weitere Vorhaben",
-     "absaetze": [
-      "Zudem kündigte der Ministerpräsident laut Berichten die Einrichtung einer Koordinierungsstelle Remigration in der Staatskanzlei an.",
-      "Diese Stelle solle ressortübergreifend arbeiten, um Fehlanreize für Migration abzubauen und freiwillige Ausreisen zu unterstützen.",
-      "Weitere Vorhaben betreffen laut Tagesschau und ZDF ein Verbot geschlechtergerechter Sprache in der Landesverwaltung sowie die Kündigung der Rundfunkstaatsverträge."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Der CDU-Fraktionsvorsitzende und frühere Ministerpräsident Sven Schulze kritisierte die Aussagen seines Nachfolgers laut Berichten scharf.",
-      "BSW-Fraktionschef Thomas Schulze erklärte die grundsätzliche Bereitschaft seiner Fraktion, in Sachfragen mit der Landesregierung zu kooperieren.",
-      "Die SPD-Fraktionsvorsitzende Katja Pähle nannte die verhängte Haushaltssperre laut Tagesschau und ZDFheute ein Desaster und kritisierte, diese treffe die Schwächsten am härtesten.",
-      "Die Fraktionsvorsitzende der Linken, Eva von Angern, kündigte laut Berichten Widerstand gegen die geplante Kündigung der Rundfunkstaatsverträge an."
-     ]
-    }
-   ],
+   "artikel": [],
    "zeitleiste": [
     [
      "8. Dezember 2026, Mittag",
@@ -2766,20 +2625,12 @@
      "Vorgesehenes Inkrafttreten der Resilienzklausel im Gesetz über die Nachrichtendienste."
     ],
     [
-     "November 2023",
-     "Der Verfassungsschutz stuft den AfD-Landesverband in Sachsen-Anhalt als gesichert rechtsextremistisch ein."
-    ],
-    [
      "12. Dezember 2026",
      "Bundesweit demonstrieren über 130.000 Menschen gegen die AfD und fordern die Prüfung eines Parteiverbots."
     ],
     [
      "Mai 2026",
      "Der Landtag von Sachsen-Anhalt beschließt eine Verfassungsänderung zur Kündigung von Staatsverträgen."
-    ],
-    [
-     "Dezember 2026",
-     "Ulrich Siegmund wird zum ersten AfD-Ministerpräsidenten in Sachsen-Anhalt gewählt."
     ],
     [
      "14. Dezember 2026",
@@ -2790,6 +2641,14 @@
      "Der Landesverfassungsschutz stuft den AfD-Landesverband Sachsen-Anhalt als gesichert rechtsextremistisch ein."
     ],
     [
+     "November 2023",
+     "Der Verfassungsschutz stuft den AfD-Landesverband in Sachsen-Anhalt als gesichert rechtsextremistisch ein."
+    ],
+    [
+     "Dezember 2026",
+     "Ulrich Siegmund wird zum ersten AfD-Ministerpräsidenten in Sachsen-Anhalt gewählt."
+    ],
+    [
      "15. Dezember 2026",
      "Ulrich Siegmund hält im Landtag in Magdeburg seine erste Regierungserklärung."
     ]
@@ -2797,113 +2656,26 @@
    "bilder": [
     {
      "art": "person",
-     "suchbegriff": "Ulrich Siegmund",
-     "bildunterschrift": "Ulrich Siegmund (AfD) hielt im Magdeburger Landtag seine erste Regierungserklärung als Ministerpräsident von Sachsen-Anhalt."
+     "suchbegriff": "Ulrich Siegmund politician",
+     "bildunterschrift": "Ulrich Siegmund ist der Ministerpräsident des Bundeslandes Sachsen-Anhalt."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Magdeburg skyline",
+     "bildunterschrift": "Die Stadt Magdeburg ist der Regierungs- und Parlamentssitz von Sachsen-Anhalt."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Landtag of Saxony-Anhalt",
+     "bildunterschrift": "Im Gebäude des Landtages von Sachsen-Anhalt finden die parlamentarischen Debatten statt."
     }
    ],
    "ort": {
     "name": "Magdeburg, Deutschland"
    },
-   "geprueft": true,
-   "korrekturen": [
-    "Unerlegbare Spekulationen und nicht belegbare Termine aus dem Entwurf wurden entfernt, um den strengen Vorgaben der Quellen zu entsprechen."
-   ],
+   "geprueft": false,
+   "korrekturen": [],
    "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Regierungserklärung",
-      "Eine Rede des Regierungschefs vor dem Parlament über die wichtigsten politischen Vorhaben."
-     ],
-     [
-      "Haushaltssperre",
-      "Eine vorübergehende Einschränkung von Ausgaben durch das Finanzministerium wegen Geldmangels."
-     ]
-    ],
-    "fragen": [
-     "Welche Argumente bringen die Regierung und die Opposition bei der Haushaltssperre vor?",
-     "Warum ist eine Berichterstattung durch mehrere voneinander unabhängige Medien wichtig?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wer hielt die erste Regierungserklärung im Landtag von Sachsen-Anhalt?",
-      "optionen": [
-       "Ulrich Siegmund",
-       "Sven Schulze",
-       "Thomas Schulze"
-      ],
-      "richtig": 0,
-      "erklaerung": "Ulrich Siegmund hielt laut den übereinstimmenden Berichten seine erste Regierungserklärung."
-     },
-     {
-      "frage": "Welche Institution stuft den AfD-Landesverband in Sachsen-Anhalt als gesichert rechtsextremistisch ein?",
-      "optionen": [
-       "Der Verfassungsschutz",
-       "Das Finanzministerium",
-       "Der Bundesrat"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut den Berichten stuft der Verfassungsschutz den Landesverband entsprechend ein."
-     },
-     {
-      "frage": "Welche Maßnahme kündigte Ministerpräsident Siegmund für die Staatskanzlei an?",
-      "optionen": [
-       "Eine Koordinierungsstelle Remigration",
-       "Ein neues Kulturzentrum",
-       "Eine Sportkommission"
-      ],
-      "richtig": 0,
-      "erklaerung": "Die Berichte von Tagesschau, ZDF und Spiegel bestätigen die Ankündigung einer Koordinierungsstelle Remigration."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "In Sachsen-Anhalt hat der neue Ministerpräsident Ulrich Siegmund seine erste Rede im Landtag gehalten.",
-    "absaetze": [
-     "Ulrich Siegmund gehört zur Partei Alternative für Deutschland.",
-     "Er hat in seiner Rede über die Pläne der neuen Regierung gesprochen.",
-     "Dazu gehört eine neue Stelle für das Thema Remigration.",
-     "Remigration ist ein Begriff für die Ausreise von Menschen.",
-     "Die anderen Parteien im Landtag haben die Pläne stark kritisiert."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Ulrich Siegmund hat seine erste Regierungserklärung im Landtag gehalten.",
-     "Die Landesregierung hat eine Haushaltssperre verhängt.",
-     "Die Opposition übte scharfe Kritik an den Plänen."
-    ],
-    "lang": [
-     "Der neue Ministerpräsident Ulrich Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung gehalten.",
-     "Das teilten mehrere Medien am Montag aus Magdeburg mit.",
-     "Siegmund kündigte an, das Programm seiner Partei umzusetzen.",
-     "Dazu gehört nach übereinstimmenden Berichten die Einrichtung einer Koordinierungsstelle Remigration.",
-     "Finanzminister Peter Kurth hatte zuvor eine Haushaltssperre verhängt.",
-     "Die Oppositionsparteien kritisierten die Pläne der Landesregierung im Parlament scharf.",
-     "Nach Angaben der SPD trifft die Haushaltssperre die schwächsten Menschen in der Gesellschaft.",
-     "Eine Regierungserklärung ist eine Rede des Regierungschefs über die geplanten Vorhaben.",
-     "In den kommenden Tagen berät der Landtag über weitere Schritte."
-    ],
-    "einfach": [
-     "Ulrich Siegmund ist der neue Ministerpräsident von Sachsen-Anhalt.",
-     "Er hat seine erste grosse Rede im Landtag gehalten.",
-     "Dabei sprach er über neue Pläne für das Bundesland.",
-     "Die anderen Parteien fanden die Pläne gar nicht gut.",
-     "Sie übten im Parlament viel Kritik an der Regierung."
-    ]
-   },
-   "kurz": [
-    "Ulrich Siegmund hat seine erste Regierungserklärung im Landtag gehalten.",
-    "Die Landesregierung hat eine Haushaltssperre verhängt.",
-    "Geplant sind unter anderem eine Koordinierungsstelle Remigration und ein Verbot von Gendersprache.",
-    "Die Opposition im Landtag übte teils scharfe Kritik an den Plänen."
-   ],
-   "fakten": [
-    [
-     "Deckungslücke im Haushalt",
-     "fast zwei Milliarden Euro"
-    ]
-   ],
    "dossier": {
     "slug": "sachsen-anhalt-regierung-2026",
     "titel": "Politische Entwicklung in Sachsen-Anhalt"
@@ -2975,107 +2747,7 @@
     "lat": 52.131,
     "lon": 11.64
    },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Der neue Ministerpräsident Ulrich Siegmund hat im Landtag von Sachsen-Anhalt sei",
-     "d": "f69782b695.mp3",
-     "l": 43.99,
-     "s": [
-      0.25,
-      7.29,
-      11.0,
-      14.88,
-      20.58,
-      24.57,
-      29.56,
-      34.64,
-      40.2
-     ]
-    },
-    {
-     "k": "Ulrich Siegmund hat seine erste Regierungserklärung im Landtag gehalten. Die Lan",
-     "d": "b0f4cf6677.mp3",
-     "l": 11.02,
-     "s": [
-      0.25,
-      4.44,
-      7.46
-     ]
-    },
-    {
-     "k": "Ulrich Siegmund ist der neue Ministerpräsident von Sachsen-Anhalt. Er hat seine ",
-     "d": "a55929a4a9.mp3",
-     "l": 18.2,
-     "s": [
-      0.25,
-      4.47,
-      7.76,
-      11.18,
-      14.57
-     ]
-    },
-    {
-     "k": "Wie die künftige Krankenhausstruktur in Sachsen-Anhalt konkret ausgestaltet wird",
-     "d": "4aa08b0bcb.mp3",
-     "l": 8.67,
-     "s": [
-      0.25
-     ]
-    },
-    {
-     "k": "Was bedeutet eigentlich Regierungserklärung? Eine Rede des Regierungschefs vor d",
-     "d": "00a6a14219.mp3",
-     "l": 8.89,
-     "s": [
-      0.25,
-      3.32
-     ]
-    },
-    {
-     "k": "Im Landtag von Sachsen-Anhalt in Magdeburg hat Ministerpräsident Ulrich Siegmund",
-     "d": "b732094621.mp3",
-     "l": 34.1,
-     "s": [
-      0.25,
-      8.04,
-      18.18,
-      26.77
-     ]
-    },
-    {
-     "k": "Als einen Schwerpunkt seiner Ausführungen bezeichnete Siegmund laut Berichten di",
-     "d": "adb969e81f.mp3",
-     "l": 27.11,
-     "s": [
-      0.25,
-      6.53,
-      12.17,
-      19.86
-     ]
-    },
-    {
-     "k": "Zudem kündigte der Ministerpräsident laut Berichten die Einrichtung einer Koordi",
-     "d": "4e3bea5971.mp3",
-     "l": 24.7,
-     "s": [
-      0.25,
-      7.49,
-      15.31
-     ]
-    },
-    {
-     "k": "Der CDU-Fraktionsvorsitzende und frühere Ministerpräsident Sven Schulze kritisie",
-     "d": "7b88f5c548.mp3",
-     "l": 36.78,
-     "s": [
-      0.25,
-      8.71,
-      16.92,
-      27.94
-     ]
-    }
-   ]
+   "version": 5
   },
   {
    "id": "g20-gipfel-florida-putin",
@@ -3525,7 +3197,7 @@
       0.25,
       7.73,
       11.43,
-      17.0,
+      17,
       22.69,
       26.75,
       32.62,
@@ -3615,7 +3287,7 @@
       30.45,
       44.64,
       52.28,
-      64.0
+      64
      ]
     },
     {
@@ -4183,7 +3855,7 @@
       21.84,
       29.11,
       34.11,
-      39.0,
+      39,
       45.47,
       51.22,
       55.09
