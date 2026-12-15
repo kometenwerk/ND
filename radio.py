@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """OMNIVIA Radio – 24 Stunden am Tag, nach Sendeplan, mit eigenem Sender-Sound.
 
-Läuft jede Stunde (.github/workflows/radio.yml) und plant die nächsten 3 Stunden neu.
+Läuft jede Stunde (.github/workflows/radio.yml) und plant die nächsten 24 Stunden neu
+(GitHub lässt zeitgesteuerte Läufe oft ausfallen – mit einem ganzen Tag Vorrat läuft das Radio trotzdem weiter).
 
 So klingt es wie ein echter Sender:
   - Eigenes Sound-Paket (radio/sound, gebaut mit radio/sound_bauen.py): Sound-Logo, Nachrichten-Opener,
@@ -51,7 +52,7 @@ STIMMEN = ROOT / ".stimmen"
 BERLIN = ZoneInfo("Europe/Berlin")
 REPO = os.environ.get("GITHUB_REPOSITORY", "kometenwerk/ND")
 BASIS = {"s": f"https://raw.githubusercontent.com/{REPO}/radio-ton/", "m": f"https://raw.githubusercontent.com/{REPO}/radio-musik/"}
-STUNDEN_VORAUS = 3
+STUNDEN_VORAUS = 24   # GitHub startet zeitgesteuerte Läufe oft stundenlang nicht – darum einen ganzen Tag vorausplanen
 LAUT = -15  # LUFS für alles
 SR = 44100
 VERKEHR_URL = "https://kometenwerk.github.io/karten/daten/verkehr.json"

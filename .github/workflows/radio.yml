@@ -1,6 +1,6 @@
 name: OMNIVIA Radio
 
-# Plant jede Stunde die nächsten 3 Stunden OMNIVIA Radio (radio.py) und spricht die Texte ein.
+# Plant jede Stunde (und nach jedem Nachrichten-Update) die nächsten 24 Stunden OMNIVIA Radio (radio.py) und spricht die Texte ein.
 # Sound-Paket: radio/sound (gebaut mit radio/sound_bauen.py). Verkehr: Kopie von OMNIVIA Karten.
 # Gesprochenes + Sendeplan liegen im Zweig „radio-ton“, die Musik im Zweig „radio-musik“.
 # Die App spielt alles nach Uhrzeit ab – wie ein echter Sender, rund um die Uhr.
@@ -9,8 +9,8 @@ on:
   schedule:
     - cron: "35 * * * *"
   workflow_dispatch:
-  workflow_run:   # gleich nach dem Musik-Lauf neu planen (neue Lieder, gelöschte Lieder raus)
-    workflows: ["OMNIVIA Radio – Musik"]
+  workflow_run:   # zusätzlich nach anderen Läufen neu planen (GitHub lässt die stündlichen oft ausfallen)
+    workflows: ["OMNIVIA Radio – Musik", "Nachrichten aktualisieren", "Podcast-Folge"]
     types: [completed]
 
 permissions:
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   planen:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
