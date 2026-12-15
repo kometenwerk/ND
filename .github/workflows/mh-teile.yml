@@ -1,0 +1,47 @@
+name: MakeHuman-Teile holen (einmalig)
+
+# Holt freie (CC0) Kleidung und Haare aus der MakeHuman-Sammlung, verkleinert die Bilder
+# und legt sie kurz in den Zweig tmp-mh-teile. Daraus werden die erfundenen Nachrichten-Figuren gebaut.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Sammlung laden
+        run: |
+          sudo apt-get install -y -qq git-lfs imagemagick >/dev/null 2>&1 || true
+          git lfs install
+          GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 https://github.com/makehumancommunity/makehuman-assets.git mh
+          cd mh
+          ls; ls base | head -50
+          echo "== Kleidung"; ls base/clothes | tr '\n' ' '; echo
+          echo "== Haare"; ls base/hair | tr '\n' ' '; echo
+          echo "== Augenbrauen"; ls base/eyebrows | tr '\n' ' '; echo
+          echo "== Haut"; ls base/skins | tr '\n' ' '; echo
+          git lfs pull --include="base/hair/**,base/clothes/**,base/eyebrows/**,base/skins/**"
+      - name: Auswählen und verkleinern
+        run: |
+          mkdir -p aus
+          cp mh/LICENSE* mh/*.md aus/ 2>/dev/null || true
+          cd mh/base
+          for d in hair/* eyebrows/* skins/* $(ls -d clothes/* | grep -iE "suit|shoe|tshirt|jean|sweater|hoodie|jacket|blouse|pant|shirt|dress|skirt|cardigan|coat|vest|boot|sneaker|polo"); do
+            [ -d "$d" ] && mkdir -p "../../aus/$d" && cp -r "$d"/. "../../aus/$d/"
+          done
+          cd ../../aus
+          find . -name "*.png" -o -name "*.jpg" | while read f; do mogrify -resize '1024x1024>' "$f"; done
+          find . -name "*.thumb" -delete
+          du -sh . ; du -sh */* | sort -h | tail -20
+      - name: Ablegen
+        run: |
+          cd aus
+          git init -q -b tmp-mh-teile
+          git config user.name "mh-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "MakeHuman-Teile (CC0)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-mh-teile
