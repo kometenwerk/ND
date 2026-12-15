@@ -2254,7 +2254,21 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst"
+  "quelle": "Open-Meteo / Deutscher Wetterdienst",
+  "ton": {
+   "k": "Heute liegen die Höchstwerte zwischen 10 und 12 Grad. Die Vorhersage für morgen,",
+   "d": "612333e598.mp3",
+   "l": 18.6,
+   "s": [
+    0.25,
+    3.82,
+    9.85,
+    13.16,
+    15.95
+   ],
+   "g": "m",
+   "w": "Thorsten"
+  }
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2267,7 +2281,224 @@
    "einfach": "einfach",
    "begriff": "einfach"
   },
-  "ansagen": []
+  "ansagen": [
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von ",
+    "d": "88b9c41aac.mp3",
+    "l": 12.34,
+    "s": [
+     0.25,
+     3.77,
+     7.28
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Sekun",
+    "d": "bb3ffd52cf.mp3",
+    "l": 12.86,
+    "s": [
+     0.25,
+     3.92,
+     7.65
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von D",
+    "d": "1e64a42452.mp3",
+    "l": 12.82,
+    "s": [
+     0.25,
+     4.07,
+     7.92
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Die",
+    "d": "b3bb92c846.mp3",
+    "l": 11.62,
+    "s": [
+     0.25,
+     3.74,
+     6.99
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick v",
+    "d": "71f836a558.mp3",
+    "l": 12.53,
+    "s": [
+     0.25,
+     3.91,
+     7.37
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs ",
+    "d": "89245e98e1.mp3",
+    "l": 12.79,
+    "s": [
+     0.25,
+     3.73,
+     7.72
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun U",
+    "d": "64ab6c0638.mp3",
+    "l": 12.91,
+    "s": [
+     0.25,
+     3.73,
+     7.77
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf ",
+    "d": "fd2c0f942d.mp3",
+    "l": 12.53,
+    "s": [
+     0.25,
+     3.82,
+     7.75
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfze",
+    "d": "6a24a9d54c.mp3",
+    "l": 13.11,
+    "s": [
+     0.25,
+     3.89,
+     8.08
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtze",
+    "d": "8ffff7ccb4.mp3",
+    "l": 12.5,
+    "s": [
+     0.25,
+     3.64,
+     7.7
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einund",
+    "d": "0d5f16001c.mp3",
+    "l": 13.63,
+    "s": [
+     0.25,
+     3.75,
+     8.37
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Deutschland von Diens",
+    "d": "f59d676a1e.mp3",
+    "l": 12.05,
+    "s": [
+     0.25,
+     3.77,
+     6.93
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Welt von Dienstag, de",
+    "d": "ef7cbd49ee.mp3",
+    "l": 11.42,
+    "s": [
+     0.25,
+     3.57,
+     6.53
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Dienst",
+    "d": "73cca0f881.mp3",
+    "l": 11.67,
+    "s": [
+     0.25,
+     3.8,
+     6.57
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von ",
+    "d": "49db6b0d55.mp3",
+    "l": 12.64,
+    "s": [
+     0.25,
+     3.68,
+     7.43
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, d",
+    "d": "a5a368aed5.mp3",
+    "l": 11.81,
+    "s": [
+     0.25,
+     3.87,
+     6.96
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag, ",
+    "d": "2824e3f264.mp3",
+    "l": 12.2,
+    "s": [
+     0.25,
+     3.91,
+     7.0
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Das war das Nachrichten-Heft. Alle Hintergründe und Quellen findest du in der Ap",
+    "d": "6b0381ac1b.mp3",
+    "l": 9.58,
+    "s": [
+     0.25,
+     2.53,
+     5.83
+    ],
+    "g": "w",
+    "w": "Lena"
+   }
+  ]
  },
  "publikum": {
   "skala": "1 = ganz links, 7 = ganz rechts",
@@ -2565,7 +2796,19 @@
     "lat": 52.131,
     "lon": 11.64
    },
-   "version": 5
+   "version": 5,
+   "ton": [
+    {
+     "k": "Ob die Minderheitsregierung von Ulrich Siegmund dauerhaft stabile Mehrheiten im ",
+     "d": "10ae92a4b6.mp3",
+     "l": 8.9,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    }
+   ]
   },
   {
    "id": "g20-gipfel-florida-putin",
@@ -3008,6 +3251,37 @@
    "version": 5,
    "ton": [
     {
+     "k": "In den Vereinigten Staaten von Amerika beenden die Staats- und Regierungschefs d",
+     "d": "605d2d2c14.mp3",
+     "l": 60.9,
+     "s": [
+      0.25,
+      9.53,
+      13.87,
+      19.53,
+      26.41,
+      31.18,
+      37.71,
+      44.2,
+      50.46,
+      55.47
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "In den Vereinigten Staaten von Amerika geht der zweitägige G20-Gipfel der führen",
+     "d": "c3574a2566.mp3",
+     "l": 21.75,
+     "s": [
+      0.25,
+      7.73,
+      14.63
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "Wichtige Politiker treffen sich zum G20-Gipfel in den Vereinigten Staaten von Am",
      "d": "0ce239cee0.mp3",
      "l": 30.65,
@@ -3023,6 +3297,16 @@
      "w": "Thorsten"
     },
     {
+     "k": "Ob die Türkei das S-400-Waffensystem bereits außer Landes gebracht hat und wohin",
+     "d": "a23c8cfa24.mp3",
+     "l": 11.52,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "Was bedeutet eigentlich Fossile Brennstoffe? Das sind Energieträger wie Kohle, E",
      "d": "2f3db25728.mp3",
      "l": 11.58,
@@ -3032,6 +3316,93 @@
      ],
      "g": "m",
      "w": "Thorsten"
+    },
+    {
+     "k": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen ",
+     "d": "033b6488fa.mp3",
+     "l": 61.23,
+     "s": [
+      0.25,
+      9.15,
+      18.15,
+      24.1,
+      29.35,
+      37.53,
+      43.09,
+      50.42
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Bei der Energiepolitik fordert die Regierung Trumps die G20 dazu auf, stärker in",
+     "d": "bb0c6594f9.mp3",
+     "l": 72.03,
+     "s": [
+      0.25,
+      8.7,
+      17.67,
+      30.47,
+      38.19,
+      44.01,
+      53.99,
+      61.97
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der Streit über das russische Waffensystem belastet die Beziehungen zwischen den",
+     "d": "d575af0e34.mp3",
+     "l": 79.26,
+     "s": [
+      0.25,
+      6.73,
+      15.49,
+      32.87,
+      49.27,
+      57.98,
+      71.15
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die G20 ist ein Zusammenschluss wichtiger Industrie- und Schwellenländer, die re",
+     "d": "9852a56ca0.mp3",
+     "l": 29.88,
+     "s": [
+      0.25,
+      9.58,
+      19.12
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "US-Präsident Donald Trump erklärte nach einem Treffen mit dem türkischen Präside",
+     "d": "8c4fb25ea0.mp3",
+     "l": 47.38,
+     "s": [
+      0.25,
+      12.08,
+      18.53,
+      30.13,
+      37.93
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Staats- und Regierungschefs der führenden Industrie- und Schwellenländer bee",
+     "d": "3b75cb36db.mp3",
+     "l": 16.88,
+     "s": [
+      0.25,
+      10.89
+     ],
+     "g": "w",
+     "w": "Lena"
     }
    ]
   },
@@ -4574,6 +4945,18 @@
    "bildVersucht": true,
    "ton": [
     {
+     "k": "Der US-Kongress hat ein Übergangsbudget verabschiedet und einen Regierungsstills",
+     "d": "47baa6eedc.mp3",
+     "l": 17.14,
+     "s": [
+      0.25,
+      6.37,
+      12.11
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "In Amerika gab es fast einen Stillstand der Regierung. Der Kongress hat nun ein ",
      "d": "0798262179.mp3",
      "l": 19.2,
@@ -4588,6 +4971,17 @@
      "w": "Thorsten"
     },
     {
+     "k": "Ob die streitenden Parteien bis zum 19. März einen dauerhaften Haushalt finden w",
+     "d": "feac14e8c2.mp3",
+     "l": 6.63,
+     "s": [
+      0.25,
+      3.63
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "Was bedeutet eigentlich Government Shutdown? Ein behördlicher Stillstand in den ",
      "d": "1f73783aef.mp3",
      "l": 9.42,
@@ -4597,6 +4991,98 @@
      ],
      "g": "m",
      "w": "Thorsten"
+    },
+    {
+     "k": "In den Vereinigten Staaten hat der Kongress eine drohende Haushaltssperre in let",
+     "d": "83c33fb13e.mp3",
+     "l": 44.68,
+     "s": [
+      0.25,
+      6.73,
+      13.01,
+      19.17,
+      23.85,
+      28.51,
+      33.49,
+      38.98
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der Gesetzentwurf enthält neben der reinen Budgetverlängerung auch institutionel",
+     "d": "4b321030e0.mp3",
+     "l": 54.59,
+     "s": [
+      0.25,
+      5.89,
+      13.46,
+      22.44,
+      30.36,
+      35.81,
+      44.79,
+      48.9
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "In den Vereinigten Staaten verhandeln Republikaner und Demokraten regelmäßig übe",
+     "d": "dccd7591a7.mp3",
+     "l": 61.78,
+     "s": [
+      0.25,
+      7.95,
+      14.48,
+      20.66,
+      33.27,
+      43.09,
+      53.31
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Ein sogenannter Government Shutdown ist ein vorübergehender Stillstand von Teile",
+     "d": "1b69dc32d7.mp3",
+     "l": 43.62,
+     "s": [
+      0.25,
+      7.52,
+      14.19,
+      21.81,
+      27.51,
+      33.89
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Vor der Verabschiedung des Haushalts hatte Präsident Donald Trump im Falle eines",
+     "d": "76afa93f99.mp3",
+     "l": 44.63,
+     "s": [
+      0.25,
+      8.72,
+      20.29,
+      25.37,
+      34.68,
+      40.19
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Finanzierung der betroffenen Regierungsgeschäfte ist durch das neue Gesetz b",
+     "d": "9eb9f16880.mp3",
+     "l": 20.98,
+     "s": [
+      0.25,
+      8.11,
+      15.36
+     ],
+     "g": "w",
+     "w": "Lena"
     }
    ]
   },
@@ -5049,6 +5535,37 @@
    "bildVersucht": true,
    "ton": [
     {
+     "k": "Kanada und Indien haben sich auf ein weitreichendes Freihandelsabkommen geeinigt",
+     "d": "52322f98c4.mp3",
+     "l": 60.83,
+     "s": [
+      0.25,
+      5.05,
+      13.28,
+      20.07,
+      26.62,
+      33.15,
+      39.38,
+      46.68,
+      54.41
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Kanada und Indien haben kurz vor dem Gipfel der zwanzig führenden Wirtschaftsmäc",
+     "d": "c5ab680d08.mp3",
+     "l": 27.19,
+     "s": [
+      0.25,
+      8.17,
+      14.08,
+      20.57
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "Kanada und Indien schließen einen neuen Vertrag für ihren Handel ab. Mehr als fü",
      "d": "e8925bf818.mp3",
      "l": 26.85,
@@ -5064,6 +5581,16 @@
      "w": "Thorsten"
     },
     {
+     "k": "Der genaue Zeitpunkt des Inkrafttretens des Abkommens zwischen Kanada und Indien",
+     "d": "716f544dee.mp3",
+     "l": 7.57,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
      "k": "Was bedeutet eigentlich Freihandelsabkommen? Ein völkerrechtlicher Vertrag zwisc",
      "d": "cff141a94b.mp3",
      "l": 11.04,
@@ -5073,6 +5600,101 @@
      ],
      "g": "m",
      "w": "Thorsten"
+    },
+    {
+     "k": "Kanada und Indien haben kurz vor dem bevorstehenden Treffen der G20-Gruppe in de",
+     "d": "1f289a6a5e.mp3",
+     "l": 57.48,
+     "s": [
+      0.25,
+      9.95,
+      18.91,
+      25.19,
+      29.99,
+      38.3,
+      43.68,
+      51.91
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Das Abkommen sieht Erleichterungen für den Warenaustausch zwischen beiden Länder",
+     "d": "cb05785102.mp3",
+     "l": 52.92,
+     "s": [
+      0.25,
+      5.26,
+      13.83,
+      18.69,
+      24.46,
+      30.77,
+      39.33,
+      44.07
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die diplomatischen Beziehungen zwischen Ottawa und Neu-Delhi waren vor zwei Jahr",
+     "d": "c3d228656e.mp3",
+     "l": 47.69,
+     "s": [
+      0.25,
+      6.8,
+      14.19,
+      19.73,
+      27.98,
+      31.6,
+      36.77,
+      41.88
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Ein Freihandelsabkommen ist ein völkerrechtlicher Vertrag zwischen zwei oder meh",
+     "d": "22fcbd7a24.mp3",
+     "l": 48.73,
+     "s": [
+      0.25,
+      9.63,
+      15.75,
+      22.53,
+      31.66,
+      37.87,
+      43.17
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Kanadas Regierungschef Mark Carney begründete das Abkommen mit der Notwendigkeit",
+     "d": "604147f875.mp3",
+     "l": 49.52,
+     "s": [
+      0.25,
+      8.54,
+      16.27,
+      23.0,
+      32.63,
+      38.35
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Am Montag und Dienstag richtet US-Präsident Donald Trump in Miami das Gipfeltref",
+     "d": "24031b4b98.mp3",
+     "l": 30.19,
+     "s": [
+      0.25,
+      10.3,
+      14.9,
+      19.78
+     ],
+     "g": "w",
+     "w": "Lena"
     }
    ]
   }
