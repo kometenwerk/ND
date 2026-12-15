@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T19:26:29.150Z",
+ "stand": "2026-12-15T19:38:22.204Z",
  "gepusht": [
   "audi-gewinneinbruch-drittes-quartal",
   "un-artenschutzkonferenz-eriwan",
@@ -88,14 +88,12 @@
   "siegmund-ministerpraesident-sachsen-anhalt",
   "machtwechsel-israel",
   "explosionen-sprengstofffabrik-serbien",
-  "ruecktritt-regierung-belgien",
-  "puigdemont-rueckkehr-spanien",
   "g20-gipfel-florida-putin",
   "us-shutdown-abgewendet",
   "freihandelsabkommen-kanada-indien"
  ],
  "wetter": {
-  "stand": "2026-12-15T19:26:29.150Z",
+  "stand": "2026-12-15T19:38:22.204Z",
   "morgenTag": "Mittwoch",
   "orte": [
    {
@@ -950,12 +948,12 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 10,
+     "grad": 11,
      "code": 3,
      "gefuehlt": 8,
-     "wind": 10,
+     "wind": 11,
      "windAus": 181,
-     "feuchte": 77,
+     "feuchte": 76,
      "druck": 1019,
      "niederschlag": 0,
      "tag": 0
@@ -976,11 +974,11 @@
     "morgen": {
      "datum": "2026-12-16",
      "code": 3,
-     "max": 11,
+     "max": 12,
      "min": 7,
      "regen": 0,
      "menge": 0,
-     "wind": 17,
+     "wind": 18,
      "windAus": 171,
      "uv": 1.2,
      "auf": "08:29",
@@ -1003,11 +1001,11 @@
      {
       "datum": "2026-12-16",
       "code": 3,
-      "max": 11,
+      "max": 12,
       "min": 7,
       "regen": 0,
       "menge": 0,
-      "wind": 17,
+      "wind": 18,
       "windAus": 171,
       "uv": 1.2,
       "auf": "08:29",
@@ -1021,7 +1019,7 @@
       "regen": 24,
       "menge": 0,
       "wind": 17,
-      "windAus": 158,
+      "windAus": 154,
       "uv": 0.7,
       "auf": "08:29",
       "unter": "16:26"
@@ -1032,7 +1030,7 @@
       "max": 10,
       "min": 6,
       "regen": 21,
-      "menge": 2.1,
+      "menge": 1.2,
       "wind": 16,
       "windAus": 134,
       "uv": 0.8,
@@ -1082,19 +1080,19 @@
     "stunden": [
      {
       "zeit": "20:00",
-      "grad": 10,
+      "grad": 11,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 10,
+      "grad": 11,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 10,
+      "grad": 11,
       "code": 3,
       "regen": 0
      },
@@ -1112,19 +1110,19 @@
      },
      {
       "zeit": "01:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
@@ -1172,8 +1170,8 @@
      },
      {
       "zeit": "11:00",
-      "grad": 10,
-      "code": 3,
+      "grad": 11,
+      "code": 2,
       "regen": 0
      },
      {
@@ -1190,7 +1188,7 @@
      },
      {
       "zeit": "14:00",
-      "grad": 11,
+      "grad": 12,
       "code": 0,
       "regen": 0
      },
@@ -1215,13 +1213,13 @@
      {
       "zeit": "18:00",
       "grad": 9,
-      "code": 0,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 8,
-      "code": 3,
+      "code": 2,
       "regen": 0
      }
     ]
@@ -2076,8 +2074,8 @@
   "text": [
    "Heute liegen die Höchstwerte zwischen 10 und 12 Grad.",
    "Die Vorhersage für morgen, Mittwoch: im Norden und Osten leichter Regen, im Süden und Westen neblig.",
-   "Die Temperaturen erreichen dann 9 bis 11 Grad.",
-   "Am wärmsten wird es in Köln mit 11 Grad.",
+   "Die Temperaturen erreichen dann 9 bis 12 Grad.",
+   "Am wärmsten wird es in Köln mit 12 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
@@ -5072,1233 +5070,6 @@
      "s": [
       0.25,
       3.22
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    }
-   ]
-  },
-  {
-   "id": "ruecktritt-regierung-belgien",
-   "rubrik": "Welt",
-   "zeit": "2026-12-12T19:27:31.000Z",
-   "titel": "Belgische Regierung von Premierminister De Wever tritt nach Haushaltsstreit zurück",
-   "vorspann": "In Belgien ist die Fünf-Parteien-Koalition unter Premierminister Bart De Wever nach gescheiterten Haushaltsverhandlungen zurückgetreten. König Philippe nahm das Rücktrittsangebot an und beauftragte die Regierung mit der geschäftsführenden Weiterführung der Amtsgeschäfte.",
-   "eil": true,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Belgiens Premierminister Bart De Wever ist nach gescheiterten Haushaltsverhandlungen zurückgetreten; König Philippe nahm das Rücktrittsgesuch an.",
-    "Die Fünf-Parteien-Koalition konnte sich nicht auf ein Sparpaket im Umfang von rund zehn Milliarden Euro bis 2029 einigen.",
-    "Laut Tagesschau/ARD kam Widerstand vor allem von den flämischen Sozialdemokraten, die im Gegenzug höhere Steuern für Vermögende forderten.",
-    "Die Regierung bleibt geschäftsführend im Amt; über eine Parlamentsauflösung und Neuwahlen innerhalb von 40 Tagen entscheidet die Abgeordnetenkammer mit Mehrheit."
-   ],
-   "einig": [
-    [
-     "König Philippe nahm das Rücktrittsangebot von Premierminister Bart De Wever an.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Die Regierung bleibt geschäftsführend im Amt.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Grund für das Scheitern waren Uneinigkeiten über den Haushalt und ein Sparpaket von rund zehn Milliarden Euro bis 2029.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Die Koalition bestand aus fünf Parteien und war im Februar 2025 vereidigt worden, fast acht Monate nach der Wahl.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Seit Montag verhandelten die Parteivorsitzenden abgeschirmt in einem sogenannten Konklave.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Bereits Anfang November hatte De Wever seinen Rücktritt angeboten, den der König damals ablehnte.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Belgien gehört zu den am höchsten verschuldeten Ländern der EU und muss Verteidigungsausgaben deutlich erhöhen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Gegen die Sparmaßnahmen gibt es seit Monaten Proteste in Belgien.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "De Wever war vor der Erklärung rund zwei Stunden beim König und informierte seine Vizepremierminister vorab per Nachricht.",
-     [
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Bei einer Auflösung der Abgeordnetenkammer durch den König mit parlamentarischer Mehrheit müssen Neuwahlen innerhalb von 40 Tagen stattfinden.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob es tatsächlich zu Neuwahlen kommt oder eine andere politische Lösung gesucht wird, ist laut Tagesschau/ARD und ZDFheute unklar."
-   ],
-   "positionen": [
-    [
-     "Bart De Wever (Premierminister, N-VA)",
-     "Erklärte Ausgabenkürzungen für nötig, bezifferte den Bedarf laut Tagesschau/ARD zuletzt auf 13 Milliarden Euro und bot nach Scheitern der Gespräche den Rücktritt an.",
-     "Tagesschau/ARD, ZDFheute, Spiegel"
-    ],
-    [
-     "Vooruit (Flämische Sozialdemokraten)",
-     "Forderten laut Tagesschau/ARD im Gegenzug zu Ausgabenkürzungen höhere Steuern für Vermögende.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "König Philippe (Staatsoberhaupt)",
-     "Lehnte den Rücktritt Anfang November ab und mahnte zur Einigung; nahm das erneute Rücktrittsangebot nun an und beauftragte das Kabinett mit den laufenden Geschäften.",
-     "Tagesschau/ARD, ZDFheute, Spiegel, Deutschlandfunk"
-    ]
-   ],
-   "fehlend": "Detaillierte Stellungnahmen der französischsprachigen Koalitionspartner MR und Les Engagés sowie der Christdemokraten (CD&V) zu den konkreten Streitpunkten im Konklave fehlen in den Berichten.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 16:33",
-     "fokus": "Finanzbedarf und Parteienstreit",
-     "text": "Nennt De Wevers Aussage zu 13 Milliarden Euro Sparbedarf wegen Zinsen und berichtet über die Forderung der flämischen Sozialdemokraten nach Vermögenssteuern.",
-     "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 1,
-      "woerter": 294,
-      "satzlaenge": 12,
-      "langeWoerter": 37
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 19:14",
-     "fokus": "Ablauf und Straßenproteste",
-     "text": "Hebt die zweistündige Audienz beim König sowie Zusammenstöße und Wasserwerfereinsätze bei Protesten in Brüssel hervor.",
-     "url": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 3,
-      "woerter": 585,
-      "satzlaenge": 16,
-      "langeWoerter": 37
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 20:27",
-     "fokus": "Kompakte Rücktrittsmeldung",
-     "text": "Meldet kurz die Annahme des Rücktrittsgesuchs durch König Philippe nach gescheiterten Etatgesprächen.",
-     "url": "https://www.deutschlandfunk.de/belgischer-koenig-nimmt-ruecktrittsgesuch-von-ministerpraesident-de-wever-an-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "12.12.26, 15:36",
-     "fokus": "Krisenverlauf und Vorgeschichte",
-     "text": "Beschreibt den Ablauf der Krise, das Konklave und die verfassungsrechtliche Frist von 40 Tagen für Neuwahlen.",
-     "url": "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 2,
-      "woerter": 489,
-      "satzlaenge": 17,
-      "langeWoerter": 38
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "12.12.26, 20:07",
-     "fokus": "–",
-     "text": "None",
-     "url": "https://www.zeit.de/news/2026-12/12/haushalt-gescheitert-belgiens-regierung-tritt-zurueck",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Sparvolumen",
-     "ZDFheute und Spiegel nennen zehn Milliarden Euro bis 2029; Tagesschau/ARD berichtet zusätzlich über De Wevers Aussage, dass wegen Zinsen und Inflation zuletzt 13 Milliarden Euro nötig seien."
-    ],
-    [
-     "Demonstrationen",
-     "ZDFheute berichtet als einzige Quelle über Zusammenstöße und den Einsatz von Wasserwerfern durch die Polizei in Brüssel."
-    ],
-    [
-     "Parteipositionen",
-     "Nur Tagesschau/ARD nennt den konkreten Widerstand der flämischen Sozialdemokraten und deren Forderung nach Vermögenssteuern."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Premierminister Bart De Wever und König Philippe",
-    "was": "Rücktritt der belgischen Regierung nach gescheiterten Haushaltsverhandlungen",
-    "wann": "Samstag, 12. Dezember 2026",
-    "wo": "Brüssel, Belgien",
-    "wie": "Durch Übergabe des Rücktrittsangebots an den König im Palast",
-    "warum": "Uneinigkeit der Koalitionspartner über ein Sparpaket und Steuerreformen",
-    "quellenlage": "Mitteilungen des Palasts, Angaben der Abgeordnetenkammer und Berichte belgischer Medien"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "In Belgien ist die Föderalregierung unter Führung von Premierminister Bart De Wever zurückgetreten. Der königliche Palast in Brüssel gab bekannt, dass Staatsoberhaupt König Philippe das Rücktrittsangebot des Regierungschefs angenommen hat. Dem Schritt waren monatelange Verhandlungen über den Haushalt für das Jahr 2027 vorausgegangen. Die amtierende Fünf-Parteien-Regierung wurde vom König damit beauftragt, die laufenden Geschäfte weiterzuführen. Ob es zu Neuwahlen kommt, ist derzeit offen.",
-      "Der 55-jährige De Wever hatte sich am Samstag vor der Mitteilung fast zwei Stunden lang im Königspalast aufgehalten. Nach Berichten des öffentlich-rechtlichen Senders VRT, auf die sich ZDFheute und der Spiegel beziehen, hatte der Politiker der flämisch-nationalistischen Partei N-VA seinen Vizepremierministern den Schritt vorab in einer Nachricht angekündigt. Wenn zwischen den Regierungsparteien unüberbrückbare Differenzen entstehen, sieht das belgische System vor, dass der Regierungschef dem Staatsoberhaupt den Rücktritt anbietet. König Philippe entschied sich nach den vorangegangenen Verhandlungen dafür, das Gesuch anzunehmen.",
-      "Der Grund für das Scheitern waren Meinungsverschiedenheiten über ein Sparpaket. Die Regierungsparteien wollten bis zum Jahr 2029 rund zehn Milliarden Euro einsparen. Geplant waren nach Angaben von Tagesschau/ARD Ausgabenkürzungen und eine höhere Mehrwertsteuer. De Wever hatte laut Tagesschau/ARD zuletzt im Parlament gesagt, wegen steigender Zinsen und Inflation seien inzwischen 13 Milliarden Euro nötig. Über diese Maßnahmen konnten sich die beteiligten Parteien jedoch nicht einigen."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Das Regierungsbündnis setzte sich aus fünf Parteien zusammen und wurde als Arizona-Koalition bezeichnet. Der Name leitet sich von den Parteifarben ab, die denen der Flagge des US-Bundesstaates Arizona entsprechen. Zu dem Bündnis gehörten die flämisch-nationalistische N-VA, die flämischen Christdemokraten (CD&V) sowie die flämischen Sozialdemokraten (Vooruit). Aus der französischsprachigen Wallonie waren die liberale MR und die Zentrumspartei Les Engagés beteiligt. Die Koalition reichte damit von Mitte-links bis in das bürgerlich-konservative und rechte Lager.",
-      "Um doch noch eine Einigung über Steuerreformen und Kürzungen zu erreichen, hatten sich die fünf Parteivorsitzenden seit Montag in ein sogenanntes Konklave zurückgezogen. Bei diesem in der belgischen Politik traditionellen Verfahren verhandeln die Spitzen ohne Kontakt zur Öffentlichkeit, bis ein Kompromiss steht. Diese Gespräche führten jedoch zu keinem Ergebnis. Die Regierung war erst im Februar 2025 vereidigt worden, fast acht Monate nach der vorangegangenen Wahl.",
-      "Widerstand gegen die Sparpläne kam laut Tagesschau/ARD vor allem von den flämischen Sozialdemokraten der Partei Vooruit. Diese forderten im Gegenzug zu Ausgabenkürzungen höhere Steuern für Vermögende. Da in den Verhandlungen kein Kompromiss über die Verteilung der Sparvorgaben zustande kam, endete das Konklave ohne Einigung."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Bereits Anfang November hatte De Wever dem König seinen Rücktritt wegen gescheiterter Haushaltsgespräche angeboten. König Philippe lehnte dies damals jedoch ab. Das Staatsoberhaupt appellierte an das Verantwortungsbewusstsein der Beteiligten und forderte De Wever auf, die Verhandlungen schnell abzuschließen. Rund einen Monat später brachte jedoch auch die neue Verhandlungsrunde im Konklave keinen Durchbruch.",
-      "Belgien gehört zu den am höchsten verschuldeten Ländern der Europäischen Union. Das Land muss nach Angaben der Berichte Milliarden einsparen, um die europäischen Schuldenregeln einzuhalten. Gleichzeitig ist Belgien als NATO-Mitglied verpflichtet, seine Verteidigungsausgaben in den kommenden Jahren drastisch zu erhöhen. Diese Vorgaben schränkten den Spielraum bei den Haushaltsberatungen ein.",
-      "Gegen die Sparmaßnahmen der Regierung gibt es seit Monaten Proteste und Streiks in dem Land mit knapp zwölf Millionen Einwohnern. Nach Angaben von ZDFheute kam es in der Hauptstadt Brüssel am Rande von Demonstrationen gegen den Sparkurs zu Zusammenstößen. Die Polizei setzte dabei Wasserwerfer ein."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Belgien ist ein Föderalstaat, der sprachlich vor allem in das niederländischsprachige Flandern und die französischsprachige Wallonie aufgeteilt ist. Die meisten Parteien treten nur in einem der beiden Landesteile an. Daher sind Koalitionsbildungen auf nationaler Ebene regelmäßig langwierig, da mehrere Parteien aus beiden Sprachräumen zusammenarbeiten müssen.",
-      "Dem König kommt in politischen Krisen eine formelle Vermittlerrolle zu. Nach dem Rücktritt einer Regierung beauftragt der Monarch das Kabinett üblicherweise damit, die laufenden Geschäfte weiterzuführen, um die Handlungsfähigkeit des Staates sicherzustellen."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Der königliche Palast teilte mit, der Ministerpräsident habe nach dem Scheitern der Haushaltsverhandlungen seinen Rücktritt angeboten und der König habe diesen angenommen. De Wever informierte vor der Veröffentlichung seine Regierungspartner per Nachricht über den Schritt. Die flämischen Sozialdemokraten hatten in den Verhandlungen auf zusätzlichen Belastungen für Vermögende bestanden, was eine Einigung verhinderte."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Ob es zu Neuwahlen kommt, ist derzeit noch unklar. Nach Angaben der Abgeordnetenkammer kann der König das Parlament auflösen, wenn eine Mehrheit der Mitglieder der Abgeordnetenkammer zustimmt. In diesem Fall müssen Neuwahlen innerhalb von 40 Tagen stattfinden.",
-      "Bis zu einer Entscheidung über das weitere Vorgehen führt die Regierung De Wever die laufenden Staatsgeschäfte kommissarisch weiter. Ob sich im bestehenden Parlament eine neue Koalition bilden lässt oder Neuwahlen nötig werden, bleibt offen."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Februar 2025",
-     "Vereidigung der Fünf-Parteien-Koalition unter Bart De Wever fast acht Monate nach der Wahl"
-    ],
-    [
-     "Anfang November 2026",
-     "De Wever bietet Rücktritt an; König Philippe lehnt ab und mahnt Verhandlungen an"
-    ],
-    [
-     "Montag vor dem Rücktritt",
-     "Die Parteispitzen ziehen sich zu einem abgeschirmten Haushaltskonklave zurück"
-    ],
-    [
-     "Samstag, 12. Dezember 2026",
-     "De Wever bietet erneut den Rücktritt an; König Philippe nimmt das Gesuch an"
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Bart De Wever",
-     "bildunterschrift": "Bart De Wever, Premierminister von Belgien, trat nach gescheiterten Haushaltsverhandlungen zurück."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Philippe of Belgium",
-     "bildunterschrift": "König Philippe, belgisches Staatsoberhaupt, nahm den Rücktritt der Föderalregierung an."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Palace of the Nation, Brussels",
-     "bildunterschrift": "Das belgische Föderalparlament in Brüssel; die Abgeordnetenkammer muss einer Parlamentsauflösung zustimmen."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Royal Palace of Brussels",
-     "bildunterschrift": "Der Königliche Palast in Brüssel, Sitz des belgischen Staatsoberhaupts."
-    }
-   ],
-   "ort": {
-    "name": "Brüssel, Belgien"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Quelle 'Zeit' aus Medienübersicht entfernt, da in der Vorlage keine Inhalte vorlagen ('None').",
-    "Nicht belegte Vermutungen zu Positionen der MR und N-VA bezüglich Wettbewerbsfähigkeit sowie Spekulationen über Nothaushalte gestrichen.",
-    "Formulierung 'knapp zwei Jahre nach der Wahl' präzisiert auf den in den Quellen genannten Stand: Vereidigung im Februar 2025 fast acht Monate nach der Wahl.",
-    "Unklarheiten-Feld formatiert und Begründung klar den Quellen zugeordnet."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Haushalt",
-      "Der Plan eines Staates, wie viel Geld er einnimmt und wofür er es ausgibt."
-     ],
-     [
-      "Konklave",
-      "Ein Treffen von Verhandlungspartnern an einem abgeschirmten Ort ohne Kontakt nach außen, bis eine Einigung erzielt wird."
-     ],
-     [
-      "Geschäftsführende Regierung",
-      "Eine zurückgetretene Regierung, die wichtige laufende Aufgaben weiter erledigt, bis eine neue Regierung im Amt ist."
-     ],
-     [
-      "Abgeordnetenkammer",
-      "Die Kammer des belgischen Parlaments, deren Mitglieder von den Bürgerinnen und Bürgern gewählt werden."
-     ]
-    ],
-    "fragen": [
-     "Warum ist das Finden von Kompromissen in einer Koalition aus fünf Parteien oft schwierig?",
-     "Welche Aufgaben hat ein Staatsoberhaupt wie der König bei einem Regierungsrücktritt?",
-     "Wie beeinflussen Schuldenregeln der Europäischen Union die Entscheidungen nationaler Regierungen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wer nahm den Rücktritt von Premierminister De Wever an?",
-      "optionen": [
-       "König Philippe",
-       "Das Europäische Parlament",
-       "Der Präsident der NATO"
-      ],
-      "richtig": 0,
-      "erklaerung": "König Philippe ist das Staatsoberhaupt von Belgien und nahm das Rücktrittsgesuch an."
-     },
-     {
-      "frage": "Wie viel Geld wollte die Koalition bis 2029 ursprünglich einsparen?",
-      "optionen": [
-       "Rund 5 Milliarden Euro",
-       "Rund 10 Milliarden Euro",
-       "Rund 50 Milliarden Euro"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut Berichten stritten die Regierungsparteien über ein Sparpaket von rund zehn Milliarden Euro."
-     },
-     {
-      "frage": "Innerhalb welcher Frist müssen nach einer Parlamentsauflösung Neuwahlen stattfinden?",
-      "optionen": [
-       "Innerhalb von 14 Tagen",
-       "Innerhalb von 40 Tagen",
-       "Innerhalb von sechs Monaten"
-      ],
-      "richtig": 1,
-      "erklaerung": "Nach Angaben der belgischen Abgeordnetenkammer müssen Neuwahlen binnen 40 Tagen abgehalten werden."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "In Belgien gibt es Streit in der Regierung. Premierminister Bart De Wever ist zurückgetreten. König Philippe hat den Rücktritt angenommen.",
-    "absaetze": [
-     "Fünf Parteien haben Belgien zusammen regiert. Sie sollten einen Plan für das Geld des Staates machen. Das nennt man Haushalt. Die Parteien sollten bis zum Jahr 2029 etwa zehn Milliarden Euro sparen.",
-     "Die Politiker konnten sich aber nicht einigen. Eine Partei forderte höhere Steuern für reiche Menschen. Andere wollten das nicht. Die Parteien verhandelten tagelang ohne Erfolg.",
-     "Premierminister De Wever ging deshalb zu König Philippe und bot seinen Rücktritt an. Der König nahm den Rücktritt an. Die Minister machen ihre Arbeit aber vorerst weiter.",
-     "Nun ist unklar, wie es weitergeht. Das Parlament kann entscheiden, ob die Bürgerinnen und Bürger bald neu wählen gehen."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "In Belgien ist die Regierung von Premierminister Bart De Wever zurückgetreten.",
-     "Grund sind gescheiterte Verhandlungen über ein Sparpaket von zehn Milliarden Euro.",
-     "König Philippe nahm den Rücktritt an, das Kabinett bleibt geschäftsführend im Amt.",
-     "Über eine Auflösung des Parlaments und mögliche Neuwahlen entscheidet nun die Abgeordnetenkammer."
-    ],
-    "lang": [
-     "In Belgien ist die Regierung nach gescheiterten Haushaltsverhandlungen zurückgetreten.",
-     "König Philippe nahm das Rücktrittsangebot von Premierminister Bart De Wever am Samstag an.",
-     "Der Palast beauftragte die Minister, die laufenden Geschäfte vorerst weiterzuführen.",
-     "Die fünf Koalitionsparteien stritten monatelang über ein Sparpaket bis zum Jahr 2029.",
-     "Dabei ging es um Einsparungen von rund zehn Milliarden Euro.",
-     "Die flämischen Sozialdemokraten forderten laut Tagesschau im Gegenzug höhere Steuern für Vermögende.",
-     "Auch ein tagelanges, abgeschirmtes Treffen der Parteispitzen brachte keinen Kompromiss.",
-     "Belgien gehört zu den Ländern mit den höchsten Schulden in der Europäischen Union.",
-     "Zudem muss das Land als Mitglied der Nato seine Verteidigungsausgaben deutlich erhöhen.",
-     "Ob es nun zu Neuwahlen kommt, entscheidet die Abgeordnetenkammer mit einfacher Mehrheit."
-    ],
-    "einfach": [
-     "In Belgien ist Premierminister Bart De Wever zurückgetreten.",
-     "Seine Regierung aus fünf Parteien stritt über das Geld.",
-     "Der Staat muss viele Milliarden Euro sparen.",
-     "Die Politiker fanden aber keinen gemeinsamen Plan.",
-     "König Philippe nahm den Rücktritt am Samstag an.",
-     "Vielleicht gibt es in Belgien bald Neuwahlen."
-    ]
-   },
-   "kurz": [
-    "Belgiens Premierminister Bart De Wever ist nach gescheiterten Haushaltsverhandlungen zurückgetreten.",
-    "König Philippe nahm den Rücktritt an; die Regierung führt Geschäfte vorerst weiter.",
-    "Streitpunkt war ein Sparpaket über zehn Milliarden Euro bis 2029.",
-    "Ob Neuwahlen stattfinden, entscheidet die Abgeordnetenkammer mit parlamentarischer Mehrheit."
-   ],
-   "fakten": [
-    [
-     "Geplantes Sparvolumen bis 2029",
-     "rund 10 Milliarden Euro"
-    ],
-    [
-     "Frist für Neuwahlen nach Parlamentsauflösung",
-     "innerhalb von 40 Tagen"
-    ],
-    [
-     "Dauer der Regierungsbildung bis Februar 2025",
-     "fast 8 Monate"
-    ],
-    [
-     "Einwohnerzahl Belgiens",
-     "knapp 12 Millionen"
-    ]
-   ],
-   "dossier": {
-    "slug": "regierungskrise-belgien",
-    "titel": "Regierungskrise in Belgien"
-   },
-   "bildInfo": {
-    "titel": "Belgian Prime Minister Bart De Wever (March 2025).jpg",
-    "beschreibung": "Belgian Prime Minister Bart De Wever, visiting the European Commission in 2025",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg/1280px-Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_(March_2025).jpg",
-    "urheber": "Dati Bendo",
-    "lizenz": "CC BY 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
-    "artikel": "Bart De Wever",
-    "sprache": "de",
-    "art": "person",
-    "suchbegriff": "Bart De Wever",
-    "bildunterschrift": "Der belgische Premierminister Bart De Wever trat nach gescheiterten Haushaltsverhandlungen zurück.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Belgian Prime Minister Bart De Wever (March 2025).jpg",
-     "beschreibung": "Belgian Prime Minister Bart De Wever, visiting the European Commission in 2025",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg/1280px-Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Belgian_Prime_Minister_Bart_De_Wever_%28March_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_(March_2025).jpg",
-     "urheber": "Dati Bendo",
-     "lizenz": "CC BY 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
-     "artikel": "Bart De Wever",
-     "sprache": "de",
-     "art": "person",
-     "suchbegriff": "Bart De Wever",
-     "bildunterschrift": "Der belgische Premierminister Bart De Wever trat nach gescheiterten Haushaltsverhandlungen zurück.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "King Philippe of Belgium (Belgian National Day, 2018).jpg",
-     "beschreibung": "King Philippe of Belgium at the national parade on 21 July 2018.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/King_Philippe_of_Belgium_%28Belgian_National_Day%2C_2018%29.jpg/1280px-King_Philippe_of_Belgium_%28Belgian_National_Day%2C_2018%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/King_Philippe_of_Belgium_%28Belgian_National_Day%2C_2018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:King_Philippe_of_Belgium_(Belgian_National_Day,_2018).jpg",
-     "urheber": "Paul Hermans",
-     "lizenz": "CC BY 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
-     "art": "person",
-     "suchbegriff": "Philippe of Belgium",
-     "bildunterschrift": "König Philippe von Belgien nahm das Rücktrittsangebot der Regierung an.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Brüssel, Belgien",
-    "lat": 50.847,
-    "lon": 4.352
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "In Belgien ist die Regierung nach gescheiterten Haushaltsverhandlungen zurückget",
-     "d": "5505982f0d.mp3",
-     "l": 52.49,
-     "s": [
-      0.25,
-      5.27,
-      11.12,
-      15.74,
-      21.99,
-      25.76,
-      31.99,
-      37.36,
-      42.17,
-      47.4
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Belgien ist die Regierung von Premierminister Bart De Wever zurückgetreten. G",
-     "d": "80391a7c17.mp3",
-     "l": 20.32,
-     "s": [
-      0.25,
-      5.28,
-      10.06,
-      14.3
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Belgien ist Premierminister Bart De Wever zurückgetreten. Seine Regierung aus",
-     "d": "bd7e5fbdc5.mp3",
-     "l": 21.23,
-     "s": [
-      0.25,
-      4.7,
-      8.21,
-      11.54,
-      14.85,
-      17.97
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ob es tatsächlich zu Neuwahlen kommt oder eine andere politische Lösung gesucht ",
-     "d": "c0d2209622.mp3",
-     "l": 8.89,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Haushalt? Der Plan eines Staates, wie viel Geld er einni",
-     "d": "f13a85012e.mp3",
-     "l": 7.65,
-     "s": [
-      0.25,
-      2.61
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Belgien ist die Föderalregierung unter Führung von Premierminister Bart De We",
-     "d": "5f8e9a03b2.mp3",
-     "l": 60.2,
-     "s": [
-      0.25,
-      6.58,
-      14.57,
-      20.96,
-      27.41,
-      30.3,
-      38.21,
-      50.66
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das Regierungsbündnis setzte sich aus fünf Parteien zusammen und wurde als Arizo",
-     "d": "e614b00268.mp3",
-     "l": 55.72,
-     "s": [
-      0.25,
-      6.65,
-      13.19,
-      23.19,
-      30.28,
-      35.78,
-      45,
-      52.51
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Bereits Anfang November hatte De Wever dem König seinen Rücktritt wegen gescheit",
-     "d": "6b0062fa81.mp3",
-     "l": 45.96,
-     "s": [
-      0.25,
-      6.48,
-      9.25,
-      17.45,
-      23.36,
-      27.98,
-      34.08,
-      41.43
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Belgien ist ein Föderalstaat, der sprachlich vor allem in das niederländischspra",
-     "d": "bea002961c.mp3",
-     "l": 35.77,
-     "s": [
-      0.25,
-      8.48,
-      12.77,
-      21.39,
-      25.71
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Der königliche Palast teilte mit, der Ministerpräsident habe nach dem Scheitern ",
-     "d": "ab9731d899.mp3",
-     "l": 22.17,
-     "s": [
-      0.25,
-      9.04,
-      14.1
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ob es zu Neuwahlen kommt, ist derzeit noch unklar. Nach Angaben der Abgeordneten",
-     "d": "4e0ae32178.mp3",
-     "l": 29.22,
-     "s": [
-      0.25,
-      3.42,
-      11.24,
-      15.56,
-      22.76
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    }
-   ]
-  },
-  {
-   "id": "puigdemont-rueckkehr-spanien",
-   "rubrik": "Welt",
-   "zeit": "2026-12-12T19:27:31.000Z",
-   "titel": "Rückkehr von Carles Puigdemont nach Spanien",
-   "vorspann": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach rund neun Jahren im Exil nach Spanien zurückgekehrt. Möglich machte dies ein 2024 verabschiedetes Amnestiegesetz, das nach Gerichtsentscheidungen auch auf ihn angewendet wurde.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach rund neun Jahren im Exil nach Spanien zurückgekehrt.",
-    "Möglich wurde die Rückkehr durch ein Amnestiegesetz aus dem Jahr 2024 und die Aufhebung des Haftbefehls.",
-    "In Barcelona wurde Puigdemont von Anhängern empfangen, während konservative und rechtsnationale Parteien in Madrid die Rückkehr kritisieren.",
-    "Umfragen und Wahlergebnisse zeigen, dass die Unabhängigkeitsbewegung in Katalonien an Rückhalt verloren hat."
-   ],
-   "einig": [
-    [
-     "Carles Puigdemont kehrte nach rund neun Jahren im Exil nach Spanien zurück.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Spiegel",
-      "FAZ"
-     ]
-    ],
-    [
-     "Die Rückkehr wurde durch ein Amnestiegesetz von 2024 und Gerichtsentscheidungen im Herbst möglich.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel",
-      "FAZ"
-     ]
-    ],
-    [
-     "Puigdemont wurde nach seiner Ankunft in Barcelona von Anhängern empfangen und fuhr zum Regionalparlament.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel",
-      "FAZ"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Die genaue Zahl der versammelten Anhänger: Laut Tagesschau und FAZ waren es etwa 8.000 Menschen, während ZDFheute und Spiegel von vielen Anhängern und zwischen 200 und 300 Bürgermeistern berichten."
-   ],
-   "positionen": [
-    [
-     "Carles Puigdemont (Separatistenführer)",
-     "Er will die Bewegung von der Basis neu aufbauen und strebt weiterhin die internationale Anerkennung einer katalanischen Republik an.",
-     "Tagesschau/ARD, FAZ"
-    ],
-    [
-     "Volkspartei PP und Vox",
-     "Sie bezeichnen die Rückkehr als Ironie der Geschichte und kündigten an, das Amnestiegesetz wieder aufheben zu wollen.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Toni Aira (Kommunikationsexperte)",
-     "Er meint, dass politischer Druck aus Madrid die Bewegung neu entfachen und Puigdemont nützen könnte.",
-     "Tagesschau/ARD"
-    ]
-   ],
-   "fehlend": "Aktuelle Stellungnahmen der amtierenden katalanischen Regionalregierung unter Salvador Illa oder von Pedro Sánchez direkt zu der Rückkehr.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 19:36",
-     "fokus": "Empfang und politische Reaktionen",
-     "text": "Berichtet über den Auftritt im Park, Reaktionen der Anhänger sowie die Kritik aus Madrid.",
-     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 8,
-      "minuten": 3,
-      "woerter": 526,
-      "satzlaenge": 15,
-      "langeWoerter": 30
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 12:16",
-     "fokus": "Juristischer Hintergrund",
-     "text": "Erklärt die Gerichtsentscheidungen und das Amnestiegesetz, die zur Einstellung des Verfahrens führten.",
-     "url": "https://www.zdfheute.de/politik/ausland/spanien-separatistenfuehrer-puigdemont-rueckkehr-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 2,
-      "woerter": 401,
-      "satzlaenge": 14,
-      "langeWoerter": 37
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "12.12.26, 20:27",
-     "fokus": "Kurzmeldung",
-     "text": "Meldet die Rückkehr Puigdemonts nach rund neun Jahren im Exil.",
-     "url": "https://www.deutschlandfunk.de/separatistenfuehrer-puigdemont-von-tausenden-anhaengern-in-katalonien-empfangen-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "12.12.26, 11:58",
-     "fokus": "Politischer Kontext",
-     "text": "Thematisiert die Rückkehr vor dem Hintergrund des Regierungswechsels in Spanien.",
-     "url": "https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 13,
-      "minuten": 1,
-      "woerter": 263,
-      "satzlaenge": 16,
-      "langeWoerter": 43
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "FAZ",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "12.12.26, 15:01",
-     "fokus": "Veränderte Machtverhältnisse",
-     "text": "Analysiert den gesunkenen Einfluss der Separatisten und Puigdemonts Pläne.",
-     "url": "https://www.faz.net/aktuell/politik/ausland/separatistenfuehrer-puigdemont-zurueck-in-spanien-accg-201769455.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 4,
-      "woerter": 818,
-      "satzlaenge": 15,
-      "langeWoerter": 37
-     },
-     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Details zur Anreise",
-     "Die FAZ berichtet detailliert über die Ankunft in einem kroatischen Charterflugzeug und die Weiterfahrt in einem Regierungsfahrzeug."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Der frühere katalanische Regionalpräsident Carles Puigdemont",
-    "was": "Rückkehr nach Spanien nach neunjährigem Exil",
-    "wann": "Samstag, 12. Dezember 2026",
-    "wo": "Barcelona, Spanien",
-    "wie": "Per Flugzeug und anschließender Fahrt zum katalanischen Parlament",
-    "warum": "Einstellung des Strafverfahrens und Aufhebung des Haftbefehls nach dem Amnestiegesetz von 2024",
-    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, FAZ"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Rückkehr nach Spanien",
-     "absaetze": [
-      "Der frühere katalanische Regionalpräsident Carles Puigdemont ist an einem Samstagvormittag nach mehr als neun Jahren im belgischen Exil nach Spanien zurückgekehrt. Laut Angaben der FAZ landete der 63-jährige Politiker in einem kroatischen Charterflugzeug auf dem Flughafen von Barcelona. Begleitet wurde er auf dem Flug von seiner Familie sowie von Angehörigen, Freunden und Parteikollegen der Partei Junts, wie unter anderem ZDFheute und der Spiegel berichten. Unmittelbar nach der Landung fuhr Puigdemont laut Berichten zum Regionalparlament in Barcelona. Dort war ein Empfang durch Parlamentspräsident Josep Rull vorgesehen, wie ZDFheute und Spiegel übereinstimmend melden.",
-      "Im Park vor dem Parlamentsgebäude, dem Parc de la Ciutadella, versammelten sich zahlreiche Menschen, um den Rückkehrer zu begrüßen. Nach Angaben der Tagesschau und der FAZ handelte es sich um knapp 8.000 Personen, die laut skandierten. Laut ZDFheute und dem Spiegel warteten zudem zwischen 200 und 300 Bürgermeister aus verschiedenen katalanischen Gemeinden im Park auf den Politiker. Vor dem öffentlichen Auftritt im Park wurde Puigdemont im Parlament von geladenen Gästen und einer Delegation ehemaliger Regionalpräsidenten empfangen, wobei seine Mitstreiter laut Tagesschau die katalanische Nationalhymne anstimmten. Nach den Veranstaltungen in Barcelona reiste Puigdemont in seinen Heimatort Amer bei Girona weiter, wie die FAZ berichtet.",
-      "Die Rückkehr wurde durch rechtliche Entwicklungen in Spanien ermöglicht. Laut ZDFheute stellte der Oberste Gerichtshof am 23. November das Verfahren gegen Puigdemont endgültig ein. Zuvor hatte das spanische Verfassungsgericht entschieden, dass ein im Jahr 2024 beschlossenes Amnestiegesetz auch auf Personen anwendbar ist, denen wie Puigdemont die Veruntreuung öffentlicher Gelder vorgeworfen wurde. Damit war der Haftbefehl aufgehoben und der Weg für die Heimkehr frei. Laut FAZ musste Puigdemont zuvor mehr als 3.300 Tage lang eine Festnahme bei einer Rückkehr befürchten."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund der Absetzbewegung",
-     "absaetze": [
-      "Die juristischen und politischen Konflikte gehen auf das Jahr 2017 zurück. Als damaliger Regionalpräsident rief Carles Puigdemont im Oktober 2017 ein von der Zentralregierung als illegal eingestuftes Unabhängigkeitsreferendum und kurz darauf die Unabhängigkeit Kataloniens aus, wie Tagesschau, ZDFheute und Spiegel schildern. Die damalige konservative Zentralregierung in Madrid setzte Katalonien daraufhin für mehr als ein halbes Jahr unter Zwangsverwaltung und setzte Puigdemont Ende Oktober 2017 als Regionalpräsidenten ab. Daraufhin floh Puigdemont nach Belgien ins Exil, laut FAZ zunächst versteckt in einem Auto nach Frankreich.",
-      "In den folgenden Jahren lebte Puigdemont überwiegend in Belgien und war zeitweise Mitglied des Europäischen Parlaments. Laut FAZ war er im Ausland dreimal kurz in Haft: im November 2017 in Brüssel, im März 2018 in Deutschland sowie im Jahr 2021 auf Sardinien. Mehrere seiner politischen Mitstreiter wurden in Spanien zu langen Haftstrafen verurteilt, im Jahr 2021 jedoch begnadigt. Das Amnestiegesetz von 2024 war laut ZDFheute, Spiegel und FAZ eine Bedingung der katalanischen Separatisten für die Unterstützung der Minderheitsregierung von Ministerpräsident Pedro Sánchez.",
-      "Die politische Lage in Katalonien hat sich seit der Flucht verändert. Laut Tagesschau befürworteten 2016 noch knapp die Hälfte der Katalanen eine unabhängige Republik, während es laut aktuellen Umfragen nur noch knapp 31 Prozent sind. Bei der Regionalwahl im Jahr 2024 bekamen die katalanischen Nationalisten und Separatisten erstmals seit mehr als 40 Jahren keine Mehrheit mehr, und der Sozialist Salvador Illa übernahm die Regierung in Barcelona, wie die FAZ berichtet. Bei der jüngsten spanischen Parlamentswahl vom 29. November verlor Puigdemonts Partei Junts zwei Mandate und verfügt laut FAZ nur noch über fünf Abgeordnete."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen und politische Aussichten",
-     "absaetze": [
-      "Carles Puigdemont erklärte bei seiner Ankunft laut FAZ: „Danke, dass Ihr mich nach Hause bringt.“ Auf der Kundgebung im Park sagte er laut Tagesschau und FAZ, dass sich das Exil gelohnt habe und das Ziel weiterhin die internationale Anerkennung der katalanischen Republik sei. Er rief dazu auf, die Basis neu zu organisieren, um verlorene Mehrheiten zurückzugewinnen. Puigdemont ließ offen, welche Rolle er künftig einnehmen will. Er betonte laut FAZ, er sehe sich als ehemaliger Regierungschef und plane am kommenden Mittwoch an einer Plenarsitzung des Parlaments teilzunehmen.",
-      "In Madrid wird die Rückkehr nach Angaben der Tagesschau skeptisch betrachtet. Die konservative Volkspartei PP und die rechtsnationale Partei Vox, die nach der Wahl eine Regierung bilden wollen, bezeichneten die Rückkehr als Ironie der Geschichte. Beide Parteien kündigten an, das Amnestiegesetz wieder aufheben zu wollen. Der Wahlsieger Alberto Núñez Feijóo von der konservativen PP kündigte eine Zusammenarbeit mit Vox an, deren Chef Santiago Abascal für eine harte Haltung gegenüber den Unabhängigkeitsbestrebungen bekannt ist, wie Spiegel und FAZ berichten.",
-      "Experten bewerten die Lage unterschiedlich. Toni Aira, Experte für politische Kommunikation an der Universität Pompeu Fabra, sagte laut Tagesschau, dass vermehrter politischer Druck aus Madrid die Reihen der Bewegung wieder schließen und Puigdemont nützen könnte. Die FAZ merkt an, dass Puigdemont in Katalonien und Spanien politisch an Einfluss verloren hat und seiner Partei Junts zudem Konkurrenz durch die neue separatistische Partei Aliança Catalana droht."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Oktober 2017",
-     "Unabhängigkeitsreferendum in Katalonien, Absetzung Puigdemonts und Flucht nach Belgien"
-    ],
-    [
-     "2021",
-     "Begnadigung mehrerer verurteilter Mitstreiter Puigdemonts"
-    ],
-    [
-     "2024",
-     "Verabschiedung des Amnestiegesetzes durch das spanische Parlament"
-    ],
-    [
-     "23. November 2026",
-     "Der Oberste Gerichtshof stellt das Strafverfahren gegen Puigdemont endgültig ein"
-    ],
-    [
-     "12. Dezember 2026",
-     "Puigdemont kehrt nach Barcelona zurück und tritt vor Anhängern auf"
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Carles Puigdemont politician",
-     "bildunterschrift": "Der katalanische Politiker Carles Puigdemont nach seiner Rückkehr aus dem Exil."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Parc de la Ciutadella Barcelona",
-     "bildunterschrift": "Der Parc de la Ciutadella in Barcelona, wo sich zahlreiche Anhänger versammelten."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Parlament de Catalunya",
-     "bildunterschrift": "Das Gebäude des katalanischen Parlaments in Barcelona."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Flag of Catalonia",
-     "bildunterschrift": "Die katalanische Flagge."
-    }
-   ],
-   "ort": {
-    "name": "Barcelona, Spanien"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Das Datum des Gerichtsentscheids (23. November) stand nur bei ZDFheute, nicht in der FAZ; die Quellenangabe im Fließtext wurde korrigiert.",
-    "Widersprüchliche Angabe zur Mandatszahl von Junts korrigiert (sieben Sitze früher, fünf Sitze nach der jüngsten Wahl laut FAZ).",
-    "Nicht belegte Formulierung 'nach eigenen Angaben' bei der Weiterreise nach Amer entfernt.",
-    "Zitate auf die erlaubte Maximallänge geprüft und Formulierungen neutralisiert."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Amnestie",
-      "Ein Gesetz oder Beschluss, durch den bestimmte Straftaten für eine Gruppe von Menschen nachträglich nicht mehr verfolgt oder bestraft werden."
-     ],
-     [
-      "Separatismus",
-      "Das Bestreben einer Volksgruppe oder Region, sich von einem bestehenden Staat abzuspalten und ein eigenes, unabhängiges Land zu gründen."
-     ],
-     [
-      "Exil",
-      "Der langfristige Aufenthalt außerhalb der eigenen Heimat, meist erzwungen durch die Furcht vor politischer Verfolgung oder Verhaftung."
-     ]
-    ],
-    "fragen": [
-     "Warum bewerten die Anhänger in Barcelona und die Politiker in Madrid die Rückkehr so unterschiedlich?",
-     "Welche Vor- und Nachteile kann ein Amnestiegesetz für den politischen Frieden in einem Land haben?",
-     "Wie verändern sinkende Umfragewerte die politische Verhandlungsmacht einer Bewegung?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wie lange lebte Carles Puigdemont vor seiner Rückkehr im Exil?",
-      "optionen": [
-       "Rund neun Jahre",
-       "Genau zwei Jahre",
-       "Über zwanzig Jahre"
-      ],
-      "richtig": 0,
-      "erklaerung": "Puigdemont floh Ende 2017 nach Belgien und kehrte nach rund neun Jahren zurück."
-     },
-     {
-      "frage": "Was machte die freie Rückkehr von Puigdemont nach Spanien rechtlich möglich?",
-      "optionen": [
-       "Ein Beschluss der Europäischen Union",
-       "Ein spanisches Amnestiegesetz von 2024 und Gerichtsentscheidungen",
-       "Ein Urteil des Internationalen Gerichtshofs"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das Amnestiegesetz von 2024 und die Bestätigung durch spanische Gerichte führten zur Aufhebung des Verfahrens."
-     },
-     {
-      "frage": "Wohin fuhr Puigdemont unmittelbar nach seiner Ankunft in Barcelona?",
-      "optionen": [
-       "Direkt an die französische Grenze",
-       "Zum Regionalparlament in Barcelona",
-       "In das spanische Regierungsgebäude in Madrid"
-      ],
-      "richtig": 1,
-      "erklaerung": "Nach seiner Landung fuhr Puigdemont direkt zum katalanischen Regionalparlament."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Der Politiker Carles Puigdemont ist wieder in Spanien. Vor neun Jahren floh er nach Belgien, weil er Katalonien von Spanien trennen wollte.",
-    "absaetze": [
-     "Carles Puigdemont war früher der Chef der Region Katalonien. Im Jahr 2017 wollte er Katalonien unabhängig machen. Die Regierung von Spanien verbot das. Puigdemont floh damals nach Belgien, damit die Polizei ihn nicht verhaftet.",
-     "Nun durfte er zurückkehren. Ein neues Gesetz in Spanien sorgt dafür, dass die damaligen Taten nicht mehr bestraft werden. Ein Gericht hob deshalb den Haftbefehl gegen ihn auf.",
-     "In der Stadt Barcelona empfingen ihn viele Menschen mit Fahnen und Jubel. Puigdemont sagte, er wolle weiter für die Unabhängigkeit kämpfen.",
-     "Viele Politiker in Madrid sehen das ganz anders. Die Parteien, die bald die Regierung in Spanien übernehmen, wollen das neue Gesetz wieder abschaffen."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach Spanien zurückgekehrt.",
-     "Nach rund neun Jahren im Exil landete er am Samstag in Barcelona.",
-     "Möglich machte dies ein Amnestiegesetz, das ein Gericht auf ihn anwendete.",
-     "In Madrid kündigten konservative Parteien an, dieses Gesetz wieder abschaffen zu wollen."
-    ],
-    "lang": [
-     "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach Spanien zurückgekehrt.",
-     "Neun Jahre lang lebte der dreiundsechzig Jahre alte Politiker im Exil in Belgien.",
-     "Am Samstagvormittag landete er in Barcelona und fuhr direkt zum katalanischen Parlament.",
-     "Im Park vor dem Gebäude versammelten sich nach Medienberichten knapp achttausend Anhänger.",
-     "Möglich wurde die Rückkehr durch ein spanisches Amnestiegesetz aus dem Jahr 2024.",
-     "Die spanische Justiz hatte die Strafverfahren gegen Puigdemont im November endgültig eingestellt.",
-     "Puigdemont sagte vor seinen Anhängern, er wolle die Unabhängigkeitsbewegung von der Basis neu aufbauen.",
-     "In Madrid kritisieren die konservative Volkspartei und die rechtsnationale Partei Vox seine Rückkehr.",
-     "Beide Parteien wollen künftig regieren und kündigten an, das Gesetz zur Amnestie wieder abzuschaffen.",
-     "Laut aktuellen Umfragen unterstützen heute noch knapp einunddreißig Prozent der Katalanen eine Loslösung von Spanien."
-    ],
-    "einfach": [
-     "Carles Puigdemont ist wieder in seiner Heimat Spanien.",
-     "Der Politiker lebte neun Jahre lang in Belgien.",
-     "Er wollte Katalonien damals von Spanien unabhängig machen.",
-     "Ein spanisches Gericht hob den Haftbefehl gegen ihn auf.",
-     "Tausende Menschen feierten seine Ankunft in Barcelona.",
-     "Andere Politiker in Madrid finden seine Rückkehr jedoch falsch."
-    ]
-   },
-   "kurz": [
-    "Carles Puigdemont ist nach rund neun Jahren im Exil nach Katalonien zurückgekehrt.",
-    "Ein Amnestiegesetz und eingestellte Gerichtsverfahren machten seine freie Rückkehr möglich.",
-    "In Barcelona sprachen Tausende Anhänger ihm Mut zu.",
-    "Konservative Parteien in Madrid kritisieren die Rückkehr und wollen das Gesetz kippen."
-   ],
-   "fakten": [
-    [
-     "Jahre im Exil",
-     "rund 9"
-    ],
-    [
-     "Teilnehmer bei Kundgebung",
-     "rund 8.000"
-    ],
-    [
-     "Zustimmung zur Unabhängigkeit laut Umfrage",
-     "knapp 31 Prozent"
-    ],
-    [
-     "Mandate von Junts im Parlament",
-     "5"
-    ]
-   ],
-   "dossier": {
-    "slug": "katalonien-konflikt",
-    "titel": "Der Streit um Kataloniens Unabhängigkeit"
-   },
-   "bildInfo": {
-    "titel": "Retrat oficial del President Carles Puigdemont cropped.jpg",
-    "beschreibung": "Official portrait of the President of the Generalitat of Catalonia, Carles Puigdemont i Casamajó.",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg/1280px-Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg",
-    "urheber": "Generalitat de Catalunya",
-    "lizenz": "Attribution",
-    "lizenzUrl": "",
-    "art": "person",
-    "suchbegriff": "Carles Puigdemont politician",
-    "bildunterschrift": "Der frühere katalanische Regionalpräsident Carles Puigdemont kehrte nach Jahren im Exil nach Spanien zurück.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Retrat oficial del President Carles Puigdemont cropped.jpg",
-     "beschreibung": "Official portrait of the President of the Generalitat of Catalonia, Carles Puigdemont i Casamajó.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg/1280px-Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Retrat_oficial_del_President_Carles_Puigdemont_cropped.jpg",
-     "urheber": "Generalitat de Catalunya",
-     "lizenz": "Attribution",
-     "lizenzUrl": "",
-     "art": "person",
-     "suchbegriff": "Carles Puigdemont politician",
-     "bildunterschrift": "Der frühere katalanische Regionalpräsident Carles Puigdemont kehrte nach Jahren im Exil nach Spanien zurück.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Parc de la Ciudadela, Barcelona.jpg",
-     "beschreibung": "Parc de la Ciudadela, localizado en Barcelona",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Parc_de_la_Ciudadela%2C_Barcelona.jpg/1280px-Parc_de_la_Ciudadela%2C_Barcelona.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Parc_de_la_Ciudadela%2C_Barcelona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Ciudadela,_Barcelona.jpg",
-     "urheber": "amaianos",
-     "lizenz": "CC BY 2.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
-     "artikel": "Parc de la Ciutadella",
-     "sprache": "de",
-     "art": "ort",
-     "suchbegriff": "Parc de la Ciutadella Barcelona",
-     "bildunterschrift": "Der Parc de la Ciutadella in Barcelona, an dem sich das katalanische Regionalparlament befindet.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Barcelona, Spanien",
-    "lat": 41.383,
-    "lon": 2.177
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach Spanien zu",
-     "d": "1bd8160ebf.mp3",
-     "l": 19.18,
-     "s": [
-      0.25,
-      5.82,
-      10.07,
-      13.98
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Carles Puigdemont ist wieder in seiner Heimat Spanien. Der Politiker lebte neun ",
-     "d": "0fa4dda93e.mp3",
-     "l": 22.21,
-     "s": [
-      0.25,
-      3.74,
-      6.92,
-      10.77,
-      14.45,
-      18.32
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die genaue Zahl der versammelten Anhänger: Laut Tagesschau und FAZ waren es etwa",
-     "d": "0f69aee507.mp3",
-     "l": 14.05,
-     "s": [
-      0.25,
-      5.7
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Amnestie? Ein Gesetz oder Beschluss, durch den bestimmte",
-     "d": "1b4d3d115a.mp3",
-     "l": 10.74,
-     "s": [
-      0.25,
-      2.63
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist an einem Samsta",
-     "d": "0f3002ead1.mp3",
-     "l": 57.46,
-     "s": [
-      0.25,
-      10.01,
-      18.69,
-      29.41,
-      34.93,
-      41.96,
-      49.69,
-      54.27
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die juristischen und politischen Konflikte gehen auf das Jahr 2017 zurück. Als d",
-     "d": "5a2f4e0b34.mp3",
-     "l": 79.42,
-     "s": [
-      0.25,
-      5.5,
-      20.49,
-      32.77,
-      39.83,
-      46.79,
-      58.26,
-      66.8
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Carles Puigdemont erklärte bei seiner Ankunft laut FAZ: „Danke, dass Ihr mich na",
-     "d": "b59b03e07c.mp3",
-     "l": 52.17,
-     "s": [
-      0.25,
-      5.71,
-      15.67,
-      21.19,
-      24.86,
-      33.85,
-      37.9,
-      47.32
      ],
      "g": "m",
      "w": "Thorsten"
