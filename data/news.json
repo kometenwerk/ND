@@ -2264,7 +2264,21 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst"
+  "quelle": "Open-Meteo / Deutscher Wetterdienst",
+  "ton": {
+   "k": "Heute liegen die Höchstwerte zwischen 8 und 12 Grad. Die Vorhersage für morgen, ",
+   "d": "d3e03f4d4b.mp3",
+   "l": 16.95,
+   "s": [
+    0.25,
+    3.75,
+    7.93,
+    11.07,
+    14.25
+   ],
+   "g": "m",
+   "w": "Thorsten"
+  }
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2279,205 +2293,205 @@
   },
   "ansagen": [
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von ",
-    "d": "88b9c41aac.mp3",
-    "l": 12.34,
-    "s": [
-     0.25,
-     3.77,
-     7.28
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Sekun",
-    "d": "bb3ffd52cf.mp3",
-    "l": 12.86,
-    "s": [
-     0.25,
-     3.92,
-     7.65
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von D",
-    "d": "1e64a42452.mp3",
-    "l": 12.82,
-    "s": [
-     0.25,
-     4.07,
-     7.92
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Die",
-    "d": "b3bb92c846.mp3",
-    "l": 11.62,
-    "s": [
-     0.25,
-     3.74,
-     6.99
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick v",
-    "d": "71f836a558.mp3",
-    "l": 12.53,
-    "s": [
-     0.25,
-     3.91,
-     7.37
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs ",
-    "d": "89245e98e1.mp3",
-    "l": 12.79,
-    "s": [
-     0.25,
-     3.73,
-     7.72
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun U",
-    "d": "64ab6c0638.mp3",
-    "l": 12.91,
-    "s": [
-     0.25,
-     3.73,
-     7.77
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf ",
-    "d": "fd2c0f942d.mp3",
-    "l": 12.53,
-    "s": [
-     0.25,
-     3.82,
-     7.75
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfze",
-    "d": "6a24a9d54c.mp3",
-    "l": 13.11,
-    "s": [
-     0.25,
-     3.89,
-     8.08
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtze",
-    "d": "8ffff7ccb4.mp3",
-    "l": 12.5,
-    "s": [
-     0.25,
-     3.64,
-     7.7
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einund",
-    "d": "0d5f16001c.mp3",
-    "l": 13.63,
-    "s": [
-     0.25,
-     3.75,
-     8.37
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Deutschland von Diens",
-    "d": "f59d676a1e.mp3",
-    "l": 12.05,
-    "s": [
-     0.25,
-     3.77,
-     6.93
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Welt von Dienstag, de",
-    "d": "ef7cbd49ee.mp3",
-    "l": 11.42,
-    "s": [
-     0.25,
-     3.57,
-     6.53
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Dienst",
-    "d": "73cca0f881.mp3",
-    "l": 11.67,
-    "s": [
-     0.25,
-     3.8,
-     6.57
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von ",
-    "d": "49db6b0d55.mp3",
-    "l": 12.64,
-    "s": [
-     0.25,
-     3.68,
-     7.43
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, d",
-    "d": "a5a368aed5.mp3",
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von",
+    "d": "62ddd8c822.mp3",
     "l": 11.81,
     "s": [
      0.25,
-     3.87,
+     3.58,
      6.96
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag, ",
-    "d": "2824e3f264.mp3",
-    "l": 12.2,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Seku",
+    "d": "902898b05a.mp3",
+    "l": 12.63,
     "s": [
      0.25,
-     3.91,
-     7
+     3.63,
+     7.39
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von ",
+    "d": "aaa8d91ef8.mp3",
+    "l": 12.53,
+    "s": [
+     0.25,
+     3.9,
+     7.45
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Mi",
+    "d": "57c91a2b8e.mp3",
+    "l": 12.07,
+    "s": [
+     0.25,
+     3.71,
+     7.11
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick ",
+    "d": "5c711b3960.mp3",
+    "l": 12.02,
+    "s": [
+     0.25,
+     3.67,
+     7.08
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs",
+    "d": "fc880d074b.mp3",
+    "l": 12.66,
+    "s": [
+     0.25,
+     3.74,
+     7.5
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun ",
+    "d": "507a72c83a.mp3",
+    "l": 12.09,
+    "s": [
+     0.25,
+     3.56,
+     7.28
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf",
+    "d": "f159d31652.mp3",
+    "l": 12.38,
+    "s": [
+     0.25,
+     3.45,
+     7.31
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfz",
+    "d": "ffbacff993.mp3",
+    "l": 12.64,
+    "s": [
+     0.25,
+     3.66,
+     7.47
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtz",
+    "d": "060f23bf13.mp3",
+    "l": 12.13,
+    "s": [
+     0.25,
+     3.64,
+     7.27
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einun",
+    "d": "25106ad24c.mp3",
+    "l": 12.72,
+    "s": [
+     0.25,
+     3.51,
+     7.64
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Deutschland von Mitt",
+    "d": "7b8d6b9088.mp3",
+    "l": 11.87,
+    "s": [
+     0.25,
+     3.75,
+     6.68
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Welt von Mittwoch, d",
+    "d": "30a3b523e1.mp3",
+    "l": 11.41,
+    "s": [
+     0.25,
+     3.52,
+     6.39
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Mittw",
+    "d": "618fff8fc0.mp3",
+    "l": 11.35,
+    "s": [
+     0.25,
+     3.43,
+     6.39
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von",
+    "d": "689eaf8d63.mp3",
+    "l": 12.1,
+    "s": [
+     0.25,
+     3.7,
+     7.13
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Sport von Mittwoch, ",
+    "d": "066c862db3.mp3",
+    "l": 11.25,
+    "s": [
+     0.25,
+     3.58,
+     6.41
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Region von Mittwoch,",
+    "d": "d77f476336.mp3",
+    "l": 11.81,
+    "s": [
+     0.25,
+     3.68,
+     6.68
     ],
     "g": "m",
     "w": "Thorsten"
@@ -2929,7 +2943,101 @@
     "lat": 52.131,
     "lon": 11.64
    },
-   "version": 5
+   "version": 5,
+   "ton": [
+    {
+     "k": "Ulrich Siegmund hat seine erste Regierungserklärung als Ministerpräsident von Sa",
+     "d": "84ea301e6e.mp3",
+     "l": 14.08,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Ulrich Siegmund ist der neue Ministerpräsident von Sachsen-Anhalt. Er hat seine ",
+     "d": "77531e526c.mp3",
+     "l": 27.12,
+     "s": [
+      0.25
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob die Kündigung der Medienstaatsverträge im Landtag eine ausreichende parlament",
+     "d": "945c75d6ff.mp3",
+     "l": 7.98,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Was bedeutet eigentlich Remigration? Ein politischer Begriff, der in diesem Zusa",
+     "d": "50f4e10843.mp3",
+     "l": 10.62,
+     "s": [
+      0.25,
+      2.95
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Der Ministerpräsident von Sachsen-Anhalt, Ulrich Siegmund, hat seine erste Regie",
+     "d": "d9858679d8.mp3",
+     "l": 56.32,
+     "s": [
+      0.25,
+      9.26,
+      16.96,
+      22.39,
+      27.59,
+      32.01,
+      42.03,
+      47.16
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der Landtag von Sachsen-Anhalt berät über einen Antrag zur Kündigung der Mediens",
+     "d": "bf544a45f8.mp3",
+     "l": 55.88,
+     "s": [
+      0.25,
+      6.88,
+      12.05,
+      18.1,
+      26.57,
+      31.18,
+      38.87,
+      44.05
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die politischen Entwicklungen in Sachsen-Anhalt rufen Reaktionen hervor. Laut de",
+     "d": "bca98468c8.mp3",
+     "l": 60.8,
+     "s": [
+      0.25,
+      5.26,
+      14.05,
+      24.42,
+      30.03,
+      35.82,
+      43.95,
+      50.79
+     ],
+     "g": "w",
+     "w": "Lena"
+    }
+   ]
   },
   {
    "id": "g20-gipfel-florida-putin",
@@ -5116,16 +5224,16 @@
     {
      "k": "In den Vereinigten Staaten hat der Kongress eine drohende Haushaltssperre in let",
      "d": "83c33fb13e.mp3",
-     "l": 44.68,
+     "l": 45.28,
      "s": [
       0.25,
-      6.73,
-      13.01,
-      19.17,
-      23.85,
-      28.51,
-      33.49,
-      38.98
+      6.78,
+      13.2,
+      19.33,
+      24.17,
+      29.04,
+      34.02,
+      39.65
      ],
      "g": "w",
      "w": "Lena"
