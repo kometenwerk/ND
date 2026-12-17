@@ -2,150 +2,136 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Nachrichten-Heft · neutral</title>
-  <description>Nachrichten, die erst dann hier landen, wenn mehrere unabhängige Medien sie berichten. Zusammengefasst von einer KI, jede Angabe mit Quelle. Dazu erklärende Stücke und lange Dokumentationen. Ein Schulprojekt für Gemeinschaftskunde.</description>
+  <description>Ein Thema, mehrere Stimmen: Worin sich die Medien einig sind und wo sie auseinandergehen. Alle Sprecher sind Computerstimmen, alle Angaben stammen aus den verlinkten Berichten. Ein Schulprojekt für Gemeinschaftskunde.</description>
   <language>de-de</language>
-  <lastBuildDate>Thu, 17 Dec 2026 18:21:56 GMT</lastBuildDate>
-  <generator>Nachrichten-Heft</generator>
+  <lastBuildDate>Thu, 17 Dec 2026 20:49:27 +0000</lastBuildDate>
   <link>https://nilsscherer3008-design.github.io/ND/data</link>
   <atom:link href="https://nilsscherer3008-design.github.io/ND/data/feed.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Nachrichten-Heft</itunes:author>
-  <itunes:summary>Nachrichten, die erst dann hier landen, wenn mehrere unabhängige Medien sie berichten. Zusammengefasst von einer KI, jede Angabe mit Quelle. Dazu erklärende Stücke und lange Dokumentationen. Ein Schulprojekt für Gemeinschaftskunde.</itunes:summary>
+  <itunes:summary>Ein Thema, mehrere Stimmen: Worin sich die Medien einig sind und wo sie auseinandergehen. Alle Sprecher sind Computerstimmen, alle Angaben stammen aus den verlinkten Berichten. Ein Schulprojekt für Gemeinschaftskunde.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="News"/>
-  <itunes:image href="https://nilsscherer3008-design.github.io/ND/icon-512.png"/>
-  <image><url>https://nilsscherer3008-design.github.io/ND/icon-512.png</url><title>Nachrichten-Heft · neutral</title><link>https://nilsscherer3008-design.github.io/ND/data</link></image>
+  <itunes:image href="https://nilsscherer3008-design.github.io/ND/data/icon-512.png"/>
+  <item>
+    <title>Bundestag beschließt Reform für schärferen Mieterschutz</title>
+    <description>Der Bundestag hat ein neues Gesetzespaket zum Mietrecht verabschiedet. Wir blicken auf die Details und die kontroversen Reaktionen.</description>
+    <itunes:summary>Der Bundestag hat ein neues Gesetzespaket zum Mietrecht verabschiedet. Wir blicken auf die Details und die kontroversen Reaktionen.</itunes:summary>
+    <pubDate>Thu, 17 Dec 2026 20:49:27 +0000</pubDate>
+    <guid isPermaLink="false">podcast-bundestag-mietrecht-reform</guid>
+    <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-bundestag-mietrecht-reform.mp3" length="2245676" type="audio/mpeg"/>
+    <itunes:duration>00:04:41</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Hauptausgabe vom 2026-12-17</title>
     <description>Die wichtigsten Themen des Tages, verglichen aus mehreren Quellen. US-Präsident Trump legt Veto gegen Gesetz zur Aufarbeitung des Falls Epstein ein · Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund im Landtag · G20-Gipfel in den USA: Beratungen über Energie, Künstliche Intelligenz und Rüstungsfragen · Neue Regierung in Israel setzt Untersuchungskommission ein · Explosionen in Sprengstofffabrik in Serbien</description>
     <itunes:summary>Die wichtigsten Themen des Tages, verglichen aus mehreren Quellen. US-Präsident Trump legt Veto gegen Gesetz zur Aufarbeitung des Falls Epstein ein · Regierungserklärung von Sachsen-Anhalts Ministerpräsidenten Ulrich Siegmund im Landtag · G20-Gipfel in den USA: Beratungen über Energie, Künstliche Intelligenz und Rüstungsfragen · Neue Regierung in Israel setzt Untersuchungskommission ein · Explosionen in Sprengstofffabrik in Serbien</itunes:summary>
-    <pubDate>Thu, 17 Dec 2026 05:42:23 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 05:42:23 +0000</pubDate>
     <guid isPermaLink="false">hauptausgabe-2026-12-17</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-hauptausgabe-2026-12-17.mp3" length="1261244" type="audio/mpeg"/>
     <itunes:duration>00:03:30</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Untersuchungskommission in Israel beschlossen</title>
     <description>Die neue israelische Regierung unter Gadi Eisenkot setzt eine Untersuchungskommission zum Hamas-Überfall ein. Die Vorgängerregierung hatte dies stets abgelehnt.</description>
     <itunes:summary>Die neue israelische Regierung unter Gadi Eisenkot setzt eine Untersuchungskommission zum Hamas-Überfall ein. Die Vorgängerregierung hatte dies stets abgelehnt.</itunes:summary>
-    <pubDate>Wed, 16 Dec 2026 23:17:20 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 23:17:20 +0000</pubDate>
     <guid isPermaLink="false">podcast-machtwechsel-israel</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-machtwechsel-israel.mp3" length="3501548" type="audio/mpeg"/>
     <itunes:duration>00:07:18</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>G20-Gipfel in den USA: Energie, KI und Rüstung</title>
     <description>In Florida beraten die G20-Staaten über Wirtschaft und Rüstung. Dabei gibt es klare Differenzen bei Energie und Künstlicher Intelligenz.</description>
     <itunes:summary>In Florida beraten die G20-Staaten über Wirtschaft und Rüstung. Dabei gibt es klare Differenzen bei Energie und Künstlicher Intelligenz.</itunes:summary>
-    <pubDate>Wed, 16 Dec 2026 07:47:28 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 07:47:28 +0000</pubDate>
     <guid isPermaLink="false">podcast-g20-gipfel-florida-putin</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-g20-gipfel-florida-putin.mp3" length="2542508" type="audio/mpeg"/>
     <itunes:duration>00:05:18</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Wie funktioniert eigentlich eine Mondfinsternis?</title>
     <description>Bei einer Mondfinsternis durchquert der Mond den Schatten der Erde im Weltraum. Dieses astronomische Ereignis ist überall dort zu sehen, wo gerade Nacht ist.</description>
     <itunes:summary>Bei einer Mondfinsternis durchquert der Mond den Schatten der Erde im Weltraum. Dieses astronomische Ereignis ist überall dort zu sehen, wo gerade Nacht ist.</itunes:summary>
-    <pubDate>Mon, 14 Dec 2026 15:40:27 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 15:40:27 +0000</pubDate>
     <guid isPermaLink="false">wissen-wie-funktioniert-eigentlich-eine-mondfinsternis</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/ee12b37d40.mp3" length="204860" type="audio/mpeg"/>
     <itunes:duration>00:00:34</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Schwere Explosionen in serbischer Sprengstofffabrik</title>
     <description>In der serbischen Ortschaft Barič forderten Explosionen mindestens elf Menschenleben und viele Verletzte. Wir beleuchten die bekannten Fakten, politische Reaktionen und die noch offenen Fragen zur Ursache.</description>
     <itunes:summary>In der serbischen Ortschaft Barič forderten Explosionen mindestens elf Menschenleben und viele Verletzte. Wir beleuchten die bekannten Fakten, politische Reaktionen und die noch offenen Fragen zur Ursache.</itunes:summary>
-    <pubDate>Mon, 14 Dec 2026 06:47:49 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 06:47:49 +0000</pubDate>
     <guid isPermaLink="false">podcast-explosionen-sprengstofffabrik-serbien</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-explosionen-sprengstofffabrik-serbien.mp3" length="5569004" type="audio/mpeg"/>
     <itunes:duration>00:11:36</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Wie entsteht eigentlich eine Supernova?</title>
     <description>Eine Supernova ist das extrem helle Aufleuchten eines Sterns am Ende seiner Lebenszeit durch eine Explosion. Dabei wird der ursprüngliche Himmelskörper vernichtet und strahlt kurzzeitig so hell wie eine ganze Galaxie.</description>
     <itunes:summary>Eine Supernova ist das extrem helle Aufleuchten eines Sterns am Ende seiner Lebenszeit durch eine Explosion. Dabei wird der ursprüngliche Himmelskörper vernichtet und strahlt kurzzeitig so hell wie eine ganze Galaxie.</itunes:summary>
-    <pubDate>Sun, 13 Dec 2026 08:41:04 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 08:41:04 +0000</pubDate>
     <guid isPermaLink="false">wissen-wie-entsteht-eigentlich-eine-supernova</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/11f288d857.mp3" length="307964" type="audio/mpeg"/>
     <itunes:duration>00:00:51</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Proteste nach der Wahl von Ulrich Siegmund</title>
     <description>Nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt haben bundesweit Zehntausende demonstriert. Wir analysieren die Zahlen, die Debatte um ein Verbotsverfahren und die offenen Punkte.</description>
     <itunes:summary>Nach der Wahl von Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt haben bundesweit Zehntausende demonstriert. Wir analysieren die Zahlen, die Debatte um ein Verbotsverfahren und die offenen Punkte.</itunes:summary>
-    <pubDate>Sun, 13 Dec 2026 06:37:36 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 06:37:36 +0000</pubDate>
     <guid isPermaLink="false">podcast-siegmund-ministerpraesident-sachsen-anhalt</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-siegmund-ministerpraesident-sachsen-anhalt.mp3" length="5226668" type="audio/mpeg"/>
     <itunes:duration>00:10:53</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Wie entstehen eigentlich Ozeanströmungen?</title>
     <description>Meeresströmungen sind großräumige, gerichtete Bewegungen des Meerwassers im Ozean. Sie transportieren Wärme, Salz sowie Nährstoffe und spielen eine zentrale Rolle im globalen Klimasystem.</description>
     <itunes:summary>Meeresströmungen sind großräumige, gerichtete Bewegungen des Meerwassers im Ozean. Sie transportieren Wärme, Salz sowie Nährstoffe und spielen eine zentrale Rolle im globalen Klimasystem.</itunes:summary>
-    <pubDate>Sat, 12 Dec 2026 19:43:48 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 19:43:48 +0000</pubDate>
     <guid isPermaLink="false">wissen-wie-entstehen-eigentlich-ozeanstroemungen</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/b159302126.mp3" length="187004" type="audio/mpeg"/>
     <itunes:duration>00:00:31</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>CDU-Ausschlussverfahren gegen Mike Mohring eingeleitet</title>
     <description>Der CDU-Bundesvorstand hat einstimmig den Parteiausschluss von Mike Mohring beschlossen. Wir analysieren die Hintergründe, die verschiedenen Positionen und die offenen Fragen.</description>
     <itunes:summary>Der CDU-Bundesvorstand hat einstimmig den Parteiausschluss von Mike Mohring beschlossen. Wir analysieren die Hintergründe, die verschiedenen Positionen und die offenen Fragen.</itunes:summary>
-    <pubDate>Sat, 12 Dec 2026 08:26:25 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 08:26:25 +0000</pubDate>
     <guid isPermaLink="false">podcast-cdu-ausschlussverfahren-mohring</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-cdu-ausschlussverfahren-mohring.mp3" length="5356844" type="audio/mpeg"/>
     <itunes:duration>00:11:10</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Warum leuchten Glühwürmchen eigentlich in der Nacht?</title>
     <description>Glühwürmchen nutzen ihr kaltes Licht vor allem zur Partnersuche in der Dunkelheit. Weltweit gibt es rund zweitausend Arten dieser besonderen Käferfamilie.</description>
     <itunes:summary>Glühwürmchen nutzen ihr kaltes Licht vor allem zur Partnersuche in der Dunkelheit. Weltweit gibt es rund zweitausend Arten dieser besonderen Käferfamilie.</itunes:summary>
-    <pubDate>Fri, 11 Dec 2026 09:16:02 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 09:16:02 +0000</pubDate>
     <guid isPermaLink="false">wissen-warum-leuchten-gluehwuermchen-eigentlich-in-der-nacht</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/3d257a22dc.mp3" length="255692" type="audio/mpeg"/>
     <itunes:duration>00:00:43</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
   <item>
     <title>Max Verstappen siegt beim Formel-Eins-Saisonfinale in Abu Dhabi</title>
     <description>Max Verstappen gewinnt das letzte Rennen der Saison vor Oscar Piastri und Kimi Antonelli. In dieser Folge blicken wir auf die Ergebnisse und die offenen Fragen zum Saisonabschluss.</description>
     <itunes:summary>Max Verstappen gewinnt das letzte Rennen der Saison vor Oscar Piastri und Kimi Antonelli. In dieser Folge blicken wir auf die Ergebnisse und die offenen Fragen zum Saisonabschluss.</itunes:summary>
-    <pubDate>Thu, 10 Dec 2026 06:28:36 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 06:28:36 +0000</pubDate>
     <guid isPermaLink="false">podcast-formel-1-saisonfinale-abudhabi</guid>
     <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/folge-podcast-formel-1-saisonfinale-abudhabi.mp3" length="4472108" type="audio/mpeg"/>
     <itunes:duration>00:09:19</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
-  </item>
-  <item>
-    <title>Wie Tiere den Winterschlaf verbringen</title>
-    <description>Manche Tiere schalten in der kalten Jahreszeit auf Sparflamme um Energie zu sparen. Dabei sinken ihre Körpertemperatur und ihre Stoffwechselaktivität stark ab.</description>
-    <itunes:summary>Manche Tiere schalten in der kalten Jahreszeit auf Sparflamme um Energie zu sparen. Dabei sinken ihre Körpertemperatur und ihre Stoffwechselaktivität stark ab.</itunes:summary>
-    <pubDate>Wed, 09 Dec 2026 11:34:39 GMT</pubDate>
-    <guid isPermaLink="false">wissen-wie-tiere-den-winterschlaf-verbringen</guid>
-    <enclosure url="https://raw.githubusercontent.com/kometenwerk/ND/ton/6f29fc2bc9.mp3" length="189740" type="audio/mpeg"/>
-    <itunes:duration>00:00:32</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <link>https://nilsscherer3008-design.github.io/ND/data</link>
   </item>
 </channel>
 </rss>
