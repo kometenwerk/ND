@@ -1,10 +1,6 @@
 {
- "stand": "2026-12-17T05:42:23.737Z",
+ "stand": "2026-12-17T12:53:03.804Z",
  "gepusht": [
-  "un-artenschutzkonferenz-eriwan",
-  "polen-verfassungsgericht-streit",
-  "berlin-koalitionsverhandlungen-linke",
-  "bundesliga-8-spieltag-zusammenfassung",
   "frankreich-proteste-zusammenstoesse",
   "gen-z-proteste",
   "ig-metall-warnstreiks",
@@ -80,7 +76,11 @@
   "g20-gipfel-florida-putin",
   "us-shutdown-abgewendet",
   "freihandelsabkommen-kanada-indien",
-  "trump-veto-epstein-akten"
+  "trump-veto-epstein-akten",
+  "philippinen-duterte-amtsenthebung",
+  "bundestag-mietrecht-reform",
+  "scheuer-urteil-falschaussage",
+  "syrien-uno-soldaten-israel-beschuss"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -89,10 +89,14 @@
   "machtwechsel-israel",
   "explosionen-sprengstofffabrik-serbien",
   "g20-gipfel-florida-putin",
-  "trump-veto-epstein-akten"
+  "trump-veto-epstein-akten",
+  "philippinen-duterte-amtsenthebung",
+  "bundestag-mietrecht-reform",
+  "scheuer-urteil-falschaussage",
+  "syrien-uno-soldaten-israel-beschuss"
  ],
  "wetter": {
-  "stand": "2026-12-17T05:42:23.737Z",
+  "stand": "2026-12-17T12:53:03.804Z",
   "morgenTag": "Freitag",
   "orte": [
    {
@@ -103,76 +107,76 @@
     "jetzt": {
      "grad": 8,
      "code": 3,
-     "gefuehlt": 4,
-     "wind": 16,
-     "windAus": 211,
-     "feuchte": 70,
+     "gefuehlt": 5,
+     "wind": 11,
+     "windAus": 241,
+     "feuchte": 88,
      "druck": 1008,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
      "datum": "2026-12-17",
-     "code": 61,
+     "code": 80,
      "max": 8,
-     "min": 4,
-     "regen": 68,
-     "menge": 0.6,
-     "wind": 17,
-     "windAus": 219,
-     "uv": 0.2,
+     "min": 5,
+     "regen": 90,
+     "menge": 0.1,
+     "wind": 16,
+     "windAus": 220,
+     "uv": 0.1,
      "auf": "08:31",
      "unter": "16:00"
     },
     "morgen": {
      "datum": "2026-12-18",
-     "code": 61,
+     "code": 80,
      "max": 7,
-     "min": 4,
+     "min": 5,
      "regen": 18,
-     "menge": 0.2,
+     "menge": 0,
      "wind": 15,
-     "windAus": 135,
-     "uv": 0.5,
+     "windAus": 136,
+     "uv": 0.4,
      "auf": "08:32",
      "unter": "16:00"
     },
     "tage": [
      {
       "datum": "2026-12-17",
-      "code": 61,
+      "code": 80,
       "max": 8,
-      "min": 4,
-      "regen": 68,
-      "menge": 0.6,
-      "wind": 17,
-      "windAus": 219,
-      "uv": 0.2,
+      "min": 5,
+      "regen": 90,
+      "menge": 0.1,
+      "wind": 16,
+      "windAus": 220,
+      "uv": 0.1,
       "auf": "08:31",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-18",
-      "code": 61,
+      "code": 80,
       "max": 7,
-      "min": 4,
+      "min": 5,
       "regen": 18,
-      "menge": 0.2,
+      "menge": 0,
       "wind": 15,
-      "windAus": 135,
-      "uv": 0.5,
+      "windAus": 136,
+      "uv": 0.4,
       "auf": "08:32",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 8,
+      "max": 9,
       "min": 5,
-      "regen": 63,
-      "menge": 0.4,
+      "regen": 65,
+      "menge": 0.9,
       "wind": 14,
-      "windAus": 143,
+      "windAus": 144,
       "uv": 0.9,
       "auf": "08:33",
       "unter": "16:01"
@@ -180,25 +184,25 @@
      {
       "datum": "2026-12-20",
       "code": 3,
-      "max": 9,
+      "max": 8,
       "min": 5,
-      "regen": 18,
+      "regen": 13,
       "menge": 0,
       "wind": 9,
-      "windAus": 136,
-      "uv": 0.4,
+      "windAus": 140,
+      "uv": 0.5,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
-      "max": 7,
-      "min": 5,
-      "regen": 20,
+      "code": 45,
+      "max": 6,
+      "min": 3,
+      "regen": 15,
       "menge": 0,
-      "wind": 8,
-      "windAus": 195,
+      "wind": 6,
+      "windAus": 151,
       "uv": 0.4,
       "auf": "08:34",
       "unter": "16:01"
@@ -211,8 +215,8 @@
       "regen": 30,
       "menge": 0,
       "wind": 6,
-      "windAus": 115,
-      "uv": 0.9,
+      "windAus": 116,
+      "uv": 0.8,
       "auf": "08:34",
       "unter": "16:02"
      },
@@ -225,155 +229,155 @@
       "menge": 0,
       "wind": 9,
       "windAus": 272,
-      "uv": 0.8,
+      "uv": 0.9,
       "auf": "08:35",
       "unter": "16:03"
      }
     ],
     "stunden": [
      {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "09:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "10:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "11:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 50
-     },
-     {
       "zeit": "13:00",
       "grad": 8,
       "code": 3,
-      "regen": 33
+      "regen": 8
      },
      {
       "zeit": "14:00",
       "grad": 8,
       "code": 3,
-      "regen": 28
+      "regen": 3
      },
      {
       "zeit": "15:00",
       "grad": 8,
       "code": 3,
-      "regen": 20
+      "regen": 10
      },
      {
       "zeit": "16:00",
       "grad": 8,
-      "code": 3,
-      "regen": 23
+      "code": 80,
+      "regen": 15
      },
      {
       "zeit": "17:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 25
+      "regen": 10
      },
      {
       "zeit": "18:00",
       "grad": 7,
       "code": 3,
-      "regen": 13
+      "regen": 3
      },
      {
       "zeit": "19:00",
       "grad": 7,
-      "code": 2,
-      "regen": 3
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 6,
-      "code": 1,
+      "grad": 7,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 4,
       "code": 2,
       "regen": 0
      },
      {
-      "zeit": "01:00",
+      "zeit": "22:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
       "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 5,
-      "code": 51,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 5,
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
-      "zeit": "05:00",
-      "grad": 5,
+      "zeit": "06:00",
+      "grad": 6,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "11:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
      }
     ]
    },
@@ -383,15 +387,15 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
-     "code": 2,
-     "gefuehlt": 1,
-     "wind": 11,
-     "windAus": 186,
-     "feuchte": 90,
-     "druck": 1010,
+     "grad": 9,
+     "code": 3,
+     "gefuehlt": 6,
+     "wind": 13,
+     "windAus": 219,
+     "feuchte": 74,
+     "druck": 1009,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
      "datum": "2026-12-17",
@@ -400,8 +404,8 @@
      "min": 4,
      "regen": 0,
      "menge": 0,
-     "wind": 12,
-     "windAus": 203,
+     "wind": 13,
+     "windAus": 201,
      "uv": 1,
      "auf": "08:12",
      "unter": "15:52"
@@ -414,7 +418,7 @@
      "regen": 5,
      "menge": 0,
      "wind": 12,
-     "windAus": 135,
+     "windAus": 136,
      "uv": 0.7,
      "auf": "08:12",
      "unter": "15:53"
@@ -427,8 +431,8 @@
       "min": 4,
       "regen": 0,
       "menge": 0,
-      "wind": 12,
-      "windAus": 203,
+      "wind": 13,
+      "windAus": 201,
       "uv": 1,
       "auf": "08:12",
       "unter": "15:52"
@@ -441,19 +445,19 @@
       "regen": 5,
       "menge": 0,
       "wind": 12,
-      "windAus": 135,
+      "windAus": 136,
       "uv": 0.7,
       "auf": "08:12",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
-      "max": 8,
+      "code": 80,
+      "max": 7,
       "min": 3,
-      "regen": 48,
-      "menge": 0.4,
-      "wind": 10,
+      "regen": 33,
+      "menge": 0,
+      "wind": 9,
       "windAus": 152,
       "uv": 1,
       "auf": "08:13",
@@ -461,39 +465,39 @@
      },
      {
       "datum": "2026-12-20",
-      "code": 61,
+      "code": 3,
       "max": 7,
       "min": 4,
-      "regen": 38,
-      "menge": 0.3,
-      "wind": 8,
-      "windAus": 132,
-      "uv": 1,
+      "regen": 50,
+      "menge": 0.1,
+      "wind": 7,
+      "windAus": 127,
+      "uv": 0.9,
       "auf": "08:14",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
-      "max": 7,
-      "min": 5,
-      "regen": 10,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 223,
-      "uv": 0.5,
+      "code": 61,
+      "max": 5,
+      "min": 4,
+      "regen": 16,
+      "menge": 3.5,
+      "wind": 3,
+      "windAus": 263,
+      "uv": 0.8,
       "auf": "08:14",
       "unter": "15:54"
      },
      {
       "datum": "2026-12-22",
-      "code": 53,
+      "code": 61,
       "max": 7,
-      "min": 4,
+      "min": 3,
       "regen": 22,
-      "menge": 0.1,
+      "menge": 0.3,
       "wind": 8,
-      "windAus": 73,
+      "windAus": 69,
       "uv": 0.9,
       "auf": "08:15",
       "unter": "15:54"
@@ -507,57 +511,15 @@
       "menge": 1.7,
       "wind": 9,
       "windAus": 324,
-      "uv": 0.8,
+      "uv": 0.4,
       "auf": "08:15",
       "unter": "15:55"
      }
     ],
     "stunden": [
      {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "13:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
       "regen": 0
      },
@@ -599,7 +561,7 @@
      },
      {
       "zeit": "20:00",
-      "grad": 8,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
@@ -635,7 +597,7 @@
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
@@ -656,6 +618,48 @@
       "grad": 4,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -665,15 +669,15 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
+     "grad": 9,
      "code": 3,
-     "gefuehlt": 2,
-     "wind": 11,
-     "windAus": 197,
-     "feuchte": 88,
-     "druck": 1002,
+     "gefuehlt": 6,
+     "wind": 12,
+     "windAus": 212,
+     "feuchte": 72,
+     "druck": 1000,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
      "datum": "2026-12-17",
@@ -682,8 +686,8 @@
      "min": 5,
      "regen": 0,
      "menge": 0,
-     "wind": 12,
-     "windAus": 199,
+     "wind": 13,
+     "windAus": 200,
      "uv": 1,
      "auf": "08:10",
      "unter": "16:02"
@@ -693,11 +697,11 @@
      "code": 3,
      "max": 7,
      "min": 4,
-     "regen": 5,
+     "regen": 3,
      "menge": 0,
-     "wind": 10,
-     "windAus": 160,
-     "uv": 0.8,
+     "wind": 9,
+     "windAus": 153,
+     "uv": 0.7,
      "auf": "08:10",
      "unter": "16:03"
     },
@@ -709,8 +713,8 @@
       "min": 5,
       "regen": 0,
       "menge": 0,
-      "wind": 12,
-      "windAus": 199,
+      "wind": 13,
+      "windAus": 200,
       "uv": 1,
       "auf": "08:10",
       "unter": "16:02"
@@ -720,23 +724,23 @@
       "code": 3,
       "max": 7,
       "min": 4,
-      "regen": 5,
+      "regen": 3,
       "menge": 0,
-      "wind": 10,
-      "windAus": 160,
-      "uv": 0.8,
+      "wind": 9,
+      "windAus": 153,
+      "uv": 0.7,
       "auf": "08:10",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
-      "max": 10,
-      "min": 5,
-      "regen": 53,
-      "menge": 1.7,
-      "wind": 11,
-      "windAus": 168,
+      "code": 80,
+      "max": 9,
+      "min": 4,
+      "regen": 29,
+      "menge": 0.1,
+      "wind": 10,
+      "windAus": 172,
       "uv": 1.1,
       "auf": "08:11",
       "unter": "16:03"
@@ -746,23 +750,23 @@
       "code": 61,
       "max": 7,
       "min": 5,
-      "regen": 27,
-      "menge": 1.8,
+      "regen": 35,
+      "menge": 1,
       "wind": 7,
-      "windAus": 172,
-      "uv": 1,
+      "windAus": 158,
+      "uv": 0.8,
       "auf": "08:12",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-21",
       "code": 61,
-      "max": 8,
+      "max": 7,
       "min": 5,
-      "regen": 20,
-      "menge": 1.2,
-      "wind": 6,
-      "windAus": 210,
+      "regen": 11,
+      "menge": 2.4,
+      "wind": 4,
+      "windAus": 221,
       "uv": 1,
       "auf": "08:12",
       "unter": "16:04"
@@ -775,7 +779,7 @@
       "regen": 20,
       "menge": 0.6,
       "wind": 8,
-      "windAus": 55,
+      "windAus": 28,
       "uv": 1.1,
       "auf": "08:13",
       "unter": "16:04"
@@ -789,55 +793,13 @@
       "menge": 4.5,
       "wind": 10,
       "windAus": 324,
-      "uv": 0.8,
+      "uv": 0.3,
       "auf": "08:13",
       "unter": "16:05"
      }
     ],
     "stunden": [
      {
-      "zeit": "06:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "13:00",
       "grad": 9,
       "code": 3,
@@ -863,7 +825,7 @@
      },
      {
       "zeit": "17:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
       "regen": 0
      },
@@ -924,7 +886,7 @@
      {
       "zeit": "03:00",
       "grad": 5,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
@@ -936,444 +898,24 @@
      {
       "zeit": "05:00",
       "grad": 5,
-      "code": 3,
-      "regen": 0
-     }
-    ]
-   },
-   {
-    "name": "Köln",
-    "lat": 50.94,
-    "lon": 6.96,
-    "teil": "Westen",
-    "jetzt": {
-     "grad": 8,
-     "code": 3,
-     "gefuehlt": 5,
-     "wind": 9,
-     "windAus": 158,
-     "feuchte": 82,
-     "druck": 1005,
-     "niederschlag": 0,
-     "tag": 0
-    },
-    "heute": {
-     "datum": "2026-12-17",
-     "code": 53,
-     "max": 9,
-     "min": 6,
-     "regen": 39,
-     "menge": 1.9,
-     "wind": 17,
-     "windAus": 165,
-     "uv": 0.5,
-     "auf": "08:29",
-     "unter": "16:26"
-    },
-    "morgen": {
-     "datum": "2026-12-18",
-     "code": 3,
-     "max": 10,
-     "min": 8,
-     "regen": 37,
-     "menge": 0,
-     "wind": 22,
-     "windAus": 146,
-     "uv": 0.8,
-     "auf": "08:30",
-     "unter": "16:26"
-    },
-    "tage": [
-     {
-      "datum": "2026-12-17",
-      "code": 53,
-      "max": 9,
-      "min": 6,
-      "regen": 39,
-      "menge": 1.9,
-      "wind": 17,
-      "windAus": 165,
-      "uv": 0.5,
-      "auf": "08:29",
-      "unter": "16:26"
-     },
-     {
-      "datum": "2026-12-18",
-      "code": 3,
-      "max": 10,
-      "min": 8,
-      "regen": 37,
-      "menge": 0,
-      "wind": 22,
-      "windAus": 146,
-      "uv": 0.8,
-      "auf": "08:30",
-      "unter": "16:26"
-     },
-     {
-      "datum": "2026-12-19",
-      "code": 51,
-      "max": 9,
-      "min": 8,
-      "regen": 98,
-      "menge": 1.2,
-      "wind": 24,
-      "windAus": 151,
-      "uv": 0.2,
-      "auf": "08:31",
-      "unter": "16:27"
-     },
-     {
-      "datum": "2026-12-20",
-      "code": 51,
-      "max": 9,
-      "min": 4,
-      "regen": 32,
-      "menge": 0.3,
-      "wind": 17,
-      "windAus": 138,
-      "uv": 0.7,
-      "auf": "08:31",
-      "unter": "16:27"
-     },
-     {
-      "datum": "2026-12-21",
-      "code": 51,
-      "max": 8,
-      "min": 4,
-      "regen": 35,
-      "menge": 2.4,
-      "wind": 8,
-      "windAus": 229,
-      "uv": 1.1,
-      "auf": "08:32",
-      "unter": "16:27"
-     },
-     {
-      "datum": "2026-12-22",
-      "code": 3,
-      "max": 6,
-      "min": 2,
-      "regen": 61,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 129,
-      "uv": 0.2,
-      "auf": "08:33",
-      "unter": "16:28"
-     },
-     {
-      "datum": "2026-12-23",
-      "code": 45,
-      "max": 6,
-      "min": 3,
-      "regen": 32,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 324,
-      "uv": 0.5,
-      "auf": "08:33",
-      "unter": "16:29"
-     }
-    ],
-    "stunden": [
-     {
-      "zeit": "06:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 9
-     },
-     {
-      "zeit": "09:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 22
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 29
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 26
-     },
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 17
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 6
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 14
-     },
-     {
-      "zeit": "21:00",
-      "grad": 8,
-      "code": 53,
-      "regen": 29
-     },
-     {
-      "zeit": "22:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 39
-     },
-     {
-      "zeit": "23:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 38
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 31
-     },
-     {
-      "zeit": "01:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 27
-     },
-     {
-      "zeit": "02:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "03:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 36
-     },
-     {
-      "zeit": "04:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 37
-     },
-     {
-      "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 25
-     }
-    ]
-   },
-   {
-    "name": "Frankfurt",
-    "lat": 50.11,
-    "lon": 8.68,
-    "teil": "Westen",
-    "jetzt": {
-     "grad": 3,
-     "code": 3,
-     "gefuehlt": 1,
-     "wind": 5,
-     "windAus": 228,
-     "feuchte": 93,
-     "druck": 1005,
-     "niederschlag": 0,
-     "tag": 0
-    },
-    "heute": {
-     "datum": "2026-12-17",
-     "code": 61,
-     "max": 8,
-     "min": 3,
-     "regen": 3,
-     "menge": 0,
-     "wind": 10,
-     "windAus": 228,
-     "uv": 0.9,
-     "auf": "08:18",
-     "unter": "16:23"
-    },
-    "morgen": {
-     "datum": "2026-12-18",
-     "code": 80,
-     "max": 9,
-     "min": 4,
-     "regen": 18,
-     "menge": 0.4,
-     "wind": 8,
-     "windAus": 92,
-     "uv": 1,
-     "auf": "08:19",
-     "unter": "16:23"
-    },
-    "tage": [
-     {
-      "datum": "2026-12-17",
-      "code": 61,
-      "max": 8,
-      "min": 3,
-      "regen": 3,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 228,
-      "uv": 0.9,
-      "auf": "08:18",
-      "unter": "16:23"
-     },
-     {
-      "datum": "2026-12-18",
-      "code": 80,
-      "max": 9,
-      "min": 4,
-      "regen": 18,
-      "menge": 0.4,
-      "wind": 8,
-      "windAus": 92,
-      "uv": 1,
-      "auf": "08:19",
-      "unter": "16:23"
-     },
-     {
-      "datum": "2026-12-19",
-      "code": 80,
-      "max": 9,
-      "min": 5,
-      "regen": 98,
-      "menge": 3.6,
-      "wind": 12,
-      "windAus": 155,
-      "uv": 0.4,
-      "auf": "08:20",
-      "unter": "16:24"
-     },
-     {
-      "datum": "2026-12-20",
-      "code": 61,
-      "max": 9,
-      "min": 6,
-      "regen": 20,
-      "menge": 2.1,
-      "wind": 6,
-      "windAus": 128,
-      "uv": 1.1,
-      "auf": "08:20",
-      "unter": "16:24"
-     },
-     {
-      "datum": "2026-12-21",
-      "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 23,
-      "menge": 0.6,
-      "wind": 6,
-      "windAus": 217,
-      "uv": 1.2,
-      "auf": "08:21",
-      "unter": "16:25"
-     },
-     {
-      "datum": "2026-12-22",
       "code": 2,
-      "max": 7,
-      "min": 3,
-      "regen": 68,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 74,
-      "uv": 0.9,
-      "auf": "08:22",
-      "unter": "16:25"
+      "regen": 0
      },
      {
-      "datum": "2026-12-23",
-      "code": 3,
-      "max": 6,
-      "min": 2,
-      "regen": 28,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 271,
-      "uv": 0.8,
-      "auf": "08:22",
-      "unter": "16:26"
-     }
-    ],
-    "stunden": [
-     {
       "zeit": "06:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
@@ -1391,7 +933,7 @@
      },
      {
       "zeit": "11:00",
-      "grad": 6,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
@@ -1400,10 +942,430 @@
       "grad": 6,
       "code": 3,
       "regen": 0
+     }
+    ]
+   },
+   {
+    "name": "Köln",
+    "lat": 50.94,
+    "lon": 6.96,
+    "teil": "Westen",
+    "jetzt": {
+     "grad": 9,
+     "code": 3,
+     "gefuehlt": 7,
+     "wind": 12,
+     "windAus": 207,
+     "feuchte": 80,
+     "druck": 1005,
+     "niederschlag": 0,
+     "tag": 1
+    },
+    "heute": {
+     "datum": "2026-12-17",
+     "code": 53,
+     "max": 9,
+     "min": 6,
+     "regen": 70,
+     "menge": 2.5,
+     "wind": 17,
+     "windAus": 168,
+     "uv": 0.4,
+     "auf": "08:29",
+     "unter": "16:26"
+    },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 51,
+     "max": 10,
+     "min": 8,
+     "regen": 66,
+     "menge": 0.1,
+     "wind": 24,
+     "windAus": 146,
+     "uv": 0.9,
+     "auf": "08:30",
+     "unter": "16:26"
+    },
+    "tage": [
+     {
+      "datum": "2026-12-17",
+      "code": 53,
+      "max": 9,
+      "min": 6,
+      "regen": 70,
+      "menge": 2.5,
+      "wind": 17,
+      "windAus": 168,
+      "uv": 0.4,
+      "auf": "08:29",
+      "unter": "16:26"
      },
      {
+      "datum": "2026-12-18",
+      "code": 51,
+      "max": 10,
+      "min": 8,
+      "regen": 66,
+      "menge": 0.1,
+      "wind": 24,
+      "windAus": 146,
+      "uv": 0.9,
+      "auf": "08:30",
+      "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 53,
+      "max": 9,
+      "min": 7,
+      "regen": 98,
+      "menge": 1.9,
+      "wind": 25,
+      "windAus": 144,
+      "uv": 0.2,
+      "auf": "08:31",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-20",
+      "code": 51,
+      "max": 9,
+      "min": 5,
+      "regen": 41,
+      "menge": 0.2,
+      "wind": 18,
+      "windAus": 135,
+      "uv": 1.1,
+      "auf": "08:31",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 51,
+      "max": 7,
+      "min": 3,
+      "regen": 36,
+      "menge": 1.5,
+      "wind": 8,
+      "windAus": 172,
+      "uv": 0.5,
+      "auf": "08:32",
+      "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-22",
+      "code": 51,
+      "max": 6,
+      "min": 3,
+      "regen": 55,
+      "menge": 1.7,
+      "wind": 10,
+      "windAus": 144,
+      "uv": 0.1,
+      "auf": "08:33",
+      "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 51,
+      "max": 5,
+      "min": 4,
+      "regen": 26,
+      "menge": 0.6,
+      "wind": 7,
+      "windAus": 287,
+      "uv": 0.7,
+      "auf": "08:33",
+      "unter": "16:29"
+     }
+    ],
+    "stunden": [
+     {
       "zeit": "13:00",
-      "grad": 7,
+      "grad": 9,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "14:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 4
+     },
+     {
+      "zeit": "15:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 1
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 1
+     },
+     {
+      "zeit": "18:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 4
+     },
+     {
+      "zeit": "19:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 12
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 29
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 53,
+      "regen": 52
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 53,
+      "regen": 67
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 53,
+      "regen": 70
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 66
+     },
+     {
+      "zeit": "01:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 61
+     },
+     {
+      "zeit": "02:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 57
+     },
+     {
+      "zeit": "03:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 53
+     },
+     {
+      "zeit": "04:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "05:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "06:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 11
+     },
+     {
+      "zeit": "07:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 4
+     },
+     {
+      "zeit": "09:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 16
+     },
+     {
+      "zeit": "10:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 24
+     },
+     {
+      "zeit": "11:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 22
+     },
+     {
+      "zeit": "12:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 16
+     }
+    ]
+   },
+   {
+    "name": "Frankfurt",
+    "lat": 50.11,
+    "lon": 8.68,
+    "teil": "Westen",
+    "jetzt": {
+     "grad": 8,
+     "code": 3,
+     "gefuehlt": 6,
+     "wind": 6,
+     "windAus": 247,
+     "feuchte": 87,
+     "druck": 1002,
+     "niederschlag": 0,
+     "tag": 1
+    },
+    "heute": {
+     "datum": "2026-12-17",
+     "code": 3,
+     "max": 8,
+     "min": 3,
+     "regen": 3,
+     "menge": 0,
+     "wind": 10,
+     "windAus": 225,
+     "uv": 0.9,
+     "auf": "08:18",
+     "unter": "16:23"
+    },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 61,
+     "max": 8,
+     "min": 4,
+     "regen": 10,
+     "menge": 0,
+     "wind": 7,
+     "windAus": 91,
+     "uv": 0.9,
+     "auf": "08:19",
+     "unter": "16:23"
+    },
+    "tage": [
+     {
+      "datum": "2026-12-17",
+      "code": 3,
+      "max": 8,
+      "min": 3,
+      "regen": 3,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 225,
+      "uv": 0.9,
+      "auf": "08:18",
+      "unter": "16:23"
+     },
+     {
+      "datum": "2026-12-18",
+      "code": 61,
+      "max": 8,
+      "min": 4,
+      "regen": 10,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 91,
+      "uv": 0.9,
+      "auf": "08:19",
+      "unter": "16:23"
+     },
+     {
+      "datum": "2026-12-19",
+      "code": 61,
+      "max": 8,
+      "min": 4,
+      "regen": 95,
+      "menge": 3,
+      "wind": 12,
+      "windAus": 153,
+      "uv": 0.4,
+      "auf": "08:20",
+      "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-20",
+      "code": 61,
+      "max": 10,
+      "min": 5,
+      "regen": 17,
+      "menge": 0.9,
+      "wind": 4,
+      "windAus": 88,
+      "uv": 1.1,
+      "auf": "08:20",
+      "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-21",
+      "code": 61,
+      "max": 7,
+      "min": 5,
+      "regen": 23,
+      "menge": 0.2,
+      "wind": 7,
+      "windAus": 215,
+      "uv": 1,
+      "auf": "08:21",
+      "unter": "16:25"
+     },
+     {
+      "datum": "2026-12-22",
+      "code": 61,
+      "max": 7,
+      "min": 3,
+      "regen": 68,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 105,
+      "uv": 0.2,
+      "auf": "08:22",
+      "unter": "16:25"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 3,
+      "max": 6,
+      "min": 2,
+      "regen": 28,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 271,
+      "uv": 0.4,
+      "auf": "08:22",
+      "unter": "16:26"
+     }
+    ],
+    "stunden": [
+     {
+      "zeit": "13:00",
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
@@ -1416,24 +1378,24 @@
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 61,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 8,
-      "code": 61,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
@@ -1451,13 +1413,13 @@
      },
      {
       "zeit": "21:00",
-      "grad": 6,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 6,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
@@ -1471,37 +1433,79 @@
       "zeit": "00:00",
       "grad": 6,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "01:00",
       "grad": 6,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "05:00",
       "grad": 6,
-      "code": 61,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 5
      }
     ]
    },
@@ -1511,15 +1515,15 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 7,
+     "grad": 11,
      "code": 2,
-     "gefuehlt": 4,
+     "gefuehlt": 9,
      "wind": 8,
-     "windAus": 197,
-     "feuchte": 78,
-     "druck": 988,
+     "windAus": 199,
+     "feuchte": 61,
+     "druck": 985,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
      "datum": "2026-12-17",
@@ -1538,12 +1542,12 @@
      "datum": "2026-12-18",
      "code": 3,
      "max": 10,
-     "min": 4,
-     "regen": 15,
+     "min": 5,
+     "regen": 10,
      "menge": 0,
      "wind": 6,
-     "windAus": 192,
-     "uv": 1,
+     "windAus": 193,
+     "uv": 0.9,
      "auf": "08:11",
      "unter": "16:27"
     },
@@ -1565,25 +1569,25 @@
       "datum": "2026-12-18",
       "code": 3,
       "max": 10,
-      "min": 4,
-      "regen": 15,
+      "min": 5,
+      "regen": 10,
       "menge": 0,
       "wind": 6,
-      "windAus": 192,
-      "uv": 1,
+      "windAus": 193,
+      "uv": 0.9,
       "auf": "08:11",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
+      "code": 80,
       "max": 10,
-      "min": 6,
-      "regen": 60,
-      "menge": 0.9,
-      "wind": 15,
+      "min": 5,
+      "regen": 65,
+      "menge": 1.9,
+      "wind": 14,
       "windAus": 182,
-      "uv": 1,
+      "uv": 1.1,
       "auf": "08:12",
       "unter": "16:28"
      },
@@ -1592,37 +1596,37 @@
       "code": 61,
       "max": 10,
       "min": 6,
-      "regen": 53,
-      "menge": 3.4,
-      "wind": 5,
-      "windAus": 185,
-      "uv": 0.8,
+      "regen": 52,
+      "menge": 3.2,
+      "wind": 9,
+      "windAus": 188,
+      "uv": 1.1,
       "auf": "08:12",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
+      "code": 61,
       "max": 9,
-      "min": 4,
-      "regen": 23,
-      "menge": 0.3,
-      "wind": 8,
-      "windAus": 206,
-      "uv": 0.8,
+      "min": 5,
+      "regen": 30,
+      "menge": 2.3,
+      "wind": 4,
+      "windAus": 192,
+      "uv": 0.9,
       "auf": "08:13",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-22",
-      "code": 45,
+      "code": 61,
       "max": 6,
-      "min": 1,
+      "min": 0,
       "regen": 55,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 203,
-      "uv": 1,
+      "menge": 0.4,
+      "wind": 5,
+      "windAus": 195,
+      "uv": 0.9,
       "auf": "08:14",
       "unter": "16:29"
      },
@@ -1635,75 +1639,33 @@
       "menge": 0,
       "wind": 5,
       "windAus": 272,
-      "uv": 0.2,
+      "uv": 0.7,
       "auf": "08:14",
       "unter": "16:30"
      }
     ],
     "stunden": [
      {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "13:00",
       "grad": 11,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 11,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 11,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 11,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
@@ -1777,11 +1739,53 @@
       "zeit": "04:00",
       "grad": 5,
       "code": 3,
-      "regen": 0
+      "regen": 3
      },
      {
       "zeit": "05:00",
-      "grad": 4,
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "06:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 9,
       "code": 3,
       "regen": 0
      }
@@ -1793,15 +1797,15 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 1,
-     "code": 45,
-     "gefuehlt": -2,
+     "grad": 10,
+     "code": 3,
+     "gefuehlt": 8,
      "wind": 4,
-     "windAus": 180,
-     "feuchte": 96,
-     "druck": 957,
+     "windAus": 200,
+     "feuchte": 67,
+     "druck": 956,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
      "datum": "2026-12-17",
@@ -1810,22 +1814,22 @@
      "min": 0,
      "regen": 0,
      "menge": 0,
-     "wind": 5,
-     "windAus": 178,
-     "uv": 1.1,
+     "wind": 6,
+     "windAus": 176,
+     "uv": 1.2,
      "auf": "07:58",
      "unter": "16:20"
     },
     "morgen": {
      "datum": "2026-12-18",
      "code": 3,
-     "max": 9,
-     "min": 0,
+     "max": 10,
+     "min": 1,
      "regen": 3,
      "menge": 0,
      "wind": 7,
-     "windAus": 99,
-     "uv": 1.2,
+     "windAus": 111,
+     "uv": 1.3,
      "auf": "07:59",
      "unter": "16:21"
     },
@@ -1837,48 +1841,48 @@
       "min": 0,
       "regen": 0,
       "menge": 0,
-      "wind": 5,
-      "windAus": 178,
-      "uv": 1.1,
+      "wind": 6,
+      "windAus": 176,
+      "uv": 1.2,
       "auf": "07:58",
       "unter": "16:20"
      },
      {
       "datum": "2026-12-18",
       "code": 3,
-      "max": 9,
-      "min": 0,
+      "max": 10,
+      "min": 1,
       "regen": 3,
       "menge": 0,
       "wind": 7,
-      "windAus": 99,
-      "uv": 1.2,
+      "windAus": 111,
+      "uv": 1.3,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-19",
       "code": 3,
-      "max": 9,
+      "max": 8,
       "min": 2,
-      "regen": 25,
+      "regen": 20,
       "menge": 0,
-      "wind": 8,
-      "windAus": 153,
-      "uv": 1.3,
+      "wind": 6,
+      "windAus": 137,
+      "uv": 1.4,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-20",
       "code": 61,
-      "max": 7,
-      "min": 3,
-      "regen": 48,
-      "menge": 2,
-      "wind": 11,
-      "windAus": 238,
-      "uv": 1.1,
+      "max": 6,
+      "min": 1,
+      "regen": 44,
+      "menge": 1.7,
+      "wind": 8,
+      "windAus": 250,
+      "uv": 0.8,
       "auf": "08:00",
       "unter": "16:21"
      },
@@ -1886,12 +1890,12 @@
       "datum": "2026-12-21",
       "code": 61,
       "max": 6,
-      "min": 2,
-      "regen": 50,
-      "menge": 4.9,
-      "wind": 8,
-      "windAus": 238,
-      "uv": 1.4,
+      "min": 3,
+      "regen": 54,
+      "menge": 6.1,
+      "wind": 10,
+      "windAus": 251,
+      "uv": 0.5,
       "auf": "08:01",
       "unter": "16:22"
      },
@@ -1903,7 +1907,7 @@
       "regen": 52,
       "menge": 5,
       "wind": 10,
-      "windAus": 275,
+      "windAus": 259,
       "uv": 1.2,
       "auf": "08:01",
       "unter": "16:22"
@@ -1924,48 +1928,6 @@
     ],
     "stunden": [
      {
-      "zeit": "06:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "08:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 1,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "13:00",
       "grad": 9,
       "code": 3,
@@ -1986,12 +1948,12 @@
      {
       "zeit": "16:00",
       "grad": 8,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 6,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
@@ -2003,25 +1965,25 @@
      },
      {
       "zeit": "19:00",
-      "grad": 4,
-      "code": 2,
+      "grad": 5,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 3,
-      "code": 1,
+      "grad": 4,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
@@ -2033,21 +1995,21 @@
      },
      {
       "zeit": "00:00",
-      "grad": 2,
-      "code": 3,
+      "grad": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "01:00",
       "grad": 2,
-      "code": 3,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "02:00",
       "grad": 2,
-      "code": 3,
-      "regen": 0
+      "code": 2,
+      "regen": 3
      },
      {
       "zeit": "03:00",
@@ -2058,12 +2020,54 @@
      {
       "zeit": "04:00",
       "grad": 2,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
       "code": 2,
       "regen": 0
      }
@@ -2087,19 +2091,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 7,
-       "regen": 0.2
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 0
+       "grad": 8,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 7,
-       "regen": 0
+       "regen": 0.1
       }
      ]
     },
@@ -2122,7 +2126,7 @@
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 6,
-       "regen": 0
+       "regen": -0.1
       }
      ]
     },
@@ -2144,7 +2148,7 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
+       "grad": 6,
        "regen": 0
       }
      ]
@@ -2156,19 +2160,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 3.6
+       "regen": 3.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 12,
-       "regen": 0
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 1.9
+       "regen": 2.4
       }
      ]
     },
@@ -2178,8 +2182,8 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 0.4
+       "grad": 8,
+       "regen": 0
       },
       {
        "name": "GFS",
@@ -2208,7 +2212,7 @@
        "name": "GFS",
        "heim": "USA",
        "grad": 8,
-       "regen": 0
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
@@ -2224,19 +2228,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
+       "grad": 10,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 7,
+       "grad": 8,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
+       "grad": 7,
        "regen": 0
       }
      ]
@@ -2263,21 +2267,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 8 und 11 Grad. Die Vorhersage für morgen, ",
-   "d": "bf82333974.mp3",
-   "l": 16.41,
-   "s": [
-    0.25,
-    3.69,
-    7.76,
-    10.96,
-    13.79
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2462,7 +2452,7 @@
    {
     "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von",
     "d": "47c7637af0.mp3",
-    "l": 12.0,
+    "l": 12,
     "s": [
      0.25,
      3.41,
@@ -2517,6 +2507,1757 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "bundestag-mietrecht-reform",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-17T12:52:34.000Z",
+   "titel": "Bundestag beschließt Reform für schärferen Mieterschutz",
+   "vorspann": "Der Deutsche Bundestag hat ein Gesetzespaket zur Reform des Mietrechts verabschiedet. Die Neuregelungen betreffen unter anderem Indexmieten, Kurzzeitverträge sowie möblierte Wohnungen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Der Bundestag hat mit den Stimmen von Union und SPD ein Gesetzespaket zur Reform des Mietrechts beschlossen.",
+    "Die Neuregelungen begrenzen Mieterhöhungen bei Indexmieten in angespannten Wohnungsmärkten und setzen Grenzen für möblierte Wohnungen sowie Kurzzeitmieten.",
+    "Mieterinnen und Mieter können ordentliche Kündigungen wegen Mietschulden künftig einmalig durch Nachzahlung innerhalb von zwei Monaten nach Räumungsklage abwenden.",
+    "Opposition und Wirtschaftsverbände kritisieren das Gesetz als unzureichend oder als Belastung für Vermieter."
+   ],
+   "einig": [
+    [
+     "Der Bundestag hat eine Reform des Mietrechts mit den Stimmen der Koalition aus Union und SPD beschlossen",
+     [
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Grüne und AfD votierten gegen das Reformpaket, während sich die Linke enthielt",
+     [
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Die Reform regelt Indexmieten, Kurzzeitvermietungen und Möblierungszuschläge neu",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Für voll möblierte Wohnungen soll eine Pauschale von zehn Prozent als Möblierungszuschlag angesetzt werden können",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Mieter können Kündigungen wegen Zahlungsverzugs durch Begleichung der Schulden innerhalb von zwei Monaten nach Räumungsklage abwenden",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die Mietpreisbremse war zuvor bis Ende des Jahres 2029 verlängert worden",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "FAZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Welche Ausnahmen genau für private Kleinvermieter mit bis zu drei Wohnungen gelten, wird nur vom Spiegel und der FAZ thematisiert, nicht jedoch von allen Quellen.",
+    "Welche AfD-Abgeordneten im Bundestag sprachen, unterscheidet sich zwischen den Berichten: Tagesschau/ARD nennt Rainer Galla, die FAZ nennt Thomas Fetsch."
+   ],
+   "positionen": [
+    [
+     "Stefanie Hubig (SPD, Bundesjustizministerin)",
+     "Sieht in der Reform einen ausgewogenen Kompromiss zwischen den Interessen von Mietern und Eigentümern.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Jan-Marco Luczak (CDU, bau- und wohnungspolitischer Sprecher)",
+     "Betont den verbesserten Mieterschutz und das Vorgehen gegen schwarze Schafe bei gleichzeitigem Schutz von privaten Kleinvermietern.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Hakan Demir (SPD, Abgeordneter)",
+     "Bewertet das Gesetzespaket als größte Reform des Mietrechts der letzten zehn Jahre.",
+     "Spiegel"
+    ],
+    [
+     "Hanna Steinmüller (Bündnis 90/Die Grünen, Abgeordnete)",
+     "Kritisiert, dass der große Wurf und entscheidende Hebel für mehr Fairness auf dem Wohnungsmarkt fehlen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Caren Lay (Die Linke, Abgeordnete)",
+     "Bezeichnet die beschlossenen Neuregelungen als viel zu zaghaft.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Rainer Galla und Thomas Fetsch (AfD, Abgeordnete)",
+     "Kritisieren bürokratische Lasten für Vermieter und warnen davor, dass Vermietungen unattraktiver werden.",
+     "FAZ"
+    ],
+    [
+     "Melanie Weber-Moritz (Deutscher Mieterbund, Präsidentin)",
+     "Begrüßt die Reform als notwendigen Schritt, fordert aber weitere Maßnahmen zur Stabilisierung des Mietmarkts.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Kai Warnecke (Haus & Grund, Präsident)",
+     "Kritisiert das Gesetz wegen höherer finanzieller Risiken und bürokratischer Hürden für Vermieter.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Aygül Özkan (ZIA, Hauptgeschäftsführerin)",
+     "Warnt vor Verschärfungen für Vermieter, die Investitionen in Neubau und Sanierung behindern.",
+     "Spiegel"
+    ]
+   ],
+   "fehlend": "Vertreter von nicht organisierten Mieterinitiativen oder einzelne Mieterinnen und Mieter kommen in den Berichten nicht zu Wort.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 13:52",
+     "fokus": "Überblick und Verbandsreaktionen",
+     "text": "Die Tagesschau stellt die wesentlichen Inhalte der Reform sowie die gegensätzlichen Reaktionen von Mieterbund und Eigentümerverband in den Vordergrund.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 672,
+      "satzlaenge": 15,
+      "langeWoerter": 40
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 13:45",
+     "fokus": "Kompakter Beschlussüberblick",
+     "text": "Der Deutschlandfunk meldet kurz die beschlossenen Neuregelungen zu Indexmieten, Kurzzeitvermietungen und Möblierungszuschlägen.",
+     "url": "https://www.deutschlandfunk.de/neue-regeln-fuer-kurzzeitmiete-und-moebliertes-wohnen-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 12:18",
+     "fokus": "Detailregeln und Marktlage",
+     "text": "Der Spiegel beschreibt detailliert die Berechnungsgrenzen bei Indexmieten, Fristen bei Kurzzeitverträgen sowie Reaktionen von Wirtschaftsverbänden.",
+     "url": "https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 726,
+      "satzlaenge": 15,
+      "langeWoerter": 39
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 10:42",
+     "fokus": "Kurzmeldung zum Koalitionskompromiss",
+     "text": "Die Süddeutsche Zeitung berichtet über die Zufriedenheit der SPD trotz Zugeständnissen an den Koalitionspartner.",
+     "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-mieterschutz-reform-bundesregierung-li.3587609",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 11:45",
+     "fokus": "Parlamentsdebatte und Bauprognosen",
+     "text": "Die FAZ konzentriert sich auf die Parlamentsdebatte im Bundestag und nennt ergänzend Zahlen des Instituts der deutschen Wirtschaft zum Wohnungsbau.",
+     "url": "https://www.faz.net/aktuell/wirtschaft/strengere-regeln-fuer-indexmiete-und-kurzzeitmiete-accg-201784529.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 433,
+      "satzlaenge": 14,
+      "langeWoerter": 35
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [],
+   "wfragen": {
+    "wer": "Der Deutsche Bundestag mit Stimmen von Union und SPD",
+    "was": "Ein Gesetzespaket zur Reform des Mietrechts",
+    "wann": "Dezember 2026",
+    "wo": "Berlin, Deutschland",
+    "wie": "Durch namentliche Abstimmung im Parlamentsplenum",
+    "warum": "Laut Regierungsfraktionen zur Schließung von Schlupflöchern bei der Mietpreisbremse",
+    "quellenlage": "Berichte von Tagesschau/ARD, Deutschlandfunk, Spiegel, Süddeutsche Zeitung und FAZ"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der Deutsche Bundestag hat ein Reformpaket zum Mietrecht beschlossen. Das Gesetz wurde mit den Stimmen der Regierungsfraktionen von Union und SPD verabschiedet. Die Abgeordneten von Bündnis 90/Die Grünen sowie der AfD stimmten dagegen. Die Linksfraktion enthielt sich.",
+      "Ziel der Reform ist es, Schlupflöcher bei der Mietpreisbremse zu schließen und Mieter besser zu schützen. Vorgesehen sind strengere Vorgaben für Indexmieten, Kurzzeitvermietungen und möblierten Wohnraum. Zudem sollen Mieter bei Zahlungsrückständen besser vor Kündigungen geschützt werden."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Bei Indexmieten orientiert sich die Kaltmiete an den Verbraucherpreisen. In Gebieten mit angespanntem Wohnungsmarkt wird dieser Anstieg nun begrenzt. Steigt der Preisindex laut Spiegel um mehr als drei Prozent im Jahr, zählt darüber hinaus nur noch die Hälfte des Anstiegs. Bei fünf Prozent Inflation wäre demnach ein Anstieg um vier Prozent zulässig.",
+      "Kurzzeitmietverträge, die von der Mietpreisbremse ausgenommen sind, werden strenger reglementiert. Künftig gilt dafür eine reguläre Höchstgrenze von sechs Monaten. Laut Spiegel kann dieser Zeitraum bei Bedarf um vier Monate verlängert werden.",
+      "Für möblierten Wohnraum müssen Vermieter künftig angeben, wie viel Geld sie für die Möbel verlangen. Der Möblierungszuschlag richtet sich nach dem Alter der Möbel. Für voll ausgestatteten Wohnraum gilt laut Gesetzentwurf eine Pauschale von zehn Prozent der Kaltmiete als Obergrenze. Fehlt die gesonderte Angabe, gilt die Wohnung als unmöbliert.",
+      "Zudem ändert sich die Regelung bei Mietschulden: Mieter können eine Kündigung künftig abwenden, wenn sie die Rückstände innerhalb von zwei Monaten nach Zustellung der Räumungsklage begleichen. Diese Möglichkeit besteht einmalig und gilt nun auch für ordentliche Kündigungen. Private Kleinvermieter mit maximal drei Wohnungen sind laut Spiegel und FAZ außerhalb angespannter Wohnungsmärkte von dieser Ausweitung ausgenommen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die Mietpreisbremse gilt seit 2015 in ausgewiesenen Gebieten mit angespanntem Wohnungsmarkt. Die Koalition hatte die Maßnahme zuvor bis Ende 2029 verlängert. Bei einer Neuvermietung darf die Miete dort grundsätzlich höchstens zehn Prozent über der ortsüblichen Vergleichsmiete liegen. Ausnahmen gelten etwa für Neubauten oder nach umfassender Modernisierung.",
+      "Für Mietverträge, die vor Inkrafttreten der Reform geschlossen wurden, bleiben bisherige Regeln zu Befristung und Möblierung bestehen. Eine Expertenkommission hatte Vorschläge für das Mietrecht erarbeitet. Laut Tagesschau basiert die Reform jedoch auf Plänen der Koalition; weitere Ideen der Experten wie strengere Regeln gegen Mietwucher sollen gesondert geprüft werden.",
+      "Das Institut der deutschen Wirtschaft prognostiziert für das Jahr 2026 die Fertigstellung von etwa 190.000 Wohnungen in Deutschland. Für das Jahr 2027 rechnen die Forscher mit rund 195.000 Wohnungen. Damit bleibt der Wohnungsbau laut Institut unter 200.000 Einheiten pro Jahr."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Mietpreisbremse legt fest, wie stark Mieten bei Neuvermietungen über dem örtlichen Mietspiegel liegen dürfen. Bundesländer können diese Regelung per Verordnung für Städte und Gemeinden mit Wohnungsnot aktivieren.",
+      "Eine Räumungsklage ist ein gerichtliches Verfahren, mit dem Vermieter die Räumung einer Wohnung durchsetzen wollen. Konnten Mieter fristlose Kündigungen bisher durch nachträgliche Zahlungen innerhalb einer Schonfrist heilen, galt dies bislang nicht für ordentliche Kündigungen mit Kündigungsfrist."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Bundesjustizministerin Stefanie Hubig (SPD) sprach von einem guten Kompromiss zwischen Mieter- und Vermieterinteressen. Der SPD-Abgeordnete Hakan Demir bezeichnete das Gesetz als größte Mietrechtsreform der letzten zehn Jahre. Jan-Marco Luczak (CDU) betonte, dass der Schutz verbessert und gezielt gegen schwarze Schafe vorgegangen werde, während private Kleinvermieter geschützt blieben.",
+      "Kritik kam von der Opposition. Hanna Steinmüller (Grüne) erklärte, entscheidende Hebel für mehr Fairness fehlten. Caren Lay (Linke) nannte die Regeln viel zu zaghaft. Abgeordnete der AfD wie Rainer Galla und Thomas Fetsch kritisierten zu viel Bürokratie und warnten vor einem Rückgang des Wohnungsangebots.",
+      "Der Deutsche Mieterbund begrüßte die Neuregelungen als richtig und notwendig, forderte jedoch weitere Schritte. Der Eigentümerverband Haus & Grund und der Branchenverband ZIA kritisierten das Gesetz hingegen scharf und warnten vor finanziellen Risiken und Hemmnissen für Neubau und Sanierung."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Nach dem Beschluss des Bundestags treten die Neuregelungen für künftige Mietverträge in Kraft. Für bestehende Verträge gelten Übergangsvorschriften. Das SPD-geführte Bundesjustizministerium prüft zudem weitere Gesetzesentwürfe, unter anderem zum Vorgehen gegen Mietwucher und zu Kündigungen wegen Eigenbedarfs."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2015",
+     "Einführung der gesetzlichen Mietpreisbremse in Deutschland"
+    ],
+    [
+     "Vor 2026",
+     "Verlängerung der Mietpreisbremse durch die Bundesregierung bis Ende 2029"
+    ],
+    [
+     "Dezember 2026",
+     "Der Bundestag beschließt das Reformpaket zum Mieterschutz"
+    ]
+   ],
+   "bilder": [],
+   "ort": {
+    "name": "Berlin, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Die Schonfrist-Ausnahme für Vermieter mit bis zu drei Wohnungen wurde aus 'einig' entfernt, da sie nicht in mindestens zwei Quellen vollständig belegt war, und unter 'unklar' eingeordnet.",
+    "Bei den Quellenangaben unter 'einig' wurde Tagesschau/ARD beim Abstimmungsverhalten und FAZ bei der Zweimonatsfrist entfernt, da die Angaben dort im Quellentext fehlten.",
+    "Die Quellenangabe für die Kritik der AfD unter 'positionen' wurde präzisiert, da Thomas Fetsch ausschließlich in der FAZ erwähnt wird.",
+    "Das Datum '17. Dezember 2026' in 'wfragen' und 'zeitleiste' wurde auf 'Dezember 2026' angepasst, da der 17.12.2026 im Quellentext lediglich das Sendedatum des Morgenmagazins darstellt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Mietpreisbremse",
+      "Ein Gesetz, das festlegt, wie stark die Miete bei einer Neuvermietung über der Vergleichsmiete liegen darf."
+     ],
+     [
+      "Indexmiete",
+      "Ein Mietvertrag, bei dem sich Mieterhöhungen automatisch an der allgemeinen Teuerungsrate orientieren."
+     ],
+     [
+      "Schonfristzahlung",
+      "Die gesetzliche Frist, innerhalb derer Mieter Schulden nachzahlen können, um eine Kündigung abzuwenden."
+     ]
+    ],
+    "fragen": [
+     "Warum bewerten Eigentümerverbände und Mieterbünde dieselben gesetzlichen Regeln so unterschiedlich?",
+     "Welche Vor- und Nachteile haben gesetzliche Höchstpreise für Mieter und Vermieter?",
+     "Inwiefern könnten strengere Mietgesetze den Neubau von Wohnungen beeinflussen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welche Fraktionen stimmten im Bundestag für die Mietrechtsreform?",
+      "optionen": [
+       "Union und SPD",
+       "Grüne und AfD",
+       "SPD und Die Linke"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Gesetz wurde mit den Stimmen der Koalition aus CDU/CSU und SPD beschlossen."
+     },
+     {
+      "frage": "Wie hoch darf der Möblierungszuschlag für voll ausgestatteten Wohnraum künftig pauschal sein?",
+      "optionen": [
+       "Fünf Prozent",
+       "Zehn Prozent",
+       "Zwanzig Prozent"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Gesetz soll eine Pauschale von zehn Prozent als Obergrenze gelten."
+     },
+     {
+      "frage": "Bis zu welchem Jahr war die Mietpreisbremse zuvor bereits verlängert worden?",
+      "optionen": [
+       "Bis Ende 2027",
+       "Bis Ende 2028",
+       "Bis Ende 2029"
+      ],
+      "richtig": 2,
+      "erklaerung": "Die Koalition hatte die Mietpreisbremse bereits vor der Reform bis Ende 2029 verlängert."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Deutsche Bundestag hat neue Gesetze für das Mieten von Wohnungen beschlossen. Mieterinnen und Mieter sollen damit besser geschützt werden.",
+    "absaetze": [
+     "In Deutschland steigen die Mieten seit Jahren. Vor allem in großen Städten finden viele Menschen keine bezahlbare Wohnung mehr. Deshalb hat das Parlament neue Regeln beschlossen.",
+     "Einige Vermieter nutzen Verträge, bei denen die Miete mit der Teuerungsrate steigt. Das nennt man Indexmiete. Diese Steigerung wird in gefragten Städten nun gesetzlich begrenzt.",
+     "Auch für Wohnungen mit Möbeln gibt es feste Regeln. Vermieter dürfen dafür nicht mehr beliebig viel Geld verlangen. Der Aufschlag für die Möbel ist nun gedeckelt.",
+     "Wenn Menschen ihre Miete nicht rechtzeitig zahlen können, droht ihnen oft die Kündigung. Nach den neuen Regeln haben sie einmalig zwei Monate Zeit, das Geld nachzuzahlen und die Wohnung zu behalten.",
+     "Die Regierungsparteien Union und SPD stimmten für die Reform. Grüne und AfD stimmten dagegen, und die Linke enthielt sich."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der Deutsche Bundestag hat eine Reform für besseren Mieterschutz beschlossen.",
+     "Das Gesetz begrenzt Mieterhöhungen bei Indexverträgen in gefragten Wohngebieten.",
+     "Zudem gelten künftig feste Grenzen für Kurzzeitverträge und für möblierte Wohnungen.",
+     "Wer Mietschulden hat, kann eine Kündigung künftig einmalig durch Nachzahlung abwenden."
+    ],
+    "lang": [
+     "Der Deutsche Bundestag hat eine Reform des Mietrechts beschlossen.",
+     "Die Koalition aus Union und SPD stimmte in Berlin für das Reformpaket.",
+     "Die Abgeordneten von Grünen und AfD lehnten das Gesetz ab, die Linksfraktion enthielt sich.",
+     "Künftig werden Mieterhöhungen bei sogenannten Indexmieten in angespannten Märkten gebremst.",
+     "Für Kurzzeitverträge gilt ab jetzt eine Höchstgrenze von sechs Monaten.",
+     "Zuschläge für Möbel dürfen bei voll ausgestatteten Wohnungen höchstens zehn Prozent betragen.",
+     "Mieter mit Zahlungsrückständen können eine Kündigung abwenden, wenn sie innerhalb von zwei Monaten nachzahlen.",
+     "Während die Regierung von einem ausgewogenen Kompromiss spricht, kommt Kritik von Mieterbund und Eigentümerverband.",
+     "Die Mietpreisbremse in Deutschland gilt nach früheren Beschlüssen noch bis Ende zwanzig neunundzwanzig.",
+     "Für bestehende Mietverträge gelten die bisherigen Regelungen vorerst weiter."
+    ],
+    "einfach": [
+     "Der Bundestag beschloss neue Regeln für Mieter.",
+     "In vielen Städten sind Wohnungen sehr teuer.",
+     "Indexmieten dürfen künftig nicht mehr unbegrenzt steigen.",
+     "Für Möbel in Wohnungen gibt es nun Preisgrenzen.",
+     "Wer Mietschulden hat, bekommt eine Nachfrist.",
+     "Das Gesetz soll Menschen vor Wohnungsverlust schützen."
+    ]
+   },
+   "kurz": [
+    "Bundestag beschließt Mietrechtsreform mit Stimmen von Union und SPD.",
+    "Indexmieten werden in angespannten Wohnlagen bei hoher Inflation gedeckelt.",
+    "Möblierungszuschläge und Kurzzeitmieten erhalten verbindliche Höchstgrenzen.",
+    "Mieter können Kündigungen wegen Mietschulden künftig einmalig abwenden."
+   ],
+   "fakten": [
+    [
+     "Verlängerung der Mietpreisbremse bis",
+     "Ende 2029"
+    ],
+    [
+     "Höchstgrenze für Kurzzeitmieten",
+     "6 Monate"
+    ],
+    [
+     "Möblierungszuschlag voll möbliert",
+     "10 Prozent"
+    ],
+    [
+     "Frist zur Nachzahlung bei Räumungsklage",
+     "2 Monate"
+    ],
+    [
+     "Neubauprognose IW Köln für 2026",
+     "rund 190.000 Wohnungen"
+    ]
+   ],
+   "dossier": {
+    "slug": "mietrecht-und-wohnen",
+    "titel": "Mietrecht und Wohnungsnot in Deutschland"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Berlin, Deutschland",
+    "lat": 52.517,
+    "lon": 13.395
+   },
+   "version": 5
+  },
+  {
+   "id": "scheuer-urteil-falschaussage",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-17T12:45:02.000Z",
+   "titel": "Landgericht Berlin verurteilt Ex-Verkehrsminister Scheuer wegen Falschaussage",
+   "vorspann": "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen uneidlicher Falschaussage zu einer Freiheitsstrafe auf Bewährung verurteilt. Die Richter sahen es als erwiesen an, dass der CSU-Politiker vor einem Untersuchungsausschuss des Bundestags falsche Angaben zur Pkw-Maut gemacht hat.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Das Landgericht Berlin hat den früheren Verkehrsminister Andreas Scheuer und dessen Ex-Staatssekretär Gerhard Schulz wegen uneidlicher Falschaussage zu je sechs Monaten Freiheitsstrafe auf Bewährung verurteilt.",
+    "Das Gericht sah es als erwiesen an, dass Scheuer und Schulz vor dem Maut-Untersuchungsausschuss über ein Angebot zur Verschiebung von Verträgen gelogen haben.",
+    "Die Staatsanwaltschaft hatte Geldstrafen für beide Angeklagten gefordert, während die Verteidigung auf Freispruch plädiert hatte.",
+    "Scheuers Anwälte kündigten Revision gegen die Entscheidung an; das Urteil ist noch nicht rechtskräftig."
+   ],
+   "einig": [
+    [
+     "Andreas Scheuer wurde vom Landgericht Berlin wegen Falschaussage zu sechs Monaten Freiheitsstrafe auf Bewährung verurteilt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Auch der frühere Staatssekretär Gerhard Schulz erhielt eine Freiheitsstrafe von sechs Monaten auf Bewährung.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Das Urteil ist noch nicht rechtskräftig und die Verteidigung kündigte Revision beziehungsweise Rechtsmittel an.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die Staatsanwaltschaft hatte eine Geldstrafe von 54.000 Euro für Scheuer beantragt, die Verteidigung forderte Freispruch.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der Europäische Gerichtshof stoppte die deutsche Pkw-Maut im Juni 2019 als rechtswidrig.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der Bund zahlte infolge der Kündigungen 243 Millionen Euro Schadenersatz an die vorgesehenen Betreiber.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Die zentrale Streitfrage war ein angebliches Angebot der Mautbetreiber, den Vertragsabschluss bis zum EuGH-Urteil zu verschieben.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Bezeichnung des zuständigen Gerichts variiert zwischen 'Landgericht Berlin' (Tagesschau/ARD, ZDFheute, Deutschlandfunk) und 'Landgericht Berlin I' (Spiegel)."
+   ],
+   "positionen": [
+    [
+     "Landgericht Berlin (Vorsitzender Richter Pit Becker)",
+     "Scheuer und Schulz haben vor dem parlamentarischen Untersuchungsausschuss bewusst die Unwahrheit gesagt.",
+     "Spiegel"
+    ],
+    [
+     "Berliner Staatsanwaltschaft (Oberstaatsanwalt Bernhard Mix)",
+     "Scheuer und Schulz machten falsche uneidliche Angaben; gefordert wurden Geldstrafen von 54.000 Euro und 32.400 Euro.",
+     "Spiegel"
+    ],
+    [
+     "Verteidigung (Daniel Krause und Philipp Gehrmann)",
+     "Das Urteil ist unrichtig, die Vorwürfe sind unbegründet und die Zeugenaussagen der Betreiber nicht glaubwürdig.",
+     "ZDFheute"
+    ],
+    [
+     "Andreas Scheuer (ehemaliger Bundesverkehrsminister)",
+     "Er habe vor dem Ausschuss nicht gelogen und keine Erinnerung an ein Angebot zur Verschiebung der Verträge.",
+     "Spiegel"
+    ],
+    [
+     "Gerhard Schulz (ehemaliger Staatssekretär)",
+     "Er weist den Vorwurf der Lüge zurück und habe die Wahrheit gesagt.",
+     "Spiegel"
+    ],
+    [
+     "Manager der Maut-Betreiberfirmen",
+     "Sie hätten Scheuer bei einem Frühstück angeboten, mit dem Vertrag auf das EuGH-Urteil zu warten, was er abgelehnt habe.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Reaktionen von Vertretern der aktuellen Bundesregierung sowie Stellungnahmen der Parteispitzen von CSU und SPD zum Urteil.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 11:07",
+     "fokus": "Urteil und Verfahrensablauf",
+     "text": "Der Bericht konzentriert sich auf den Urteilsspruch des Landgerichts und die rechtlichen Folgen. Zudem werden der finanzielle Schaden für den Bund sowie der rechtliche Rahmen von Falschaussagen erläutert.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 435,
+      "satzlaenge": 14,
+      "langeWoerter": 40
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 09:41",
+     "fokus": "Politischer Kontext und Werdegang",
+     "text": "Das Medium hebt neben dem Prozessausgang auch Scheuers Mandatsniederlegung im Jahr 2025 und seine anschließende Firmengründung hervor. Außerdem wird auf die Einleitung der Ermittlungen durch private Strafanzeigen eingegangen.",
+     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 563,
+      "satzlaenge": 14,
+      "langeWoerter": 44
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 13:45",
+     "fokus": "Kompakte Urteilsmeldung",
+     "text": "Der Sender beschränkt sich auf eine knappe Meldung über den Schuldspruch des Landgerichts Berlin gegen Scheuer wegen unwahrer Angaben vor dem Ausschuss.",
+     "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-verurteilt-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 09:46",
+     "fokus": "Gerichtssaal und Plädoyers",
+     "text": "Der Artikel liefert genaue Details aus dem Gerichtssaal, darunter das Alter der Angeklagten, Namen von Richtern und Staatsanwälten sowie genaue Zitate aus den letzten Worten. Auch die genaue Staffelung der geforderten Tagessätze wird detailliert dargestellt.",
+     "url": "https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 501,
+      "satzlaenge": 13,
+      "langeWoerter": 38
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 12:29",
+     "fokus": "Kurzmeldung zum Strafmaß",
+     "text": "Die Wochenzeitung meldet in äußerster Kürze das Urteil von sechs Monaten Freiheitsstrafe auf Bewährung wegen Falschaussage im Untersuchungsausschuss.",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/pkw-maut-bewaehrungsstrafe-gegen-andreas-scheuer-wegen-falschaussage",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailtiefe im Gerichtssaal",
+     "Spiegel nennt konkrete Namen des Richters (Pit Becker) und des Oberstaatsanwalts (Bernhard Mix) sowie das Alter der Angeklagten, während Tagesschau/ARD und ZDFheute diese Angaben weglassen."
+    ],
+    [
+     "Hintergrund zu Scheuers Karriere",
+     "ZDFheute erwähnt als einzige Quelle die Niederlegung von Scheuers Bundestagsmandat im April 2025 und seine spätere Tätigkeit als Unternehmensberater."
+    ],
+    [
+     "Zusätzlicher Schadenersatz",
+     "Tagesschau/ARD und Spiegel nennen neben den 243 Millionen Euro eine weitere Zahlung von 27 Millionen Euro nach einem Schiedsverfahren, die bei ZDFheute nicht aufgeführt wird."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Früherer Bundesverkehrsminister Andreas Scheuer und Ex-Staatssekretär Gerhard Schulz",
+    "was": "Verurteilung zu sechs Monaten Freiheitsstrafe auf Bewährung wegen Falschaussage",
+    "wann": "17. Dezember 2026",
+    "wo": "Berlin, Deutschland",
+    "wie": "Urteil des Landgerichts Berlin nach Zeugenbefragungen und Beweisaufnahme",
+    "warum": "Laut Landgericht machten die Angeklagten unwahre Angaben vor dem Maut-Untersuchungsausschuss",
+    "quellenlage": "Gerichtsentscheidung, Anträge von Staatsanwaltschaft und Verteidigung sowie Prozessberichte"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Das Landgericht Berlin hat den ehemaligen Bundesverkehrsminister Andreas Scheuer wegen uneidlicher Falschaussage verurteilt. Die Richter verhängten gegen den CSU-Politiker eine Freiheitsstrafe von sechs Monaten, die zur Bewährung ausgesetzt wurde. Auch Scheuers früherer Verkehrsstaatssekretär Gerhard Schulz erhielt eine Bewährungsstrafe von sechs Monaten. Für beide Verurteilten gilt nach Angaben des Gerichts eine Bewährungszeit von zwei Jahren. Das Gericht sah es als erwiesen an, dass die beiden Männer vor dem Untersuchungsausschuss des Bundestags zur gescheiterten Pkw-Maut unwahre Angaben gemacht haben.",
+      "Nach den Feststellungen des Gerichts sagten Scheuer und Schulz vor dem parlamentarischen Gremium bewusst nicht die Wahrheit. Der Vorsitzende Richter Pit Becker erklärte bei der Urteilsverkündung, die Angeklagten hätten vor dem Ausschuss gelogen. Die zentrale Frage der gerichtlichen Verhandlung war, ob hohe Kosten für die gescheiterte Pkw-Maut vermeidbar gewesen wären. Das Gesetz sieht für eine falsche uneidliche Aussage eine Freiheitsstrafe zwischen drei Monaten und fünf Jahren vor. Eine Umwandlung in eine Geldstrafe wäre rechtlich möglich gewesen, wurde vom Gericht jedoch nicht verhängt.",
+      "Mit dem Urteil folgte die Strafkammer im Grundsatz dem Antrag der Berliner Staatsanwaltschaft, die eine Verurteilung wegen Falschaussage gefordert hatte. Die Staatsanwaltschaft hatte in ihrem Plädoyer allerdings auf Geldstrafen plädiert. Für Scheuer forderte der zuständige Ankläger eine Summe von 54.000 Euro, aufgeteilt in 180 Tagessätze zu je 300 Euro. Für Schulz beantragte die Anklagebehörde eine Geldstrafe von 32.400 Euro, was 180 Tagessätzen zu je 180 Euro entsprach. Die Verteidigung beider Politiker hatte hingegen auf Freispruch plädiert."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Im Mittelpunkt des Prozesses stand ein Treffen im Bundesverkehrsministerium aus dem November 2018. Manager der Unternehmen, die damals für den Betrieb der Pkw-Maut vorgesehen waren, hatten von einem Gespräch bei einem gemeinsamen Frühstück berichtet. Nach Darstellung dieser Manager hatten sie dem Minister damals angeboten, mit der Unterzeichnung der Verträge zu warten. Das Zuwarten sollte so lange dauern, bis der Europäische Gerichtshof über eine Klage gegen die Maut entschieden hatte. Die Betreiber gaben an, Scheuer habe diesen Vorschlag zur Verschiebung des Vertragsabschlusses abgelehnt.",
+      "Andreas Scheuer und Gerhard Schulz hatten hingegen vor dem Untersuchungsausschuss und auch vor Gericht erklärt, keine Erinnerung an ein solches Angebot zu haben. Scheuer bekräftigte vor den Richtern, dass er sich an einen solchen Vorschlag nicht erinnere. Im Prozess sagten insgesamt zehn Zeugen aus, um den damaligen Ablauf im Ministerium zu rekonstruieren. Die Hauptzeugen, darunter die beteiligten Firmenmanager, widersprachen den Schilderungen von Scheuer und Schulz in zentralen Teilen. Das Gericht stützte sein Urteil maßgeblich auf die Aussagen dieser Unternehmensvertreter.",
+      "Der 52-jährige Scheuer und der 60-jährige Schulz hatten die Vorwürfe während des gesamten Verfahrens zurückgewiesen. Der Prozess hatte im September vor dem Landgericht Berlin begonnen. Scheuer betonte in seinem letzten Wort vor der Urteilsverkündung, er habe nicht gelogen. Auch der frühere Staatssekretär Schulz bekräftigte vor Gericht, stets die Wahrheit gesagt zu haben. Beide schilderten, dass das jahrelange Verfahren sie persönlich stark belastet habe. Das nun verkündete Urteil des Landgerichts ist noch nicht rechtskräftig."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die Pkw-Maut galt als wichtiges Vorhaben der CSU innerhalb der damaligen Bundesregierung aus Union und SPD. Scheuer schloss die Verträge mit den vorgesehenen Betreiberfirmen Ende 2018 ab. Im Juni 2019 erklärte der Europäische Gerichtshof das Vorhaben für rechtswidrig, wodurch das Mautprojekt gestoppt wurde. Kritiker warfen Scheuer vor, die Verträge voreilig unterzeichnet zu haben, bevor rechtliche Klarheit bestand. In der Folge musste die Bundesrepublik Deutschland nach Schiedsverfahren hohen Schadenersatz an die Firmen zahlen, darunter eine Summe von 243 Millionen Euro sowie weitere 27 Millionen Euro.",
+      "Der Deutsche Bundestag setzte im Dezember 2019 einen Untersuchungsausschuss ein, um das Vorgehen des Verkehrsministeriums zu überprüfen. Das Gremium beendete seine Arbeit im Sommer 2021. Im Mai 2022 leitete die Berliner Staatsanwaltschaft nach mehreren Strafanzeigen von Privatpersonen ein Ermittlungsverfahren gegen Scheuer und Schulz ein. Es bestand der Verdacht, dass die beiden Politiker bei ihren Befragungen im Herbst 2020 bewusst wahrheitswidrige Aussagen gemacht hatten. Scheuer hatte stets beteuert, im Ausschuss wahrheitsgemäß ausgesagt zu haben. Im April 2025 legte Scheuer sein Bundestagsmandat nieder und gründete laut ZDFheute später eine Beratungsfirma."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein parlamentarischer Untersuchungsausschuss ist ein besonderes Kontrollgremium des Bundestags. Abgeordnete untersuchen darin mögliche Fehler oder Versäumnisse der Regierung und ihrer Behörden. Zeugen, die vor einem solchen Ausschuss geladen werden, sind gesetzlich dazu verpflichtet, die Wahrheit zu sagen. Eine falsche Aussage vor diesem Ausschuss gilt als uneidliche Falschaussage und wird wie eine Falschaussage vor Gericht bestraft. Damit soll gesichert werden, dass das Parlament Sachverhalte vollständig aufklären kann.",
+      "Eine Freiheitsstrafe auf Bewährung bedeutet, dass die verurteilte Person nicht ins Gefängnis muss, solange sie bestimmte Auflagen erfüllt. Das Gericht legt eine Bewährungszeit fest, in diesem Fall zwei Jahre. Begeht der Verurteilte in dieser Zeit keine neuen Straftaten, wird die Strafe nach Ablauf der Frist erlassen. Zudem ist ein Urteil der ersten Instanz zunächst nicht rechtskräftig. Das bedeutet, dass die Entscheidung noch nicht wirksam ist und mit Rechtsmitteln angefochten werden kann."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Die Verteidiger von Andreas Scheuer und Gerhard Schulz wiesen das Urteil nach der Verkündung zurück. Die Rechtsanwälte Daniel Krause und Philipp Gehrmann bezeichneten die gerichtliche Entscheidung als unrichtig. Sie erklärten, dass in der Hauptverhandlung deutliche Zweifel an der Glaubwürdigkeit der Zeugen sichtbar geworden seien. Nach Ansicht der Verteidigung habe sich das Gericht auf Aussagen gestützt, die nicht tragfähig seien. Scheuer und Schulz hielten an ihrer Darstellung fest, im Untersuchungsausschuss nicht die Unwahrheit gesagt zu haben.",
+      "Die Staatsanwaltschaft hatte in ihrem Schlussantrag die Verurteilung wegen Falschaussage verlangt, dabei jedoch Geldstrafen gefordert. Oberstaatsanwalt Bernhard Mix begründete die Forderung nach einer Geldstrafe mit den Umständen des Falles. Das Landgericht schloss sich bei der Beurteilung der Schuld der Anklagebehörde an, wählte beim Strafmaß jedoch eine Freiheitsstrafe auf Bewährung statt einer Geldzahlung. Die politischen Fraktionen der früheren Opposition im Bundestag hatten Scheuer bereits während der Ausschussarbeit schwere haushaltsrechtliche Verstöße vorgeworfen."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Rechtsanwalt Daniel Krause kündigte unmittelbar nach dem Urteilsspruch an, Rechtsmittel einzulegen. Die Verteidigung will das Urteil des Landgerichts Berlin durch eine Revision anfechten. Bei einer Revision prüft das nächsthöhere Gericht, ob das Verfahren und die Urteilsfindung Rechtsfehler aufweisen. Bis zu einer abschließenden Entscheidung über dieses Rechtsmittel bleibt das Urteil gegen Andreas Scheuer und Gerhard Schulz rechtlich schwebend. Die Bewährungsstrafen treten erst in Kraft, falls das Urteil in der höheren Instanz bestätigt werden sollte."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "November 2018",
+     "Treffen im Ministerium, bei dem Maut-Manager laut eigener Aussage eine Verschiebung der Verträge anboten."
+    ],
+    [
+     "Ende 2018",
+     "Scheuer unterzeichnet die Verträge mit den vorgesehenen Betreibergesellschaften."
+    ],
+    [
+     "Juni 2019",
+     "Der Europäische Gerichtshof stoppt die geplante deutsche Pkw-Maut als rechtswidrig."
+    ],
+    [
+     "Dezember 2019",
+     "Der Untersuchungsausschuss des Bundestags zur Pkw-Maut nimmt seine Arbeit auf."
+    ],
+    [
+     "Oktober 2020",
+     "Scheuer sagt vor dem Untersuchungsausschuss aus, keine Erinnerung an ein Verschiebungsangebot zu haben."
+    ],
+    [
+     "Sommer 2021",
+     "Der parlamentarische Untersuchungsausschuss beendet seine Arbeit."
+    ],
+    [
+     "Mai 2022",
+     "Die Berliner Staatsanwaltschaft leitet ein Ermittlungsverfahren wegen des Verdachts der Falschaussage ein."
+    ],
+    [
+     "April 2025",
+     "Scheuer legt sein Mandat im Deutschen Bundestag nieder."
+    ],
+    [
+     "September 2026",
+     "Der Prozess gegen Scheuer und Schulz vor dem Landgericht Berlin beginnt."
+    ],
+    [
+     "17. Dezember 2026",
+     "Das Landgericht Berlin verurteilt Scheuer und Schulz zu sechs Monaten Haft auf Bewährung."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Andreas Scheuer",
+     "bildunterschrift": "Der frühere Bundesverkehrsminister Andreas Scheuer wurde vom Landgericht Berlin wegen Falschaussage verurteilt."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Kriminalgericht Moabit",
+     "bildunterschrift": "Das Landgericht Berlin verhandelte den Strafprozess gegen die beiden früheren Politiker."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Reichstag building",
+     "bildunterschrift": "Im Deutschen Bundestag tagte der Untersuchungsausschuss, vor dem die Falschaussagen getätigt wurden."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "European Court of Justice",
+     "bildunterschrift": "Der Europäische Gerichtshof hatte die geplante deutsche Pkw-Maut im Juni 2019 gestoppt."
+    }
+   ],
+   "ort": {
+    "name": "Berlin, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "In 'einig' beim ersten Punkt Quelle Zeit gestrichen, da Zeit die konkrete Dauer von sechs Monaten nicht genannt hat.",
+    "In 'positionen' bei der Staatsanwaltschaft die Quellennennung auf Spiegel korrigiert, da nur dort die konkreten Beträge beider Angeklagter und Oberstaatsanwalt Mix genannt wurden.",
+    "In 'positionen' bei der Verteidigung die Quellennennung auf ZDFheute angepasst, da dort die gemeinsame Erklärung beider Verteidiger Krause und Gehrmann zitiert wurde.",
+    "In 'positionen' bei Scheuer die Quellennennung auf Spiegel angepasst, da das direkte Zitat 'Ich habe nicht gelogen' dort berichtet wurde."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Untersuchungsausschuss",
+      "Eine Gruppe von Abgeordneten im Bundestag. Sie prüft besondere Vorkommnisse oder mögliche Fehler von Regierungsmitgliedern."
+     ],
+     [
+      "Uneidliche Falschaussage",
+      "Das bewusste Sagen der Unwahrheit vor einer offiziellen Stelle wie einem Gericht oder Untersuchungsausschuss, ohne dabei zu schwören."
+     ],
+     [
+      "Bewährungsstrafe",
+      "Eine Freiheitsstrafe, die nicht im Gefängnis abgesessen werden muss, wenn die verurteilte Person während einer Testzeit straffrei bleibt."
+     ],
+     [
+      "Revision",
+      "Ein rechtlicher Schritt, bei dem ein höheres Gericht prüft, ob ein Urteil rechtliche Fehler enthält."
+     ]
+    ],
+    "fragen": [
+     "Warum ist die Pflicht zur Wahrheit vor einem parlamentarischen Untersuchungsausschuss für die Demokratie von Bedeutung?",
+     "In den Berichten kommen Zeugenaussagen und Angeklagte zu gegensätzlichen Schilderungen: Wie können Gerichte klären, wer die Wahrheit sagt?",
+     "Welche Konsequenzen sollten gerichtliche Urteile gegen Politiker auf deren öffentliches Ansehen und ihre frühere Arbeit haben?"
+    ],
+    "quiz": [
+     {
+      "frage": "Zu welcher Strafe wurde Andreas Scheuer vom Landgericht Berlin verurteilt?",
+      "optionen": [
+       "Zu sechs Monaten Freiheitsstrafe auf Bewährung",
+       "Zu einer Geldstrafe von 54.000 Euro ohne Bewährung",
+       "Zu zwei Jahren Gefängnisstrafe ohne Bewährung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Gericht verurteilte Scheuer zu einer sechsmonatigen Freiheitsstrafe, die zur Bewährung ausgesetzt wurde."
+     },
+     {
+      "frage": "Wann stoppte der Europäische Gerichtshof die geplante deutsche Pkw-Maut?",
+      "optionen": [
+       "Im November 2018",
+       "Im Juni 2019",
+       "Im Mai 2022"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Europäische Gerichtshof (EuGH) erklärte das Vorhaben im Juni 2019 für rechtswidrig."
+     },
+     {
+      "frage": "Wie hoch war der Schadenersatz, den Deutschland laut den Berichten zunächst an die Betreiber zahlen musste?",
+      "optionen": [
+       "54.000 Euro",
+       "27 Millionen Euro",
+       "243 Millionen Euro"
+      ],
+      "richtig": 2,
+      "erklaerung": "Infolge der Vertragskündigungen musste der deutsche Staat 243 Millionen Euro Schadenersatz an die Firmen zahlen."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Ein Gericht in Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer verurteilt. Die Strafe lautet sechs Monate Freiheitsstrafe auf Bewährung wegen Falschaussage.",
+    "absaetze": [
+     "Andreas Scheuer war früher Bundesverkehrsminister in Deutschland. Er wollte damals eine Gebühr für Autos auf Autobahnen einführen, die sogenannte Pkw-Maut. Ein europäisches Gericht stoppte diesen Plan im Jahr 2019, weil er gegen europäisches Recht verstieß. Deutschland musste deshalb sehr viel Geld an Firmen zahlen, die für den Betrieb der Maut vorgesehen waren.",
+     "Der Deutsche Bundestag wollte genau wissen, wie es zu diesem finanziellen Schaden kam. Deshalb setzte das Parlament eine Prüfgruppe ein, die Untersuchungsausschuss genannt wird. Scheuer musste dort Fragen beantworten. Vor einem solchen Ausschuss gilt eine strenge Pflicht, die Wahrheit zu sagen.",
+     "Das Landgericht Berlin entschied nun, dass Scheuer und sein früherer Mitarbeiter Gerhard Schulz gelogen haben. Es ging um ein Treffen mit Managern von Firmen. Diese Manager sagten, sie hätten Scheuer vorgeschlagen, mit Verträgen zu warten. Scheuer behauptete vor dem Ausschuss, sich an so ein Angebot nicht zu erinnern. Die Richter glaubten Scheuer nicht.",
+     "Beide Politiker müssen für sechs Monate auf Bewährung. Das bedeutet: Sie kommen nicht ins Gefängnis, wenn sie in den nächsten zwei Jahren keine Straftaten begehen. Das Urteil ist noch nicht endgültig gültig. Die Anwälte von Scheuer halten die Entscheidung für falsch und wehren sich mit rechtlichen Mitteln dagegen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Das Landgericht Berlin hat den früheren Verkehrsminister Andreas Scheuer wegen Falschaussage verurteilt.",
+     "Der CSU-Politiker erhielt eine Freiheitsstrafe von sechs Monaten auf Bewährung.",
+     "Nach Überzeugung der Richter log Scheuer vor dem Untersuchungsausschuss zur gescheiterten Pkw-Maut.",
+     "Seine Verteidigung kündigte sofort Rechtsmittel gegen die Gerichtsentscheidung an."
+    ],
+    "lang": [
+     "Das Landgericht Berlin hat den früheren Bundesverkehrsminister Andreas Scheuer wegen Falschaussage verurteilt.",
+     "Der CSU-Politiker erhielt eine Freiheitsstrafe von sechs Monaten auf Bewährung.",
+     "Die gleiche Strafe verhängten die Richter gegen seinen früheren Staatssekretär Gerhard Schulz.",
+     "Nach Überzeugung des Gerichts machten beide vor dem Untersuchungsausschuss des Bundestags bewusst falsche Angaben.",
+     "Im Kern ging es um Verträge zur gescheiterten Pkw-Maut aus dem Jahr zweitausendachtzehn.",
+     "Manager hatten laut eigenen Aussagen angeboten, mit den Verträgen auf ein europäisches Urteil zu warten.",
+     "Scheuer bestritt vor Gericht, sich an ein solches Angebot zu erinnern.",
+     "Die Staatsanwaltschaft hatte für Scheuer eine Geldstrafe von vierundfünfzigtausend Euro gefordert.",
+     "Die Anwälte von Scheuer sprachen von einem unrichtigen Urteil und kündigten Revision an.",
+     "Das Urteil ist deshalb noch nicht rechtskräftig."
+    ],
+    "einfach": [
+     "Ein Gericht hat Ex-Verkehrsminister Andreas Scheuer verurteilt.",
+     "Er erhielt sechs Monate Strafe auf Bewährung.",
+     "Er muss also nicht ins Gefängnis.",
+     "Laut den Richtern hat Scheuer im Bundestag nicht die Wahrheit gesagt.",
+     "Dabei ging es um Pläne für eine Pkw-Maut.",
+     "Scheuer streitet den Vorwurf ab und wehrt sich gegen das Urteil."
+    ]
+   },
+   "kurz": [
+    "Das Landgericht Berlin verurteilte Ex-Verkehrsminister Scheuer zu sechs Monaten Bewährungsstrafe wegen Falschaussage.",
+    "Auch sein früherer Staatssekretär Gerhard Schulz erhielt sechs Monate Haft auf Bewährung.",
+    "Die Richter sahen Falschangaben im Untersuchungsausschuss zur gescheiterten Pkw-Maut als erwiesen an.",
+    "Scheuers Verteidigung nannte das Urteil falsch und kündigte Revision an."
+   ],
+   "fakten": [
+    [
+     "Freiheitsstrafe auf Bewährung",
+     "6 Monate"
+    ],
+    [
+     "Bewährungszeit",
+     "2 Jahre"
+    ],
+    [
+     "Forderung der Staatsanwaltschaft für Scheuer",
+     "54.000 Euro Geldstrafe"
+    ],
+    [
+     "Gezahlter Schadenersatz des Bundes",
+     "243 Millionen Euro"
+    ],
+    [
+     "Zusätzlicher Schadenersatz nach Schiedsverfahren",
+     "27 Millionen Euro"
+    ],
+    [
+     "Strafrahmen für uneidliche Falschaussage",
+     "3 Monate bis 5 Jahre"
+    ]
+   ],
+   "dossier": {
+    "slug": "pkw-maut-prozess",
+    "titel": "Gerichtsverfahren zur gescheiterten Pkw-Maut"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Berlin, Deutschland",
+    "lat": 52.517,
+    "lon": 13.395
+   },
+   "version": 5
+  },
+  {
+   "id": "syrien-uno-soldaten-israel-beschuss",
+   "rubrik": "Welt",
+   "zeit": "2026-12-17T12:45:02.000Z",
+   "titel": "Vier UN-Soldaten sterben bei israelischem Artilleriebeschuss in Syrien",
+   "vorspann": "Bei einem israelischen Artillerieangriff auf eine Beobachterstation der Vereinten Nationen im Süden Syriens sind vier nepalesische Friedenssoldaten getötet worden. Das israelische Militär sprach von einem unbeabsichtigten Treffer und kündigte eine genaue Untersuchung an.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Vier UN-Soldaten aus Nepal sind bei einem israelischen Artilleriebeschuss auf eine Beobachtungsstation im Süden Syriens getötet worden. Weitere Soldaten erlitten Verletzungen und wurden zur Behandlung nach Israel gebracht.",
+    "Das israelische Militär sprach von einem unbeabsichtigten Treffer während eines Einsatzes und ordnete eine offizielle Untersuchung an. Bis zum Abschluss der Ermittlungen wurde der Artilleriebeschuss in der dortigen Region ausgesetzt.",
+    "Syrien und Nepal verurteilten den Angriff als schweren Verstoß gegen das Völkerrecht. UN-Generalsekretär António Guterres und Vertreter der Europäischen Union forderten eine vollständige Aufklärung des Vorfalls."
+   ],
+   "einig": [
+    [
+     "Vier nepalesische UN-Soldaten wurden bei dem israelischen Beschuss getötet.",
+     [
+      "Tagesschau/ARD",
+      "Zeit",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Das Geschoss traf eine Einrichtung der UN-Mission UNDOF auf den Golanhöhen.",
+     [
+      "Tagesschau/ARD",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Das israelische Militär bezeichnete den Treffer als versehentlich und unbeabsichtigt.",
+     [
+      "Tagesschau/ARD",
+      "Zeit",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Eine offizielle Untersuchung des Vorfalls wurde von Israel eingeleitet.",
+     [
+      "Tagesschau/ARD",
+      "Zeit",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Syrien bezeichnete den Angriff als Bruch des Völkerrechts.",
+     [
+      "Tagesschau/ARD",
+      "BBC"
+     ]
+    ],
+    [
+     "Israels Ministerpräsident Gadi Eisenkot drückte sein Bedauern über den Vorfall aus.",
+     [
+      "Tagesschau/ARD",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Die UNDOF-Mission wurde 1974 eingerichtet.",
+     [
+      "Tagesschau/ARD",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Israelische Truppen waren nach dem Sturz des syrischen Machthabers Assad in syrisches Grenzgebiet eingerückt.",
+     [
+      "Tagesschau/ARD",
+      "BBC",
+      "NZZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Zahl der verletzten UN-Soldaten ist uneinheitlich: Die Tagesschau und die BBC berichten von zwölf Verletzten, während die NZZ von zehn verletzten Soldaten schreibt."
+   ],
+   "positionen": [
+    [
+     "Israelische Regierung und Armee",
+     "Der Treffer auf den UN-Stützpunkt sei versehentlich während eines Einsatzes erfolgt; der Vorfall werde genau untersucht und bedauert.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Syrische Regierung",
+     "Der Vorfall sei ein offensichtlicher Bruch des Völkerrechts und ein unzulässiger Angriff auf Einrichtungen der Vereinten Nationen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Nepalesische Regierung",
+     "Der Angriff auf die Friedenssoldaten sei inakzeptabel und verletze internationales Recht; es brauche umfassende Aufklärung.",
+     "Deutschlandfunk"
+    ],
+    [
+     "Vereinte Nationen (Guterres / Lacroix)",
+     "Die Tötung der Blauhelme sei ein schwerer Verlust; man nehme Israels Aussage zum versehentlichen Treffer zur Kenntnis und warte auf Untersuchungsergebnisse.",
+     "BBC"
+    ],
+    [
+     "Europäische Union",
+     "Solidarität mit den Vereinten Nationen und Nepal; die Zusage Israels für eine Untersuchung werde begrüßt.",
+     "BBC"
+    ]
+   ],
+   "fehlend": "Vertreter der neuen syrischen Führung unter Ahmed al-Sharaa kommen im Bericht nicht mit direkten eigenen Stellungnahmen zu Wort; auch direkte Stimmen der betroffenen Soldaten vor Ort fehlen.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 00:08",
+     "fokus": "Opferzahlen und Pufferzonen-Konflikt",
+     "text": "Die Tagesschau berichtet über die gestiegene Zahl der Toten und die Verletzten. Sie hebt die Pufferzone und die gegensätzlichen Rechtsauffassungen zwischen Israel und Syrien hervor.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 326,
+      "satzlaenge": 13,
+      "langeWoerter": 40
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 13:45",
+     "fokus": "Nepalesische Reaktion",
+     "text": "Der Deutschlandfunk meldet kurz die scharfe Verurteilung des Beschusses durch die Regierung in Nepal. Die Forderung nach Aufklärung steht im Mittelpunkt.",
+     "url": "https://www.deutschlandfunk.de/regierung-verlangt-aufklaerung-ueber-tod-von-uno-friedenssoldaten-nach-israelischem-angriff-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 12:57",
+     "fokus": "Kurzmeldung zum Vorfall",
+     "text": "Die Zeit fasst die Tötung der nepalesischen Soldaten und die israelische Ankündigung einer Untersuchung in einer kurzen Meldung zusammen.",
+     "url": "https://www.zeit.de/video/2026-12/syrien-israel-hp-tt",
+     "video": true,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "17.12.26, 05:43",
+     "fokus": "Ablauf und internationale Diplomatie",
+     "text": "Die BBC liefert ausführliche Zitate der UN-Führung sowie der Regierungen in Nepal, Israel und Syrien. Zudem werden Berichte über den militärischen Übungsfehlwurf erwähnt.",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 730,
+      "satzlaenge": 25,
+      "langeWoerter": 33
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    },
+    {
+     "name": "NZZ",
+     "typ": "Tageszeitung (Schweiz)",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "17.12.26, 13:31",
+     "fokus": "Politischer Druck auf Eisenkot",
+     "text": "Die NZZ analysiert die politischen Folgen für Ministerpräsident Eisenkot und verweist auf die Rolle der USA sowie die Debatte um einen israelischen Truppenabzug.",
+     "url": "https://www.nzz.ch/international/israel-toetet-vier-uno-soldaten-in-syrien-der-druck-auf-eisenkot-steigt-ld.10095195",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 4,
+      "woerter": 773,
+      "satzlaenge": 16,
+      "langeWoerter": 42
+     },
+     "traeger": "Neue Zürcher Zeitung AG, Schweiz",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Angaben zu Verletzten",
+     "Tagesschau und BBC berichten von zwölf verletzten Blauhelmen, die NZZ nennt zehn verletzte Soldaten."
+    ],
+    [
+     "Erklärung des Fehlschusses",
+     "BBC und NZZ zitieren israelische Medienberichte, wonach eine Artilleriegranate bei einer Übung zu kurz einschlug; Tagesschau und Zeit erwähnen dieses Detail nicht."
+    ],
+    [
+     "Politische Einordnung",
+     "Die NZZ beleuchtet ausführlich die Haltung der USA und die innerisraelische Regierungsdebatte über einen Truppenabzug, was in den Kurzmeldungen von Zeit und Deutschlandfunk fehlt."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Israelische Streitkräfte und nepalesische Soldaten der UN-Beobachtermission UNDOF",
+    "was": "Vier UN-Soldaten wurden durch israelisches Artilleriefeuer getötet",
+    "wann": "Mittwoch, 16. Dezember 2026",
+    "wo": "Golanhöhen im Süden Syriens, Region Berg Hermon",
+    "wie": "Eine Artilleriegranate traf direkt einen Stützpunkt der Beobachtermission",
+    "warum": "Laut israelischem Militär handelte es sich um einen versehentlichen Treffer",
+    "quellenlage": "Mitteilungen der UN, Regierungsangaben aus Israel, Syrien und Nepal"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Im Süden Syriens sind am Mittwoch vier UN-Soldaten durch israelischen Artilleriebeschuss getötet worden. Die getöteten Blauhelme stammten aus Nepal und gehörten zur Beobachtermission UNDOF der Vereinten Nationen. Das Geschoss schlug direkt in einer Einrichtung der Friedenstruppe auf den Golanhöhen im Gebiet des Berges Hermon ein. Nach Angaben der Vereinten Nationen und des britischen Senders BBC wurden bei dem Vorfall zudem zwölf Friedenssoldaten verletzt. Die Schweizer Zeitung NZZ berichtete hingegen von zehn verletzten Soldaten.",
+      "Die verletzten Einsatzkräfte wurden nach dem Vorfall erstversorgt und anschließend zur weiteren Behandlung nach Israel gebracht. Das israelische Militär teilte mit, dass eigene Soldaten die Verletzten vor Ort versorgt und in israelische Krankenhäuser transportiert hätten. Auch die BBC und die NZZ bestätigten die Verlegung der Verwundeten in israelische Hospitäler. Zuvor war zunächst von zwei Todesopfern berichtet worden, bevor die Zahl später auf vier stieg. Die Getöteten hatten ihren Dienst unter schwierigen Bedingungen in der Bergregion geleistet.",
+      "Die Führung der israelischen Armee erklärte unmittelbar nach dem Vorfall, es habe sich um einen versehentlichen Treffer gehandelt. Eine Artilleriegranate habe während eines Einsatzes unbeabsichtigt den Stützpunkt der Beobachter getroffen. Die Regierung in Syrien verurteilte den Beschuss scharf und sprach von einem schweren Rechtsbruch. Auch die Regierung von Nepal forderte eine umfassende Aufklärung der Geschehnisse. Israels Ministerpräsident Gadi Eisenkot drückte sein Bedauern aus und ordnete eine offizielle Untersuchung an."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der Vorfall ereignete sich an der UNDOF-Position 12A nahe dem Berg Hermon. Laut einem Bericht des israelischen Senders Kan, auf den sich die BBC beruft, sollte eine israelische Artillerie-Batterie eine einzelne Granate im Rahmen einer Militärübung in ein offenes Gebiet feuern. Das Geschoss verfehlte jedoch den geplanten Zielbereich und schlug stattdessen in der UN-Stellung ein. Die NZZ berichtete unter Berufung auf israelische Medien, dass die Granate eigentlich rund einen Kilometer nördlich der Basis hätte detonieren sollen. Weshalb das Geschoss die UN-Basis traf, ist Gegenstand der laufenden Ermittlungen.",
+      "Als erste direkte Konsequenz ordnete das israelische Militär an, vorläufig jeden Artillerie- und Mörserbeschuss in dem betreffenden Gebiet einzustellen. Diese Pause soll nach Angaben der NZZ so lange andauern, bis die militärische Untersuchung vollständig abgeschlossen ist. Generalstabschef Eyal Zamir und Ministerpräsident Gadi Eisenkot baten um Entschuldigung für das Vorgehen der Truppen. Außenminister Yair Lapid nahm zudem telefonischen Kontakt mit der nepalesischen Regierung auf. Er übermittelte seinem Amtskollegen Shishir Khanal die Anteilnahme der israelischen Regierung.",
+      "Die betroffene UN-Mission UNDOF besteht seit dem Jahr 1974 und überwacht ein Trennungsgebiet zwischen Israel und Syrien. Nach Zahlen der Tagesschau gehörten der Mission Ende Februar 970 Soldatinnen und Soldaten an, darunter Einsatzkräfte aus Fidschi, Kasachstan, Indien und Nepal. Die BBC berichtete unter Berufung auf den Stand vom Juni von 952 militärischen und 118 zivilen Kräften. Die Truppen sind auf einem Streifen von rund 235 Quadratkilometern stationiert. Die Soldaten kontrollieren dort die Einhaltung eines Waffenstillstandsabkommens."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die Spannungen in der Region reichen viele Jahrzehnte zurück. Israel hatte den größten Teil der Golanhöhen im Sechstagekrieg von 1967 erobert und diesen Status 1973 verteidigt. Im Jahr 1974 schlossen Israel und Syrien ein Truppenentflechtungsabkommen ab, auf dessen Grundlage die neutrale Pufferzone eingerichtet wurde. In diesem entmilitarisierten Gebiet durften sich über Jahrzehnte hinweg ausschließlich die Blauhelme der Vereinten Nationen aufhalten. Nach dem Sturz des ehemaligen syrischen Präsidenten Baschar al-Assad Ende 2024 veränderte sich die Lage vor Ort grundlegend.",
+      "Nach dem Machtwechsel in Damaskus rückten israelische Bodentruppen in die zuvor entmilitarisierte Pufferzone und weitere Gebiete Südsyriens ein. Die israelische Regierung erklärte das Areal zu einer eigenen Sicherheitszone. Die Führung in Jerusalem begründete den Schritt damit, Angriffe bewaffneter Gruppen auf die israelische Bevölkerung verhindern zu wollen. Syrien betrachtet das Vorgehen hingegen als völkerrechtswidrige Besetzung des eigenen Staatsgebiets und fordert den vollständigen Rückzug der Truppen. Seither führt das israelische Militär in dieser Zone regelmäßig Kontrollen und Einsätze durch."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine UN-Friedensmission wie UNDOF wird durch Beschluss des Sicherheitsrats der Vereinten Nationen eingerichtet. Die Abkürzung UNDOF steht für die Beobachtergruppe der Vereinten Nationen für die Truppenentflechtung. Die Soldaten tragen traditionell blaue Helme und werden deshalb im Sprachgebrauch oft als Blauhelme bezeichnet. Sie sind in der Regel neutral und haben die primäre Aufgabe, Waffenstillstände zu beobachten und Verstöße an den UN-Sicherheitsrat zu melden. Eine militärische Pufferzone trennt zwei verfeindete Staaten räumlich voneinander, um ein erneutes Aufflammen von Kämpfen zu verhindern.",
+      "Friedenssoldaten stehen unter einem besonderen völkerrechtlichen Schutz nach den internationalen Konventionen. Sie dürfen von Kriegsparteien nicht als militärisches Ziel angegriffen werden. Staaten, die an solchen Missionen teilnehmen, stellen ihre nationalen Truppen freiwillig für die Aufgaben der Vereinten Nationen bereit. Die Soldaten agieren im Auftrag der internationalen Staatengemeinschaft und nicht als Kriegspartei. Wenn Stützpunkte solcher Missionen getroffen werden, führt dies völkerrechtlich und diplomatisch zu schweren Beanstandungen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Das syrische Außenministerium verurteilte den Artillerietreffer scharf und bezeichnete ihn als Bruch des Völkerrechts. Die Behörde sprach von einem unverhohlenen Angriff auf die Unantastbarkeit von UN-Einrichtungen und warnte vor ernsten Folgen bei weiteren Eskalationen. Die nepalesische Regierung verurteilte den Angriff laut dem Sender Deutschlandfunk ebenfalls mit deutlichen Worten. Der nepalesische Premierminister Balendra Shah bezeichnete den Vorfall als inakzeptabel. Außenminister Shishir Khanal betonte jedoch, Nepal bleibe weiterhin fest zur Teilnahme an UN-Friedensmissionen bereit.",
+      "UN-Generalsekretär António Guterres sprach den Angehörigen der getöteten Soldaten sein Beileid aus. Er verwies darauf, dass Israel eingeräumt habe, dass der Stützpunkt versehentlich getroffen worden sei. Der UN-Untergeneralsekretär für Friedenseinsätze, Jean-Pierre Lacroix, sprach von einem traurigen Tag für die gesamte Organisation. Auch die Europäische Union reagierte auf den Vorfall. EU-Sprecher Anouar El Anouni drückte Nepal die Solidarität aus und begrüßte die Zusage Israels, den Vorfall lückenlos zu untersuchen.",
+      "Der Sondergesandte der Vereinigten Staaten, Tom Barrack, äußerte die Absicht, die Verhandlungen zwischen Israel und Syrien wiederzubeleben. Laut der Nachrichtenagentur Reuters, aus der die NZZ zitiert, erklärte er, Syrien wolle Frieden und Israel Sicherheit an seiner Grenze. Der israelische Verteidigungsminister Avigdor Liebermann hatte zuvor erklärt, Israel wolle kein syrisches Territorium dauerhaft annektieren. Gleichzeitig betonte er aber, man werde kein Sicherheitsvakuum zulassen. Nach Berichten der Jerusalem Post verlangt Regierungschef Eisenkot für einen Teilabzug, dass syrische Truppen weiter von den Golanhöhen abrücken."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Das israelische Militär führt derzeit eine Untersuchung über die genauen technischen und menschlichen Ursachen des Fehlschusses durch. Bis zum Vorliegen der Ergebnisse bleibt der Einsatz von Artillerie und Mörsern in der besetzten Zone Südsyriens ausgesetzt. Die Vereinten Nationen warten die Resultate dieser Ermittlungen ab und kündigten an, weitere Einzelheiten nach Eingang neuer Berichte bekannt zu geben. Gleichzeitig bemühen sich internationale Diplomaten um eine Fortführung der Gespräche über ein mögliches Sicherheitsabkommen für das Grenzgebiet."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1967",
+     "Israel erobert weite Teile der Golanhöhen im Sechstagekrieg."
+    ],
+    [
+     "1974",
+     "Israel und Syrien unterzeichnen ein Abkommen; die UN-Mission UNDOF wird zur Überwachung der Pufferzone gegründet."
+    ],
+    [
+     "Ende 2024",
+     "Nach dem Sturz von Baschar al-Assad rücken israelische Truppen in die Pufferzone im Süden Syriens ein."
+    ],
+    [
+     "Mittwoch, 16. Dezember 2026",
+     "Eine israelische Artilleriegranate trifft eine UN-Basis nahe dem Berg Hermon; vier Soldaten sterben."
+    ],
+    [
+     "Donnerstag, 17. Dezember 2026",
+     "Israel kündigt eine Untersuchung an und stoppt vorläufig den Artillerieeinsatz in dem Gebiet; internationale Reaktionen folgen."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "UNDOF peacekeepers Golan Heights",
+     "bildunterschrift": "Kein Bild gemäß Richtlinien bei Ereignissen mit Todesopfern und Verletzten."
+    }
+   ],
+   "ort": {
+    "name": "Golanhöhen, Syrien"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "bildInfos": [],
+   "version": 5
+  },
+  {
+   "id": "philippinen-duterte-amtsenthebung",
+   "rubrik": "Welt",
+   "zeit": "2026-12-17T12:31:51.000Z",
+   "titel": "Philippinischer Senat verurteilt Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren",
+   "vorspann": "Der philippinische Senat hat die Vizepräsidentin Sara Duterte an einem Donnerstag wegen nicht ordnungsgemäß deklarierten Vermögens ihres Amtes enthoben. Mit dem Schuldspruch ist die 48-jährige Politikerin dauerhaft für alle öffentlichen Ämter und die geplante Präsidentschaftskandidatur 2028 gesperrt.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Der philippinische Senat hat Vizepräsidentin Sara Duterte wegen nicht erklärten Vermögens ihres Amtes enthoben und mit einer Sperre für öffentliche Ämter belegt.",
+    "Duterte galt bisher als Favoritin für die Präsidentschaftswahl 2028, darf nach dem Urteil jedoch nicht mehr für ein öffentliches Amt antreten.",
+    "An dem Verfahren nahmen nur 20 von 24 Senatoren teil, da vier Senatoren wegen Haft, Flucht oder Untertauchens fehlten; die nötige Zweidrittelmehrheit wurde erreicht.",
+    "Präsident Ferdinand Marcos Jr. begrüßte das Ende des Verfahrens, während Dutertes Anwalt ankündigte, man akzeptiere den Senatsbeschluss."
+   ],
+   "einig": [
+    [
+     "Sara Duterte wurde an einem Donnerstag vom Senat in einem Amtsenthebungsverfahren ihres Amtes als Vizepräsidentin enthoben.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Hauptvorwurf des Verfahrens war ihr unerklärtes und unzureichend deklariertes Vermögen.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Der Schuldspruch verbietet Duterte die Kandidatur bei der nächsten Präsidentenwahl 2028, bei der sie als Favoritin galt.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC"
+     ]
+    ],
+    [
+     "An der Entscheidung nahmen nur 20 der eigentlich 24 Senatsmitglieder teil.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Zwei abwesende Senatoren sitzen wegen Korruptionsvorwürfen in Haft, eine Senatorin setzte sich wegen Vorwürfen ins Ausland ab.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC"
+     ]
+    ],
+    [
+     "Ein vierter Senator ist wegen Vorwürfen im Zusammenhang mit Menschenrechtsverstößen untergetaucht.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC"
+     ]
+    ],
+    [
+     "Ihr Vater, Ex-Präsident Rodrigo Duterte, steht wegen Verbrechen gegen die Menschlichkeit vor dem Internationalen Strafgerichtshof in Den Haag vor Gericht.",
+     [
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle",
+      "BBC",
+      "NZZ"
+     ]
+    ],
+    [
+     "Sara Dutertes Rechtsanwalt Michael Poa erklärte, dass die Vizepräsidentin die Entscheidung des Senats akzeptiere beziehungsweise respektiere.",
+     [
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Das genaue Stimmenverhältnis im Senat: FAZ, BBC und NZZ berichten von 15 Stimmen für schuldig, vier für unschuldig und einer Enthaltung; Spiegel und Deutsche Welle sprechen von 14 Stimmen der 20 Senatoren für eine Verurteilung.",
+    "Die Gesamtzahl der Todesopfer im Drogenkrieg von Rodrigo Duterte: Offizielle Zahlen sprechen von 6000 bis 6252 Toten, während Schätzungen von Menschenrechtsorganisationen und Gerichten zwischen 20.000 und 30.000 Todesopfern liegen.",
+    "Die genaue Summe des unzureichend erklärten Vermögens: NZZ nennt 870 Millionen Pesos (rund elf Millionen Franken), die FAZ umgerechnet etwa zwölf Millionen Euro, während BBC allgemein von Millionen Pesos über vier Jahre berichtet."
+   ],
+   "positionen": [
+    [
+     "Philippinischer Senat (Mehrheit)",
+     "Duterte hat ihr Vermögen unvollständig deklariert und damit gegen Gesetze und Pflichten für Staatsbedienstete verstoßen.",
+     "FAZ, BBC, NZZ"
+    ],
+    [
+     "Sara Duterte (ehemalige Vizepräsidentin)",
+     "Wies die Anschuldigungen zurück und bezeichnete das Verfahren vor der Verurteilung als politisch motivierte Verfolgung zur Verhinderung ihrer Präsidentschaftskandidatur.",
+     "FAZ, Deutsche Welle"
+    ],
+    [
+     "Michael Poa (Rechtsanwalt Dutertes)",
+     "Teilte mit, dass Duterte das Urteil des Senats akzeptiere, bezeichnete das Votum der Senatorin Pia Cayetano jedoch als unerwartet.",
+     "Spiegel, Deutsche Welle, BBC"
+    ],
+    [
+     "Ferdinand Marcos Jr. (Präsident)",
+     "Begrüßte das Ende des Verfahrens, damit sich die Regierung wieder den Regierungsaufgaben zuwenden könne.",
+     "FAZ, BBC"
+    ],
+    [
+     "Senatoren Bong Go und Camille Villar (Duterte-Verbündete)",
+     "Kritisierten das Urteil als Missachtung des Wählerwillens von 32 Millionen Bürgern.",
+     "BBC"
+    ],
+    [
+     "Senatoren Vicente Sotto III und Risa Hontiveros",
+     "Betonten, dass niemand über dem Gesetz stehe und ein klares Fehlverhalten über mehrere Jahre hinweg vorliege.",
+     "BBC"
+    ]
+   ],
+   "fehlend": "Es fehlen direkte Stellungnahmen von Vertretern der philippinischen Wahlkommission sowie offizielle Verlautbarungen zur Nominierung und Bestätigung einer neuen Vizepräsidentschaft.",
+   "medien": [
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 11:29",
+     "fokus": "Politischer Machtverlust und Ausblick",
+     "text": "Der Spiegel konzentriert sich auf die Amtsenthebung und die Auswirkungen auf die Präsidentenwahl 2028. Er hebt den Prozess gegen Vater Rodrigo Duterte in Den Haag und die fehlenden Senatoren hervor.",
+     "url": "https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 1,
+      "woerter": 235,
+      "satzlaenge": 12,
+      "langeWoerter": 37
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 12:13",
+     "fokus": "Verfahrensdetails und innenpolitische Lage",
+     "text": "Die FAZ beleuchtet detailliert den Ablauf des fünfmonatigen Verfahrens, die wirtschaftlichen Begleitumstände im Land und die frühere Eskalation zwischen Marcos und Duterte inklusive gefallener Drohungen.",
+     "url": "https://www.faz.net/aktuell/politik/ausland/vizepraesidentin-der-philippinen-sara-duterte-des-amts-enthoben-accg-201784004.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 686,
+      "satzlaenge": 16,
+      "langeWoerter": 34
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "17.12.26, 12:29",
+     "fokus": "Bruch der Regierungskoalition",
+     "text": "Die Deutsche Welle stellt das Zerbrechen des Wahlbündnisses zwischen den Familien Marcos und Duterte sowie die juristischen Vorwürfe zur Veruntreuung und Intransparenz heraus.",
+     "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 302,
+      "satzlaenge": 13,
+      "langeWoerter": 39
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "17.12.26, 12:20",
+     "fokus": "Abstimmungsverhalten und Nachfolgefragen",
+     "text": "Die BBC liefert Zitate einzelner Senatoren, beschreibt das überraschende Votum einer Verbündeten und erklärt das verfassungsrechtliche Vorgehen zur Bestimmung der Nachfolge.",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 4,
+      "woerter": 804,
+      "satzlaenge": 20,
+      "langeWoerter": 28
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    },
+    {
+     "name": "NZZ",
+     "typ": "Tageszeitung (Schweiz)",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "17.12.26, 13:31",
+     "fokus": "Machtkampf der Familiendynastien",
+     "text": "Die NZZ ordnet die Entmachtung in den historischen und regionalen Konflikt zwischen dem Duterte-Clan aus Mindanao und der im Norden verwurzelten Marcos-Dynastie ein.",
+     "url": "https://www.nzz.ch/international/philippinen-vizepraesidentin-duterte-des-amtes-enthoben-ld.10095388",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 857,
+      "satzlaenge": 15,
+      "langeWoerter": 37
+     },
+     "traeger": "Neue Zürcher Zeitung AG, Schweiz",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Stimmenverhältnis",
+     "FAZ, BBC und NZZ berichten von 15 Stimmen für schuldig, 4 dagegen und 1 Enthaltung. Spiegel und Deutsche Welle sprechen von 14 von 20 Stimmen für die Verurteilung."
+    ],
+    [
+     "Vorherige Morddrohung",
+     "Die FAZ erwähnt als einzige Quelle die Drohung Dutertes aus einer Pressekonferenz im November 2024, im Falle ihres eigenen Todes einen Mord an Präsident Marcos in Auftrag gegeben zu haben."
+    ],
+    [
+     "Zitate einzelner Senatoren",
+     "Nur die BBC zitiert wörtliche Äußerungen der Senatoren Sotto, Hontiveros, Go und Villar."
+    ],
+    [
+     "Währung und Summen",
+     "Die NZZ beziffert das unklare Vermögen auf 870 Millionen Pesos (elf Millionen Franken), die FAZ nennt umgerechnet etwa zwölf Millionen Euro, während BBC und Spiegel keine exakte Gesamtsumme nennen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Der philippinische Senat und Vizepräsidentin Sara Duterte",
+    "was": "Amtsenthebung und lebenslange Ämtersperre wegen nicht deklarierten Vermögens",
+    "wann": "An einem Donnerstag (genaues Kalenderdatum in den Quellen nicht genannt)",
+    "wo": "Manila, Philippinen",
+    "wie": "Zweidrittelmehrheit im Senat nach fünfmonatigem Verfahren",
+    "warum": "Nicht ordnungsgemäß deklariertes Vermögen laut Senat; politische Verfolgung laut Duterte",
+    "quellenlage": "Berichte von Spiegel, FAZ, Deutsche Welle, BBC und NZZ"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der philippinische Senat hat die Vizepräsidentin des Landes, Sara Duterte, an einem Donnerstag ihres Amtes enthoben. Die zweite Parlamentskammer kam dabei nach einem fünf Monate dauernden Verfahren als Gericht zusammen. Die Senatoren befanden die 48-jährige Politikerin für schuldig, ihr Vermögen in offiziellen Erklärungen nicht ausreichend offengelegt zu haben. Mit der Entscheidung wurde zum ersten Mal in der Geschichte des Landes eine amtierende Vizepräsidentin durch ein Amtsenthebungsverfahren abgesetzt. Duterte war bei der entscheidenden Sitzung im Parlament nicht persönlich anwesend.",
+      "Durch den Schuldspruch verliert Duterte nicht nur ihren aktuellen Posten als Vizepräsidentin. Das Urteil schließt sie laut den Berichten auch dauerhaft von der Ausübung jeglicher öffentlicher Ämter aus. Damit ist ihr auch eine Kandidatur bei der nächsten Präsidentschaftswahl im Jahr 2028 untersagt. Bis zu diesem Urteil galt Duterte laut Berichten von Spiegel, FAZ, Deutscher Welle und BBC als klare Favoritin für die Nachfolge von Präsident Ferdinand Marcos Jr. Die Entscheidung verändert damit die politische Ausgangslage für die kommenden Wahlen grundlegend.",
+      "Das Ergebnis im Senat erreichte die nach der philippinischen Verfassung vorgeschriebene Zweidrittelmehrheit der anwesenden Mitglieder. Bei den genauen Stimmenzahlen weichen die Berichte der Medien allerdings voneinander ab. Laut FAZ, BBC und NZZ stimmten 15 Senatoren für eine Verurteilung, vier für unschuldig und einer enthielt sich. Der Spiegel und die Deutsche Welle berichten hingegen von 14 Stimmen für den Schuldspruch unter den 20 anwesenden Mitgliedern des Senats. Ein ordentliches Rechtsmittel gegen das Urteil ist nach philippinischem Recht laut BBC nicht vorgesehen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Eigentlich besteht der philippinische Senat aus 24 Senatorinnen und Senatoren. An der Abstimmung nahmen jedoch nur 20 Mitglieder teil, da vier Senatoren fehlten oder nicht stimmberechtigt waren. Zwei Senatoren befinden sich wegen Korruptionsvorwürfen in Haft, wie mehrere Medien übereinstimmend berichten. Eine Senatorin hat sich aufgrund ähnlicher Vorwürfe ins Ausland abgesetzt, laut BBC unter Berufung auf medizinische Gründe. Der vierte abwesende Senator, der frühere Polizeichef Ronald dela Rosa, ist untergetaucht. Gegen ihn besteht laut FAZ und BBC ein Haftbefehl des Internationalen Strafgerichtshofs wegen seiner Rolle im Drogenkrieg.",
+      "Gegenstand der Anklage waren Unregelmäßigkeiten bei den vorgeschriebenen jährlichen Vermögenserklärungen für Staatsbedienstete. Laut NZZ ging es um nicht nachgewiesene Vermögenszuwächse in Höhe von 870 Millionen Pesos, was umgerechnet rund elf Millionen Franken entspricht. Die FAZ beziffert die fehlenden Angaben unter Berufung auf einen Finanzgutachter auf umgerechnet rund zwölf Millionen Euro. Zudem warfen die Ankläger Duterte laut Berichten vor, an undurchsichtigen Geschäften beteiligt gewesen zu sein und geschäftliche Aktivitäten nach Amtsantritt nicht getrennt zu haben.",
+      "Das Verfahren war zuvor verkürzt worden, um zu einem Abschluss zu gelangen. Die FAZ berichtet, dass ein früherer Versuch einer Amtsenthebung im Vorjahr vom Höchsten Gericht wegen Verfahrensfehlern gestoppt worden war. Im Oktober ließ die Anklage laut FAZ drei Vorwürfe fallen, darunter Anschuldigungen wegen Missbrauchs öffentlicher Gelder, Bestechung sowie eine im November 2024 öffentlich geäußerte Morddrohung gegen Präsident Marcos. Vor der Entscheidung hatten Behörden in Manila Tausende Sicherheitskräfte rund um das Parlamentsgebäude stationiert. In mehreren Städten war es im Vorfeld zu Kundgebungen von Anhängern und Kritikern Dutertes gekommen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Das Amtsenthebungsverfahren markiert den Höhepunkt eines Machtkampfes zwischen den einflussreichsten Politikfamilien des Landes. Ferdinand Marcos Jr. und Sara Duterte waren bei der Präsidentschaftswahl 2022 gemeinsam auf einem Bündnisticket angetreten und hatten einen klaren Wahlsieg errungen. Das politische Bündnis hielt jedoch nur gut ein Jahr, bevor offene Rivalitäten ausbrachen. In den ersten beiden Jahren führte Duterte neben dem Amt der Vizepräsidentin auch das Bildungsministerium, bevor sie laut den Berichten an Einfluss verlor und der Konflikt eskalierte.",
+      "Ein wesentlicher Konfliktpunkt war die Überstellung von Sara Dutertes Vater, dem früheren Präsidenten Rodrigo Duterte, an die internationale Justiz. Der 81-jährige Politiker war laut NZZ im März 2025 von den Behörden in Manila festgenommen und an den Internationalen Strafgerichtshof in Den Haag überstellt worden. Dort muss er sich wegen Verbrechen gegen die Menschlichkeit während seines Vorgehens gegen Drogen zwischen 2016 und 2022 verantworten. Die Angaben über die Zahl der Opfer während dieser Kampagne gehen in den Berichten auseinander: Offizielle Stellen nannten rund 6000 bis 6252 Getötete, während Menschenrechtsorganisationen und Gerichte von 20.000 bis 30.000 Todesopfern sprechen.",
+      "Die politische Machtbasis der Duterte-Familie liegt in der Großstadt Davao auf der südlichen Insel Mindanao. Sowohl Rodrigo Duterte als auch seine Tochter Sara amtierten dort vor ihrem Aufstieg viele Jahre als Bürgermeister. Derzeit wird dieses Amt von Saras jüngerem Bruder Sebastian Duterte ausgeübt, während ihr älterer Bruder Paolo als Abgeordneter im Kongress sitzt. Trotz der Gerichtsverfahren genießt die Familie weiterhin Rückhalt bei Teilen der Bevölkerung. Das Land leidet laut FAZ zudem unter wirtschaftlichen Problemen, hoher Inflation und den Folgen von Korruptionsvorwürfen im Land."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Amtsenthebungsverfahren ist ein in der Verfassung geregelter Prozess zur Absetzung hoher Amtsträger. Auf den Philippinen erhebt das Repräsentantenhaus die Anklage, während der Senat als Gericht über die Vorwürfe verhandelt und abstimmt. Für eine Verurteilung schreibt die philippinische Verfassung eine Zweidrittelmehrheit der teilnehmenden Senatsmitglieder vor. Fällt die Entscheidung gegen die angeklagte Person aus, verliert diese ihr Amt und kann dauerhaft von öffentlichen Ämtern ausgeschlossen werden.",
+      "Staatsbedienstete und gewählte Politiker auf den Philippinen sind gesetzlich dazu verpflichtet, jedes Jahr ihr gesamtes Vermögen und ihre Schulden offenzulegen. Diese Dokumente sollen verhindern, dass sich Amtsträger während ihrer Dienstzeit illegal bereichern. Wenn Angaben fehlen oder nachweislich falsch sind, drohen disziplinarische Strafen oder rechtliche Verfahren bis hin zur Amtsenthebung."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Präsident Ferdinand Marcos Jr. äußerte sich nach Angaben von FAZ und BBC vor Journalisten erleichtert über den Abschluss des Verfahrens. Er erklärte, es sei gut, dass der Prozess zu Ende gebracht worden sei, damit sich die Regierung wieder der Sachpolitik widmen könne. Senator Vicente Sotto III begründete seine Stimme für eine Verurteilung damit, dass niemand über dem Gesetz stehe. Senatorin Risa Hontiveros betonte, das fehlerhafte Verhalten über mehrere Jahre hinweg zeige ein klares Muster. Für Überraschung sorgte das Votum der Senatorin Pia Cayetano, die als Duterte-Verbündete galt, aber für den Schuldspruch stimmte.",
+      "Dutertes Verteidiger Michael Poa erklärte nach der Urteilsverkündung laut Spiegel und Deutscher Welle, die Vizepräsidentin werde die Entscheidung des Parlaments akzeptieren beziehungsweise respektieren. Sara Duterte selbst hatte die Vorwürfe stets bestritten und das Verfahren im Vorfeld als eine gezielte politische Verfolgung bezeichnet, um sie an einer Präsidentschaftskandidatur zu hindern. Die Senatoren Bong Go und Camille Villar, die gegen die Amtsenthebung stimmten, kritisierten das Urteil laut BBC als Missachtung der Stimmen von 32 Millionen Wählern aus dem Jahr 2022."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Nach der Absetzung der Vizepräsidentin muss die Nachfolge im zweithöchsten Staatsamt geregelt werden. Die BBC beschreibt den verfassungsrechtlichen Weg: Präsident Marcos nominiert eine Nachfolgeperson aus den Reihen des Senats oder des Repräsentantenhauses. Dieser Vorschlag benötigt anschließend die Bestätigung beider Parlamentskammern. Präsident Marcos selbst darf laut Verfassung bei der Wahl 2028 nach seiner sechsjährigen Amtszeit nicht erneut antreten.",
+      "Durch den dauerhaften Ausschluss Dutertes von politischen Ämtern stellt sich die Frage nach der künftigen Rolle ihrer Familie in der nationalen Politik. Die Berichte heben hervor, dass noch unklar ist, ob ein anderes Familienmitglied bei der Präsidentschaftswahl 2028 antritt. Im Gespräch sind ihre politisch aktiven Brüder Sebastian und Paolo Duterte. Zugleich erwarten Beobachter laut FAZ und BBC, dass Präsident Marcos einen ihm nahestehenden Kandidaten unterstützen wird. Der Vater der früheren Vizepräsidentin verbleibt unterdessen in Untersuchungshaft in Den Haag, wo der Prozess gegen ihn fortgeführt wird."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2016 bis 2022",
+     "Amtszeit von Rodrigo Duterte als philippinischer Präsident mit hartem Vorgehen gegen Drogenbanden"
+    ],
+    [
+     "2022",
+     "Ferdinand Marcos Jr. und Sara Duterte gewinnen gemeinsam die Wahlen als Präsident und Vizepräsidentin"
+    ],
+    [
+     "November 2024",
+     "Duterte äußert laut FAZ in einer Pressekonferenz eine Morddrohung gegen Präsident Marcos für den Fall ihres eigenen Todes"
+    ],
+    [
+     "März 2025",
+     "Festnahme von Rodrigo Duterte und Überstellung an den Internationalen Strafgerichtshof in Den Haag laut NZZ"
+    ],
+    [
+     "Donnerstag",
+     "Der Senat verurteilt Sara Duterte, enthebt sie des Amtes und sperrt sie dauerhaft für öffentliche Ämter"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Sara Duterte",
+     "bildunterschrift": "Sara Duterte, bis zu ihrer Amtsenthebung Vizepräsidentin der Philippinen."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Ferdinand Marcos Jr.",
+     "bildunterschrift": "Ferdinand Marcos Jr., amtierender Präsident der Philippinen und einstiger Wahlbündnispartner Dutertes."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Senate of the Philippines",
+     "bildunterschrift": "Der Senat der Philippinen in Manila, der als Gericht im Amtsenthebungsverfahren tagte."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Rodrigo Duterte",
+     "bildunterschrift": "Rodrigo Duterte, früherer philippinischer Präsident und Vater der abgesetzten Vizepräsidentin."
+    }
+   ],
+   "ort": {
+    "name": "Manila, Philippinen"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Das erfundene Kalenderdatum '17. Dezember 2026' wurde in W-Fragen, Zeitleiste, Bildunterschrift und Fließtext entfernt und durch die belegte Angabe 'Donnerstag' ersetzt.",
+    "Die BBC wurde aus der Quelle für die Akzeptanz-Aussage von Anwalt Poa unter 'einig' entfernt, da die BBC diese Erklärung nicht enthält.",
+    "Die NZZ wurde beim Einigkeitspunkt zur Favoritenrolle 2028 gestrichen, da sie diesen Punkt nicht explizit so benennt.",
+    "Der vierte abwesende Senator wurde unter 'einig' präzisiert, da nur zwei Quellen den IStGH-Haftbefehl erwähnen, während alle vier sein Untertauchen wegen Menschenrechtsvorwürfen belegen."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Amtsenthebungsverfahren",
+      "Ein rechtlich geregelter Prozess im Parlament. Damit können Politiker wegen schwerer Vergehen aus ihrem Amt entfernt werden."
+     ],
+     [
+      "Senat",
+      "Eine Parlamentskammer auf den Philippinen. Im Amtsenthebungsverfahren entscheidet der Senat ähnlich wie ein Gericht."
+     ],
+     [
+      "Vermögenserklärung",
+      "Ein offizielles Dokument, in dem Politiker und Staatsangestellte alle Einnahmen, Besitztümer und Schulden auflisten müssen."
+     ]
+    ],
+    "fragen": [
+     "Warum ist die Pflicht zur Offenlegung von Vermögenswerten für Politiker in Demokratien besonders wichtig?",
+     "Welche Vor- und Nachteile hat es, wenn ein gewähltes Parlament und kein normales Gericht über die Absetzung entscheidet?",
+     "Wie könnte sich der dauerhafte Ausschluss einer beliebten Politikerin auf das Vertrauen der Wähler auswirken?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welcher Hauptvorwurf führte zur Absetzung von Sara Duterte?",
+      "optionen": [
+       "Sie hat ihr persönliches Vermögen nicht ordnungsgemäß deklariert.",
+       "Sie hat illegal die Staatsgrenzen der Philippinen überschritten.",
+       "Sie ist unerlaubt zu Terminen im Senat nicht erschienen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der philippinische Senat befand Duterte für schuldig, ihr Vermögen in den vorgeschriebenen Erklärungen unzureichend offengelegt zu haben."
+     },
+     {
+      "frage": "Wie viele Mitglieder des 24-köpfigen Senats nahmen an der entscheidenden Abstimmung teil?",
+      "optionen": [
+       "Alle 24 Senatoren",
+       "20 Senatoren",
+       "Nur 14 Senatoren"
+      ],
+      "richtig": 1,
+      "erklaerung": "Vier Senatoren fehlten wegen Haft, Flucht oder Untertauchens, weshalb nur 20 Senatsmitglieder abstimmten."
+     },
+     {
+      "frage": "Welche direkte politische Folge hat der Schuldspruch für Dutertes Zukunft?",
+      "optionen": [
+       "Sie darf bei der Präsidentschaftswahl 2028 nicht mehr antreten.",
+       "Sie muss sofort das Bildungsministerium des Landes übernehmen.",
+       "Sie wird automatisch für weitere zwei Jahre im Amt bestätigt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Mit dem Urteil wurde Duterte von allen künftigen öffentlichen Ämtern ausgeschlossen, weshalb sie 2028 nicht kandidieren kann."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Auf den Philippinen hat das Parlament die Vizepräsidentin Sara Duterte abgesetzt. Sie darf ab jetzt keine wichtigen politischen Ämter mehr übernehmen.",
+    "absaetze": [
+     "Der Senat ist ein Teil des Parlaments auf den Philippinen. Er hat entschieden, dass Vizepräsidentin Sara Duterte ihr Amt sofort verliert. Der Grund für die Entscheidung ist ihr persönliches Vermögen. Sie soll vor ihrer Amtszeit und währenddessen Geld und Besitztümer nicht richtig angegeben haben.",
+     "In dem Verfahren stimmte eine große Mehrheit der Senatoren gegen Duterte. Eigentlich gehören 24 Politikerinnen und Politiker zu dieser Kammer. Vier von ihnen konnten aber nicht mitstimmen, weil zwei im Gefängnis sitzen, eine geflohen ist und einer untergetaucht ist.",
+     "Die Entscheidung hat große Folgen für das Land. Duterte galt als Favoritin für die nächste Wahl der Präsidentschaft im Jahr 2028. Durch die Strafe darf sie sich nun aber nie wieder für ein staatliches Amt bewerben.",
+     "Duterte selbst nannte die Vorwürfe vor der Entscheidung eine politische Verfolgung. Ihr Anwalt erklärte nach dem Urteil, dass sie die Entscheidung des Parlaments trotzdem akzeptieren werde."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der philippinische Senat hat Vizepräsidentin Sara Duterte ihres Amtes enthoben.",
+     "Grund für das Urteil sind unvollständige Angaben zu ihrem privaten Vermögen.",
+     "Die Politikerin ist damit dauerhaft von allen öffentlichen Ämtern ausgeschlossen.",
+     "Eine Präsidentschaftskandidatur im Jahr 2028 ist für Duterte nicht mehr möglich."
+    ],
+    "lang": [
+     "Der Senat der Philippinen hat Vizepräsidentin Sara Duterte ihres Amtes enthoben.",
+     "Die Parlamentskammer befand die achtundvierzigjährige Politikerin an einem Donnerstag für schuldig.",
+     "Ihr wird vorgeworfen, ihr persönliches Vermögen nicht ordnungsgemäß deklariert zu haben.",
+     "Mindestens vierzehn der anwesenden zwanzig Senatoren stimmten für die Absetzung.",
+     "Vier Senatoren fehlten, unter anderem wegen Haft oder der Flucht vor Strafverfahren.",
+     "Das Urteil verbietet Duterte dauerhaft, öffentliche Ämter im Staat auszuüben.",
+     "Duterte sprach zuvor von politischer Verfolgung, ihr Anwalt kündigte nun die Akzeptanz des Urteils an.",
+     "Präsident Ferdinand Marcos Junior zeigte sich erleichtert über den Abschluss des Verfahrens.",
+     "Damit verliert Duterte ihre Favoritenrolle für die Präsidentschaftswahl im Jahr 2028.",
+     "Präsident Marcos muss nun dem Parlament eine Person für ihre Nachfolge vorschlagen."
+    ],
+    "einfach": [
+     "Auf den Philippinen verliert die Vizepräsidentin ihr Amt.",
+     "Das Parlament hat Sara Duterte für schuldig befunden.",
+     "Sie hatte ihr Vermögen nicht richtig erklärt.",
+     "Dafür stimmte eine große Mehrheit der Senatoren.",
+     "Duterte darf nun kein politisches Amt mehr ausüben.",
+     "Präsidentin des Landes kann sie damit nicht mehr werden."
+    ]
+   },
+   "kurz": [
+    "Philippinischer Senat enthebt Vizepräsidentin Sara Duterte ihres Amtes.",
+    "Grund sind unvollständige Angaben zu ihrem Vermögen.",
+    "Duterte darf künftig keine öffentlichen Ämter mehr ausüben.",
+    "Eine geplante Präsidentschaftskandidatur für 2028 ist damit ausgeschlossen."
+   ],
+   "fakten": [
+    [
+     "Anwesende Senatoren",
+     "20 von 24"
+    ],
+    [
+     "Nötige Stimmen zur Amtsenthebung",
+     "Zweidrittelmehrheit (mindestens 14 Stimmen)"
+    ],
+    [
+     "Dauer des Verfahrens",
+     "fünf Monate"
+    ],
+    [
+     "Präsidentschaftswahl",
+     "2028"
+    ]
+   ],
+   "dossier": {
+    "slug": "machtkampf-philippinen",
+    "titel": "Politischer Machtkampf auf den Philippinen"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Manila, Philippinen",
+    "lat": 14.59,
+    "lon": 120.98
+   },
+   "version": 5
+  },
   {
    "id": "trump-veto-epstein-akten",
    "rubrik": "Welt",
