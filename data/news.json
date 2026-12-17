@@ -1,7 +1,6 @@
 {
- "stand": "2026-12-16T17:54:59.026Z",
+ "stand": "2026-12-17T05:42:23.737Z",
  "gepusht": [
-  "audi-gewinneinbruch-drittes-quartal",
   "un-artenschutzkonferenz-eriwan",
   "polen-verfassungsgericht-streit",
   "berlin-koalitionsverhandlungen-linke",
@@ -80,7 +79,8 @@
   "puigdemont-rueckkehr-spanien",
   "g20-gipfel-florida-putin",
   "us-shutdown-abgewendet",
-  "freihandelsabkommen-kanada-indien"
+  "freihandelsabkommen-kanada-indien",
+  "trump-veto-epstein-akten"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -88,11 +88,12 @@
   "siegmund-ministerpraesident-sachsen-anhalt",
   "machtwechsel-israel",
   "explosionen-sprengstofffabrik-serbien",
-  "g20-gipfel-florida-putin"
+  "g20-gipfel-florida-putin",
+  "trump-veto-epstein-akten"
  ],
  "wetter": {
-  "stand": "2026-12-16T17:54:59.026Z",
-  "morgenTag": "Donnerstag",
+  "stand": "2026-12-17T05:42:23.737Z",
+  "morgenTag": "Freitag",
   "orte": [
    {
     "name": "Hamburg",
@@ -100,79 +101,66 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 10,
+     "grad": 8,
      "code": 3,
-     "gefuehlt": 7,
-     "wind": 12,
-     "windAus": 210,
-     "feuchte": 77,
-     "druck": 1013,
+     "gefuehlt": 4,
+     "wind": 16,
+     "windAus": 211,
+     "feuchte": 70,
+     "druck": 1008,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
-     "code": 61,
-     "max": 10,
-     "min": 8,
-     "regen": 0,
-     "menge": 0.1,
-     "wind": 17,
-     "windAus": 219,
-     "uv": 0.9,
-     "auf": "08:30",
-     "unter": "16:00"
-    },
-    "morgen": {
      "datum": "2026-12-17",
      "code": 61,
      "max": 8,
-     "min": 6,
-     "regen": 43,
-     "menge": 0.3,
+     "min": 4,
+     "regen": 68,
+     "menge": 0.6,
      "wind": 17,
-     "windAus": 217,
-     "uv": 0.1,
+     "windAus": 219,
+     "uv": 0.2,
      "auf": "08:31",
+     "unter": "16:00"
+    },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 61,
+     "max": 7,
+     "min": 4,
+     "regen": 18,
+     "menge": 0.2,
+     "wind": 15,
+     "windAus": 135,
+     "uv": 0.5,
+     "auf": "08:32",
      "unter": "16:00"
     },
     "tage": [
      {
-      "datum": "2026-12-16",
-      "code": 61,
-      "max": 10,
-      "min": 8,
-      "regen": 0,
-      "menge": 0.1,
-      "wind": 17,
-      "windAus": 219,
-      "uv": 0.9,
-      "auf": "08:30",
-      "unter": "16:00"
-     },
-     {
       "datum": "2026-12-17",
       "code": 61,
       "max": 8,
-      "min": 6,
-      "regen": 43,
-      "menge": 0.3,
+      "min": 4,
+      "regen": 68,
+      "menge": 0.6,
       "wind": 17,
-      "windAus": 217,
-      "uv": 0.1,
+      "windAus": 219,
+      "uv": 0.2,
       "auf": "08:31",
       "unter": "16:00"
      },
      {
       "datum": "2026-12-18",
       "code": 61,
-      "max": 9,
-      "min": 5,
-      "regen": 23,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 140,
-      "uv": 0.6,
+      "max": 7,
+      "min": 4,
+      "regen": 18,
+      "menge": 0.2,
+      "wind": 15,
+      "windAus": 135,
+      "uv": 0.5,
       "auf": "08:32",
       "unter": "16:00"
      },
@@ -181,127 +169,68 @@
       "code": 61,
       "max": 8,
       "min": 5,
-      "regen": 45,
-      "menge": 0.6,
-      "wind": 15,
-      "windAus": 145,
+      "regen": 63,
+      "menge": 0.4,
+      "wind": 14,
+      "windAus": 143,
       "uv": 0.9,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-20",
-      "code": 61,
-      "max": 7,
+      "code": 3,
+      "max": 9,
       "min": 5,
-      "regen": 25,
-      "menge": 11,
+      "regen": 18,
+      "menge": 0,
       "wind": 9,
-      "windAus": 117,
-      "uv": 0.7,
+      "windAus": 136,
+      "uv": 0.4,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-21",
-      "code": 80,
-      "max": 8,
-      "min": 6,
-      "regen": 27,
-      "menge": 1.7,
+      "code": 3,
+      "max": 7,
+      "min": 5,
+      "regen": 20,
+      "menge": 0,
       "wind": 8,
-      "windAus": 199,
-      "uv": 0.1,
+      "windAus": 195,
+      "uv": 0.4,
       "auf": "08:34",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-22",
-      "code": 80,
-      "max": 7,
+      "code": 45,
+      "max": 6,
       "min": 4,
-      "regen": 21,
-      "menge": 1.1,
+      "regen": 30,
+      "menge": 0,
       "wind": 6,
-      "windAus": 207,
-      "uv": 0.8,
+      "windAus": 115,
+      "uv": 0.9,
       "auf": "08:34",
       "unter": "16:02"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 45,
+      "max": 6,
+      "min": 3,
+      "regen": 14,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 272,
+      "uv": 0.8,
+      "auf": "08:35",
+      "unter": "16:03"
      }
     ],
     "stunden": [
-     {
-      "zeit": "18:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "06:00",
       "grad": 8,
@@ -310,69 +239,141 @@
      },
      {
       "zeit": "07:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "08:00",
       "grad": 7,
       "code": 61,
-      "regen": 25
+      "regen": 30
      },
      {
       "zeit": "09:00",
       "grad": 7,
       "code": 61,
-      "regen": 28
+      "regen": 68
      },
      {
       "zeit": "10:00",
-      "grad": 7,
+      "grad": 8,
       "code": 61,
-      "regen": 25
+      "regen": 68
      },
      {
       "zeit": "11:00",
-      "grad": 7,
+      "grad": 8,
       "code": 61,
-      "regen": 18
+      "regen": 45
      },
      {
       "zeit": "12:00",
       "grad": 8,
       "code": 61,
-      "regen": 18
+      "regen": 50
      },
      {
       "zeit": "13:00",
       "grad": 8,
-      "code": 61,
-      "regen": 35
+      "code": 3,
+      "regen": 33
      },
      {
       "zeit": "14:00",
       "grad": 8,
       "code": 3,
-      "regen": 43
+      "regen": 28
      },
      {
       "zeit": "15:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "16:00",
       "grad": 8,
       "code": 3,
       "regen": 20
      },
      {
-      "zeit": "17:00",
+      "zeit": "16:00",
       "grad": 8,
       "code": 3,
-      "regen": 10
+      "regen": 23
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 25
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "20:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -382,65 +383,52 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 9,
-     "code": 3,
-     "gefuehlt": 6,
+     "grad": 4,
+     "code": 2,
+     "gefuehlt": 1,
      "wind": 11,
-     "windAus": 211,
-     "feuchte": 81,
-     "druck": 1015,
+     "windAus": 186,
+     "feuchte": 90,
+     "druck": 1010,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
-     "code": 61,
-     "max": 10,
-     "min": 5,
-     "regen": 0,
-     "menge": 0,
-     "wind": 15,
-     "windAus": 221,
-     "uv": 1,
-     "auf": "08:11",
-     "unter": "15:52"
-    },
-    "morgen": {
      "datum": "2026-12-17",
      "code": 3,
      "max": 9,
      "min": 4,
-     "regen": 5,
+     "regen": 0,
      "menge": 0,
      "wind": 12,
-     "windAus": 199,
+     "windAus": 203,
      "uv": 1,
      "auf": "08:12",
      "unter": "15:52"
     },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 3,
+     "max": 6,
+     "min": 3,
+     "regen": 5,
+     "menge": 0,
+     "wind": 12,
+     "windAus": 135,
+     "uv": 0.7,
+     "auf": "08:12",
+     "unter": "15:53"
+    },
     "tage": [
-     {
-      "datum": "2026-12-16",
-      "code": 61,
-      "max": 10,
-      "min": 5,
-      "regen": 0,
-      "menge": 0,
-      "wind": 15,
-      "windAus": 221,
-      "uv": 1,
-      "auf": "08:11",
-      "unter": "15:52"
-     },
      {
       "datum": "2026-12-17",
       "code": 3,
       "max": 9,
       "min": 4,
-      "regen": 5,
+      "regen": 0,
       "menge": 0,
       "wind": 12,
-      "windAus": 199,
+      "windAus": 203,
       "uv": 1,
       "auf": "08:12",
       "unter": "15:52"
@@ -450,10 +438,10 @@
       "code": 3,
       "max": 6,
       "min": 3,
-      "regen": 3,
+      "regen": 5,
       "menge": 0,
-      "wind": 11,
-      "windAus": 140,
+      "wind": 12,
+      "windAus": 135,
       "uv": 0.7,
       "auf": "08:12",
       "unter": "15:53"
@@ -461,12 +449,12 @@
      {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 35,
-      "menge": 0.3,
-      "wind": 9,
-      "windAus": 148,
+      "max": 8,
+      "min": 3,
+      "regen": 48,
+      "menge": 0.4,
+      "wind": 10,
+      "windAus": 152,
       "uv": 1,
       "auf": "08:13",
       "unter": "15:53"
@@ -476,114 +464,55 @@
       "code": 61,
       "max": 7,
       "min": 4,
-      "regen": 30,
-      "menge": 0.6,
-      "wind": 9,
-      "windAus": 116,
-      "uv": 0.9,
+      "regen": 38,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 132,
+      "uv": 1,
       "auf": "08:14",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-21",
       "code": 3,
-      "max": 8,
-      "min": 4,
-      "regen": 20,
+      "max": 7,
+      "min": 5,
+      "regen": 10,
       "menge": 0,
-      "wind": 9,
-      "windAus": 199,
-      "uv": 0.4,
+      "wind": 4,
+      "windAus": 223,
+      "uv": 0.5,
       "auf": "08:14",
       "unter": "15:54"
      },
      {
       "datum": "2026-12-22",
-      "code": 45,
-      "max": 5,
-      "min": 2,
-      "regen": 6,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 189,
-      "uv": 1,
+      "code": 53,
+      "max": 7,
+      "min": 4,
+      "regen": 22,
+      "menge": 0.1,
+      "wind": 8,
+      "windAus": 73,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "15:54"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 53,
+      "max": 5,
+      "min": 4,
+      "regen": 23,
+      "menge": 1.7,
+      "wind": 9,
+      "windAus": 324,
+      "uv": 0.8,
+      "auf": "08:15",
+      "unter": "15:55"
      }
     ],
     "stunden": [
-     {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
      {
       "zeit": "06:00",
       "grad": 4,
@@ -593,7 +522,7 @@
      {
       "zeit": "07:00",
       "grad": 4,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
@@ -605,25 +534,25 @@
      {
       "zeit": "09:00",
       "grad": 4,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "10:00",
       "grad": 5,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 6,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 7,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
@@ -636,13 +565,13 @@
       "zeit": "14:00",
       "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 9,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "16:00",
@@ -652,7 +581,79 @@
      },
      {
       "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
       "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 4,
       "code": 3,
       "regen": 0
      }
@@ -664,211 +665,139 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 7,
-     "code": 0,
-     "gefuehlt": 4,
-     "wind": 9,
-     "windAus": 214,
-     "feuchte": 79,
-     "druck": 1007,
+     "grad": 5,
+     "code": 3,
+     "gefuehlt": 2,
+     "wind": 11,
+     "windAus": 197,
+     "feuchte": 88,
+     "druck": 1002,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
-     "code": 61,
-     "max": 11,
-     "min": 5,
-     "regen": 0,
-     "menge": 0,
-     "wind": 13,
-     "windAus": 215,
-     "uv": 0.4,
-     "auf": "08:09",
-     "unter": "16:02"
-    },
-    "morgen": {
      "datum": "2026-12-17",
      "code": 3,
      "max": 9,
-     "min": 4,
+     "min": 5,
      "regen": 0,
      "menge": 0,
-     "wind": 11,
-     "windAus": 195,
-     "uv": 1.1,
+     "wind": 12,
+     "windAus": 199,
+     "uv": 1,
      "auf": "08:10",
      "unter": "16:02"
     },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 3,
+     "max": 7,
+     "min": 4,
+     "regen": 5,
+     "menge": 0,
+     "wind": 10,
+     "windAus": 160,
+     "uv": 0.8,
+     "auf": "08:10",
+     "unter": "16:03"
+    },
     "tage": [
-     {
-      "datum": "2026-12-16",
-      "code": 61,
-      "max": 11,
-      "min": 5,
-      "regen": 0,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 215,
-      "uv": 0.4,
-      "auf": "08:09",
-      "unter": "16:02"
-     },
      {
       "datum": "2026-12-17",
       "code": 3,
       "max": 9,
-      "min": 4,
+      "min": 5,
       "regen": 0,
       "menge": 0,
-      "wind": 11,
-      "windAus": 195,
-      "uv": 1.1,
+      "wind": 12,
+      "windAus": 199,
+      "uv": 1,
       "auf": "08:10",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-18",
       "code": 3,
-      "max": 8,
+      "max": 7,
       "min": 4,
-      "regen": 8,
+      "regen": 5,
       "menge": 0,
-      "wind": 8,
-      "windAus": 155,
-      "uv": 0.9,
+      "wind": 10,
+      "windAus": 160,
+      "uv": 0.8,
       "auf": "08:10",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 9,
-      "min": 4,
-      "regen": 38,
-      "menge": 1.3,
-      "wind": 9,
-      "windAus": 164,
+      "max": 10,
+      "min": 5,
+      "regen": 53,
+      "menge": 1.7,
+      "wind": 11,
+      "windAus": 168,
       "uv": 1.1,
       "auf": "08:11",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-20",
-      "code": 3,
-      "max": 8,
+      "code": 61,
+      "max": 7,
       "min": 5,
-      "regen": 25,
-      "menge": 0.3,
-      "wind": 9,
-      "windAus": 132,
+      "regen": 27,
+      "menge": 1.8,
+      "wind": 7,
+      "windAus": 172,
       "uv": 1,
       "auf": "08:12",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
-      "max": 9,
-      "min": 4,
-      "regen": 17,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 192,
-      "uv": 0.1,
+      "code": 61,
+      "max": 8,
+      "min": 5,
+      "regen": 20,
+      "menge": 1.2,
+      "wind": 6,
+      "windAus": 210,
+      "uv": 1,
       "auf": "08:12",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-22",
-      "code": 2,
+      "code": 61,
       "max": 7,
-      "min": 2,
-      "regen": 15,
-      "menge": 0,
+      "min": 3,
+      "regen": 20,
+      "menge": 0.6,
       "wind": 8,
-      "windAus": 193,
+      "windAus": 55,
       "uv": 1.1,
       "auf": "08:13",
       "unter": "16:04"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 61,
+      "max": 4,
+      "min": 4,
+      "regen": 18,
+      "menge": 4.5,
+      "wind": 10,
+      "windAus": 324,
+      "uv": 0.8,
+      "auf": "08:13",
+      "unter": "16:05"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "06:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
@@ -887,7 +816,7 @@
      {
       "zeit": "09:00",
       "grad": 5,
-      "code": 1,
+      "code": 0,
       "regen": 0
      },
      {
@@ -899,7 +828,7 @@
      {
       "zeit": "11:00",
       "grad": 7,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
@@ -935,6 +864,78 @@
      {
       "zeit": "17:00",
       "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
       "code": 3,
       "regen": 0
      }
@@ -947,64 +948,51 @@
     "teil": "Westen",
     "jetzt": {
      "grad": 8,
-     "code": 1,
+     "code": 3,
      "gefuehlt": 5,
-     "wind": 12,
-     "windAus": 156,
-     "feuchte": 81,
-     "druck": 1011,
+     "wind": 9,
+     "windAus": 158,
+     "feuchte": 82,
+     "druck": 1005,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
-     "code": 3,
-     "max": 12,
-     "min": 7,
-     "regen": 0,
-     "menge": 0,
-     "wind": 17,
-     "windAus": 168,
-     "uv": 1.2,
-     "auf": "08:29",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-17",
-     "code": 3,
+     "code": 53,
      "max": 9,
      "min": 6,
-     "regen": 26,
-     "menge": 0,
-     "wind": 16,
-     "windAus": 163,
+     "regen": 39,
+     "menge": 1.9,
+     "wind": 17,
+     "windAus": 165,
      "uv": 0.5,
      "auf": "08:29",
      "unter": "16:26"
     },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 3,
+     "max": 10,
+     "min": 8,
+     "regen": 37,
+     "menge": 0,
+     "wind": 22,
+     "windAus": 146,
+     "uv": 0.8,
+     "auf": "08:30",
+     "unter": "16:26"
+    },
     "tage": [
      {
-      "datum": "2026-12-16",
-      "code": 3,
-      "max": 12,
-      "min": 7,
-      "regen": 0,
-      "menge": 0,
-      "wind": 17,
-      "windAus": 168,
-      "uv": 1.2,
-      "auf": "08:29",
-      "unter": "16:26"
-     },
-     {
       "datum": "2026-12-17",
-      "code": 3,
+      "code": 53,
       "max": 9,
       "min": 6,
-      "regen": 26,
-      "menge": 0,
-      "wind": 16,
-      "windAus": 163,
+      "regen": 39,
+      "menge": 1.9,
+      "wind": 17,
+      "windAus": 165,
       "uv": 0.5,
       "auf": "08:29",
       "unter": "16:26"
@@ -1012,25 +1000,25 @@
      {
       "datum": "2026-12-18",
       "code": 3,
-      "max": 11,
+      "max": 10,
       "min": 8,
-      "regen": 18,
+      "regen": 37,
       "menge": 0,
-      "wind": 18,
-      "windAus": 140,
+      "wind": 22,
+      "windAus": 146,
       "uv": 0.8,
       "auf": "08:30",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-19",
-      "code": 55,
+      "code": 51,
       "max": 9,
-      "min": 7,
-      "regen": 78,
-      "menge": 2.3,
-      "wind": 22,
-      "windAus": 158,
+      "min": 8,
+      "regen": 98,
+      "menge": 1.2,
+      "wind": 24,
+      "windAus": 151,
       "uv": 0.2,
       "auf": "08:31",
       "unter": "16:27"
@@ -1039,12 +1027,12 @@
       "datum": "2026-12-20",
       "code": 51,
       "max": 9,
-      "min": 5,
-      "regen": 44,
+      "min": 4,
+      "regen": 32,
       "menge": 0.3,
       "wind": 17,
-      "windAus": 136,
-      "uv": 0.4,
+      "windAus": 138,
+      "uv": 0.7,
       "auf": "08:31",
       "unter": "16:27"
      },
@@ -1052,102 +1040,43 @@
       "datum": "2026-12-21",
       "code": 51,
       "max": 8,
-      "min": 5,
-      "regen": 51,
-      "menge": 1.6,
-      "wind": 7,
-      "windAus": 199,
-      "uv": 0.7,
+      "min": 4,
+      "regen": 35,
+      "menge": 2.4,
+      "wind": 8,
+      "windAus": 229,
+      "uv": 1.1,
       "auf": "08:32",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-22",
-      "code": 51,
-      "max": 5,
-      "min": 4,
-      "regen": 39,
-      "menge": 1.4,
-      "wind": 6,
-      "windAus": 329,
-      "uv": 0.1,
+      "code": 3,
+      "max": 6,
+      "min": 2,
+      "regen": 61,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 129,
+      "uv": 0.2,
       "auf": "08:33",
       "unter": "16:28"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 45,
+      "max": 6,
+      "min": 3,
+      "regen": 32,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 324,
+      "uv": 0.5,
+      "auf": "08:33",
+      "unter": "16:29"
      }
     ],
     "stunden": [
-     {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "06:00",
       "grad": 7,
@@ -1163,20 +1092,20 @@
      {
       "zeit": "08:00",
       "grad": 9,
-      "code": 3,
-      "regen": 7
+      "code": 51,
+      "regen": 9
      },
      {
       "zeit": "09:00",
       "grad": 8,
-      "code": 3,
-      "regen": 17
+      "code": 51,
+      "regen": 22
      },
      {
       "zeit": "10:00",
       "grad": 9,
       "code": 3,
-      "regen": 24
+      "regen": 29
      },
      {
       "zeit": "11:00",
@@ -1188,37 +1117,109 @@
       "zeit": "12:00",
       "grad": 9,
       "code": 3,
-      "regen": 25
+      "regen": 17
      },
      {
       "zeit": "13:00",
       "grad": 9,
       "code": 3,
-      "regen": 22
+      "regen": 10
      },
      {
       "zeit": "14:00",
       "grad": 9,
       "code": 3,
-      "regen": 17
+      "regen": 6
      },
      {
       "zeit": "15:00",
       "grad": 9,
       "code": 3,
-      "regen": 9
+      "regen": 2
      },
      {
       "zeit": "16:00",
       "grad": 9,
       "code": 3,
-      "regen": 4
+      "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 9,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
       "regen": 2
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 14
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 53,
+      "regen": 29
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 39
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 38
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 31
+     },
+     {
+      "zeit": "01:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 27
+     },
+     {
+      "zeit": "02:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "03:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 36
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 37
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 25
      }
     ]
    },
@@ -1228,223 +1229,151 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
+     "grad": 3,
      "code": 3,
-     "gefuehlt": 5,
+     "gefuehlt": 1,
      "wind": 5,
-     "windAus": 193,
-     "feuchte": 83,
-     "druck": 1008,
+     "windAus": 228,
+     "feuchte": 93,
+     "druck": 1005,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
+     "datum": "2026-12-17",
      "code": 61,
-     "max": 10,
-     "min": 5,
-     "regen": 0,
+     "max": 8,
+     "min": 3,
+     "regen": 3,
      "menge": 0,
      "wind": 10,
-     "windAus": 204,
-     "uv": 1,
+     "windAus": 228,
+     "uv": 0.9,
      "auf": "08:18",
      "unter": "16:23"
     },
     "morgen": {
-     "datum": "2026-12-17",
-     "code": 61,
-     "max": 8,
+     "datum": "2026-12-18",
+     "code": 80,
+     "max": 9,
      "min": 4,
-     "regen": 13,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 222,
+     "regen": 18,
+     "menge": 0.4,
+     "wind": 8,
+     "windAus": 92,
      "uv": 1,
-     "auf": "08:18",
+     "auf": "08:19",
      "unter": "16:23"
     },
     "tage": [
      {
-      "datum": "2026-12-16",
-      "code": 61,
-      "max": 10,
-      "min": 5,
-      "regen": 0,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 204,
-      "uv": 1,
-      "auf": "08:18",
-      "unter": "16:23"
-     },
-     {
       "datum": "2026-12-17",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 13,
+      "min": 3,
+      "regen": 3,
       "menge": 0,
-      "wind": 9,
-      "windAus": 222,
-      "uv": 1,
+      "wind": 10,
+      "windAus": 228,
+      "uv": 0.9,
       "auf": "08:18",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-18",
-      "code": 61,
+      "code": 80,
       "max": 9,
-      "min": 6,
+      "min": 4,
       "regen": 18,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 99,
-      "uv": 0.9,
+      "menge": 0.4,
+      "wind": 8,
+      "windAus": 92,
+      "uv": 1,
       "auf": "08:19",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-19",
-      "code": 61,
+      "code": 80,
       "max": 9,
-      "min": 6,
-      "regen": 90,
+      "min": 5,
+      "regen": 98,
       "menge": 3.6,
       "wind": 12,
-      "windAus": 154,
-      "uv": 0.6,
+      "windAus": 155,
+      "uv": 0.4,
       "auf": "08:20",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-20",
       "code": 61,
-      "max": 8,
-      "min": 7,
-      "regen": 25,
-      "menge": 7.5,
+      "max": 9,
+      "min": 6,
+      "regen": 20,
+      "menge": 2.1,
       "wind": 6,
-      "windAus": 158,
-      "uv": 0.9,
+      "windAus": 128,
+      "uv": 1.1,
       "auf": "08:20",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
+      "code": 61,
       "max": 8,
-      "min": 6,
-      "regen": 33,
+      "min": 5,
+      "regen": 23,
       "menge": 0.6,
-      "wind": 11,
-      "windAus": 198,
-      "uv": 0.4,
+      "wind": 6,
+      "windAus": 217,
+      "uv": 1.2,
       "auf": "08:21",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-22",
-      "code": 3,
+      "code": 2,
       "max": 7,
-      "min": 4,
-      "regen": 63,
+      "min": 3,
+      "regen": 68,
       "menge": 0,
-      "wind": 5,
-      "windAus": 173,
+      "wind": 8,
+      "windAus": 74,
       "uv": 0.9,
       "auf": "08:22",
       "unter": "16:25"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 3,
+      "max": 6,
+      "min": 2,
+      "regen": 28,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 271,
+      "uv": 0.8,
+      "auf": "08:22",
+      "unter": "16:26"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "06:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
@@ -1456,13 +1385,13 @@
      },
      {
       "zeit": "10:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
@@ -1482,25 +1411,97 @@
       "zeit": "14:00",
       "grad": 8,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 3,
-      "regen": 3
+      "code": 61,
+      "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 8,
+      "code": 61,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
       "code": 3,
       "regen": 5
      },
      {
-      "zeit": "17:00",
-      "grad": 8,
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
       "code": 3,
       "regen": 5
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 0
      }
     ]
    },
@@ -1510,65 +1511,52 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 5,
-     "code": 0,
-     "gefuehlt": 2,
-     "wind": 5,
-     "windAus": 193,
-     "feuchte": 90,
-     "druck": 991,
+     "grad": 7,
+     "code": 2,
+     "gefuehlt": 4,
+     "wind": 8,
+     "windAus": 197,
+     "feuchte": 78,
+     "druck": 988,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
-     "code": 45,
-     "max": 7,
-     "min": 1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 7,
-     "windAus": 185,
-     "uv": 1.4,
-     "auf": "08:10",
-     "unter": "16:27"
-    },
-    "morgen": {
      "datum": "2026-12-17",
      "code": 3,
      "max": 11,
-     "min": 6,
+     "min": 4,
      "regen": 0,
      "menge": 0,
-     "wind": 9,
-     "windAus": 194,
+     "wind": 8,
+     "windAus": 188,
      "uv": 1.2,
      "auf": "08:10",
      "unter": "16:27"
     },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 3,
+     "max": 10,
+     "min": 4,
+     "regen": 15,
+     "menge": 0,
+     "wind": 6,
+     "windAus": 192,
+     "uv": 1,
+     "auf": "08:11",
+     "unter": "16:27"
+    },
     "tage": [
-     {
-      "datum": "2026-12-16",
-      "code": 45,
-      "max": 7,
-      "min": 1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 185,
-      "uv": 1.4,
-      "auf": "08:10",
-      "unter": "16:27"
-     },
      {
       "datum": "2026-12-17",
       "code": 3,
       "max": 11,
-      "min": 6,
+      "min": 4,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 194,
+      "wind": 8,
+      "windAus": 188,
       "uv": 1.2,
       "auf": "08:10",
       "unter": "16:27"
@@ -1577,12 +1565,12 @@
       "datum": "2026-12-18",
       "code": 3,
       "max": 10,
-      "min": 5,
-      "regen": 7,
+      "min": 4,
+      "regen": 15,
       "menge": 0,
-      "wind": 8,
-      "windAus": 195,
-      "uv": 1.2,
+      "wind": 6,
+      "windAus": 192,
+      "uv": 1,
       "auf": "08:11",
       "unter": "16:27"
      },
@@ -1590,12 +1578,12 @@
       "datum": "2026-12-19",
       "code": 61,
       "max": 10,
-      "min": 5,
-      "regen": 45,
-      "menge": 0.7,
-      "wind": 16,
-      "windAus": 183,
-      "uv": 1.1,
+      "min": 6,
+      "regen": 60,
+      "menge": 0.9,
+      "wind": 15,
+      "windAus": 182,
+      "uv": 1,
       "auf": "08:12",
       "unter": "16:28"
      },
@@ -1603,118 +1591,59 @@
       "datum": "2026-12-20",
       "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 48,
-      "menge": 9.8,
-      "wind": 9,
-      "windAus": 229,
-      "uv": 1.1,
+      "min": 6,
+      "regen": 53,
+      "menge": 3.4,
+      "wind": 5,
+      "windAus": 185,
+      "uv": 0.8,
       "auf": "08:12",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-21",
-      "code": 61,
+      "code": 3,
       "max": 9,
-      "min": 2,
-      "regen": 24,
-      "menge": 0.6,
-      "wind": 11,
+      "min": 4,
+      "regen": 23,
+      "menge": 0.3,
+      "wind": 8,
       "windAus": 206,
-      "uv": 0.2,
+      "uv": 0.8,
       "auf": "08:13",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-22",
-      "code": 61,
-      "max": 7,
-      "min": 0,
-      "regen": 63,
-      "menge": 0.3,
+      "code": 45,
+      "max": 6,
+      "min": 1,
+      "regen": 55,
+      "menge": 0,
       "wind": 4,
-      "windAus": 189,
+      "windAus": 203,
       "uv": 1,
       "auf": "08:14",
       "unter": "16:29"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 45,
+      "max": 6,
+      "min": 2,
+      "regen": 30,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 272,
+      "uv": 0.2,
+      "auf": "08:14",
+      "unter": "16:30"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "06:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
       "regen": 0
      },
@@ -1726,19 +1655,19 @@
      },
      {
       "zeit": "08:00",
-      "grad": 7,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 8,
+      "grad": 5,
       "code": 2,
       "regen": 0
      },
      {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
       "zeit": "10:00",
-      "grad": 8,
+      "grad": 7,
       "code": 3,
       "regen": 0
      },
@@ -1757,19 +1686,19 @@
      {
       "zeit": "13:00",
       "grad": 11,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 11,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 11,
-      "code": 3,
+      "code": 1,
       "regen": 0
      },
      {
@@ -1780,7 +1709,79 @@
      },
      {
       "zeit": "17:00",
-      "grad": 10,
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 4,
       "code": 3,
       "regen": 0
      }
@@ -1792,65 +1793,52 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 5,
-     "code": 1,
-     "gefuehlt": 2,
-     "wind": 5,
-     "windAus": 153,
-     "feuchte": 83,
-     "druck": 961,
+     "grad": 1,
+     "code": 45,
+     "gefuehlt": -2,
+     "wind": 4,
+     "windAus": 180,
+     "feuchte": 96,
+     "druck": 957,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-16",
+     "datum": "2026-12-17",
      "code": 45,
-     "max": 9,
+     "max": 10,
      "min": 0,
      "regen": 0,
      "menge": 0,
      "wind": 5,
-     "windAus": 175,
-     "uv": 1.4,
-     "auf": "07:57",
-     "unter": "16:20"
-    },
-    "morgen": {
-     "datum": "2026-12-17",
-     "code": 3,
-     "max": 10,
-     "min": 1,
-     "regen": 0,
-     "menge": 0,
-     "wind": 5,
-     "windAus": 173,
+     "windAus": 178,
      "uv": 1.1,
      "auf": "07:58",
      "unter": "16:20"
     },
+    "morgen": {
+     "datum": "2026-12-18",
+     "code": 3,
+     "max": 9,
+     "min": 0,
+     "regen": 3,
+     "menge": 0,
+     "wind": 7,
+     "windAus": 99,
+     "uv": 1.2,
+     "auf": "07:59",
+     "unter": "16:21"
+    },
     "tage": [
      {
-      "datum": "2026-12-16",
+      "datum": "2026-12-17",
       "code": 45,
-      "max": 9,
+      "max": 10,
       "min": 0,
       "regen": 0,
       "menge": 0,
       "wind": 5,
-      "windAus": 175,
-      "uv": 1.4,
-      "auf": "07:57",
-      "unter": "16:20"
-     },
-     {
-      "datum": "2026-12-17",
-      "code": 3,
-      "max": 10,
-      "min": 1,
-      "regen": 0,
-      "menge": 0,
-      "wind": 5,
-      "windAus": 173,
+      "windAus": 178,
       "uv": 1.1,
       "auf": "07:58",
       "unter": "16:20"
@@ -1858,13 +1846,13 @@
      {
       "datum": "2026-12-18",
       "code": 3,
-      "max": 11,
-      "min": 2,
+      "max": 9,
+      "min": 0,
       "regen": 3,
       "menge": 0,
       "wind": 7,
-      "windAus": 110,
-      "uv": 1.1,
+      "windAus": 99,
+      "uv": 1.2,
       "auf": "07:59",
       "unter": "16:21"
      },
@@ -1872,161 +1860,102 @@
       "datum": "2026-12-19",
       "code": 3,
       "max": 9,
-      "min": 1,
-      "regen": 5,
+      "min": 2,
+      "regen": 25,
       "menge": 0,
-      "wind": 12,
-      "windAus": 162,
-      "uv": 1.2,
+      "wind": 8,
+      "windAus": 153,
+      "uv": 1.3,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-20",
-      "code": 3,
-      "max": 6,
+      "code": 61,
+      "max": 7,
       "min": 3,
-      "regen": 62,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 266,
-      "uv": 1.3,
+      "regen": 48,
+      "menge": 2,
+      "wind": 11,
+      "windAus": 238,
+      "uv": 1.1,
       "auf": "08:00",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-21",
-      "code": 45,
-      "max": 8,
-      "min": 0,
-      "regen": 61,
-      "menge": 0.3,
-      "wind": 11,
-      "windAus": 232,
-      "uv": 0.2,
+      "code": 61,
+      "max": 6,
+      "min": 2,
+      "regen": 50,
+      "menge": 4.9,
+      "wind": 8,
+      "windAus": 238,
+      "uv": 1.4,
       "auf": "08:01",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-22",
-      "code": 45,
-      "max": 2,
-      "min": -2,
-      "regen": 29,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 165,
-      "uv": 1.3,
+      "code": 61,
+      "max": 4,
+      "min": 0,
+      "regen": 52,
+      "menge": 5,
+      "wind": 10,
+      "windAus": 275,
+      "uv": 1.2,
       "auf": "08:01",
       "unter": "16:22"
+     },
+     {
+      "datum": "2026-12-23",
+      "code": 61,
+      "max": 3,
+      "min": 2,
+      "regen": 55,
+      "menge": 8.3,
+      "wind": 13,
+      "windAus": 263,
+      "uv": 0.4,
+      "auf": "08:02",
+      "unter": "16:23"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 1,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "06:00",
-      "grad": 2,
-      "code": 1,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "07:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "08:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
       "grad": 2,
       "code": 2,
       "regen": 0
      },
      {
-      "zeit": "08:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "09:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "11:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
@@ -2050,34 +1979,106 @@
      },
      {
       "zeit": "15:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
       "grad": 9,
       "code": 3,
       "regen": 0
      },
      {
-      "zeit": "17:00",
+      "zeit": "16:00",
       "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 6,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 2,
       "regen": 0
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 7 und 12 Grad.",
-   "Die Vorhersage für morgen, Donnerstag, im ganzen Land: bewölkt.",
-   "Die Temperaturen erreichen dann 8 bis 11 Grad.",
-   "Am wärmsten wird es in Stuttgart mit 11 Grad.",
+   "Heute liegen die Höchstwerte zwischen 8 und 11 Grad.",
+   "Die Vorhersage für morgen, Freitag, im ganzen Land: bewölkt.",
+   "Die Temperaturen erreichen dann 6 bis 10 Grad.",
+   "Am wärmsten wird es in Köln mit 10 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Donnerstag",
+   "tag": "Freitag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2085,20 +2086,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 0.3
+       "grad": 7,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 7,
-       "regen": 0.5
+       "grad": 9,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 7,
-       "regen": 1.1
+       "regen": 0
       }
      ]
     },
@@ -2108,19 +2109,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
+       "grad": 6,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
+       "grad": 6,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
+       "grad": 6,
        "regen": 0
       }
      ]
@@ -2131,19 +2132,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
+       "grad": 7,
        "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
+       "grad": 7,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
+       "grad": 7,
        "regen": 0
       }
      ]
@@ -2155,19 +2156,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 0.6
+       "regen": 3.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
+       "grad": 12,
        "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 0.5
+       "regen": 1.9
       }
      ]
     },
@@ -2177,8 +2178,8 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 0
+       "grad": 9,
+       "regen": 0.4
       },
       {
        "name": "GFS",
@@ -2189,7 +2190,7 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
+       "grad": 8,
        "regen": 0
       }
      ]
@@ -2200,29 +2201,6 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 11,
-       "regen": 0
-      },
-      {
-       "name": "GFS",
-       "heim": "USA",
-       "grad": 9,
-       "regen": 0
-      },
-      {
-       "name": "ECMWF",
-       "heim": "Europa",
-       "grad": 11,
-       "regen": 0
-      }
-     ]
-    },
-    {
-     "name": "München",
-     "je": [
-      {
-       "name": "ICON",
-       "heim": "Deutscher Wetterdienst",
        "grad": 10,
        "regen": 0
       },
@@ -2235,7 +2213,30 @@
       {
        "name": "ECMWF",
        "heim": "Europa",
+       "grad": 8,
+       "regen": 0
+      }
+     ]
+    },
+    {
+     "name": "München",
+     "je": [
+      {
+       "name": "ICON",
+       "heim": "Deutscher Wetterdienst",
+       "grad": 9,
+       "regen": 0
+      },
+      {
+       "name": "GFS",
+       "heim": "USA",
        "grad": 7,
+       "regen": 0
+      },
+      {
+       "name": "ECMWF",
+       "heim": "Europa",
+       "grad": 8,
        "regen": 0
       }
      ]
@@ -2243,18 +2244,18 @@
    ],
    "spanneGrad": 3,
    "uneinigRegen": {
-    "ort": "Hamburg",
+    "ort": "Köln",
     "nass": [
+     "ICON",
      "ECMWF"
     ],
     "trocken": [
-     "ICON",
      "GFS"
     ]
    },
    "saetze": [
-    "Für München gehen die Modelle am weitesten auseinander: zwischen 7 und 10 Grad.",
-    "Und in Hamburg erwartet ECMWF Regen, ICON und GFS dagegen nicht."
+    "Für Köln gehen die Modelle am weitesten auseinander: zwischen 9 und 12 Grad.",
+    "Und in Köln erwartet ICON und ECMWF Regen, GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2262,21 +2263,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 7 und 12 Grad. Die Vorhersage für morgen, ",
-   "d": "5ba59a427d.mp3",
-   "l": 16.35,
-   "s": [
-    0.25,
-    3.68,
-    7.62,
-    10.71,
-    13.6
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2516,6 +2503,262 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "trump-veto-epstein-akten",
+   "rubrik": "Welt",
+   "zeit": "2026-12-17T05:39:54.000Z",
+   "titel": "US-Präsident Trump legt Veto gegen Gesetz zur Aufarbeitung des Falls Epstein ein",
+   "vorspann": "US-Präsident Donald Trump hat ein vom Parlament beschlossenes Gesetz zur weiteren Aufarbeitung des Missbrauchsskandals um Jeffrey Epstein mit einem Veto gestoppt. Der Kongress könnte diese Entscheidung jedoch mit einer Zweidrittelmehrheit in beiden Kammern überstimmen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt.",
+    "Das Parlament hatte die Vorlage zuvor mit sehr großer Mehrheit beschlossen, um erweiterte Klagemöglichkeiten für die Akteneinsicht zu schaffen.",
+    "Trump begründete den Schritt laut dem Spiegel als verfassungswidrig und erklärte, der Kongress habe Wichtigeres zu tun.",
+    "Der Kongress hat die theoretische Möglichkeit, das Veto mit einer Zweidrittelmehrheit in beiden Kammern zu überstimmen."
+   ],
+   "einig": [
+    [
+     "US-Präsident Trump hat Veto gegen das Gesetz zur Epstein-Aufarbeitung eingelegt.",
+     [
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Zeit",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Die Pressestelle des Repräsentantenhauses teilte das Veto auf der Plattform X mit.",
+     [
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der Kongress kann das Veto mit Zweidrittelmehrheiten in beiden Kammern überstimmen.",
+     [
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genauen Beweggründe und die Frage, ob der Kongress das Veto tatsächlich überstimmen wird, sind noch unklar."
+   ],
+   "positionen": [
+    [
+     "US-Präsident Donald Trump",
+     "Das Gesetz ist offensichtlich verfassungswidrig, zerstört die Arbeit des Justizministeriums und der Kongress hat Wichtigeres zu tun.",
+     "ZDFheute,Spiegel"
+    ]
+   ],
+   "fehlend": "Stimmen aus der Demokratischen Partei oder von den Opfern selbst zu diesem konkreten Veto.",
+   "medien": [
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 06:09",
+     "fokus": "Politische Risiken und Details",
+     "text": "Berichtet ausführlich über die politischen Risiken für Trump und die Möglichkeiten der Bundesstaatsanwälte.",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 359,
+      "satzlaenge": 19,
+      "langeWoerter": 33
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "17.12.26, 06:39",
+     "fokus": "–",
+     "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Jeffrey Epstein eingelegt.",
+     "url": "https://www.deutschlandfunk.de/praesident-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 06:17",
+     "fokus": "Hintergrund und Zahlen",
+     "text": "Nennt konkrete Stimmzahlen des Parlaments sowie Details zu den bereits veröffentlichten Akten des Justizministeriums.",
+     "url": "https://www.spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 367,
+      "satzlaenge": 17,
+      "langeWoerter": 36
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 06:31",
+     "fokus": "–",
+     "text": "Der US-Präsident verhindert ein Gesetz zur Freigabe weiterer Ermittlungsakten im Fall Jeffrey Epstein. Doch die Abgeordneten könnten Trumps Veto überstimmen.",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-veto-gesetz-jeffrey-epstein-aufarbeitung",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "17.12.26, 06:00",
+     "fokus": "–",
+     "text": "Der US-Präsident hat sein Veto gegen ein vom Parlament beschlossenes Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Jeffrey Epstein eingelegt. Der Kongress könnte Trump aber noch überstimmen.",
+     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-veto-gesetz-aufarbeitung-li.3593852",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Begründung des Präsidenten",
+     "Der Spiegel nennt die konkrete Aussage Trumps zur Verfassungswidrigkeit, während ZDFheute anfangs von fehlenden öffentlichen Begründungen und allgemeiner Skepsis spricht."
+    ]
+   ],
+   "wfragen": {
+    "wer": "US-Präsident Donald Trump",
+    "was": "legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+    "wann": "2026-12-17",
+    "wo": "USA",
+    "wie": "durch Einlegung eines Vetos kurz vor Ablauf einer Frist",
+    "warum": "laut Trump offensichtlich verfassungswidrig, laut ZDFheute zunächst unbegründet",
+    "quellenlage": "Meldungen von öffentlich-rechtlichen Sendern und Zeitungen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "US-Präsident Donald Trump hat ein vom Parlament beschlossenes Gesetz zur weiteren Aufarbeitung des Skandals um den verstorbenen Sexualstraftäter Jeffrey Epstein mit einem Veto gestoppt. Das teilte eine Pressestelle des Repräsentantenhauses auf der Plattform X mit. Damit tritt das Gesetz zunächst nicht in Kraft. Der Kongress könnte Trumps Veto jedoch mit Zweidrittelmehrheiten in beiden Kammern überstimmen. Das Gesetz war zuvor mit großer überparteilicher Mehrheit vom Parlament verabschiedet worden.",
+      "Nach Angaben des Magazins Spiegel legte Trump das Veto am Mittwochabend nur wenige Minuten vor Ablauf einer Frist ein. Das Gesetz wäre nach diesen Informationen um Mitternacht Ortszeit in Kraft getreten. Die Entscheidung gilt als seltenes Signal der Ablehnung in seiner zweiten Amtszeit. Laut einer Senatsübersicht hat der US-Präsident seit Januar 2025 erst zweimal sein Veto gegen Gesetze eingelegt.",
+      "Das Gesetz soll zusätzlichen Druck auf das Justizministerium ermöglichen, um die Veröffentlichung weiterer Akten zu erwirken. Es sieht erweiterte Klagemöglichkeiten für Parlamentarier, Generalstaatsanwälte der Bundesstaaten und Opfer vor. Damit soll gegen das Zurückhalten oder starke Schwärzen von Dokumenten vorgegangen werden. Ermittlern auf Ebene der Bundesstaaten würde zudem das Recht eingeräumt, Unterlagen vollständig einzusehen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Das Repräsentantenhaus hatte die Gesetzesvorlage nach Angaben des Spiegels mit 419 zu vier Stimmen angenommen. Der Senat verabschiedete sie demnach einstimmig. In beiden Kammern haben bisher die Republikaner die Mehrheit, während der neue, demokratisch dominierte Kongress erst im Januar zusammentritt. Das Gesetz wurde Anfang des Monats mit sehr großer Mehrheit beschlossen.",
+      "Das US-Justizministerium hat laut Spiegel bisher rund 3,5 Millionen Dokumentenseiten sowie Tausende Fotos und Videos zum Fall Epstein veröffentlicht. Dies entspreche fast der Hälfte des Gesamtbestandes. Die Geheimhaltung der restlichen Akten begründete das Ministerium unter anderem mit dem Opferschutz. Bislang wurden Dokumente nur eingeschränkt freigegeben.",
+      "Das neue Gesetz würde es den Generalstaatsanwälten der Bundesstaaten und Opfern des Missbrauchskandals ermöglichen, juristisch gegen das Justizministerium vorzugehen. Dadurch soll die Herausgabe bislang zurückgehaltener oder stark geschwärzter Akten erzwungen werden. Epstein-Opfer und deren Angehörige erhoffen sich dadurch neue Chancen auf eine strafrechtliche Aufarbeitung. Unterlagen könnten zudem direkt in Ermittlungen und Gerichtsverfahren verwendet werden."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Jeffrey Epstein war ein verurteilter Sexualstraftäter, der unter dem Verdacht stand, mehr als tausend Minderjährige und junge Frauen missbraucht und an Prominente vermittelt zu haben. Er wurde im Jahr 2008 erstmals verurteilt, weil er eine Minderjährige zur Prostitution angestiftet hatte. Nach einem umstrittenen Deal mit der Staatsanwaltschaft musste er damals nur für 13 Monate in Haft. Im Jahr 2019 wurde er erneut festgenommen.",
+      "Einen Monat nach seiner erneuten Festnahme wurde Epstein tot in seiner New Yorker Gefängniszelle gefunden. Nach offiziellen Angaben beging er Suizid. Bislang ist in dem Verfahren nur seine ehemalige Freundin Ghislaine Maxwell verurteilt worden, die eine Haftstrafe von 20 Jahren verbüßt. Trotz seiner Taten nahm ihn die Deutsche Bank im Jahr 2013 als Kunden auf und hielt jahrelang an ihm fest.",
+      "Bereits vor gut einem Jahr hatte der Kongress gegen Trumps Willen nahezu einstimmig ein erstes Transparenzgesetz zu den Epstein-Akten beschlossen. Danach muss das US-Justizministerium alle nicht als geheim eingestuften Aufzeichnungen und Dokumente veröffentlichen. Ausnahmen gelten für Material, das Missbrauch zeigt oder laufende Strafverfolgungen gefährden würde. Die Aufarbeitung ist für Trump in seiner zweiten Amtszeit ein anhaltendes Thema."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Veto bezeichnet das Recht eines Staatsoberhauptes, ein vom Parlament beschlossenes Gesetz abzulehnen und damit vorerst am Inkrafttreten zu hindern. In den USA kann der Präsident ein Gesetz auf diese Weise blockieren. Der Kongress hat jedoch die Möglichkeit, ein solches Veto durch eine qualifizierte Mehrheit in beiden Kammern zu überstimmen. Dafür ist jeweils eine Zweidrittelmehrheit im Repräsentantenhaus und im Senat erforderlich.",
+      "Das Justizministerium der Vereinigten Staaten ist die Bundesbehörde für die Strafverfolgung und die Verwaltung des US-Rechtssystems. Es untersteht der Regierung, ist aber von Gesetzes wegen an bestimmte Transparenz- und Aktenführungsregeln gebunden. Transparenzgesetze können vom Parlament erlassen werden, um Einblick in behördliche Vorgänge zu erzwingen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "US-Präsident Donald Trump begründete seine Entscheidung laut dem Spiegel als offensichtlich verfassungswidrig. Er teilte mit, er werde kein Gesetz unterzeichnen, das die Arbeit des Justizministeriums zunichtemache. In den vergangenen Tagen hatte er sich bereits skeptisch geäußert und erklärt, er denke, der Kongress habe Wichtigeres zu tun.",
+      "Das Repräsentantenhaus teilte die Einlegung des Vetos über die Pressestelle auf der Plattform X mit. Weitere offizielle Erklärungen von Regierungsmitgliedern oder Parteien wurden in den Berichten zunächst nicht genannt."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Der Kongress könnte Trumps Veto mit Zweidrittelmehrheiten in beiden Kammern überstimmen. Ob diese hohe Hürde angesichts der früheren überparteilichen Beschlüsse genommen wird, bleibt abzuwarten. Das Gesetz tritt durch das Veto vorerst nicht in Kraft."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2026-12",
+     "Das Parlament beschließt das Gesetz zur Aufarbeitung des Epstein-Skandals mit großer Mehrheit."
+    ],
+    [
+     "2026-12-17",
+     "US-Präsident Trump legt kurz vor Ablauf der Frist ein Veto gegen das Gesetz ein."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump politician",
+     "bildunterschrift": "US-Präsident Donald Trump hat ein Gesetz zur Freigabe weiterer Epstein-Akten per Veto gestoppt."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United States Capitol building",
+     "bildunterschrift": "Das US-Kapitol in Washington, wo der Kongress über das Gesetz und ein mögliches Überstimmen berät."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "United States Department of Justice headquarters",
+     "bildunterschrift": "Das Justizministerium der Vereinigten Staaten, dessen Arbeit im Zentrum der Aktenfreigabe steht."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Gavel courtroom",
+     "bildunterschrift": "Ein Richterhammer symbolisiert die juristischen Klagemöglichkeiten und die Aufarbeitung des Skandals."
+    }
+   ],
+   "ort": {
+    "name": "Washington, D.C., USA"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [
+    "Skandals"
+   ],
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Washington, D.C., USA",
+    "lat": 38.895,
+    "lon": -77.036
+   },
+   "version": 5
+  },
   {
    "id": "siegmund-ministerpraesident-sachsen-anhalt",
    "rubrik": "Deutschland",
