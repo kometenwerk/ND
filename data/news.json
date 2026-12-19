@@ -1,8 +1,6 @@
 {
- "stand": "2026-12-18T21:06:39.327Z",
+ "stand": "2026-12-19T06:07:49.303Z",
  "gepusht": [
-  "gen-z-proteste",
-  "ig-metall-warnstreiks",
   "merzd-nachfolge-bundespraesident-frau",
   "cyberangriff-supermaerkte-kuehlsysteme",
   "halloween-spitze-gegenstaende-suessigkeiten",
@@ -80,7 +78,9 @@
   "bundestag-mietrecht-reform",
   "scheuer-urteil-falschaussage",
   "syrien-uno-soldaten-israel-beschuss",
-  "us-kongress-ueberstimmt-trump-veto-epstein"
+  "us-kongress-ueberstimmt-trump-veto-epstein",
+  "handball-em-finale-deutschland",
+  "ice-unfall-brandenburg"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -91,11 +91,13 @@
   "bundestag-mietrecht-reform",
   "scheuer-urteil-falschaussage",
   "syrien-uno-soldaten-israel-beschuss",
-  "us-kongress-ueberstimmt-trump-veto-epstein"
+  "us-kongress-ueberstimmt-trump-veto-epstein",
+  "handball-em-finale-deutschland",
+  "ice-unfall-brandenburg"
  ],
  "wetter": {
-  "stand": "2026-12-18T21:06:39.327Z",
-  "morgenTag": "Samstag",
+  "stand": "2026-12-19T06:07:49.303Z",
+  "morgenTag": "Sonntag",
   "orte": [
    {
     "name": "Hamburg",
@@ -103,118 +105,105 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 5,
+     "grad": 4,
      "code": 2,
-     "gefuehlt": 2,
-     "wind": 13,
-     "windAus": 144,
-     "feuchte": 85,
-     "druck": 998,
+     "gefuehlt": 1,
+     "wind": 10,
+     "windAus": 146,
+     "feuchte": 92,
+     "druck": 994,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 80,
-     "max": 8,
-     "min": 4,
-     "regen": 25,
-     "menge": 0.1,
-     "wind": 16,
-     "windAus": 136,
-     "uv": 0.7,
-     "auf": "08:32",
-     "unter": "16:00"
-    },
-    "morgen": {
      "datum": "2026-12-19",
-     "code": 80,
-     "max": 8,
+     "code": 61,
+     "max": 9,
      "min": 4,
      "regen": 60,
      "menge": 0.6,
-     "wind": 17,
-     "windAus": 145,
+     "wind": 18,
+     "windAus": 144,
      "uv": 0.9,
+     "auf": "08:33",
+     "unter": "16:01"
+    },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 80,
+     "max": 7,
+     "min": 4,
+     "regen": 23,
+     "menge": 0,
+     "wind": 11,
+     "windAus": 143,
+     "uv": 0.4,
      "auf": "08:33",
      "unter": "16:01"
     },
     "tage": [
      {
-      "datum": "2026-12-18",
-      "code": 80,
-      "max": 8,
-      "min": 4,
-      "regen": 25,
-      "menge": 0.1,
-      "wind": 16,
-      "windAus": 136,
-      "uv": 0.7,
-      "auf": "08:32",
-      "unter": "16:00"
-     },
-     {
       "datum": "2026-12-19",
-      "code": 80,
-      "max": 8,
+      "code": 61,
+      "max": 9,
       "min": 4,
       "regen": 60,
       "menge": 0.6,
-      "wind": 17,
-      "windAus": 145,
+      "wind": 18,
+      "windAus": 144,
       "uv": 0.9,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-20",
-      "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 5,
-      "menge": 0.1,
+      "code": 80,
+      "max": 7,
+      "min": 4,
+      "regen": 23,
+      "menge": 0,
       "wind": 11,
-      "windAus": 144,
-      "uv": 0.6,
+      "windAus": 143,
+      "uv": 0.4,
       "auf": "08:33",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-21",
-      "code": 61,
-      "max": 7,
-      "min": 5,
-      "regen": 20,
-      "menge": 2.7,
-      "wind": 8,
-      "windAus": 191,
-      "uv": 0.4,
+      "code": 45,
+      "max": 6,
+      "min": 2,
+      "regen": 24,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 157,
+      "uv": 0.9,
       "auf": "08:34",
       "unter": "16:01"
      },
      {
       "datum": "2026-12-22",
-      "code": 3,
+      "code": 45,
       "max": 5,
       "min": 3,
-      "regen": 19,
+      "regen": 12,
       "menge": 0,
-      "wind": 6,
+      "wind": 7,
       "windAus": 122,
-      "uv": 0.8,
+      "uv": 0.9,
       "auf": "08:34",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-23",
-      "code": 3,
-      "max": 6,
+      "code": 45,
+      "max": 4,
       "min": 3,
-      "regen": 10,
+      "regen": 16,
       "menge": 0,
-      "wind": 7,
-      "windAus": 211,
-      "uv": 0.8,
+      "wind": 5,
+      "windAus": 210,
+      "uv": 0.5,
       "auf": "08:35",
       "unter": "16:03"
      },
@@ -223,159 +212,172 @@
       "code": 3,
       "max": 6,
       "min": 3,
-      "regen": 15,
+      "regen": 25,
       "menge": 0,
       "wind": 13,
       "windAus": 219,
-      "uv": 0.1,
+      "uv": 0.5,
       "auf": "08:35",
       "unter": "16:03"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 3,
+      "max": 7,
+      "min": 6,
+      "regen": 15,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 243,
+      "uv": 0.2,
+      "auf": "08:35",
+      "unter": "16:04"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "07:00",
       "grad": 4,
-      "code": 1,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "08:00",
       "grad": 4,
-      "code": 2,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 4,
-      "code": 0,
+      "grad": 5,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "10:00",
       "grad": 5,
-      "code": 0,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 5,
+      "grad": 6,
       "code": 1,
       "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 7,
-      "code": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 8,
-      "code": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 0
+      "grad": 9,
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 3,
-      "regen": 18
+      "code": 61,
+      "regen": 28
      },
      {
       "zeit": "16:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 50
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 53
-     },
-     {
-      "zeit": "18:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 43
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 43
-     },
-     {
-      "zeit": "20:00",
       "grad": 7,
       "code": 61,
       "regen": 60
      },
      {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 43
+     },
+     {
       "zeit": "21:00",
       "grad": 7,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
       "code": 80,
-      "regen": 20
+      "regen": 18
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -385,279 +387,279 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 3,
+     "grad": 4,
      "code": 3,
-     "gefuehlt": 0,
-     "wind": 9,
-     "windAus": 125,
-     "feuchte": 86,
-     "druck": 999,
+     "gefuehlt": 1,
+     "wind": 8,
+     "windAus": 155,
+     "feuchte": 87,
+     "druck": 996,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 3,
-     "max": 7,
-     "min": 3,
-     "regen": 10,
-     "menge": 0,
-     "wind": 12,
-     "windAus": 133,
-     "uv": 0.8,
-     "auf": "08:12",
-     "unter": "15:53"
-    },
-    "morgen": {
      "datum": "2026-12-19",
      "code": 61,
-     "max": 8,
+     "max": 7,
      "min": 3,
-     "regen": 55,
-     "menge": 0.8,
-     "wind": 10,
-     "windAus": 155,
+     "regen": 48,
+     "menge": 0.6,
+     "wind": 11,
+     "windAus": 152,
      "uv": 0.9,
      "auf": "08:13",
      "unter": "15:53"
     },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 80,
+     "max": 7,
+     "min": 5,
+     "regen": 93,
+     "menge": 7.4,
+     "wind": 9,
+     "windAus": 146,
+     "uv": 0.7,
+     "auf": "08:14",
+     "unter": "15:53"
+    },
     "tage": [
-     {
-      "datum": "2026-12-18",
-      "code": 3,
-      "max": 7,
-      "min": 3,
-      "regen": 10,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 133,
-      "uv": 0.8,
-      "auf": "08:12",
-      "unter": "15:53"
-     },
      {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 8,
+      "max": 7,
       "min": 3,
-      "regen": 55,
-      "menge": 0.8,
-      "wind": 10,
-      "windAus": 155,
+      "regen": 48,
+      "menge": 0.6,
+      "wind": 11,
+      "windAus": 152,
       "uv": 0.9,
       "auf": "08:13",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-20",
-      "code": 61,
+      "code": 80,
       "max": 7,
-      "min": 4,
-      "regen": 80,
-      "menge": 4.3,
+      "min": 5,
+      "regen": 93,
+      "menge": 7.4,
       "wind": 9,
-      "windAus": 149,
-      "uv": 0.6,
+      "windAus": 146,
+      "uv": 0.7,
       "auf": "08:14",
       "unter": "15:53"
      },
      {
       "datum": "2026-12-21",
-      "code": 3,
-      "max": 8,
+      "code": 45,
+      "max": 6,
       "min": 3,
-      "regen": 5,
+      "regen": 8,
       "menge": 0,
       "wind": 7,
-      "windAus": 179,
-      "uv": 0.6,
+      "windAus": 168,
+      "uv": 1,
       "auf": "08:14",
       "unter": "15:54"
      },
      {
       "datum": "2026-12-22",
-      "code": 45,
+      "code": 53,
       "max": 5,
-      "min": 0,
-      "regen": 13,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 124,
-      "uv": 0.5,
+      "min": 3,
+      "regen": 3,
+      "menge": 1.3,
+      "wind": 7,
+      "windAus": 96,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "15:54"
      },
      {
       "datum": "2026-12-23",
-      "code": 45,
-      "max": 3,
-      "min": 0,
-      "regen": 13,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 177,
-      "uv": 0.9,
+      "code": 51,
+      "max": 5,
+      "min": 4,
+      "regen": 10,
+      "menge": 0.5,
+      "wind": 9,
+      "windAus": 272,
+      "uv": 1,
       "auf": "08:15",
       "unter": "15:55"
      },
      {
       "datum": "2026-12-24",
-      "code": 45,
+      "code": 3,
       "max": 5,
       "min": 3,
-      "regen": 18,
+      "regen": 25,
       "menge": 0,
       "wind": 9,
-      "windAus": 212,
-      "uv": 0.6,
+      "windAus": 213,
+      "uv": 0.9,
       "auf": "08:16",
       "unter": "15:55"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 3,
+      "max": 7,
+      "min": 5,
+      "regen": 14,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 264,
+      "uv": 0.4,
+      "auf": "08:16",
+      "unter": "15:56"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "01:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
       "zeit": "07:00",
       "grad": 4,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "08:00",
       "grad": 4,
       "code": 3,
-      "regen": 13
+      "regen": 15
      },
      {
       "zeit": "09:00",
       "grad": 5,
-      "code": 61,
-      "regen": 40
+      "code": 3,
+      "regen": 43
      },
      {
       "zeit": "10:00",
       "grad": 5,
-      "code": 61,
-      "regen": 55
+      "code": 2,
+      "regen": 48
      },
      {
       "zeit": "11:00",
       "grad": 6,
       "code": 2,
-      "regen": 28
+      "regen": 20
      },
      {
       "zeit": "12:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 8
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "15:00",
       "grad": 7,
       "code": 3,
       "regen": 10
      },
      {
-      "zeit": "16:00",
+      "zeit": "13:00",
       "grad": 7,
       "code": 3,
-      "regen": 5
+      "regen": 18
+     },
+     {
+      "zeit": "14:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 18
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 13
      },
      {
       "zeit": "17:00",
       "grad": 6,
-      "code": 61,
-      "regen": 3
+      "code": 3,
+      "regen": 8
      },
      {
       "zeit": "18:00",
       "grad": 6,
       "code": 3,
-      "regen": 3
+      "regen": 20
      },
      {
       "zeit": "19:00",
       "grad": 6,
       "code": 3,
-      "regen": 5
+      "regen": 3
      },
      {
       "zeit": "20:00",
-      "grad": 6,
+      "grad": 5,
       "code": 3,
-      "regen": 3
+      "regen": 5
      },
      {
       "zeit": "21:00",
       "grad": 5,
       "code": 3,
-      "regen": 5
+      "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 13
      }
     ]
    },
@@ -667,118 +669,105 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
-     "code": 3,
+     "grad": 4,
+     "code": 2,
      "gefuehlt": 1,
-     "wind": 11,
-     "windAus": 196,
-     "feuchte": 76,
-     "druck": 989,
+     "wind": 9,
+     "windAus": 194,
+     "feuchte": 81,
+     "druck": 987,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 3,
-     "max": 7,
-     "min": 4,
-     "regen": 20,
-     "menge": 0,
-     "wind": 11,
-     "windAus": 150,
-     "uv": 0.9,
-     "auf": "08:10",
-     "unter": "16:03"
-    },
-    "morgen": {
      "datum": "2026-12-19",
      "code": 61,
-     "max": 9,
+     "max": 8,
      "min": 4,
-     "regen": 48,
-     "menge": 0.4,
+     "regen": 80,
+     "menge": 0.2,
      "wind": 12,
-     "windAus": 176,
+     "windAus": 178,
      "uv": 1.1,
      "auf": "08:11",
      "unter": "16:03"
     },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 80,
+     "max": 8,
+     "min": 4,
+     "regen": 85,
+     "menge": 5.2,
+     "wind": 9,
+     "windAus": 175,
+     "uv": 0.9,
+     "auf": "08:12",
+     "unter": "16:03"
+    },
     "tage": [
-     {
-      "datum": "2026-12-18",
-      "code": 3,
-      "max": 7,
-      "min": 4,
-      "regen": 20,
-      "menge": 0,
-      "wind": 11,
-      "windAus": 150,
-      "uv": 0.9,
-      "auf": "08:10",
-      "unter": "16:03"
-     },
      {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 9,
+      "max": 8,
       "min": 4,
-      "regen": 48,
-      "menge": 0.4,
+      "regen": 80,
+      "menge": 0.2,
       "wind": 12,
-      "windAus": 176,
+      "windAus": 178,
       "uv": 1.1,
       "auf": "08:11",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-20",
-      "code": 61,
-      "max": 9,
-      "min": 6,
-      "regen": 80,
-      "menge": 6.7,
+      "code": 80,
+      "max": 8,
+      "min": 4,
+      "regen": 85,
+      "menge": 5.2,
       "wind": 9,
-      "windAus": 168,
-      "uv": 0.7,
+      "windAus": 175,
+      "uv": 0.9,
       "auf": "08:12",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-21",
-      "code": 61,
-      "max": 9,
-      "min": 5,
-      "regen": 6,
-      "menge": 0.5,
-      "wind": 8,
-      "windAus": 192,
-      "uv": 1.1,
+      "code": 45,
+      "max": 6,
+      "min": 2,
+      "regen": 5,
+      "menge": 0,
+      "wind": 5,
+      "windAus": 193,
+      "uv": 1,
       "auf": "08:12",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-22",
-      "code": 2,
+      "code": 45,
       "max": 6,
-      "min": 2,
-      "regen": 8,
+      "min": 1,
+      "regen": 5,
       "menge": 0,
-      "wind": 7,
-      "windAus": 155,
-      "uv": 0.3,
+      "wind": 5,
+      "windAus": 183,
+      "uv": 0.7,
       "auf": "08:13",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-23",
-      "code": 3,
-      "max": 4,
-      "min": 2,
-      "regen": 9,
+      "code": 45,
+      "max": 5,
+      "min": 1,
+      "regen": 8,
       "menge": 0,
-      "wind": 3,
-      "windAus": 239,
-      "uv": 1,
+      "wind": 4,
+      "windAus": 240,
+      "uv": 0.9,
       "auf": "08:13",
       "unter": "16:05"
      },
@@ -787,159 +776,172 @@
       "code": 3,
       "max": 6,
       "min": 2,
-      "regen": 19,
+      "regen": 13,
       "menge": 0,
       "wind": 9,
-      "windAus": 218,
-      "uv": 0.8,
+      "windAus": 219,
+      "uv": 1,
+      "auf": "08:14",
+      "unter": "16:06"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 3,
+      "max": 6,
+      "min": 3,
+      "regen": 14,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 237,
+      "uv": 0.4,
       "auf": "08:14",
       "unter": "16:06"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 20
-     },
-     {
-      "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 20
-     },
-     {
       "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 30
+      "grad": 4,
+      "code": 2,
+      "regen": 50
      },
      {
       "zeit": "08:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 30
+      "regen": 20
      },
      {
       "zeit": "09:00",
       "grad": 5,
       "code": 3,
-      "regen": 30
+      "regen": 28
      },
      {
       "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 25
+      "grad": 5,
+      "code": 61,
+      "regen": 48
      },
      {
       "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 25
+      "grad": 6,
+      "code": 61,
+      "regen": 43
      },
      {
       "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
+      "grad": 6,
       "code": 3,
       "regen": 13
      },
      {
-      "zeit": "15:00",
-      "grad": 9,
+      "zeit": "13:00",
+      "grad": 7,
       "code": 3,
-      "regen": 18
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "15:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 35
      },
      {
       "zeit": "16:00",
       "grad": 8,
       "code": 61,
-      "regen": 33
+      "regen": 80
      },
      {
       "zeit": "17:00",
       "grad": 8,
       "code": 61,
-      "regen": 48
+      "regen": 80
      },
      {
       "zeit": "18:00",
       "grad": 8,
       "code": 3,
-      "regen": 8
+      "regen": 18
      },
      {
       "zeit": "19:00",
       "grad": 7,
       "code": 3,
-      "regen": 8
+      "regen": 5
      },
      {
       "zeit": "20:00",
       "grad": 7,
       "code": 3,
-      "regen": 10
+      "regen": 3
      },
      {
       "zeit": "21:00",
       "grad": 7,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "04:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "05:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "06:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 75
      }
     ]
    },
@@ -950,278 +952,278 @@
     "teil": "Westen",
     "jetzt": {
      "grad": 8,
-     "code": 0,
-     "gefuehlt": 5,
-     "wind": 15,
-     "windAus": 143,
-     "feuchte": 81,
-     "druck": 991,
+     "code": 3,
+     "gefuehlt": 4,
+     "wind": 18,
+     "windAus": 146,
+     "feuchte": 83,
+     "druck": 986,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 61,
-     "max": 10,
-     "min": 7,
-     "regen": 88,
-     "menge": 2.6,
-     "wind": 18,
-     "windAus": 138,
-     "uv": 0.9,
-     "auf": "08:30",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-19",
      "code": 55,
      "max": 9,
      "min": 7,
      "regen": 100,
-     "menge": 3.2,
-     "wind": 24,
-     "windAus": 142,
-     "uv": 0.3,
+     "menge": 2.3,
+     "wind": 25,
+     "windAus": 143,
+     "uv": 0.2,
+     "auf": "08:31",
+     "unter": "16:27"
+    },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 3,
+     "max": 10,
+     "min": 7,
+     "regen": 22,
+     "menge": 0,
+     "wind": 15,
+     "windAus": 145,
+     "uv": 1.2,
      "auf": "08:31",
      "unter": "16:27"
     },
     "tage": [
-     {
-      "datum": "2026-12-18",
-      "code": 61,
-      "max": 10,
-      "min": 7,
-      "regen": 88,
-      "menge": 2.6,
-      "wind": 18,
-      "windAus": 138,
-      "uv": 0.9,
-      "auf": "08:30",
-      "unter": "16:26"
-     },
      {
       "datum": "2026-12-19",
       "code": 55,
       "max": 9,
       "min": 7,
       "regen": 100,
-      "menge": 3.2,
-      "wind": 24,
-      "windAus": 142,
-      "uv": 0.3,
+      "menge": 2.3,
+      "wind": 25,
+      "windAus": 143,
+      "uv": 0.2,
       "auf": "08:31",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-20",
-      "code": 51,
+      "code": 3,
       "max": 10,
       "min": 7,
-      "regen": 53,
-      "menge": 0.3,
-      "wind": 17,
-      "windAus": 134,
+      "regen": 22,
+      "menge": 0,
+      "wind": 15,
+      "windAus": 145,
       "uv": 1.2,
       "auf": "08:31",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-21",
-      "code": 51,
+      "code": 61,
       "max": 8,
-      "min": 5,
-      "regen": 64,
-      "menge": 0.5,
+      "min": 6,
+      "regen": 55,
+      "menge": 1.2,
       "wind": 10,
-      "windAus": 179,
-      "uv": 0.2,
+      "windAus": 191,
+      "uv": 0.5,
       "auf": "08:32",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-22",
       "code": 51,
-      "max": 6,
+      "max": 7,
       "min": 4,
-      "regen": 59,
-      "menge": 2.2,
-      "wind": 13,
-      "windAus": 181,
-      "uv": 0.6,
+      "regen": 64,
+      "menge": 1.7,
+      "wind": 16,
+      "windAus": 187,
+      "uv": 1,
       "auf": "08:33",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-23",
       "code": 51,
-      "max": 9,
-      "min": 3,
-      "regen": 25,
-      "menge": 0.3,
-      "wind": 14,
-      "windAus": 217,
-      "uv": 1.2,
+      "max": 10,
+      "min": 4,
+      "regen": 34,
+      "menge": 0.6,
+      "wind": 23,
+      "windAus": 222,
+      "uv": 1,
       "auf": "08:33",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-24",
       "code": 51,
-      "max": 10,
+      "max": 11,
       "min": 7,
-      "regen": 34,
-      "menge": 1.6,
+      "regen": 35,
+      "menge": 2.5,
       "wind": 23,
-      "windAus": 262,
-      "uv": 0.6,
+      "windAus": 275,
+      "uv": 1.1,
       "auf": "08:33",
       "unter": "16:29"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 51,
+      "max": 8,
+      "min": 4,
+      "regen": 18,
+      "menge": 0.8,
+      "wind": 15,
+      "windAus": 282,
+      "uv": 1.1,
+      "auf": "08:34",
+      "unter": "16:30"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 8,
-      "code": 0,
-      "regen": 2
-     },
-     {
-      "zeit": "23:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "00:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "01:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 1
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 1
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "07:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 2
      },
      {
       "zeit": "08:00",
       "grad": 8,
       "code": 3,
-      "regen": 24
+      "regen": 31
      },
      {
       "zeit": "09:00",
       "grad": 8,
       "code": 51,
-      "regen": 58
+      "regen": 71
      },
      {
       "zeit": "10:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 84
+      "grad": 8,
+      "code": 51,
+      "regen": 100
      },
      {
       "zeit": "11:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 97
-     },
-     {
-      "zeit": "12:00",
       "grad": 7,
       "code": 55,
       "regen": 100
      },
      {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 53,
+      "regen": 100
+     },
+     {
       "zeit": "13:00",
       "grad": 8,
-      "code": 51,
+      "code": 3,
       "regen": 100
      },
      {
       "zeit": "14:00",
       "grad": 8,
       "code": 3,
-      "regen": 83
+      "regen": 86
      },
      {
       "zeit": "15:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 57
+      "grad": 9,
+      "code": 2,
+      "regen": 66
      },
      {
       "zeit": "16:00",
       "grad": 9,
       "code": 3,
-      "regen": 37
+      "regen": 51
      },
      {
       "zeit": "17:00",
       "grad": 9,
       "code": 3,
-      "regen": 28
+      "regen": 46
      },
      {
       "zeit": "18:00",
       "grad": 9,
       "code": 3,
-      "regen": 24
+      "regen": 46
      },
      {
       "zeit": "19:00",
       "grad": 9,
       "code": 3,
-      "regen": 22
+      "regen": 43
      },
      {
       "zeit": "20:00",
       "grad": 9,
-      "code": 51,
-      "regen": 23
+      "code": 3,
+      "regen": 35
      },
      {
       "zeit": "21:00",
       "grad": 9,
-      "code": 51,
-      "regen": 27
+      "code": 0,
+      "regen": 25
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 0,
+      "regen": 16
+     },
+     {
+      "zeit": "23:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 9
+     },
+     {
+      "zeit": "00:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 2
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 0,
+      "regen": 4
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 0,
+      "regen": 4
+     },
+     {
+      "zeit": "06:00",
+      "grad": 7,
+      "code": 0,
+      "regen": 3
      }
     ]
    },
@@ -1231,78 +1233,65 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 4,
+     "grad": 5,
      "code": 3,
      "gefuehlt": 2,
-     "wind": 2,
-     "windAus": 169,
-     "feuchte": 92,
-     "druck": 990,
+     "wind": 9,
+     "windAus": 128,
+     "feuchte": 84,
+     "druck": 985,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 3,
-     "max": 8,
-     "min": 3,
-     "regen": 38,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 93,
-     "uv": 0.9,
-     "auf": "08:19",
-     "unter": "16:23"
-    },
-    "morgen": {
      "datum": "2026-12-19",
-     "code": 61,
+     "code": 80,
      "max": 10,
      "min": 3,
      "regen": 100,
-     "menge": 1.9,
+     "menge": 3.1,
      "wind": 14,
-     "windAus": 170,
-     "uv": 0.3,
+     "windAus": 167,
+     "uv": 0.2,
+     "auf": "08:20",
+     "unter": "16:24"
+    },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 80,
+     "max": 10,
+     "min": 5,
+     "regen": 30,
+     "menge": 1.3,
+     "wind": 6,
+     "windAus": 74,
+     "uv": 1.1,
      "auf": "08:20",
      "unter": "16:24"
     },
     "tage": [
      {
-      "datum": "2026-12-18",
-      "code": 3,
-      "max": 8,
-      "min": 3,
-      "regen": 38,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 93,
-      "uv": 0.9,
-      "auf": "08:19",
-      "unter": "16:23"
-     },
-     {
       "datum": "2026-12-19",
-      "code": 61,
+      "code": 80,
       "max": 10,
       "min": 3,
       "regen": 100,
-      "menge": 1.9,
+      "menge": 3.1,
       "wind": 14,
-      "windAus": 170,
-      "uv": 0.3,
+      "windAus": 167,
+      "uv": 0.2,
       "auf": "08:20",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-20",
       "code": 80,
-      "max": 9,
+      "max": 10,
       "min": 5,
-      "regen": 25,
-      "menge": 0.3,
-      "wind": 5,
-      "windAus": 91,
+      "regen": 30,
+      "menge": 1.3,
+      "wind": 6,
+      "windAus": 74,
       "uv": 1.1,
       "auf": "08:20",
       "unter": "16:24"
@@ -1311,12 +1300,12 @@
       "datum": "2026-12-21",
       "code": 61,
       "max": 8,
-      "min": 5,
-      "regen": 38,
-      "menge": 1.4,
-      "wind": 11,
-      "windAus": 214,
-      "uv": 0.3,
+      "min": 6,
+      "regen": 35,
+      "menge": 0.5,
+      "wind": 7,
+      "windAus": 204,
+      "uv": 0.6,
       "auf": "08:21",
       "unter": "16:25"
      },
@@ -1324,11 +1313,11 @@
       "datum": "2026-12-22",
       "code": 61,
       "max": 7,
-      "min": 5,
-      "regen": 44,
-      "menge": 1.5,
-      "wind": 5,
-      "windAus": 167,
+      "min": 4,
+      "regen": 35,
+      "menge": 0.9,
+      "wind": 6,
+      "windAus": 156,
       "uv": 1.3,
       "auf": "08:22",
       "unter": "16:25"
@@ -1337,12 +1326,12 @@
       "datum": "2026-12-23",
       "code": 61,
       "max": 6,
-      "min": 3,
-      "regen": 4,
-      "menge": 0.3,
-      "wind": 4,
-      "windAus": 230,
-      "uv": 1.2,
+      "min": 4,
+      "regen": 10,
+      "menge": 0.6,
+      "wind": 6,
+      "windAus": 219,
+      "uv": 0.2,
       "auf": "08:22",
       "unter": "16:26"
      },
@@ -1354,94 +1343,53 @@
       "regen": 10,
       "menge": 0,
       "wind": 7,
-      "windAus": 209,
-      "uv": 1.1,
+      "windAus": 206,
+      "uv": 1.2,
       "auf": "08:22",
       "unter": "16:26"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 45,
+      "max": 3,
+      "min": 1,
+      "regen": 5,
+      "menge": 0,
+      "wind": 6,
+      "windAus": 224,
+      "uv": 0.8,
+      "auf": "08:23",
+      "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 4,
+      "zeit": "07:00",
+      "grad": 5,
       "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 2,
       "regen": 3
      },
      {
-      "zeit": "06:00",
-      "grad": 3,
+      "zeit": "08:00",
+      "grad": 6,
       "code": 3,
       "regen": 10
      },
      {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "08:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 13
-     },
-     {
       "zeit": "09:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
-      "regen": 28
+      "regen": 78
      },
      {
       "zeit": "10:00",
-      "grad": 6,
+      "grad": 7,
       "code": 61,
-      "regen": 80
+      "regen": 100
      },
      {
       "zeit": "11:00",
-      "grad": 7,
+      "grad": 8,
       "code": 61,
       "regen": 100
      },
@@ -1455,53 +1403,107 @@
       "zeit": "13:00",
       "grad": 8,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "14:00",
       "grad": 8,
       "code": 61,
-      "regen": 93
+      "regen": 88
      },
      {
       "zeit": "15:00",
       "grad": 9,
-      "code": 61,
-      "regen": 68
+      "code": 3,
+      "regen": 35
      },
      {
       "zeit": "16:00",
       "grad": 9,
       "code": 3,
-      "regen": 20
+      "regen": 8
      },
      {
       "zeit": "17:00",
       "grad": 9,
       "code": 3,
-      "regen": 10
+      "regen": 5
      },
      {
       "zeit": "18:00",
       "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 10,
       "code": 3,
-      "regen": 0
+      "regen": 3
      },
      {
       "zeit": "20:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
+      "grad": 10,
+      "code": 80,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
       "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "04:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "06:00",
+      "grad": 5,
       "code": 3,
       "regen": 0
      }
@@ -1516,76 +1518,63 @@
      "grad": 6,
      "code": 3,
      "gefuehlt": 3,
-     "wind": 5,
-     "windAus": 201,
-     "feuchte": 82,
-     "druck": 974,
+     "wind": 6,
+     "windAus": 180,
+     "feuchte": 71,
+     "druck": 970,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 3,
-     "max": 8,
-     "min": 5,
-     "regen": 30,
-     "menge": 0,
-     "wind": 5,
-     "windAus": 190,
-     "uv": 1,
-     "auf": "08:11",
-     "unter": "16:27"
-    },
-    "morgen": {
      "datum": "2026-12-19",
      "code": 61,
      "max": 9,
-     "min": 4,
-     "regen": 88,
-     "menge": 3.1,
-     "wind": 17,
+     "min": 3,
+     "regen": 98,
+     "menge": 3.5,
+     "wind": 16,
      "windAus": 186,
-     "uv": 0.9,
+     "uv": 0.6,
+     "auf": "08:12",
+     "unter": "16:28"
+    },
+    "morgen": {
+     "datum": "2026-12-20",
+     "code": 61,
+     "max": 11,
+     "min": 7,
+     "regen": 45,
+     "menge": 0.7,
+     "wind": 12,
+     "windAus": 187,
+     "uv": 1,
      "auf": "08:12",
      "unter": "16:28"
     },
     "tage": [
      {
-      "datum": "2026-12-18",
-      "code": 3,
-      "max": 8,
-      "min": 5,
-      "regen": 30,
-      "menge": 0,
-      "wind": 5,
-      "windAus": 190,
-      "uv": 1,
-      "auf": "08:11",
-      "unter": "16:27"
-     },
-     {
       "datum": "2026-12-19",
       "code": 61,
       "max": 9,
-      "min": 4,
-      "regen": 88,
-      "menge": 3.1,
-      "wind": 17,
+      "min": 3,
+      "regen": 98,
+      "menge": 3.5,
+      "wind": 16,
       "windAus": 186,
-      "uv": 0.9,
+      "uv": 0.6,
       "auf": "08:12",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-20",
-      "code": 3,
-      "max": 12,
+      "code": 61,
+      "max": 11,
       "min": 7,
-      "regen": 33,
-      "menge": 0,
+      "regen": 45,
+      "menge": 0.7,
       "wind": 12,
-      "windAus": 182,
-      "uv": 0.9,
+      "windAus": 187,
+      "uv": 1,
       "auf": "08:12",
       "unter": "16:28"
      },
@@ -1593,38 +1582,38 @@
       "datum": "2026-12-21",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 38,
-      "menge": 0.2,
-      "wind": 10,
-      "windAus": 221,
-      "uv": 0.3,
+      "min": 5,
+      "regen": 45,
+      "menge": 1.3,
+      "wind": 9,
+      "windAus": 204,
+      "uv": 1,
       "auf": "08:13",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-22",
       "code": 61,
-      "max": 7,
-      "min": 3,
-      "regen": 59,
-      "menge": 2.1,
+      "max": 6,
+      "min": 2,
+      "regen": 39,
+      "menge": 0.9,
       "wind": 6,
-      "windAus": 182,
-      "uv": 1.1,
+      "windAus": 186,
+      "uv": 0.9,
       "auf": "08:14",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-23",
-      "code": 51,
+      "code": 3,
       "max": 6,
       "min": 3,
-      "regen": 14,
-      "menge": 0.3,
-      "wind": 3,
-      "windAus": 280,
-      "uv": 0.2,
+      "regen": 20,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 258,
+      "uv": 0.1,
       "auf": "08:14",
       "unter": "16:30"
      },
@@ -1633,75 +1622,34 @@
       "code": 45,
       "max": 6,
       "min": 0,
-      "regen": 15,
+      "regen": 10,
       "menge": 0,
       "wind": 4,
-      "windAus": 221,
-      "uv": 1.2,
+      "windAus": 222,
+      "uv": 1.3,
       "auf": "08:14",
       "unter": "16:30"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 45,
+      "max": 3,
+      "min": -1,
+      "regen": 5,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 200,
+      "uv": 1.2,
+      "auf": "08:15",
+      "unter": "16:31"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "07:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 3
+      "grad": 6,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "08:00",
@@ -1711,39 +1659,39 @@
      },
      {
       "zeit": "09:00",
-      "grad": 6,
+      "grad": 7,
       "code": 61,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "10:00",
       "grad": 7,
       "code": 61,
-      "regen": 38
+      "regen": 63
      },
      {
       "zeit": "11:00",
-      "grad": 7,
+      "grad": 8,
       "code": 61,
-      "regen": 65
+      "regen": 95
      },
      {
       "zeit": "12:00",
       "grad": 8,
       "code": 61,
-      "regen": 88
+      "regen": 98
      },
      {
       "zeit": "13:00",
       "grad": 8,
       "code": 61,
-      "regen": 73
+      "regen": 88
      },
      {
       "zeit": "14:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 50
+      "grad": 9,
+      "code": 3,
+      "regen": 53
      },
      {
       "zeit": "15:00",
@@ -1754,13 +1702,13 @@
      {
       "zeit": "16:00",
       "grad": 9,
-      "code": 3,
+      "code": 61,
       "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 9,
-      "code": 3,
+      "code": 61,
       "regen": 0
      },
      {
@@ -1772,20 +1720,74 @@
      {
       "zeit": "19:00",
       "grad": 9,
-      "code": 61,
-      "regen": 3
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "20:00",
       "grad": 9,
-      "code": 3,
-      "regen": 15
+      "code": 61,
+      "regen": 10
      },
      {
       "zeit": "21:00",
       "grad": 9,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "22:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
       "code": 3,
-      "regen": 28
+      "regen": 43
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 40
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 33
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "06:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 23
      }
     ]
    },
@@ -1795,92 +1797,79 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 1,
-     "code": 45,
-     "gefuehlt": -1,
-     "wind": 1,
-     "windAus": 342,
-     "feuchte": 98,
-     "druck": 943,
+     "grad": 0,
+     "code": 2,
+     "gefuehlt": -3,
+     "wind": 2,
+     "windAus": 117,
+     "feuchte": 92,
+     "druck": 940,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-18",
-     "code": 45,
-     "max": 3,
-     "min": 1,
-     "regen": 10,
-     "menge": 0,
-     "wind": 9,
-     "windAus": 97,
-     "uv": 0.9,
+     "datum": "2026-12-19",
+     "code": 61,
+     "max": 4,
+     "min": -1,
+     "regen": 15,
+     "menge": 0.1,
+     "wind": 5,
+     "windAus": 116,
+     "uv": 1.3,
      "auf": "07:59",
      "unter": "16:21"
     },
     "morgen": {
-     "datum": "2026-12-19",
-     "code": 61,
+     "datum": "2026-12-20",
+     "code": 80,
      "max": 6,
      "min": 1,
-     "regen": 8,
-     "menge": 0.1,
-     "wind": 6,
-     "windAus": 156,
-     "uv": 1.4,
-     "auf": "07:59",
+     "regen": 45,
+     "menge": 0.5,
+     "wind": 7,
+     "windAus": 229,
+     "uv": 0.9,
+     "auf": "08:00",
      "unter": "16:21"
     },
     "tage": [
      {
-      "datum": "2026-12-18",
-      "code": 45,
-      "max": 3,
-      "min": 1,
-      "regen": 10,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 97,
-      "uv": 0.9,
-      "auf": "07:59",
-      "unter": "16:21"
-     },
-     {
       "datum": "2026-12-19",
       "code": 61,
-      "max": 6,
-      "min": 1,
-      "regen": 8,
+      "max": 4,
+      "min": -1,
+      "regen": 15,
       "menge": 0.1,
-      "wind": 6,
-      "windAus": 156,
-      "uv": 1.4,
+      "wind": 5,
+      "windAus": 116,
+      "uv": 1.3,
       "auf": "07:59",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-20",
       "code": 80,
-      "max": 8,
-      "min": 3,
-      "regen": 51,
-      "menge": 3.5,
-      "wind": 8,
-      "windAus": 159,
-      "uv": 1.3,
+      "max": 6,
+      "min": 1,
+      "regen": 45,
+      "menge": 0.5,
+      "wind": 7,
+      "windAus": 229,
+      "uv": 0.9,
       "auf": "08:00",
       "unter": "16:21"
      },
      {
       "datum": "2026-12-21",
-      "code": 80,
-      "max": 7,
+      "code": 61,
+      "max": 6,
       "min": 1,
-      "regen": 50,
-      "menge": 2.1,
-      "wind": 12,
-      "windAus": 241,
-      "uv": 0.3,
+      "regen": 28,
+      "menge": 3.3,
+      "wind": 10,
+      "windAus": 233,
+      "uv": 0.2,
       "auf": "08:01",
       "unter": "16:22"
      },
@@ -1889,24 +1878,24 @@
       "code": 45,
       "max": 4,
       "min": 0,
-      "regen": 18,
+      "regen": 13,
       "menge": 0,
-      "wind": 5,
-      "windAus": 100,
+      "wind": 6,
+      "windAus": 139,
       "uv": 1.4,
       "auf": "08:01",
       "unter": "16:22"
      },
      {
       "datum": "2026-12-23",
-      "code": 45,
+      "code": 3,
       "max": 4,
       "min": 1,
-      "regen": 14,
+      "regen": 11,
       "menge": 0,
-      "wind": 3,
-      "windAus": 257,
-      "uv": 1,
+      "wind": 5,
+      "windAus": 254,
+      "uv": 1.1,
       "auf": "08:02",
       "unter": "16:23"
      },
@@ -1915,157 +1904,170 @@
       "code": 45,
       "max": 4,
       "min": 1,
-      "regen": 28,
+      "regen": 18,
       "menge": 0,
       "wind": 5,
-      "windAus": 6,
-      "uv": 1.2,
+      "windAus": 7,
+      "uv": 0.8,
+      "auf": "08:02",
+      "unter": "16:24"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 48,
+      "max": 1,
+      "min": -1,
+      "regen": 18,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 172,
+      "uv": 1.1,
       "auf": "08:02",
       "unter": "16:24"
      }
     ],
     "stunden": [
      {
-      "zeit": "22:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 1,
+      "zeit": "07:00",
+      "grad": 0,
       "code": 2,
       "regen": 0
      },
      {
-      "zeit": "06:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 5
-     },
-     {
       "zeit": "08:00",
-      "grad": 1,
-      "code": 3,
+      "grad": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 4,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "13:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 6,
-      "code": 61,
+      "grad": 4,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 6,
+      "grad": 4,
       "code": 61,
       "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 6,
+      "grad": 4,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "17:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 4,
+      "grad": 3,
       "code": 2,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 4,
+      "grad": 2,
       "code": 2,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 3,
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 10
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 15
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 10
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 8
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
       "code": 2,
       "regen": 5
      }
@@ -2073,14 +2075,14 @@
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 3 und 10 Grad.",
-   "Die Vorhersage für morgen, Samstag, im ganzen Land: leichter Regen.",
-   "Die Temperaturen erreichen dann 6 bis 10 Grad.",
-   "Am wärmsten wird es in Frankfurt mit 10 Grad.",
+   "Heute liegen die Höchstwerte zwischen 4 und 10 Grad.",
+   "Die Vorhersage für morgen, Sonntag, im ganzen Land: Regenschauer.",
+   "Die Temperaturen erreichen dann 6 bis 11 Grad.",
+   "Am wärmsten wird es in Stuttgart mit 11 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Samstag",
+   "tag": "Sonntag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2088,20 +2090,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 0.5
+       "grad": 7,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 1.3
+       "grad": 7,
+       "regen": 1.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 0.2
+       "grad": 7,
+       "regen": 0
       }
      ]
     },
@@ -2111,20 +2113,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 0.8
+       "grad": 7,
+       "regen": 7.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 0
+       "regen": 2.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 0.2
+       "grad": 5,
+       "regen": 4.3
       }
      ]
     },
@@ -2134,20 +2136,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 0.4
+       "grad": 8,
+       "regen": 5.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 0
+       "grad": 8,
+       "regen": 0.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 0.3
+       "grad": 7,
+       "regen": 2.4
       }
      ]
     },
@@ -2158,19 +2160,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 3.2
+       "regen": 0.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 11,
-       "regen": 1.5
+       "grad": 10,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 3.8
+       "grad": 10,
+       "regen": 0.2
       }
      ]
     },
@@ -2181,19 +2183,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 1.9
+       "regen": 1.3
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 3.2
+       "grad": 8,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 2.7
+       "regen": 0.7
       }
      ]
     },
@@ -2203,20 +2205,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 3.1
+       "grad": 11,
+       "regen": 0.7
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 3.8
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 2.3
+       "grad": 9,
+       "regen": 3.9
       }
      ]
     },
@@ -2227,19 +2229,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 0.2
+       "regen": 0.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 7,
-       "regen": 0
+       "grad": 6,
+       "regen": 2.3
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 0.2
+       "regen": 2
       }
      ]
     }
@@ -2256,7 +2258,7 @@
     ]
    },
    "saetze": [
-    "Für Köln gehen die Modelle am weitesten auseinander: zwischen 9 und 11 Grad.",
+    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 5 und 7 Grad.",
     "Und in Hamburg erwartet GFS Regen, ICON und ECMWF dagegen nicht."
    ],
    "dienste": [
@@ -2265,21 +2267,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 3 und 10 Grad. Die Vorhersage für morgen, ",
-   "d": "5841304e57.mp3",
-   "l": 17.16,
-   "s": [
-    0.25,
-    3.53,
-    8.08,
-    11.23,
-    14.37
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2491,7 +2479,7 @@
     "l": 12.02,
     "s": [
      0.25,
-     4.0,
+     4,
      7.11
     ],
     "g": "m",
@@ -2520,101 +2508,774 @@
  },
  "nachrichten": [
   {
-   "id": "us-kongress-ueberstimmt-trump-veto-epstein",
-   "rubrik": "Welt",
-   "zeit": "2026-12-18T09:11:42.000Z",
-   "titel": "US-Kongress überstimmt Veto von Präsident Trump zu Epstein-Akten",
-   "vorspann": "Der US-Kongress hat ein Veto von Präsident Donald Trump gegen ein Gesetz zur Offenlegung von Akten im Fall Jeffrey Epstein zurückgewiesen. Das Repräsentantenhaus und der Senat erreichten die dafür notwendige Zweidrittelmehrheit, womit das Gesetz in Kraft tritt.",
+   "id": "handball-em-finale-deutschland",
+   "rubrik": "Sport",
+   "zeit": "2026-12-19T05:48:38.000Z",
+   "titel": "Deutsche Handballerinnen erreichen EM-Finale nach Sieg gegen Ungarn",
+   "vorspann": "Die deutschen Handballerinnen haben das Halbfinale der Europameisterschaft gegen Ungarn gewonnen. Damit stehen sie erstmals seit 32 Jahren wieder im Endspiel des Turniers.",
    "eil": false,
    "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
    },
    "zusammenfassung": [
-    "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das zweite Epstein-Transparenzgesetz mit breiter überparteilicher Mehrheit überstimmt.",
-    "Im Repräsentantenhaus votierten die Abgeordneten mit 415 zu 5 Stimmen, im Senat mit 98 zu 1 Stimme gegen den Einspruch des Präsidenten.",
-    "Das neue Gesetz verpflichtet das Justizministerium, Akten im Fall Jeffrey Epstein bereitzustellen, und gibt Opfern sowie Behörden Klagerechte.",
-    "US-Justizminister Todd Blanche kündigte rechtliche Schritte an, um einzelne Klauseln des Gesetzes vor Gericht anzufechten."
+    "Die deutschen Handballerinnen stehen nach einem 29:25-Sieg gegen Ungarn im EM-Finale.",
+    "Es ist die erste Endspielteilnahme bei einer Europameisterschaft seit dem Jahr 1994.",
+    "Beste Werferin der Partie war Viola Leuchter mit acht Toren.",
+    "Im Finale am Sonntag trifft Deutschland auf Frankreich, das gegen Norwegen gewann."
    ],
    "einig": [
     [
-     "Das Repräsentantenhaus hat das Veto mit 415 zu 5 Stimmen überstimmt.",
+     "Deutschland gewinnt das Halbfinale gegen Ungarn mit 29:25.",
      [
       "Tagesschau/ARD",
-      "ZDFheute"
+      "Süddeutsche Zeitung"
      ]
     ],
     [
-     "Der Senat hat das Veto mit 98 zu 1 Stimmen überstimmt.",
+     "Deutschland steht erstmals seit 1994 im EM-Finale.",
      [
       "Tagesschau/ARD",
-      "ZDFheute"
+      "Deutschlandfunk",
+      "Süddeutsche Zeitung"
      ]
     ],
     [
-     "Trump begründete sein Veto unter anderem damit, das Gesetz sei verfassungswidrig.",
+     "Im Finale spielt Deutschland gegen Frankreich.",
      [
       "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Das Gesetz erleichtert Opfern und Generalstaatsanwälten die Klage gegen das Justizministerium auf Herausgabe von Akten.",
-     [
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Epstein wurde 2008 verurteilt und starb 2019 in einer New Yorker Zelle, was offiziell als Suizid eingestuft wurde.",
-     [
-      "ZDFheute",
-      "Spiegel"
+      "Deutschlandfunk",
+      "Süddeutsche Zeitung"
      ]
     ]
    ],
    "unklar": [
-    "Todesursache von Epstein: Offiziell Suizid; laut ZDFheute äußert ein Forensiker der Universität Maastricht Zweifel und hält eine Tötung für denkbar."
+    "Ob Deutschland im Finale tatsächlich gewinnt, ist noch unklar."
+   ],
+   "positionen": [
+    [
+     "Markus Gaugisch (Bundestrainer)",
+     "Die Mannschaft will im Finale nicht die zweite Silbermedaille, sondern das erste Gold gewinnen.",
+     "Tagesschau/ARD, Süddeutsche Zeitung"
+    ],
+    [
+     "Sarah Wachter (Torhüterin)",
+     "Das Erreichen des Finales ist ein besonderer Moment und die Mannschaft ist nach Ansicht der Spielerin vermutlich nicht mehr zu stoppen.",
+     "Tagesschau/ARD, Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Stimmen von Spielerinnen oder Verantwortlichen der ungarischen oder französischen Nationalmannschaft.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "18.12.26, 19:45",
+     "fokus": "Spielbericht und Live-Informationen",
+     "text": "Die Tagesschau/ARD liefert einen ausführlichen Spielbericht mit Zwischenständen, Fernsehübertragungszeiten und Spielerinnen-Zitaten.",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 3,
+      "woerter": 534,
+      "satzlaenge": 15,
+      "langeWoerter": 29
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "19.12.26, 06:48",
+     "fokus": "Kompakte Kurzmeldung",
+     "text": "Der Deutschlandfunk fasst das Hauptergebnis des Halbfinals und den Finalgegner kurz zusammen.",
+     "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "18.12.26, 19:26",
+     "fokus": "Hintergrund und Turnierhistorie",
+     "text": "Die Süddeutsche Zeitung beschreibt den Austragungsort in Kattowitz und ordnet das Turnier in die historische Bilanz seit 1994 ein.",
+     "url": "https://www.sueddeutsche.de/sport/handball-em-deutschland-finale-ungarn-li.3598716",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 2,
+      "woerter": 468,
+      "satzlaenge": 13,
+      "langeWoerter": 30
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Ausführlichkeit",
+     "Während Tagesschau/ARD und Süddeutsche Zeitung das Spiel detailliert beschreiben, bringt der Deutschlandfunk nur eine kurze Meldung über den Finaleinzug."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Die deutschen Handballerinnen unter Bundestrainer Markus Gaugisch",
+    "was": "Einzug in das Finale der Handball-Europameisterschaft",
+    "wann": "2026-12-18",
+    "wo": "Kattowitz, Polen",
+    "wie": "Durch einen 29:25-Sieg im Halbfinale gegen Ungarn",
+    "warum": "Sportlicher Erfolg im Turnierverlauf laut den Berichten",
+    "quellenlage": "Tagesschau/ARD, Deutschlandfunk und Süddeutsche Zeitung"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das Halbfinalspiel",
+     "absaetze": [
+      "Die deutschen Handballerinnen haben das Endspiel der Europameisterschaft erreicht. Im Halbfinale in Kattowitz setzte sich die Auswahl gegen Ungarn durch. Das Spiel endete mit 29:25 für die deutsche Mannschaft. Zur Halbzeit hatte das Ergebnis 16:13 gelautet.",
+      "Für die Mannschaft ist dies der achte Sieg im achten Turnierspiel bei dieser Europameisterschaft. Nach Angaben der Tagesschau/ARD und der Süddeutschen Zeitung war es die erste EM-Finalteilnahme seit dem Jahr 1994. Damit ist auch die erste Medaille bei einer Europameisterschaft seit 32 Jahren sicher.",
+      "Beste Werferin der Partie war Viola Leuchter, die insgesamt acht Tore erzielte. Die Süddeutsche Zeitung und die Tagesschau/ARD berichten, dass sie zudem als Spielerin des Spiels ausgezeichnet wurde. Durch den Einzug in das Finale sicherte sich das Team laut Tagesschau/ARD eine Prämie in Höhe von 430.000 Euro."
+     ]
+    },
+    {
+     "ueberschrift": "Spielverlauf im Detail",
+     "absaetze": [
+      "Das Team erwischte laut den Berichten einen guten Start in die Begegnung und führte nach sieben Minuten mit 6:2. Die ungarische Mannschaft ging in der Anfangsphase lediglich beim Stand von 1:0 einmal in Führung. Die deutsche Abwehr zeigte sich in der Anfangsphase stabil und ließ den gegnerischen Rückraum selten zum Abschluss kommen.",
+      "In der Mitte der ersten Halbzeit folgte ein Bruch im deutschen Spiel. Die ungarische Torfrau Blanka Bíró steigerte ihre Leistung, und Ungarn glich nach einem 4:0-Lauf zum 10:10 aus. Bundestrainer Markus Gaugisch nahm daraufhin eine Auszeit und wechselte Alina Grijseels ein, wodurch die deutsche Mannschaft wieder die Kontrolle übernahm.",
+      "Zu Beginn der zweiten Halbzeit agierte das deutsche Team nach Angaben der Tagesschau/ARD konzentriert, während die Ungarinnen vermehrt technische Fehler zeigten. In der 36. Minute schraubte Deutschland den Vorsprung auf 20:14. Trotz einer zwischenzeitlichen Unterzahl und leichten Angriffsschwächen geriet der Sieg nicht mehr in Gefahr."
+     ]
+    },
+    {
+     "ueberschrift": "Vorgeschichte und Turnierkontext",
+     "absaetze": [
+      "Die deutschen Handballerinnen standen im Dezember 2025 bereits in einem WM-Finale. Damals unterlagen sie Norwegen in Rotterdam mit 20:23 und gewannen die Silbermedaille. Dies war laut der Süddeutschen Zeitung die erste deutsche Weltmeisterschaftsmedaille seit 2007.",
+      "Bei Europameisterschaften verlor Deutschland das erste Finale im Jahr 1994 in Berlin mit 23:27 gegen Dänemark. In den Jahren 1996, 2006 und 2008 belegte die Auswahl jeweils den vierten Platz und verpasste Medaillenränge. Die ungarische Mannschaft war als Überraschungsteam in das diesjährige Halbfinale eingezogen.",
+      "Im Spiel um den fünften Platz besiegte Dänemark die Niederlande mit 29:28. Ungarn spielt am Sonntag gegen Norwegen um die Bronzemedaille. Das Endspiel findet am Sonntag statt."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Europameisterschaft im Handball ist ein internationales Turnier, bei dem Nationalmannschaften gegeneinander antreten, um den Kontinentalmeister zu ermitteln. Die Hauptrunde ist eine Zwischenphase des Turniers, in der die besten Mannschaften aus den Vorrundengruppen gegeneinander spielen, um die Halbfinalteilnehmer zu bestimmen.",
+      "Ein Halbfinale ist das vorletzte Spiel eines Turniers, bei dem die verbleibenden vier Mannschaften um den Einzug in das Endspiel spielen. Die Verlierer des Halbfinals spielen das Spiel um den dritten Platz, während die Gewinner im Finale den Turniersieger ausspielen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen und Ausblick",
+     "absaetze": [
+      "Bundestrainer Markus Gaugisch äußerte sich erfreut über den Erfolg und betonte laut Tagesschau/ARD und Süddeutscher Zeitung, dass die Mannschaft nicht das zweite Silber, sondern das erste Gold gewinnen wolle. Gaugisch sagte zudem laut Tagesschau/ARD, das Team werde alles dafür tun.",
+      "Die Torhüterin Sarah Wachter sprach laut Tagesschau/ARD von einem besonderen Moment und äußerte die Ansicht, dass das Team nicht mehr zu stoppen sei. Gegenüber der Süddeutschen Zeitung bekräftigte Wachter ebenfalls den Wunsch nach der Goldmedaille.",
+      "Im Finale trifft die deutsche Auswahl auf Frankreich. Die französische Mannschaft setzte sich im Halbfinale nach Verlängerung mit 33:32 gegen den Titelverteidiger Norwegen durch. In der Hauptrunde der aktuellen Europameisterschaft hatte Deutschland das Duell gegen Frankreich bereits mit 23:22 gewonnen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1994",
+     "Deutschland verliert das erste EM-Finale gegen Dänemark."
+    ],
+    [
+     "14. Dezember 2025",
+     "Deutschland verliert das WM-Finale gegen Norwegen und gewinnt Silber."
+    ],
+    [
+     "Vergangene Woche",
+     "Deutschland gewinnt das Hauptrundenspiel der EM gegen Frankreich mit 23:22."
+    ],
+    [
+     "18. Dezember 2026",
+     "Deutschland gewinnt das Halbfinale gegen Ungarn mit 29:25."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Markus Gaugisch handball coach",
+     "bildunterschrift": "Bundestrainer Markus Gaugisch leitet das sportliche Training der Nationalmannschaft."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Spodek arena Katowice",
+     "bildunterschrift": "Die Sportarena Spodek in Kattowitz war der Austragungsort des Halbfinals."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "German Handball Association",
+     "bildunterschrift": "Der Deutsche Handballbund organisiert den Spielbetrieb der Nationalmannschaften."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Handball trophy",
+     "bildunterschrift": "Eine Trophäe, wie sie bei internationalen Handballturnieren vergeben wird."
+    }
+   ],
+   "ort": {
+    "name": "Kattowitz, Polen"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Das Zitat von Sarah Wachter wurde von dem wertenden Begriff Gänsehaut-Moment in einen neutraleren Ausdruck geändert."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Europameisterschaft",
+      "Ein sportlicher Wettbewerb, bei dem die besten Nationalmannschaften eines Kontinents gegeneinander antreten."
+     ],
+     [
+      "Halbfinale",
+      "Das vorletzte Spiel in einem Turnier, bei dem die verbotenen oder verbleibenden vier Teams um den Einzug ins Endspiel spielen."
+     ]
+    ],
+    "fragen": [
+     "Welche Bedeutung hat der Finaleinzug für die Geschichte der deutschen Handball-Nationalmannschaft?",
+     "Welche Rolle spielen Trainer und Spielerinnen bei den Reaktionen auf den Sieg?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie endete das Halbfinale zwischen Deutschland und Ungarn?",
+      "optionen": [
+       "29:25",
+       "33:32",
+       "23:22"
+      ],
+      "richtig": 0,
+      "erklaerung": "Deutschland gewann das Halbfinale mit 29:25 gegen Ungarn."
+     },
+     {
+      "frage": "Wann stand Deutschland zuletzt im EM-Finale?",
+      "optionen": [
+       "2008",
+       "1994",
+       "2025"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut den Berichten stand Deutschland erstmals seit 1994 wieder im EM-Endspiel."
+     },
+     {
+      "frage": "Wer ist der Gegner im EM-Finale?",
+      "optionen": [
+       "Norwegen",
+       "Dänemark",
+       "Frankreich"
+      ],
+      "richtig": 2,
+      "erklaerung": "Im Finale trifft Deutschland am Sonntag auf Frankreich."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die deutschen Handballerinnen stehen im Finale der Europameisterschaft.",
+    "absaetze": [
+     "Im Halbfinale spielte die Mannschaft gegen Ungarn.",
+     "Das Spiel endete mit 29:25 für Deutschland.",
+     "Zum ersten Mal seit 32 Jahren steht das Team damit wieder im Endspiel.",
+     "Im Finale am Sonntag spielt Deutschland gegen Frankreich."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Deutschlands Handballerinnen gewinnen das Halbfinale gegen Ungarn.",
+     "Das Team zieht damit erstmals seit 32 Jahren in das EM-Finale ein.",
+     "Im Endspiel am Sonntag trifft die deutsche Auswahl auf Frankreich."
+    ],
+    "lang": [
+     "Die deutschen Handballerinnen haben das Finale der Europameisterschaft erreicht.",
+     "Das Halbfinale gegen Ungarn endete am Freitagabend mit 29:25 für Deutschland.",
+     "Austragungsort der Partie war die Arena in Kattowitz in Polen.",
+     "Beste Werferin der deutschen Mannschaft war Viola Leuchter mit acht Toren.",
+     "Bundestrainer Markus Gaugisch sagte, das Team wolle nun die Goldmedaille gewinnen.",
+     "Auch Torhüterin Sarah Wachter äußerte den Wunsch nach dem Titel.",
+     "Im Finale trifft Deutschland am Sonntag auf Frankreich, das gegen Norwegen gewann.",
+     "In der Hauptrunde hatte Deutschland das Duell gegen die französische Auswahl bereits gewonnen.",
+     "Das Turnier in Polen entscheidet über den Titel des Europameisters im Frauenhandball.",
+     "Ob sich das deutsche Team im Finale durchsetzt, entscheidet sich am Sonntag."
+    ],
+    "einfach": [
+     "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft.",
+     "Im Halbfinale gewannen sie gegen Ungarn mit 29:25.",
+     "Das bedeutet den ersten Finaleinzug seit 32 Jahren.",
+     "Im Endspiel spielen sie am Sonntag gegen Frankreich.",
+     "Das Ziel der Mannschaft ist nun der Gewinn der Goldmedaille."
+    ]
+   },
+   "kurz": [
+    "Deutschlands Handballerinnen gewinnen das Halbfinale gegen Ungarn mit 29:25.",
+    "Das Team steht erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.",
+    "Im Finale am Sonntag trifft die deutsche Auswahl auf Frankreich."
+   ],
+   "fakten": [
+    [
+     "Halbfinalergebnis",
+     "29 zu 25"
+    ],
+    [
+     "Datum des Halbfinals",
+     "18. Dezember 2026"
+    ],
+    [
+     "Prämie für Finaleinzug",
+     "430.000 Euro"
+    ],
+    [
+     "Tore von Viola Leuchter",
+     "8"
+    ]
+   ],
+   "dossier": {
+    "slug": "handball-em-2026",
+    "titel": "Handball-Europameisterschaft der Frauen"
+   },
+   "bildInfo": {
+    "titel": "2025-08-23 Handball Super Cup der Frauen 2025 STP 5030-2.jpg",
+    "beschreibung": "Handball Super Cup der Frauen 2025: Lotta Heider (Thüringer HC, 7)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg/1280px-2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg",
+    "urheber": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artikel": "Lotta Heider",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Markus Gaugisch handball coach",
+    "bildunterschrift": "Eine Handballspielerin bei einem Spiel.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "2025-08-23 Handball Super Cup der Frauen 2025 STP 5030-2.jpg",
+     "beschreibung": "Handball Super Cup der Frauen 2025: Lotta Heider (Thüringer HC, 7)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg/1280px-2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2025-08-23_Handball_Super_Cup_der_Frauen_2025_STP_5030-2.jpg",
+     "urheber": "Steffen Prößdorf",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Lotta Heider",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Markus Gaugisch handball coach",
+     "bildunterschrift": "Eine Handballspielerin bei einem Spiel.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Kattowitz, Polen",
+    "lat": 50.214,
+    "lon": 19.006
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "ice-unfall-brandenburg",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-19T03:31:37.000Z",
+   "titel": "Zusammenstoß zwischen ICE und Auto in Brandenburg fordert zwei Todesopfer",
+   "vorspann": "Bei einem Unfall an einem Bahnübergang in Brandenburg sind zwei Menschen gestorben. Der ICE-Zug entgleiste, die Strecke bleibt bis auf Weiteres gesperrt.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Ein ICE-Zug ist in Brandenburg an einem Bahnübergang mit einem Auto zusammengestoßen. Dabei starben die beiden Insassen des Autos.",
+    "Im Zug befanden sich rund 120 Passagiere, von denen laut Bundespolizei niemand verletzt wurde. Das Triebfahrzeug des ICE entgleiste bei dem Aufprall.",
+    "Die wichtige Bahnstrecke zwischen Potsdam und Werder wurde für den Zugverkehr gesperrt. Es handelt sich um eine wichtige Umleitungsstrecke wegen einer Generalsanierung.",
+    "Ob die Schranke des Bahnübergangs geschlossen war, ist noch unklar und wird von den Ermittlern geprüft."
+   ],
+   "einig": [
+    [
+     "Zwei Menschen starben beim Zusammenstoß eines ICE mit einem Auto.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Der Unfall ereignete sich gegen Mitternacht an einem Bahnübergang zwischen Potsdam und Werder in Brandenburg.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Im ICE wurden keine der rund 120 Insassen verletzt, aber das Triebfahrzeug entgleiste.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "FAZ"
+     ]
+    ],
+    [
+     "Die Unfallstelle befindet sich auf einer wichtigen Umleitungsroute wegen der Generalsanierung zwischen Berlin und Hannover.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "FAZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob die Schranke des Bahnübergangs zum Zeitpunkt des Unfalles geschlossen war (laut Bundespolizei und Berichten noch zu klären).",
+    "Wie lange die wichtige Bahnstrecke gesperrt bleiben muss (laut Bahnsprecher wegen unklarem Schadensbild offen).",
+    "Alter und Geschlecht der getöteten Insassen des Autos (laut Polizei zunächst unbekannt)."
+   ],
+   "positionen": [
+    [
+     "Sprecher der Bundespolizei",
+     "Niemand im Zug wurde verletzt; zahlreiche Rettungskräfte waren vor Ort; Ermittlungen laufen.",
+     "Tagesschau/ARD, Spiegel, FAZ"
+    ],
+    [
+     "Bahnsprecher",
+     "Der Unfall passierte auf einer wichtigen Umleitungsachse; die Dauer der Sperrung ist unklar; ob ein Schwerlastkran nötig ist, ist offen.",
+     "Tagesschau/ARD, Spiegel, FAZ"
+    ]
+   ],
+   "fehlend": "Statements von Angehörigen, Politikern oder dem Auto-Hersteller sowie Augenzeugenberichte kommen in den Texten nicht vor.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "19.12.26, 04:31",
+     "fokus": "Auswirkungen für Pendler",
+     "text": "Die Tagesschau betont die massiven Folgen für den innerdeutschen Bahnverkehr und Pendler. Zudem wird die Bedeutung als Umleitungsstrecke ausführlich beleuchtet.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 1,
+      "woerter": 267,
+      "satzlaenge": 14,
+      "langeWoerter": 34
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "19.12.26, 02:55",
+     "fokus": "Unfallhistorie und Reisezeit",
+     "text": "Der Spiegel hebt hervor, dass die Sperrung in die vorweihnachtliche Reisezeit fällt. Zudem wird ein früherer ICE-Unfall aus dem Jahr 2025 erwähnt.",
+     "url": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 1,
+      "woerter": 269,
+      "satzlaenge": 15,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "19.12.26, 03:57",
+     "fokus": "Polizeimeldungen und Zusammenfassung",
+     "text": "Die FAZ fasst die polizeilichen Abläufe und die Streckensperrung sachlich zusammen. Dabei werden die Bestätigungen von Bundespolizei und Lagezentrum zitiert.",
+     "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/zwei-tote-bei-ice-unfall-in-brandenburg-accg-201790912.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 8,
+      "minuten": 1,
+      "woerter": 281,
+      "satzlaenge": 13,
+      "langeWoerter": 31
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Zusätzliche Themen",
+     "Die FAZ erwähnt am Ende in anderen Absätzen unzusammenhängende Themen wie Hausärzte und ein Gerichtsurteil, die im Text nichts mit dem Unfall zu tun haben."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Ein ICE-Zug und die Insassen eines Autos",
+    "was": "Ein tödlicher Zusammenstoß an einem Bahnübergang",
+    "wann": "gegen Mitternacht",
+    "wo": "Zwischen Potsdam und Werder in Brandenburg",
+    "wie": "Ein Auto wurde von dem herannahenden ICE erfasst",
+    "warum": "Unklar, laut Bundespolizei müssen die Ermittler die Schrankenstellung klären",
+    "quellenlage": "Bundespolizei, Lagezentrum der Brandenburger Polizei, Bahnsprecher"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das Unfallgeschehen in Brandenburg",
+     "absaetze": [
+      "Bei einem Zusammenstoß zwischen einem ICE und einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Der Unfall ereignete sich nach Angaben der beteiligten Medien gegen Mitternacht. Das Auto wurde von dem Zug kurz vor der Potsdamer Stadtgrenze erfasst. Die beiden getöteten Menschen saßen in dem betroffenen Wagen. Laut den Berichten handelt es sich um eine wichtige Ost-West-Achse des innerdeutschen Gleisverkehrs.",
+      "Der betroffene ICE sechsundfünfzig war aus Bonn kommend in Richtung Berlin-Ostbahnhof unterwegs. Der Unfallort befand sich auf dem Streckenabschnitt zwischen Potsdam und Werder. Durch die Wucht des Aufpralls wurde das Autowrack komplett zerstört. Die Polizei und Medienberichte betonen, dass dem Autowrack die enorme Wucht des Zusammenpralls deutlich anzusehen war. Zum Alter und Geschlecht der getöteten Fahrzeuginsassen konnte die Polizei zunächst keine Angaben machen.",
+      "Im Zug befanden sich nach übereinstimmenden Angaben der Berichte rund einhundertzwanzig Insassen. Das Triebfahrzeug des ICE entgleiste durch den heftigen Aufprall an dem Bahnübergang. Nach Angaben der Bundespolizei wurde im Inneren des Zuges jedoch keiner der Passagiere verletzt. Zahlreiche Rettungskräfte befanden sich laut Bundespolizei im nächtlichen Einsatz vor Ort. Die Unfallaufnahme der zuständigen Behörden lief noch am frühen Morgen."
+     ]
+    },
+    {
+     "ueberschrift": "Auswirkungen auf den Bahnverkehr",
+     "absaetze": [
+      "Die betroffene Bahnstrecke wurde nach dem Unglück bis auf Weiteres gesperrt. Laut der Tagesschau und der FAZ hat die Sperrung massive Auswirkungen für Pendler. Der Spiegel weist darauf hin, dass die Sperrung in die vorweihnachtliche Reisezeit fällt. Nach Angaben eines Bahnsprechers handelt es sich bei dem Unfallort um eine Umleitungsroute. Diese Route dient derzeit als Ausweichstrecke für die wegen einer Generalsanierung gesperrten Verbindung zwischen Hannover und Berlin.",
+      "Zwar existieren laut Angaben des Bahnsprechers noch weitere Alternativrouten für den Bahnverkehr. Diese alternativen Routen würden jedoch deutlich längere Fahrtzeiten für die Reisenden bedeuten. Konkrete Prognosen zu den Fahrplänen oder der Dauer der Sperrung wollte der Bahnsprecher zum jetzigen Zeitpunkt nicht abgeben. Das genaue Ausmaß der Schäden an dem entgleisten Zug und den Gleisanlagen ist derzeit noch unklar. Daher konnte das Bahnunternehmen noch keine verlässliche Prognose zur Wiederinbetriebnahme der Strecke nennen.",
+      "Auch die technischen Bergungsarbeiten gestalten sich aufwendig und dauern an. Laut Angaben des Bahnsprechers war zunächst offen, ob ein schwerer Kran benötigt wird. Ein solcher Schwerlastkran könnte erforderlich sein, um den entgleisten ICE wieder auf die Gleise zu heben. Ob der beschädigte Zug nach der Bergung überhaupt noch rollfähig ist, blieb am Morgen ebenfalls unklar. Die zuständigen Stellen arbeiten an der Aufklärung der genauen Unfallursache."
+     ]
+    },
+    {
+     "ueberschrift": "Ermittlungen und offene Fragen",
+     "absaetze": [
+      "Die Bundespolizei und das Lagezentrum der Brandenburger Polizei haben die Ermittlungen zu dem Unfall aufgenommen. Eine zentrale Frage der Ermittler betrifft die technische Sicherung des Bahnübergangs zum Zeitpunkt des Unglücks. Ob die Schranke des Bahnübergangs zum Unfallzeitpunkt geschlossen war, müssen die Beamten noch klären. Dies bestätigten die beteiligten Berichte übereinstimmend unter Berufung auf die Polizei. Die genauen Umstände des Aufeinandertreffens von Zug und Auto sind Gegenstand der laufenden Untersuchungen.",
+      "Zusätzliche Informationen zu den Hintergründen wurden von den Behörden in den ersten Nachtstunden nicht genannt. Die Identität der beiden getöteten Insassen des Autos war am frühen Morgen noch nicht öffentlich bekannt. Der Sprecher der Bundespolizei verwies darauf, dass die Ermittlungen in der Nacht in vollem Gange waren. Auch das Lagezentrum der Brandenburger Polizei bestätigte den Einsatz und die ersten gesicherten Fakten. Die Berichte stützen sich auf diese offiziellen Angaben von Polizei und Bahn.",
+      "Der Spiegel merkt in einem Rückblick an, dass es in der Region in der Vergangenheit bereits ähnliche schwere Unfälle gab. So kollidierte Anfang zweitausendfünfundzwanzig ein ICE nahe Hamburg mit einem Sattelschlepper. Bei jenem Vorfall gab es damals zwei Dutzend Verletzte und einen Toten. Der Zug entging damals nach Angaben des Magazins nur knapp einer noch größeren Katastrophe. Ein direkter technischer Zusammenhang zu dem aktuellen Unfall in Brandenburg besteht laut den Berichten jedoch nicht."
+     ]
+    }
+   ],
+   "zeitleiste": [],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Es wird kein Bild gezeigt, da es sich um ein Unglück mit getöteten Personen handelt."
+    }
+   ],
+   "ort": {
+    "name": "Brandenburg, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Das Datum in wfragen wurde von einem konkreten Tag auf 'gegen Mitternacht' korrigiert, da die Berichte kein genaues Kalenderdatum nennen.",
+    "Im Artikel wurden Jahreszahlen und Namen als Wörter ausgeschrieben und ungesicherte Details bei der Kriminalpolizei angepasst."
+   ],
+   "wortwarnung": [
+    "heftigen",
+    "massive"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "ICE",
+      "Eine Abkürzung für Intercity-Express. Das ist ein schneller Personenzug der Deutschen Bahn."
+     ],
+     [
+      "Entgleisen",
+      "Wenn ein Zug mit den Rädern von den Schienen abkommt."
+     ],
+     [
+      "Umleitungsroute",
+      "Eine Ausweichstrecke, die genutzt wird, wenn der normale Weg gesperrt ist."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen offizielle Behörden wie die Bundespolizei bei der Berichterstattung über solche Unglücke?",
+     "Warum ist die Sperrung einer wichtigen Bahnstrecke im Bahnverkehr besonders folgenreich?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer kam bei dem Unfall ums Leben?",
+      "optionen": [
+       "Zwei Menschen im Auto",
+       "Zwei Passagiere im ICE",
+       "Der Lokführer des Zuges"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut übereinstimmender Berichte starben die beiden Insassen des Autos."
+     },
+     {
+      "frage": "Was passierte mit dem ICE-Zug?",
+      "optionen": [
+       "Er fing Feuer",
+       "Das Triebfahrzeug entgleiste",
+       "Er fuhr ungehindert weiter"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Berichte bestätigen übereinstimmend, dass das Triebfahrzeug des ICE entgleiste."
+     },
+     {
+      "frage": "Warum ist die betroffene Bahnstrecke zurzeit besonders wichtig?",
+      "optionen": [
+       "Sie ist die einzige Strecke in Deutschland",
+       "Es handelt sich um eine Umleitungsroute wegen einer Generalsanierung",
+       "Sie führt direkt ins Ausland"
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Quellen erklären übereinstimmend, dass es sich um eine Umleitungsroute wegen einer Generalsanierung handelt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Bei einem Unfall an einem Bahnübergang in Brandenburg sind zwei Menschen gestorben.",
+    "absaetze": [
+     "Ein Schnellzug fuhr gegen Mitternacht in ein Auto.",
+     "Das Auto wurde dabei völlig zerstört.",
+     "Die beiden Menschen in dem Wagen starben.",
+     "Im Zug sahen etwa einhundertzwanzig Menschen aus, aber niemand wurde verletzt.",
+     "Die wichtige Bahnstrecke bleibt erst einmal gesperrt."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Ein ICE ist in Brandenburg mit einem Auto zusammengestoßen.",
+     "Zwei Menschen im Auto starben bei dem Unfall.",
+     "Die wichtige Bahnstrecke ist vorerst gesperrt."
+    ],
+    "lang": [
+     "Bei einem Zusammenstoß zwischen einem Schnellzug und einem Auto in Brandenburg sind zwei Menschen gestorben.",
+     "Der Unfall passierte gegen Mitternacht an einem Bahnübergang zwischen Potsdam und Werder.",
+     "Das Auto wurde von dem Intercity-Express erfasst.",
+     "In dem Zug saßen rund einhundertzwanzig Menschen.",
+     "Nach Angaben der Bundespolizei wurde im Zug niemand verletzt.",
+     "Das Triebfahrzeug des Zuges entgleiste bei dem Aufprall.",
+     "Nach Angaben eines Bahnsprechers liegt die Unfallstelle auf einer wichtigen Umleitungsstrecke für den Bahnverkehr.",
+     "Die Strecke ist wegen der Reparaturen bis auf Weiteres gesperrt.",
+     "Die Bundespolizei ermittelt, ob die Schranke des Bahnübergangs geschlossen war."
+    ],
+    "einfach": [
+     "Ein Schnellzug stieß in Brandenburg mit einem Auto zusammen.",
+     "Zwei Menschen starben in dem Auto.",
+     "Im Zug wurde niemand verletzt.",
+     "Die wichtige Bahnstrecke ist jetzt gesperrt.",
+     "Die Polizei untersucht den Unfall."
+    ]
+   },
+   "kurz": [
+    "Ein ICE ist in Brandenburg mit einem Auto zusammengestoßen.",
+    "Zwei Menschen im Auto starben, im Zug wurde niemand verletzt.",
+    "Die wichtige Bahnstrecke ist bis auf Weiteres gesperrt.",
+    "Die Polizei prüft noch, ob die Schranke geschlossen war."
+   ],
+   "fakten": [
+    [
+     "Insassen im ICE",
+     "rund einhundertzwanzig"
+    ],
+    [
+     "Getötete Personen",
+     "zwei"
+    ]
+   ],
+   "dossier": {
+    "slug": "zugunfall-brandenburg-2026",
+    "titel": "Zugunfall in Brandenburg"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Brandenburg, Deutschland",
+    "lat": 52.846,
+    "lon": 13.246
+   },
+   "version": 5
+  },
+  {
+   "id": "us-kongress-ueberstimmt-trump-veto-epstein",
+   "rubrik": "Welt",
+   "zeit": "2026-12-18T22:11:00.000Z",
+   "aktualisiert": "aktualisiert um 07:07 Uhr",
+   "titel": "US-Kongress überstimmt Veto von Präsident Trump zum Epstein-Transparenzgesetz",
+   "vorspann": "Beide Kammern des US-Kongresses haben das Veto von Präsident Donald Trump gegen ein Gesetz zur Offenlegung von Akten im Fall Jeffrey Epstein deutlich überstimmt. Damit tritt das Gesetz in Kraft, während in der Politik über die Auswirkungen auf die Machtstellung des Präsidenten diskutiert wird.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Epstein-Gesetz mit massiven Mehrheiten überstimmt.",
+    "Das Repräsentantenhaus und der Senat brachten das Gesetz damit in Kraft, um die Freigabe von Justizakten zu ermöglichen.",
+    "Zahlreiche Abgeordnete beider Parteien übten Kritik am Veto des Präsidenten.",
+    "Politologen werten den Vorgang als Zeichen einer veränderten Machtstellung des Präsidenten und als Veränderung innerhalb der Partei."
+   ],
+   "einig": [
+    [
+     "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Epstein-Gesetz überstimmt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Das Gesetz soll die Aufarbeitung des Epstein-Skandals und den Zugang zu Akten ermöglichen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Warum Präsident Trump das Veto eingelegt hat, bleibt laut Tagesschau/ARD unklar.",
+    "Wie sich die Partei und die MAGA-Bewegung nach dieser Niederlage neu aufstellen werden, ist laut ZDFheute unklar."
    ],
    "positionen": [
     [
      "Donald Trump (US-Präsident)",
-     "Das Gesetz sei verfassungswidrig, schütze nicht die Transparenz, gefährde Opfer sowie Zeugen und alle rechtlich zulässigen Akten seien bereits freigegeben.",
-     "Tagesschau/ARD, ZDFheute, Spiegel"
+     "Das Gesetz sei verfassungswidrig und beruhe auf angeblichen Opfern.",
+     "Tagesschau/ARD"
     ],
     [
-     "Todd Blanche (US-Justizminister)",
-     "Einzelne Bestimmungen des Gesetzes seien nicht mit der Verfassung vereinbar und würden vor Gericht angefochten.",
-     "Spiegel"
+     "Jim McGovern (Demokratischer Abgeordneter)",
+     "Das Veto sei ein Schlag ins Gesicht der Überlebenden.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Tim Burchett (Republikanischer Abgeordneter)",
+     "Das Veto müsse sofort überstimmt werden.",
+     "Tagesschau/ARD"
     ],
     [
      "Thomas Massie (Republikanischer Abgeordneter)",
-     "Das Gesetz diene der Gerechtigkeit für Opfer, das Veto sei ein schwerer Fehler und schade der Partei.",
-     "Tagesschau/ARD, ZDFheute"
+     "Die Abstimmung sei ein Kampf des Guten gegen das Böse; Trump könnte in die Akten verwickelt sein.",
+     "Tagesschau/ARD"
     ],
     [
      "Teresa Leger Fernandez (Demokratische Abgeordnete)",
-     "Das Veto beleidige die Überlebenden; das Parlament sorge nun für Transparenz bei den Akten.",
+     "Das Veto sei eine Beleidigung für den Mut der Überlebenden.",
      "Tagesschau/ARD"
     ],
     [
      "Nancy Mace (Republikanische Abgeordnete)",
-     "Die Abgeordneten dürften Täter nicht schützen und müssten sich gegen das Veto stellen.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Jim McGovern (Demokratischer Abgeordneter)",
-     "Trumps Veto stelle eine Unterstützung von Tätern und einen Affront gegen Überlebende dar.",
+     "Es sei feige, Täter zu beschützen.",
      "Tagesschau/ARD"
     ],
     [
-     "Katie Britt (Republikanerin)",
-     "Die Opfer verdienen laut ihrer Aussage Transparenz und Rechenschaft.",
-     "Süddeutsche Zeitung"
+     "Jeff Rathke (Politologe)",
+     "Trumps Macht ebbe ab, die Republikaner versuchten teilweise ihr politisches Überleben zu sichern.",
+     "ZDFheute"
     ]
    ],
-   "fehlend": "Stellungnahmen des einzigen Senators, der für Trumps Veto stimmte, sowie der fünf Abgeordneten im Repräsentantenhaus, die Trumps Veto unterstützten.",
+   "fehlend": "Stellungnahmen des Justizministeriums zu den konkreten Auswirkungen der Gesetzeskraft.",
    "medien": [
     {
      "name": "Tagesschau/ARD",
@@ -2622,8 +3283,8 @@
      "art": "öffentlich-rechtlich",
      "stamm": true,
      "datum": "18.12.26, 05:00",
-     "fokus": "Parlamentarische Debatte und Zitate",
-     "text": "Stellt die Wortmeldungen aus beiden Parteien im Repräsentantenhaus heraus. Betont den Konflikt zwischen dem Präsidenten und Abgeordneten seiner Partei.",
+     "fokus": "Scharfe Reaktionen und Parlamentsdetails",
+     "text": "Berichtet über die genauen Stimmzahlen im Repräsentantenhaus und im Senat sowie über Aussagen von Abgeordneten beider Parteien.",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
      "video": false,
      "lesbar": {
@@ -2644,18 +3305,18 @@
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "17.12.26, 20:05",
-     "fokus": "Rechtliche Folgen und Vorgeschichte",
-     "text": "Erläutert die Klagerechte für Generalstaatsanwälte und fasst die juristische Chronologie des Falls Epstein zusammen.",
-     "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+     "datum": "18.12.26, 23:11",
+     "fokus": "Politologische Einordnung und Parteistrukturen",
+     "text": "Fokus liegt auf einem Interview mit einem Politologen zur Machtstellung von US-Präsident Donald Trump und den Folgen für die Partei.",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html",
      "video": false,
      "lesbar": {
       "stufe": "mittel",
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 4,
-      "woerter": 712,
-      "satzlaenge": 17,
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 562,
+      "satzlaenge": 18,
       "langeWoerter": 33
      },
      "traeger": "ZDF, Anstalt des öffentlichen Rechts",
@@ -2663,126 +3324,89 @@
      "publikumWert": 3.66
     },
     {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "18.12.26, 10:11",
-     "fokus": "Kurzmeldung zum Abstimmungsergebnis",
-     "text": "Beschränkt sich auf die Bekanntgabe des Abstimmungsergebnisses und der erzielten Zweidrittelmehrheit in beiden Kammern.",
-     "url": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
+     "name": "FAZ",
+     "typ": "Tageszeitung",
      "art": "privates Medium",
      "stamm": true,
-     "datum": "18.12.26, 10:10",
-     "fokus": "Rechtsschritte der US-Regierung",
-     "text": "Hebt die Klageankündigung von Justizminister Todd Blanche gegen Teile des Gesetzes hervor und analysiert die parteiinterne Abstimmung der Republikaner.",
-     "url": "https://www.spiegel.de/ausland/jeffrey-epstein-justizminister-todd-blanche-kuendigt-rechtliche-schritte-gegen-gesetz-an-a-1502ecd7-bc06-44c9-913f-c42f92b5e601#ref=rss",
-     "video": false,
+     "datum": "18.12.26, 09:47",
+     "fokus": "Wirtschafts- und Vermischtes-Nachrichten",
+     "text": "Erwähnt das Thema am Rande, während der Fokus auf Kritik an der Notenbank, Weltraumbier und Finnland liegt.",
+     "url": "https://www.faz.net/video/kongress-ueberstimmt-trump-201787965.html",
+     "video": true,
      "lesbar": {
       "stufe": "mittel",
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
       "klasse": 11,
       "minuten": 1,
-      "woerter": 233,
-      "satzlaenge": 16,
-      "langeWoerter": 39
+      "woerter": 88,
+      "satzlaenge": 22,
+      "langeWoerter": 36
      },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Süddeutsche Zeitung",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "17.12.26, 22:30",
-     "fokus": "Reaktionen aus dem Senat",
-     "text": "Zitiert Stimmen von Abgeordneten und betont die Forderung nach Rechenschaft und Transparenz für die Opfer.",
-     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-reaktionen-li.3593852",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
      "finanzierung": "Abos und Werbung",
      "publikumWert": null
     }
    ],
    "unterschiede": [
     [
-     "Detailtiefe der Rechtsfolgen",
-     "ZDFheute und Spiegel schildern konkrete Klagerechte für Bundesstaaten und Betroffene, während Tagesschau/ARD primär die Unterlagenherausgabe an Opfer betont."
-    ],
-    [
-     "Ankündigung von Gerichtsschritten",
-     "Der Spiegel berichtet als einzige Quelle über die Klageankündigung von Justizminister Todd Blanche."
-    ],
-    [
-     "Zweifel an Epsteins Suizid",
-     "Nur ZDFheute erwähnt die Einschätzung eines Forensikers der Universität Maastricht zur Todesursache Epsteins."
+     "Themenschwerpunkt",
+     "Tagesschau/ARD und ZDFheute widmen sich dem überstimmten Veto, während die FAZ das Thema nur kurz am Rande erwähnt."
     ]
    ],
    "wfragen": {
     "wer": "US-Kongress und US-Präsident Donald Trump",
-    "was": "Überstimmung des Präsidenten-Vetos gegen ein Transparenzgesetz",
+    "was": "Überstimmung eines präsidialen Vetos gegen ein Gesetz",
     "wann": "Dezember 2026",
     "wo": "Washington, D.C., USA",
-    "wie": "Mit Zweidrittelmehrheiten in Repräsentantenhaus und Senat",
-    "warum": "Kongress verlangt Akteneinsicht; Trump nennt Gesetz laut Berichten verfassungswidrig",
-    "quellenlage": "Parlamentsabstimmungen, Erklärungen von Abgeordneten und Regierungsmitgliedern"
+    "wie": "Mit deutlichen Mehrheiten in Repräsentantenhaus und Senat",
+    "warum": "Zur Aufarbeitung des Epstein-Skandals",
+    "quellenlage": "Berichte von Tagesschau/ARD, ZDFheute und FAZ"
    },
    "artikel": [
     {
      "ueberschrift": "Das ist passiert",
      "absaetze": [
-      "Das US-Repräsentantenhaus und der US-Senat haben das Veto von Präsident Donald Trump gegen ein Gesetz zur Aufarbeitung des Missbrauchsskandals um Jeffrey Epstein überstimmt. Im Repräsentantenhaus votierten die Abgeordneten mit 415 zu 5 Stimmen gegen die Entscheidung des Präsidenten. Kurze Zeit später stimmte auch der Senat ab und erreichte ein Ergebnis von 98 zu 1 Stimmen. Damit kam in beiden Kammern des Parlaments die von der US-Verfassung geforderte Zweidrittelmehrheit zustande. Das Gesetz tritt damit trotz des Einspruchs des Staatsoberhaupts in Kraft.",
-      "Donald Trump hatte zuvor sein Veto gegen den Gesetzentwurf eingelegt. Der Präsident begründete seinen Schritt damit, dass das Vorhaben verfassungswidrig sei und den Rechten von Zeugen und Betroffenen schaden könne. Zudem vertrat die Regierung den Standpunkt, dass bereits alle Dokumente freigegeben worden seien, deren Veröffentlichung rechtlich zulässig sei. Eine breite Mehrheit aus Abgeordneten der Demokraten sowie Trumps eigener Republikanischer Partei wies diese Argumentation jedoch zurück und stimmte parteiübergreifend für das Vorhaben.",
-      "Das Vorhaben verschärft ein bereits bestehendes Gesetz aus dem November 2025. Die Neuregelung zielt darauf ab, Opfern und Ermittlungsbehörden einen umfassenderen Zugang zu Akten zu verschaffen, die beim US-Justizministerium liegen. Nach Ansicht von Parlamentsmitgliedern hatte die Regierung bislang relevante Bestände zurückgehalten oder unkenntlich gemacht. Mit dem Beschluss ist Trump in seiner zweiten Amtszeit laut ZDFheute erstmals mit einem Veto am Parlament gescheitert."
+      "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das zweite Epstein-Transparenzgesetz in beiden Kammern überwunden. Im Repräsentantenhaus stimmten die Abgeordneten mit 415 zu fünf Stimmen für die Aufhebung des Einspruchs. Der Senat stimmte mit 98 zu einer Gegenstimme ebenfalls dafür. Damit ist das Gesetz in Kraft getreten. Laut den Berichten stellt dieser Vorgang eine Niederlage für den amtierenden US-Präsidenten im Kongress dar.",
+      "Das Gesetz sieht vor, dass Opfer des Sexualstraftäters Jeffrey Epstein das Recht erhalten, sämtliche Unterlagen des Justizministeriums zu ihrem Fall anzufordern. Diese Dokumente sollen vollständig und ungeschwärzt herausgegeben werden. Der Kongress war der Auffassung, dass die Regierung wesentliche Materialien zurückgehalten hat. Präsident Trump hatte sein Veto zuvor eingelegt und argumentiert, das Gesetz sei verfassungswidrig. Zudem äußerte er sich im Internet kritisch über angebliche Opfer.",
+      "Die Entscheidung im Repräsentantenhaus ging mit Aussagen von Abgeordneten beider Parteien einher. Der republikanische Abgeordnete Thomas Massie, der den Entwurf zusammen mit der Demokratin Teresa Leger Fernandez eingebracht hatte, sprach von einer Auseinandersetzung zwischen Gut und Böse. Die demokratische Abgeordnete Nancy Mace bezeichnete das Veto laut Tagesschau/ARD als feige. Auch der Republikaner Tim Burchett lehnte das Veto ab."
      ]
     },
     {
      "ueberschrift": "Die Einzelheiten",
      "absaetze": [
-      "Das Gesetz räumt Opfern des Sexualstraftäters Jeffrey Epstein das Recht ein, sämtliche Unterlagen zu ihrem konkreten Fall ungeschwärzt und vollständig vom US-Justizministerium einzufordern. Darüber hinaus erhalten die Generalstaatsanwälte der einzelnen US-Bundesstaaten sowie die Betroffenen die gesetzliche Handhabe, juristisch gegen das Bundesjustizministerium vorzugehen. Auf diesem Klageweg kann die Herausgabe von Unterlagen erzwungen werden, falls diese nach Ansicht der Kläger unberechtigt geschwärzt oder zurückgehalten werden. Auch Ermittler der Bundesstaaten erhalten das Recht, Dokumente einzusehen und für laufende Verfahren zu nutzen.",
-      "Der Gesetzentwurf war federführend von dem republikanischen Abgeordneten Thomas Massie und der demokratischen Abgeordneten Teresa Leger Fernandez eingebracht worden. Beide handelten nach eigenen Angaben auf Ersuchen von Opfern der Verbrechen. Im Repräsentantenhaus verweigerten laut einem Bericht des Spiegel 204 republikanische Abgeordnete dem Präsidenten die Gefolgschaft. Im Senat stimmte lediglich ein einziges Mitglied für die Position des Präsidenten, während 98 Senatorinnen und Senatoren für das Überstimmen des Vetos votierten.",
-      "Unmittelbar nach dem Votum kündigte die US-Regierung rechtlichen Widerstand an. Justizminister Todd Blanche erklärte am Donnerstag, dass er einzelne Klauseln des Gesetzes vor Gericht anfechten werde. Blanche argumentierte wie der Präsident, dass bestimmte Vorgaben der Neuregelung nicht mit der US-Verfassung vereinbar seien. Damit verlagert sich die Auseinandersetzung um die Akteneinsicht nun voraussichtlich auf die gerichtliche Ebene."
+      "Die Abstimmung im Repräsentantenhaus erfolgte nach einer Aussprache. Der Demokrat Jim McGovern kritisierte das Veto und warf dem Präsidenten laut Tagesschau/ARD vor, die Aufarbeitung zu behindern. Der Gesetzentwurf war zuvor von Thomas Massie und Teresa Leger Fernandez eingebracht worden. Teresa Leger Fernandez erklärte laut Tagesschau/ARD, das Veto sei eine Beleidigung für den Mut der Überlebenden gewesen.",
+      "Im Senat fiel das Ergebnis mit 98 zu einer Stimme deutlich aus. Laut Tagesschau/ARD ist ein Präsident im Kongress bisher nicht so deutlich gescheitert. Thomas Massie äußerte die Vermutung, dass der Präsident möglicherweise in die Vorgänge verwickelt sein könnte oder aus Furcht vor den Akten irrational gehandelt habe.",
+      "ZDFheute ordnet die Ereignisse durch den Politologen Jeff Rathke von der Johns-Hopkins-Universität ein. Rathke erklärt laut ZDFheute, dass die Macht des US-Präsidenten durch dieses Ereignis abebbe. Dennoch könne sich Trump in anderen gesellschaftspolitischen Fragen weiterhin auf die Unterstützung seiner Partei verlassen. Die Kritik aus den eigenen Reihen deute darauf hin, dass einige Republikaner versuchen, sich zur Sicherung ihres politischen Überlebens zu lösen."
      ]
     },
     {
      "ueberschrift": "Hintergrund",
      "absaetze": [
-      "Der Finanzinvestor Jeffrey Epstein hatte über Jahre hinweg Mädchen und junge Frauen sexuell missbraucht und ein Missbrauchsnetzwerk betrieben. Zu den Tatorten zählten unter anderem Liegenschaften in New York und im Bundesstaat Florida. Im Jahr 2008 schloss Epstein eine Einigung mit der Staatsanwaltschaft in Florida, woraufhin er sich schuldig bekannte und nach 13 Monaten Haft freikam. Dieser Ausgang wurde in der Öffentlichkeit und von Opfern als unzureichend kritisiert.",
-      "Im Jahr 2019 nahmen die US-Behörden Epstein erneut fest, nachdem neue Vorwürfe des sexuellen Missbrauchs von Minderjährigen erhoben worden waren. Etwa einen Monat nach seiner Festnahme wurde Epstein tot in seiner Gefängniszelle in New York aufgefunden. Die Gerichtsmedizin stellte einen Suizid fest, wobei laut ZDFheute ein Rechtsmediziner der Universität Maastricht später Zweifel am Autopsiebericht anmeldete. Zu einem weiteren Strafprozess gegen Epstein kam es aufgrund seines Todes nicht mehr.",
-      "Bereits im November 2025 hatte Präsident Trump nach öffentlichem und parlamentarischem Druck ein erstes Epstein-Transparenzgesetz unterzeichnet. Zwar veröffentlichte die US-Regierung daraufhin Dokumente, doch bemängelten Kritiker laut den Berichten, dass weiterhin Millionen Daten unter Verschluss gehalten würden. Vor seinem Eintritt in das Präsidentenamt war Trump in früheren Jahren mit Epstein bekannt gewesen, distanzierte sich jedoch 2019 von ihm und gab an, keine Kenntnis von dessen Vergehen gehabt zu haben."
+      "Der Epstein-Skandal betrifft den Sexualstraftäter Jeffrey Epstein und dessen Netzwerk. Laut ZDFheute gibt es kaum ein Thema von vergleichbarer Brisanz und Reichweite in der US-Gesellschaft. Die Aufarbeitung der Hintergründe steht im Zentrum der Aufmerksamkeit. Der Kongress bemüht sich um Transparenz, während die Regierung nach Ansicht von Abgeordneten bisher Akten zurückgehalten hat.",
+      "In den vergangenen zwei Jahren hatten sich die republikanischen Abgeordneten im Kongress nach Angaben der Tagesschau/ARD meist hinter den Präsidenten gestellt. Wenige Tage vor einem anstehenden Machtwechsel im Kongress kam es nun zu einer Abweichung von dieser Linie. Die MAGA-Bewegung innerhalb der Partei muss sich laut Analysen von Politologen nun damit befassen, wie sie sich ohne ihren bisherigen Anführer neu aufstellen will.",
+      "Die FAZ berichtet ergänzend, dass US-Präsident Donald Trump die Notenbank, die Federal Reserve, kritisiert hat. Er warf der Institution auf der Plattform Truth Social vor, die Wirtschaft ruinieren zu wollen. Zudem erwähnte die FAZ internationale Themen wie die Vorbereitungen für japanisches Weltraumbier auf der Internationalen Raumstation ISS und die Lebensumstände in Finnland."
      ]
     },
     {
      "ueberschrift": "Zum Verständnis",
      "absaetze": [
-      "Ein Veto bezeichnet das verfassungsmäßige Recht eines Staats- oder Regierungschefs, das Inkrafttreten eines vom Parlament beschlossenen Gesetzes zu verhindern. In den Vereinigten Staaten kann der Kongress diesen Einspruch jedoch zurückweisen. Dafür schreibt die US-Verfassung vor, dass sowohl das Repräsentantenhaus als auch der Senat den Beschluss mit einer Mehrheit von mindestens zwei Dritteln der Stimmen bestätigen müssen.",
-      "Das US-Parlament besteht aus zwei Kammern, die zusammen den Kongress bilden. Das Repräsentantenhaus vertritt die Bevölkerung nach der Einwohnerzahl der Bundesstaaten, während im Senat jeder Bundesstaat durch zwei Senatorinnen oder Senatoren vertreten ist. Das Justizministerium wiederum ist die oberste Bundesbehörde für Strafverfolgung und untersteht der vom Präsidenten geführten Exekutive."
+      "Das Vetorecht ist ein Instrument des US-Präsidenten, mit dem er Beschlüsse des Kongresses blockieren kann. Um ein solches Veto des Präsidenten zu überstimmen, ist im US-Kongress jeweils eine Mehrheit von zwei Dritteln der anwesenden Mitglieder in beiden Kammern notwendig. Gelingt diese Überstimmung, tritt das betreffende Gesetz auch ohne die Unterschrift des Präsidenten in Kraft.",
+      "Der US-Kongress setzt sich aus zwei Kammern zusammen: dem Repräsentantenhaus und dem Senat. Gesetzgebungsverfahren erfordern die Zustimmung beider Kammern. Das System der Gewaltenteilung sieht vor, dass der Kongress Gesetze beschließt und die Exekutive diese ausführt."
      ]
     },
     {
      "ueberschrift": "Reaktionen",
      "absaetze": [
-      "Die Reaktionen im US-Kongress fielen deutlich aus. Der republikanische Abgeordnete Thomas Massie nannte die Abstimmung laut Tagesschau/ARD eine Auseinandersetzung des Guten gegen das Böse zugunsten der Opfer und bezeichnete Trumps Veto laut ZDFheute als schädlich für die eigene Partei. Die demokratische Abgeordnete Teresa Leger Fernandez erklärte, das Veto sei eine Beleidigung für die Überlebenden gewesen; das Parlament sorge nun für Transparenz bei den Akten. Ihr demokratischer Kollege Jim McGovern kritisierte den Einspruch Trumps ebenfalls scharf und nannte das Veto einen Schlag ins Gesicht der Betroffenen.",
-      "Aus den Reihen der Republikaner äußerten sich weitere Abgeordnete zustimmend zur Überstimmung. Der republikanische Abgeordnete Tim Burchett kündigte an, gegen das Veto zu stimmen, da Tätern kein Entgegenkommen gezeigt werden dürfe. Die republikanische Abgeordnete Nancy Mace erklärte, man dürfe Täter von Verbrechen an Minderjährigen nicht schützen. Die Republikanerin Katie Britt betonte laut Süddeutscher Zeitung, die Opfer hätten Transparenz und Rechenschaft verdient."
+      "Der demokratische Abgeordnete Jim McGovern bezeichnete das Veto laut Tagesschau/ARD als einen Schlag ins Gesicht der Überlebenden. Der republikanische Abgeordnete Tim Burchett erklärte gegenüber der Tagesschau/ARD, er werde das Veto überstimmen.",
+      "Der republikanische Abgeordnete Thomas Massie nannte die Abstimmung laut Tagesschau/ARD einen Kampf des Guten gegen das Böse und warf die Frage auf, ob Trump in die Taten verwickelt sei. Die demokratische Abgeordnete Teresa Leger Fernandez bewertete das Veto laut Tagesschau/ARD als Beleidigung für die Überlebenden. Die republikanische Abgeordnete Nancy Mace bezeichnete es als feige.",
+      "Der Politologe Jeff Rathke erklärte laut ZDFheute, dass die Macht des Präsidenten abebbe und die Kritik von Republikanern ein Versuch zur Rettung des eigenen politischen Überlebens sei. ZDF-Korrespondent Sauer erklärte laut ZDFheute, dass der US-Präsident nun nichts mehr gegen die Freigabe der Akten unternehmen könne."
      ]
     },
     {
      "ueberschrift": "Wie geht es weiter?",
      "absaetze": [
-      "Mit dem Abschluss der Abstimmungen im Senat und im Repräsentantenhaus tritt das zweite Epstein-Transparenzgesetz in Kraft. Für die Betroffenen und die Generalstaatsanwälte der Bundesstaaten eröffnet dies die Möglichkeit, die vollständige und ungeschwärzte Freigabe der behördlichen Unterlagen einzufordern oder vor Gericht einzuklagen. Die Opferangehörigen erhoffen sich davon neue Ermittlungsansätze auf Bundesstaatsebene.",
-      "Zugleich steht dem Gesetz eine juristische Prüfung bevor, da Justizminister Todd Blanche Klagen gegen bestimmte Bestimmungen der Neuregelung angekündigt hat. Zudem verändert sich die politische Zusammensetzung im US-Kongress: Im Januar beginnt eine neue Legislaturperiode, in der laut ZDFheute die Demokratische Partei die Mehrheit im Parlament übernehmen wird."
+      "Nach der Überstimmung des Vetos in beiden Kammern des Kongresses ist das zweite Epstein-Transparenzgesetz in Kraft getreten. Opfer können nun Unterlagen des Justizministeriums zu ihren Fällen anfordern.",
+      "Laut der Einschätzung des Politologen Jeff Rathke bei ZDFheute wird der US-Präsident auch künftig versuchen, seine exekutive Macht zu nutzen und den Kongress zu umgehen. Die politische Bewegung hinter dem Präsidenten steht vor internen Debatten über ihre künftige Ausrichtung."
      ]
     }
    ],
@@ -2810,13 +3434,40 @@
     [
      "Januar 2027",
      "Beginn der neuen Legislaturperiode im US-Kongress"
+    ],
+    [
+     "Vor dem Dezember 2026",
+     "Zwei Jahre lang folgten Republikaner dem Präsidenten meist im Kongress."
+    ],
+    [
+     "Dezember 2026",
+     "Präsident Trump legt sein Veto gegen das zweite Epstein-Transparenzgesetz ein."
+    ],
+    [
+     "Dezember 2026",
+     "Repräsentantenhaus und Senat überstimmen das Veto mit 415 zu fünf beziehungsweise 98 zu einer Stimme."
     ]
    ],
    "bilder": [
     {
-     "art": "keins",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "Kein Bild gemäß Richtlinie bei Berichten über Verbrechen gegen Kinder und Missbrauchsopfer."
+     "art": "person",
+     "suchbegriff": "Donald Trump official portrait",
+     "bildunterschrift": "US-Präsident Donald Trump, dessen Veto gegen das Epstein-Gesetz vom Kongress überwunden wurde."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United States Capitol building Washington DC",
+     "bildunterschrift": "Das US-Kapitol in Washington, in dem Repräsentantenhaus und Senat über das Veto abstimmten."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Jeff Rathke",
+     "bildunterschrift": "Der Politikwissenschaftler Jeff Rathke, der die politischen Folgen der Niederlage analysierte."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "US Senate chamber desk",
+     "bildunterschrift": "Ein Blick in den US-Senat, der das Veto mit großer Mehrheit überstimmte."
     }
    ],
    "ort": {
@@ -2824,303 +3475,484 @@
    },
    "geprueft": true,
    "korrekturen": [
-    "Das Datum '18. Dezember 2026' unter 'wfragen' wurde entfernt, da der 18. Dezember in den Quellen nicht erwähnt wird.",
-    "Die Amtsbezeichnung von Katie Britt wurde von 'Republikanische Senatorin' auf 'Republikanerin' korrigiert, da die Süddeutsche Zeitung sie nur als Republikanerin bezeichnet.",
-    "Zitate und Aussagen im Abschnitt 'Reaktionen' wurden strikt als Aussagen belegt und auf die Quellen Tagesschau/ARD und ZDFheute verwiesen."
+    "Wertende und nicht belegte Zitate oder Ausdrücke in den Aussagen und im Fließtext neutraler gefasst.",
+    "Unbelegte Details aus dem Entwurf entfernt."
    ],
-   "wortwarnung": [],
+   "wortwarnung": [
+    "Skandal",
+    "massiven"
+   ],
    "lernen": {
     "begriffe": [
      [
       "Veto",
-      "Ein verfassungsrechtlicher Einspruch eines Staatsoberhaupts, mit dem ein beschlossenes Gesetz gestoppt werden soll."
+      "Das Recht eines Präsidenten, einen Beschluss des Parlaments zu blockieren."
      ],
      [
-      "Zweidrittelmehrheit",
-      "Eine Abstimmungsmehrheit, bei der mindestens zwei von drei abgegebenen Stimmen für einen Vorschlag stimmen müssen."
+      "Repräsentantenhaus",
+      "Eine der beiden Kammern des US-Kongresses, die als Volksvertretung dient."
      ],
      [
-      "Generalstaatsanwalt",
-      "Die oberste juristische Person für Strafverfolgung und rechtliche Angelegenheiten in einem Staat oder Bundesstaat."
+      "Senat",
+      "Die zweite Kammern des US-Kongresses, in der die US-Bundesstaaten vertreten sind."
      ]
     ],
     "fragen": [
-     "Warum ist das Überstimmen eines Vetos in einem parlamentarischen System ein bedeutender Vorgang?",
-     "Welche unterschiedlichen Argumente führten Befürworter und Gegner des Gesetzes an?",
-     "Aus welchen Gründen könnten Berichte über Gerichts- und Parlamentsentscheidungen sprachlich besonders sachlich gehalten sein?"
+     "Welche Rolle spielt die Zusammenarbeit über Parteigrenzen hinweg bei der Gesetzgebung in den USA?",
+     "Wie bewerten verschiedene Politiker die Entscheidung des Präsidenten und warum gehen ihre Meinungen auseinander?"
     ],
     "quiz": [
      {
-      "frage": "Mit welchem Ergebnis stimmte das US-Repräsentantenhaus gegen Trumps Veto?",
+      "frage": "Wie viele Gegenstimmen gab es bei der Abstimmung im Repräsentantenhaus gegen das Veto?",
       "optionen": [
-       "Mit 415 zu 5 Stimmen.",
-       "Mit 98 zu 1 Stimmen.",
-       "Mit 204 zu 5 Stimmen."
+       "Fünf Gegenstimmen",
+       "Fünfzig Gegenstimmen",
+       "Es gab keine Gegenstimmen"
       ],
       "richtig": 0,
-      "erklaerung": "Laut Tagesschau/ARD und ZDFheute überstimmte das Repräsentantenhaus das Veto mit 415 zu 5 Stimmen."
+      "erklaerung": "Laut Tagesschau/ARD stimmten im Repräsentantenhaus 415 Abgeordnete dafür und fünf dagegen."
      },
      {
-      "frage": "Wie votierte der US-Senat über das Veto von Präsident Trump?",
+      "frage": "Was ermöglicht das zweite Epstein-Transparenzgesetz?",
       "optionen": [
-       "Mit 415 zu 5 Stimmen.",
-       "Mit 98 zu 1 Stimmen.",
-       "Mit Einstimmigkeit ohne Gegenstimme."
+       "Eine Amnestie für Beteiligte",
+       "Die vollständige Einsicht in Unterlagen des Justizministeriums für Opfer",
+       "Die Schließung bestimmter Regierungsbehörden"
       ],
       "richtig": 1,
-      "erklaerung": "Sowohl Tagesschau/ARD als auch ZDFheute berichten über ein Abstimmungsergebnis von 98 zu 1 im Senat."
+      "erklaerung": "Das Gesetz gibt Opfern das Recht, alle Unterlagen zu ihrem Fall vom Justizministerium einzufordern."
      },
      {
-      "frage": "Mit welchem rechtlichen Argument begründete Präsident Donald Trump sein Veto?",
+      "frage": "Welche Institution überstimmte das Veto des US-Präsidenten?",
       "optionen": [
-       "Das Gesetz sei verfassungswidrig.",
-       "Der Kongress habe keine Beschlussfähigkeit gehabt.",
-       "Das Gesetz verstoße gegen internationales Handelsrecht."
+       "Der Oberste Gerichtshof",
+       "Der US-Kongress",
+       "Die Bundesbank"
       ],
-      "richtig": 0,
-      "erklaerung": "Laut Tagesschau/ARD, ZDFheute und Spiegel argumentierte Trump, das Gesetz sei verfassungswidrig."
+      "richtig": 1,
+      "erklaerung": "Beide Kammern des US-Kongresses haben das Veto von Präsident Donald Trump deutlich überstimmt."
      }
     ]
    },
    "einfach": {
-    "vorspann": "Das US-Parlament hat gegen den Willen von Präsident Donald Trump entschieden. Ein neues Gesetz soll weitere Akten über den früheren Sexualstraftäter Jeffrey Epstein öffentlich machen.",
+    "vorspann": "Der US-Kongress hat eine wichtige Entscheidung gegen den Präsidenten getroffen.",
     "absaetze": [
-     "Präsident Donald Trump wollte das neue Gesetz mit einem Veto stoppen. Ein Veto ist ein Einspruch des Präsidenten. Das Parlament kann diesen Einspruch aber mit einer großen Mehrheit ablehnen. Genau das ist jetzt passiert.",
-     "Im Repräsentantenhaus stimmten 415 Abgeordnete gegen Trumps Einspruch und nur 5 dafür. Im Senat gab es 98 Stimmen gegen das Veto und nur eine einzige Stimme dafür. Auch viele Politiker aus Trumps eigener Partei stimmten gegen ihn.",
-     "Das neue Gesetz erlaubt es Opfern und Behörden, das Justizministerium zu verklagen. Sie wollen erreichen, dass alle Akten über Epsteins Verbrechen ungeschwärzt herausgegeben werden. Jeffrey Epstein hatte vor Jahren viele Mädchen und junge Frauen missbraucht und starb 2019 im Gefängnis.",
-     "Donald Trump und sein Justizminister Todd Blanche sagen, das Gesetz sei nicht mit der Verfassung vereinbar. Der Justizminister will deshalb vor Gericht gegen Teile des Gesetzes klagen."
+     "Beide Kammern des Kongresses haben ein Veto von Präsident Donald Trump überstimmt.",
+     "Das Veto betraf ein Gesetz zur Aufarbeitung des Falls Jeffrey Epstein.",
+     "Opfer bekommen nun das Recht, wichtige Akten des Justizministeriums zu sehen.",
+     "Abgeordnete beider großer Parteien stimmten gemeinsam für das Gesetz.",
+     "Politologen sprechen von einer großen Niederlage für den Präsidenten."
     ]
    },
    "video": {
     "kurz": [
-     "Der US-Kongress hat ein Veto von Präsident Donald Trump überstimmt.",
-     "Beide Parlamentskammern erreichten dafür die notwendige Zweidrittelmehrheit.",
-     "Das neue Gesetz verlangt die Freigabe weiterer Akten zum Fall Jeffrey Epstein.",
-     "Die US-Regierung kündigte bereits rechtliche Schritte gegen einzelne Klauseln an."
+     "Der US-Kongress hat das Veto von Präsident Donald Trump gegen ein Epstein-Gesetz überstimmt.",
+     "Im Repräsentantenhaus stimmten vierhundertfünfzehn Abgeordnete dafür und fünf dagegen.",
+     "Das Gesetz soll Opfern die vollständige Einsicht in Justizakten ermöglichen."
     ],
     "lang": [
-     "Der US-Kongress hat das Veto von Präsident Donald Trump zum zweiten Epstein-Transparenzgesetz überstimmt.",
-     "Die Abstimmung fand in der Hauptstadt Washington statt.",
-     "Im Repräsentantenhaus stimmten vierhundertfünfzehn Abgeordnete gegen das Veto, nur fünf stimmten dafür.",
-     "Kurz danach votierte auch der Senat mit achtundneunzig zu einer Stimme gegen den Präsidenten.",
-     "Damit erreichte das Parlament in beiden Kammern die verfassungsrechtlich vorgeschriebene Zweidrittelmehrheit.",
-     "Das Gesetz erleichtert Opfern und Generalstaatsanwälten die Klage auf Herausgabe vollständiger Ermittlungsakten.",
-     "Präsident Trump bezeichnete das Vorhaben vor der Abstimmung als verfassungswidrig.",
-     "US-Justizminister Todd Blanche kündigte rechtliche Schritte gegen Teile des neuen Gesetzes an.",
-     "Jeffrey Epstein hatte über Jahre Minderjährige missbraucht und starb zweitausendneunzehn in einer Gefängniszelle.",
-     "Das Gesetz tritt nun trotz des Einspruchs des Staatsoberhaupts in Kraft."
+     "Der US-Kongress hat das Veto von Präsident Donald Trump gegen ein Epstein-Gesetz überwunden.",
+     "Die Abstimmungen fanden im Dezember des Jahres zweitausendsechsundzwanzig in Washington statt.",
+     "Im Repräsentantenhaus stimmten vierhundertfünfzehn Abgeordnete für die Aufhebung des Vetos und fünf dagegen.",
+     "Im Senat votierten achtundneunzig Senatorinnen und Senatoren für die Überstimmung und eine Person dagegen.",
+     "Das Gesetz ist damit in Kraft getreten und soll die Aufarbeitung des Epstein-Skandals ermöglichen.",
+     "Opfer erhalten das Recht, sämtliche Unterlagen des Justizministeriums zu ihrem Fall anzufordern.",
+     "Nach Angaben von Tagesschau und ZDFheute übten zahlreiche Abgeordnete beider Parteien scharfe Kritik am Veto des Präsidenten.",
+     "Politologen werten den Vorgang als Zeichen einer schwindenden Machtstellung des US-Präsidenten im Kongress.",
+     "Wie sich die politische Bewegung in Zukunft aufstellen wird, bleibt nach Angaben von Beobachtern unklar."
     ],
     "einfach": [
-     "Das US-Parlament hat gegen Präsident Donald Trump gestimmt.",
-     "Trump wollte ein neues Gesetz mit einem Veto verhindern.",
-     "Das Gesetz soll geheime Akten über Jeffrey Epstein freigeben.",
-     "Epstein war ein verurteilter Straftäter und starb zweitausendneunzehn.",
-     "Fast alle Abgeordneten stimmten gegen den Einspruch des Präsidenten.",
-     "Das neue Gesetz tritt jetzt trotzdem in Kraft."
+     "Der US-Kongress hat ein Gesetz gegen den Willen des Präsidenten beschlossen.",
+     "Präsident Donald Trump hatte zuvor ein Veto eingelegt.",
+     "Das Veto wurde von den Abgeordneten mit großer Mehrheit überstimmt.",
+     "Opfer des Kriminellen Jeffrey Epstein sollen nun alle Akten einsehen dürfen.",
+     "Experten sagen, dass dies eine große Niederlage für den Präsidenten ist."
     ]
    },
    "kurz": [
-    "US-Kongress überstimmt Trumps Veto zu Epstein-Akten mit Zweidrittelmehrheit.",
-    "Das Repräsentantenhaus stimmte 415 zu 5, der Senat 98 zu 1.",
-    "Opfer und Behörden erhalten Klagerechte auf Herausgabe ungeschwärzter Ermittlungsakten.",
-    "US-Justizminister Blanche kündigt rechtliche Schritte gegen Teile des Gesetzes an."
+    "Der US-Kongress hat ein Veto von Präsident Donald Trump gegen ein Epstein-Gesetz überstimmt.",
+    "Das Gesetz ermöglicht Opfern die Einsicht in vollständige Justizakten.",
+    "Beide Kammern stimmten mit massiven Mehrheiten für das Inkrafttreten des Gesetzes."
    ],
    "fakten": [
     [
      "Stimmen im Repräsentantenhaus",
-     "415 zu 5"
+     "415 zu fünf"
     ],
     [
      "Stimmen im Senat",
-     "98 zu 1"
+     "98 zu eins"
     ],
     [
-     "Erstes Epstein-Gesetz",
-     "November 2025"
-    ],
-    [
-     "Tod von Jeffrey Epstein",
-     "2019"
+     "Datum",
+     "Dezember 2026"
     ]
    ],
    "dossier": {
-    "slug": "epstein-akten-us-kongress",
-    "titel": "Aufarbeitung des Epstein-Skandals in den USA"
+    "slug": "usa-epstein-gesetz-veto",
+    "titel": "Veto gegen das Epstein-Gesetz in den USA"
    },
-   "bildInfos": [],
+   "bildInfo": {
+    "titel": "US Capitol east side.JPG",
+    "beschreibung": "\"Capitol Hill\"",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+    "urheber": "Martin Falbisoner",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artikel": "Kapitol der Vereinigten Staaten",
+    "sprache": "de",
+    "art": "institution",
+    "suchbegriff": "United States Capitol building Washington DC",
+    "bildunterschrift": "Das US-Kapitol in Washington, in dem der Kongress tagt.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "US Capitol east side.JPG",
+     "beschreibung": "\"Capitol Hill\"",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "urheber": "Martin Falbisoner",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Kapitol der Vereinigten Staaten",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "United States Capitol building Washington DC",
+     "bildunterschrift": "Das US-Kapitol in Washington, in dem der Kongress tagt.",
+     "hinweis": "Archivfoto"
+    }
+   ],
    "ortInfo": {
     "name": "Washington, D.C., USA",
     "lat": 38.895,
     "lon": -77.036
    },
    "version": 5,
-   "ton": [
+   "bildVersucht": true
+  },
+  {
+   "id": "bundesrat-beschliesst-afd-pruefung",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-18T21:11:37.000Z",
+   "titel": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+   "vorspann": "Der Bundesrat hat die Einsetzung einer Bund-Länder-Arbeitsgruppe beschlossen, um ein mögliches Parteienverbot der AfD zu prüfen. Das Gremium soll bis zum 1. November 2027 einen Bericht vorlegen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Der Bundesrat hat mit deutlicher Mehrheit die Einsetzung einer Bund-Länder-Arbeitsgruppe beschlossen.",
+    "Die Arbeitsgruppe soll bis November 2027 ergebnisoffen prüfen, ob ein AfD-Verbot oder andere Maßnahmen in Betracht kommen.",
+    "Während die Mehrheit der Länder den Schritt befürwortet, stimmten Bayern und Sachsen-Anhalt dagegen.",
+    "Vertreter der AfD kritisierten den Beschluss als Angriff auf die Opposition."
+   ],
+   "einig": [
+    [
+     "Der Bundesrat hat die Einsetzung einer Bund-Länder-Arbeitsgruppe beschlossen.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Das Ergebnis der Prüfung soll bis zum 1. November 2027 vorliegen.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob die Arbeitsgruppe am Ende tatsächlich in einem Antrag auf ein Parteienverbot beim Bundesverfassungsgericht mündet, ist laut den Berichten noch offen."
+   ],
+   "positionen": [
+    [
+     "Ulrich Siegmund (Ministerpräsident Sachsen-Anhalt, AfD)",
+     "Nennt den Beschluss einen Angriff auf die Demokratie und einen verzweifelten Versuch, einen politischen Wettbewerber auszuschalten.",
+     "Deutsche Welle"
+    ],
+    [
+     "Alexander Dobrindt (Bundesinnenminister, CSU)",
+     "Kritisiert die Länder-Initiative als wenig zweckmäßig und plädiert für ein unabhängiges Richtergremium.",
+     "Deutsche Welle"
+    ],
+    [
+     "Alice Weidel (AfD-Chefin)",
+     "Bewertet das Votum als Angriff auf die Opposition und die umfragestärkste Partei.",
+     "Deutsche Welle"
+    ],
+    [
+     "Manuela Schwesig (Ministerpräsidentin Mecklenburg-Vorpommern, SPD)",
+     "Warnt vor einer Normalisierung der AfD und äußert Zweifel an deren Verfassungstreue.",
+     "Deutsche Welle"
+    ]
+   ],
+   "fehlend": "Es fehlen direkte Stellungnahmen von Vertretern der FDP, der Linken oder des Bundesverfassungsgerichts zu dem aktuellen Beschluss.",
+   "medien": [
     {
-     "k": "Der US-Kongress hat das Veto von Präsident Donald Trump zum zweiten Epstein-Tran",
-     "d": "8c450f004e.mp3",
-     "l": 55.86,
-     "s": [
-      0.25,
-      6.38,
-      9.51,
-      16.01,
-      21.31,
-      26.93,
-      33.73,
-      38.35,
-      44.35,
-      51.31
-     ],
-     "g": "m",
-     "w": "Thorsten"
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "18.12.26, 22:11",
+     "fokus": "Kurzmeldung über den Bundesratsbeschluss",
+     "text": "Die Tagesschau berichtet in einer kurzen Meldung über den Beschluss des Bundesrates, ein AfD-Verbot prüfen zu lassen.",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html",
+     "video": true,
+     "lesbar": null,
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
     },
     {
-     "k": "Der US-Kongress hat ein Veto von Präsident Donald Trump überstimmt. Beide Parlam",
-     "d": "a77dbd7fd6.mp3",
-     "l": 18.37,
-     "s": [
-      0.25,
-      4.36,
-      8.7,
-      13.55
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das US-Parlament hat gegen Präsident Donald Trump gestimmt. Trump wollte ein neu",
-     "d": "48bed3b19b.mp3",
-     "l": 24.22,
-     "s": [
-      0.25,
-      4.12,
-      7.57,
-      12.11,
-      16.79,
-      21.11
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Todesursache von Epstein: Offiziell Suizid; laut ZDFheute äußert ein Forensiker ",
-     "d": "75294b8554.mp3",
-     "l": 10,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Veto? Ein verfassungsrechtlicher Einspruch eines Staatso",
-     "d": "5ddf82ff03.mp3",
-     "l": 9.21,
-     "s": [
-      0.25,
-      2.46
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das US-Repräsentantenhaus und der US-Senat haben das Veto von Präsident Donald T",
-     "d": "fb61332b80.mp3",
-     "l": 55.76,
-     "s": [
-      0.25,
-      10.91,
-      18.43,
-      25.41,
-      31.66,
-      35.96,
-      40.01,
-      47.71
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das Gesetz räumt Opfern des Sexualstraftäters Jeffrey Epstein das Recht ein, säm",
-     "d": "8fbb3fbbe3.mp3",
-     "l": 69.41,
-     "s": [
-      0.25,
-      11.86,
-      22.14,
-      30.55,
-      36.87,
-      46.6,
-      51.13,
-      59.43
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Der Finanzinvestor Jeffrey Epstein hatte über Jahre hinweg Mädchen und junge Fra",
-     "d": "a153517d54.mp3",
-     "l": 61.38,
-     "s": [
-      0.25,
-      9.04,
-      15.35,
-      24.92,
-      30.02,
-      39.72,
-      46.4,
-      55.95
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein Veto bezeichnet das verfassungsmäßige Recht eines Staats- oder Regierungsche",
-     "d": "49201e009b.mp3",
-     "l": 46.59,
-     "s": [
-      0.25,
-      9.46,
-      14.26,
-      23.91,
-      28.35,
-      38.2
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Reaktionen im US-Kongress fielen deutlich aus. Der republikanische Abgeordne",
-     "d": "56f30754f4.mp3",
-     "l": 63.32,
-     "s": [
-      0.25,
-      3.53,
-      17.61,
-      27.47,
-      36.47,
-      41.59,
-      49.66,
-      56.33
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Mit dem Abschluss der Abstimmungen im Senat und im Repräsentantenhaus tritt das ",
-     "d": "1c855b3a66.mp3",
-     "l": 44.13,
-     "s": [
-      0.25,
-      7.13,
-      18.37,
-      23.58,
-      32.06
-     ],
-     "g": "m",
-     "w": "Thorsten"
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "18.12.26, 15:24",
+     "fokus": "Ausführlicher Bericht zur Debatte im Bundesrat",
+     "text": "Die Deutsche Welle liefert einen detaillierten Bericht über die Argumente der Ministerpräsidenten, die Reaktionen der AfD und die Arbeitsgruppe.",
+     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 560,
+      "satzlaenge": 19,
+      "langeWoerter": 39
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
     }
-   ]
+   ],
+   "unterschiede": [
+    [
+     "Ausführlichkeit",
+     "Die Tagesschau bietet eine sehr knappe Meldung, während die Deutsche Welle die Debatte, Zitate und Hintergründe detailliert schildert."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Der Bundesrat",
+    "was": "Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+    "wann": "noch unklar",
+    "wo": "Deutschland",
+    "wie": "Durch einen Beschluss mit deutlicher Mehrheit",
+    "warum": "Wegen einer zunehmenden Radikalisierung laut mehreren Landeschefs",
+    "quellenlage": "Tagesschau/ARD und Deutsche Welle"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Der Bundesrat hat beschlossen, eine Bund-Länder-Arbeitsgruppe einzurichten. Diese Arbeitsgruppe soll ergebnisoffen prüfen, wie mit der Partei Alternative für Deutschland verfahren werden sollte. Die Untersuchung schließt laut der Deutschen Welle ein Verbot, ein Teilverbot oder die Einschränkung von Waffenrechten für AfD-Mitglieder ein. Erstmals unternimmt damit ein Verfassungsorgan einen solchen Schritt. Ein Ergebnis dieser Untersuchung soll bis zum 1. November 2027 vorliegen.",
+      "Die Abstimmung im Bundesrat ging mit einer deutlichen Mehrheit aus. SPD- und Grün-geführte Landesregierungen sowie etliche CDU-Ministerpräsidenten stimmten für die Einsetzung der Arbeitsgruppe. Zu den unterstützenden Ländern gehören laut der Deutschen Welle Nordrhein-Westfalen, Rheinland-Pfalz, Schleswig-Holstein und Thüringen. Sachsen und Hessen enthielten sich bei der Abstimmung. Das CSU-geführte Bayern und das AfD-regierte Sachsen-Anhalt stimmten gegen die Einsetzung der Arbeitsgruppe."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten der Debatte",
+     "absaetze": [
+      "Die Aussprache im Bundesrat wurde als ungewöhnlich lang und grundsätzlich beschrieben. Mehrere Redner begründeten ihre Zustimmung mit einer zunehmenden Radikalisierung der AfD. Laut der Deutschen Welle ist die Partei bereits in fünf Bundesländern als gesichert rechtsextrem eingestuft. Mehrere Landeschefs betonten ausdrücklich, dass der Beschluss keinen Antrag auf ein Parteienverbot beim Bundesverfassungsgericht bedeute. Bremens Bürgermeister Andreas Bovenschulte erklärte in der Debatte laut der Deutschen Welle, dass ein Befürworter der Prüfung am Ende gegen einen Verbotsantrag sein könne.",
+      "An der Sitzung nahmen nicht alle Ministerpräsidenten teil. So war Bayerns Ministerpräsident und CSU-Chef Markus Söder laut der Deutschen Welle nicht anwesend. Der neue Ministerpräsident von Sachsen-Anhalt, Ulrich Siegmund von der AfD, sprach im Bundesrat und bezeichnete die Initiative als Angriff auf die Demokratie. Siegmund nahm laut der Deutschen Welle keine Stellung zu Vorwürfen, dass in seiner Regierung mehrere frühere Neonazis arbeiten würden. Etliche Ministerpräsidenten wandten sich direkt an Siegmund, darunter Baden-Württembergs Ministerpräsident Cem Özdemir und Bremens Bürgermeister Andreas Bovenschulte."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund und Reaktionen",
+     "absaetze": [
+      "Mehrere Redner verwiesen in der Debatte auf ein anstehendes Gerichtsverfahren in Köln. Dort soll im März entschieden werden, ob das Bundesamt für Verfassungsschutz die AfD bundesweit als gesichert rechtsextrem einstufen darf. Hamburgs Innensenator Andy Grote erklärte laut der Deutschen Welle, dass man das Wahlergebnis in Sachsen-Anhalt zwar anerkenne, aber eine demokratische Wahl aus einem Extremisten keinen Demokraten mache. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig warnte vor einer Normalisierung der AfD und äußerte erhebliche Zweifel an deren Verfassungstreue.",
+      "Bundesinnenminister Alexander Dobrindt kritisierte die Länder-Initiative als wenig zweckmäßig. Er verteidigte laut der Deutschen Welle seinen eigenen Vorschlag für ein unabhängiges Richtergremium, das einen breiteren Ansatz wähle. AfD-Chefin Alice Weidel kritisierte das Votum des Bundesrats ebenfalls scharf und sprach von einem Angriff auf die Opposition. Sachsens-Anhalts Ministerpräsident Ulrich Siegmund nannte den Schritt einen verzweifelten Versuch, einen politischen Wettbewerber auszuschalten."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Der Bundesrat ist ein Verfassungsorgan der Bundesrepublik Deutschland, durch das die Länder bei der Gesetzgebung und Verwaltung des Bundes mitwirken. Die Mitglieder des Bundesrats sind keine direkt gewählten Abgeordneten, sondern Mitglieder der Landesregierungen der sechzehn Bundesländer. Ein Parteienverbot in Deutschland kann nach dem Grundgesetz nur durch das Bundesverfassungsgericht ausgesprochen werden. Ein solcher Verbotsantrag kann von bestimmten Verfassungsorganen gestellt werden.",
+      "Das Bundesverfassungsgericht prüft bei einem Verbotsantrag, ob eine Partei aktiv darauf ausgerichtet ist, die freiheitliche demokratische Grundordnung zu beeinträchtigen oder zu beseitigen. Der Verfassungsschutz ist eine Behörde, die verfassungsfeindliche Bestrebungen beobachtet und analysiert. Die Einstufung erfolgt auf Basis von behördlichen Einschätzungen und Prüfungen, die auch Gegenstand gerichtlicher Auseinandersetzungen sein können."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1. November 2027",
+     "Bis zu diesem Datum soll das Ergebnis der Arbeitsgruppe vorliegen."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Alice Weidel politician",
+     "bildunterschrift": "Alice Weidel, Co-Vorsitzende der AfD, kritisierte das Votum des Bundesrates."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bundesrat Germany building",
+     "bildunterschrift": "Das Gebäude des Bundesrates in Berlin, in dem der Beschluss gefasst wurde."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Alexander Dobrindt politician",
+     "bildunterschrift": "Bundesinnenminister Alexander Dobrindt bezeichnete die Länder-Initiative als wenig zweckmäßig."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Cem Özdemir politician",
+     "bildunterschrift": "Baden-Württembergs Ministerpräsident Cem Özdemir unterstützte den Prüfauftrag im Bundesrat."
+    }
+   ],
+   "ort": {
+    "name": "Berlin, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Datum in wfragen von 18. Dezember 2026 auf noch unklar geändert, da das Datum nicht in den Berichten steht.",
+    "Zahl der Bundesländer bei der Erklärung zum Bundesrat von 16 auf sechzehn korrigiert (Zahlen als Wort in Video, hier angepasst)."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Bundesrat",
+      "Der Bundesrat ist ein Organ der Bundesrepublik Deutschland, durch das die sechzehn Bundesländer an der Gesetzgebung und Verwaltung mitwirken."
+     ],
+     [
+      "Bundesverfassungsgericht",
+      "Das Bundesverfassungsgericht ist das höchste Gericht in Deutschland und prüft, ob Gesetze oder Handlungen mit dem Grundgesetz vereinbar sind."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente nannten die Befürworter und Gegner der Arbeitsgruppe im Bundesrat?",
+     "Welche Rolle spielt das Bundesverfassungsgericht bei einem möglichen Parteienverbot?"
+    ],
+    "quiz": [
+     {
+      "frage": "Bis wann soll der Bericht der Arbeitsgruppe vorliegen?",
+      "optionen": [
+       "1. November 2027",
+       "31. Dezember 2026",
+       "1. März 2028"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut den übereinstimmenden Berichten soll das Ergebnis der Prüfung bis zum 1. November 2027 vorliegen."
+     },
+     {
+      "frage": "Welche Länder stimmten gegen die Einsetzung der Arbeitsgruppe?",
+      "optionen": [
+       "Nordrhein-Westfalen und Thüringen",
+       "Bayern und Sachsen-Anhalt",
+       "Sachsen und Hessen"
+      ],
+      "richtig": 1,
+      "erklaerung": "In den Berichten wird genannt, dass das CSU-geführte Bayern und das AfD-regierte Sachsen-Anhalt gegen die Einsetzung stimmten."
+     },
+     {
+      "frage": "Wer kritisierte den Beschluss des Bundesrates als Angriff auf die Opposition?",
+      "optionen": [
+       "Bundesinnenminister Alexander Dobrindt",
+       "AfD-Chefin Alice Weidel",
+       "Bremens Bürgermeister Andreas Bovenschulte"
+      ],
+      "richtig": 1,
+      "erklaerung": "AfD-Chefin Alice Weidel kritisierte das Votum laut den Berichten scharf und sprach von einem Angriff auf die Opposition."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der Bundesrat hat beschlossen, eine Arbeitsgruppe einzusetzen. Diese Gruppe soll prüfen, ob ein Verbot der Partei Alternative für Deutschland möglich ist.",
+    "absaetze": [
+     "Die Arbeitsgruppe soll bis zum ersten November zweitausend siebenundzwanzig einen Bericht vorlegen. Die Untersuchung soll ergebnisoffen sein. Das bedeutet, dass am Ende auch kein Verbot stehen kann.",
+     "Die Mehrheit der Bundesländer stimmte für diesen Schritt. Mehrere Ministerpräsidenten begründeten dies mit einer Radikalisierung der Partei.",
+     "Dagegen stimmten das Bundesland Bayern und das von der AfD regierte Sachsen-Anhalt. Sachsen und Hessen enthielten sich bei der Abstimmung.",
+     "Vertreter der AfD kritisierten die Entscheidung als Angriff auf die Demokratie und die Opposition."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der Bundesrat lässt ein mögliches Verbot der Partei Alternative für Deutschland prüfen.",
+     "Ein Bericht der Arbeitsgruppe soll bis zum ersten November zweitausend siebenundzwanzig vorliegen.",
+     "Die Mehrheit der Bundesländer stimmte für die Einsetzung des Gremiums.",
+     "Vertreter der AfD kritisierten den Beschluss als Angriff auf die Opposition."
+    ],
+    "lang": [
+     "Der Bundesrat hat die Einsetzung einer Bund-Länder-Arbeitsgruppe beschlossen.",
+     "Das Gremium soll ein mögliches Parteienverbot der Partei Alternative für Deutschland prüfen.",
+     "Ein Ergebnis der Untersuchung soll bis zum ersten November zweitausend siebenundzwanzig vorliegen.",
+     "Die Mehrheit der Länder stimmte für den Schritt.",
+     "Nach Angaben mehrerer Ministerpräsidenten gibt es eine zunehmende Radikalisierung der Partei.",
+     "Das Bundesland Bayern und das von der AfD regierte Sachsen-Anhalt stimmten gegen die Arbeitsgruppe.",
+     "Sachsen und Hessen enthielten sich bei der Abstimmung.",
+     "Nach Angaben von Vertretern der AfD handelt es sich um einen Angriff auf die Opposition.",
+     "Ein Parteienverbot in Deutschland kann nach dem Grundgesetz nur durch das Bundesverfassungsgericht ausgesprochen werden.",
+     "Ob die Arbeitsgruppe tatsächlich in einem Verbotsantrag mündet, ist nach Angaben der Berichte noch offen."
+    ],
+    "einfach": [
+     "Der Bundesrat prüft ein Verbot der Partei Alternative für Deutschland.",
+     "Eine Arbeitsgruppe soll die Untersuchung bis zweitausend siebenundzwanzig leiten.",
+     "Die Mehrheit der Bundesländer stimmte für diesen Plan.",
+     "Das Bundesland Bayern stimmte dagegen.",
+     "Auch Sachsen-Anhalt stimmte gegen die Arbeitsgruppe.",
+     "Vertreter der AfD nannten den Beschluss einen Angriff auf die Demokratie."
+    ]
+   },
+   "kurz": [
+    "Der Bundesrat hat die Einsetzung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots beschlossen.",
+    "Ein Bericht dazu soll bis zum ersten November zweitausend siebenundzwanzig vorliegen.",
+    "Die Mehrheit der Bundesländer stimmte für den Schritt, während Bayern und Sachsen-Anhalt dagegen waren.",
+    "Vertreter der AfD kritisierten die Entscheidung scharf als Angriff auf die Opposition."
+   ],
+   "fakten": [
+    [
+     "Prüfungsfrist",
+     "1. November 2027"
+    ]
+   ],
+   "dossier": {
+    "slug": "afd-verbotsprufung-bundesrat",
+    "titel": "Prüfung eines AfD-Verbots im Bundesrat"
+   },
+   "bildInfo": {
+    "titel": "20220811 Bundesrat building 01.jpg",
+    "beschreibung": "The Bundesrat building in Berlin.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/20220811_Bundesrat_building_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg",
+    "urheber": "Flocci Nivis",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "art": "institution",
+    "suchbegriff": "Bundesrat Germany building",
+    "bildunterschrift": "Das Gebäude des Bundesrates in Berlin.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "20220811 Bundesrat building 01.jpg",
+     "beschreibung": "The Bundesrat building in Berlin.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/20220811_Bundesrat_building_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg",
+     "urheber": "Flocci Nivis",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "art": "institution",
+     "suchbegriff": "Bundesrat Germany building",
+     "bildunterschrift": "Das Gebäude des Bundesrates in Berlin.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Berlin, Deutschland",
+    "lat": 52.517,
+    "lon": 13.395
+   },
+   "version": 5,
+   "bildVersucht": true
   },
   {
    "id": "bundestag-mietrecht-reform",
@@ -3410,7 +4242,13 @@
      "Der Bundestag beschließt das Reformpaket zum Mieterschutz"
     ]
    ],
-   "bilder": [],
+   "bilder": [
+    {
+     "art": "institution",
+     "suchbegriff": "Deutscher Bundestag",
+     "bildunterschrift": ""
+    }
+   ],
    "ort": {
     "name": "Berlin, Deutschland"
    },
@@ -3713,7 +4551,8 @@
      "g": "w",
      "w": "Lena"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "scheuer-urteil-falschaussage",
@@ -4042,22 +4881,7 @@
     {
      "art": "person",
      "suchbegriff": "Andreas Scheuer",
-     "bildunterschrift": "Der frühere Bundesverkehrsminister Andreas Scheuer wurde vom Landgericht Berlin wegen Falschaussage verurteilt."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Kriminalgericht Moabit",
-     "bildunterschrift": "Das Landgericht Berlin verhandelte den Strafprozess gegen die beiden früheren Politiker."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Reichstag building",
-     "bildunterschrift": "Im Deutschen Bundestag tagte der Untersuchungsausschuss, vor dem die Falschaussagen getätigt wurden."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "European Court of Justice",
-     "bildunterschrift": "Der Europäische Gerichtshof hatte die geplante deutsche Pkw-Maut im Juni 2019 gestoppt."
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -4377,7 +5201,8 @@
      "g": "m",
      "w": "Thorsten"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "syrien-uno-soldaten-israel-beschuss",
@@ -5160,22 +5985,7 @@
     {
      "art": "person",
      "suchbegriff": "Sara Duterte",
-     "bildunterschrift": "Sara Duterte, bis zu ihrer Amtsenthebung Vizepräsidentin der Philippinen."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Ferdinand Marcos Jr.",
-     "bildunterschrift": "Ferdinand Marcos Jr., amtierender Präsident der Philippinen und einstiger Wahlbündnispartner Dutertes."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Senate of the Philippines",
-     "bildunterschrift": "Der Senat der Philippinen in Manila, der als Gericht im Amtsenthebungsverfahren tagte."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Rodrigo Duterte",
-     "bildunterschrift": "Rodrigo Duterte, früherer philippinischer Präsident und Vater der abgesetzten Vizepräsidentin."
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -5485,7 +6295,8 @@
      "g": "m",
      "w": "Thorsten"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "trump-veto-epstein-akten",
@@ -5708,23 +6519,8 @@
    "bilder": [
     {
      "art": "person",
-     "suchbegriff": "Donald Trump politician",
-     "bildunterschrift": "US-Präsident Donald Trump hat ein Gesetz zur Freigabe weiterer Epstein-Akten per Veto gestoppt."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "United States Capitol building",
-     "bildunterschrift": "Das US-Kapitol in Washington, wo der Kongress über das Gesetz und ein mögliches Überstimmen berät."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "United States Department of Justice headquarters",
-     "bildunterschrift": "Das Justizministerium der Vereinigten Staaten, dessen Arbeit im Zentrum der Aktenfreigabe steht."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Gavel courtroom",
-     "bildunterschrift": "Ein Richterhammer symbolisiert die juristischen Klagemöglichkeiten und die Aufarbeitung des Skandals."
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -5846,7 +6642,8 @@
      "g": "m",
      "w": "Thorsten"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "siegmund-ministerpraesident-sachsen-anhalt",
