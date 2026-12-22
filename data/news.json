@@ -2269,7 +2269,21 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst"
+  "quelle": "Open-Meteo / Deutscher Wetterdienst",
+  "ton": {
+   "k": "Heute liegen die Höchstwerte zwischen 4 und 9 Grad. Die Vorhersage für morgen, M",
+   "d": "3ec4cbc83b.mp3",
+   "l": 16.52,
+   "s": [
+    0.25,
+    3.67,
+    7.84,
+    10.98,
+    13.9
+   ],
+   "g": "m",
+   "w": "Thorsten"
+  }
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2284,45 +2298,9 @@
   },
   "ansagen": [
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von",
-    "d": "c4b319a5d6.mp3",
-    "l": 12.45,
-    "s": [
-     0.25,
-     3.63,
-     7.44
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Seku",
-    "d": "bfeb98e8f7.mp3",
-    "l": 12.59,
-    "s": [
-     0.25,
-     3.49,
-     7.65
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von ",
-    "d": "73ff7a2f72.mp3",
-    "l": 13.09,
-    "s": [
-     0.25,
-     3.85,
-     7.79
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Di",
-    "d": "60d8b93f70.mp3",
-    "l": 12.49,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von Di",
+    "d": "1b3cf0c38b.mp3",
+    "l": 12.37,
     "s": [
      0.25,
      3.56,
@@ -2332,157 +2310,193 @@
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick ",
-    "d": "9d38279528.mp3",
-    "l": 12.09,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Sekunde",
+    "d": "8a475a2ec4.mp3",
+    "l": 12.8,
     "s": [
      0.25,
-     3.58,
+     3.56,
+     7.98
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von Die",
+    "d": "79c1eb8cac.mp3",
+    "l": 12.74,
+    "s": [
+     0.25,
+     3.8,
+     7.7
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Diens",
+    "d": "e243548c29.mp3",
+    "l": 12.66,
+    "s": [
+     0.25,
+     3.66,
      7.44
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs",
-    "d": "6fdf842a04.mp3",
-    "l": 12.65,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick von",
+    "d": "24a4a256c2.mp3",
+    "l": 12.15,
     "s": [
      0.25,
-     3.5,
-     7.51
+     3.52,
+     7.43
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun ",
-    "d": "066b718bcc.mp3",
-    "l": 12.85,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs Uh",
+    "d": "f8088dd37c.mp3",
+    "l": 12.77,
+    "s": [
+     0.25,
+     3.56,
+     7.93
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun Uhr",
+    "d": "8afaa6aa6a.mp3",
+    "l": 13.15,
     "s": [
      0.25,
      3.66,
-     7.9
+     8.05
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf",
-    "d": "2671463941.mp3",
-    "l": 12.6,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf Uh",
+    "d": "6537e002f6.mp3",
+    "l": 12.87,
     "s": [
      0.25,
-     3.36,
-     7.64
+     3.49,
+     7.71
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfz",
-    "d": "27237112b9.mp3",
-    "l": 12.67,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfzehn",
+    "d": "7618ea6f78.mp3",
+    "l": 13.11,
     "s": [
      0.25,
-     3.39,
-     7.68
+     3.64,
+     7.96
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtz",
-    "d": "2f5d2903f7.mp3",
-    "l": 12.66,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtzehn",
+    "d": "1180977efc.mp3",
+    "l": 12.87,
     "s": [
      0.25,
-     3.59,
-     7.78
+     3.5,
+     7.83
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einun",
-    "d": "d776b96e5d.mp3",
-    "l": 13.44,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einundzw",
+    "d": "7e05aa5a56.mp3",
+    "l": 13.08,
     "s": [
      0.25,
-     3.51,
-     8.47
+     3.57,
+     8.21
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Deutschland von Dien",
-    "d": "46bc83a63d.mp3",
-    "l": 11.72,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Deutschland von Diensta",
+    "d": "f9e6db2388.mp3",
+    "l": 12.34,
     "s": [
      0.25,
-     3.59,
+     3.67,
+     7.27
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Welt von Dienstag, dem ",
+    "d": "3c5a53b6e6.mp3",
+    "l": 11.51,
+    "s": [
+     0.25,
+     3.37,
+     6.49
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Dienstag",
+    "d": "46ddcbdf62.mp3",
+    "l": 11.71,
+    "s": [
+     0.25,
+     3.5,
      6.89
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Welt von Dienstag, d",
-    "d": "31323ac0d1.mp3",
-    "l": 11.64,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von Di",
+    "d": "f7a9a9a79e.mp3",
+    "l": 12.39,
     "s": [
      0.25,
-     3.26,
-     6.43
+     3.57,
+     7.41
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Diens",
-    "d": "76a0f9e368.mp3",
-    "l": 11.94,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, dem",
+    "d": "1052dd2296.mp3",
+    "l": 11.73,
     "s": [
      0.25,
-     3.44,
-     6.99
+     3.28,
+     6.63
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von",
-    "d": "de4c41231d.mp3",
-    "l": 12.79,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag, de",
+    "d": "056d2914ce.mp3",
+    "l": 11.93,
     "s": [
      0.25,
-     3.66,
-     7.54
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, ",
-    "d": "26814fd13d.mp3",
-    "l": 12,
-    "s": [
-     0.25,
-     3.62,
-     7.19
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag,",
-    "d": "98c1aeafbe.mp3",
-    "l": 12,
-    "s": [
-     0.25,
-     3.56,
-     6.99
+     3.48,
+     7.04
     ],
     "g": "m",
     "w": "Thorsten"
@@ -2972,7 +2986,163 @@
     "lon": 20.258
    },
    "version": 5,
-   "bildVersucht": true
+   "bildVersucht": true,
+   "ton": [
+    {
+     "k": "In einer serbischen Sprengstofffabrik hat sich eine schwere Explosion ereignet. ",
+     "d": "abb7ac4de6.mp3",
+     "l": 56.23,
+     "s": [
+      0.25,
+      5.07,
+      10.61,
+      18.41,
+      22.52,
+      27.66,
+      34.31,
+      39.64,
+      47.1,
+      51.52
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "In einer serbischen Sprengstofffabrik hat es eine schwere Explosion gegeben. Nac",
+     "d": "54664db37f.mp3",
+     "l": 18.48,
+     "s": [
+      0.25,
+      4.76,
+      10.13,
+      13.44
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "In Serbien explodierte eine Fabrik für Sprengstoff. Dabei gab es Tote und viele ",
+     "d": "d61ccb04da.mp3",
+     "l": 21.69,
+     "s": [
+      0.25,
+      4.11,
+      6.89,
+      11.15,
+      14.08,
+      18.39
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob russische Geheimdienste hinter der Explosion stecken – US-Geheimdienste vermu",
+     "d": "2838072bb3.mp3",
+     "l": 11.15,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Was bedeutet eigentlich Geheimdienst? Eine staatliche Organisation, die Informat",
+     "d": "9eebb15657.mp3",
+     "l": 9.13,
+     "s": [
+      0.25,
+      2.71
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "In der Sprengstofffabrik Prva Iskra im serbischen Ort Barič unweit der Hauptstad",
+     "d": "875c04088d.mp3",
+     "l": 50.03,
+     "s": [
+      0.25,
+      8.77,
+      13.52,
+      18.57,
+      22.78,
+      29.98,
+      34.9,
+      42.31
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Fabrik Prva Iskra war ein wichtiger Zulieferer für die serbische Rüstungsind",
+     "d": "60ee041814.mp3",
+     "l": 68.81,
+     "s": [
+      0.25,
+      13.34,
+      20.13,
+      29.13,
+      33.16,
+      41.39,
+      48.1,
+      62.87
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Serbien pflegte jahrelang enge wirtschaftliche und politische Beziehungen zu Rus",
+     "d": "d1fd8b7636.mp3",
+     "l": 53.59,
+     "s": [
+      0.25,
+      9.82,
+      18.58,
+      25.77,
+      33.31,
+      44.35
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Eine Justizbehörde wie Eurojust ist eine Einrichtung der Europäischen Union zur ",
+     "d": "502011c8d7.mp3",
+     "l": 17.32,
+     "s": [
+      0.25,
+      9.79
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der Kremlsprecher Dmitri Peskow bezeichnete die Anschuldigungen der US-Geheimdie",
+     "d": "7b6a260169.mp3",
+     "l": 37.02,
+     "s": [
+      0.25,
+      8.93,
+      14.67,
+      24.21
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die serbischen Behörden führen die Ermittlungen zur Ursache der Explosionskatast",
+     "d": "8448b42456.mp3",
+     "l": 30.11,
+     "s": [
+      0.25,
+      6.59,
+      14.75,
+      22.79
+     ],
+     "g": "w",
+     "w": "Lena"
+    }
+   ]
   },
   {
    "id": "festnahme-terrorverdacht-suedbaden",
@@ -3320,7 +3490,126 @@
     "lat": 47.941,
     "lon": 7.847
    },
-   "version": 5
+   "version": 5,
+   "ton": [
+    {
+     "k": "Sicherheitsbehörden in Baden-Württemberg haben die mutmaßliche Vorbereitung eine",
+     "d": "987f17afdf.mp3",
+     "l": 64.07,
+     "s": [
+      0.25,
+      6.98,
+      12.78,
+      20.37,
+      26.19,
+      33.51,
+      40.08,
+      46.5,
+      53.4,
+      60.43
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "In Südbaden sind zwei Männer wegen des Verdachts auf einen Brandanschlag festgen",
+     "d": "a7e6aa8e6f.mp3",
+     "l": 15.53,
+     "s": [
+      0.25,
+      5.58,
+      10.71
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "In Baden-Württemberg hat die Polizei zwei Männer festgenommen. Die Männer sollen",
+     "d": "16c7356699.mp3",
+     "l": 19.66,
+     "s": [
+      0.25,
+      4.33,
+      8.45,
+      11.07,
+      15.35
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob russische Nachrichtendienste die tatsächlichen Auftraggeber sind, ist laut La",
+     "d": "101fd268e5.mp3",
+     "l": 9.65,
+     "s": [
+      0.25
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Was bedeutet eigentlich Unterstersuchungshaft? Das ist die Gefangenschaft von Ve",
+     "d": "04ccca361e.mp3",
+     "l": 9.09,
+     "s": [
+      0.25,
+      3.18
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Sicherheitsbehörden in Baden-Württemberg haben nach eigenen Angaben die Vorberei",
+     "d": "6521223c9c.mp3",
+     "l": 44.3,
+     "s": [
+      0.25,
+      7.56,
+      11.3,
+      17.62,
+      24.26,
+      28.12,
+      32.57,
+      36.98
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Die federführenden Ermittlungen in diesem Fall leiten die Generalstaatsanwaltsch",
+     "d": "01d54603b9.mp3",
+     "l": 52.0,
+     "s": [
+      0.25,
+      10.8,
+      17.28,
+      22.84,
+      27.01,
+      31.59,
+      36.14,
+      41.72
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Innenminister Manuel Hagel bezeichnete den Zugriff als das Ergebnis hochprofessi",
+     "d": "bfc3110aa4.mp3",
+     "l": 55.46,
+     "s": [
+      0.25,
+      7.71,
+      14.85,
+      20.35,
+      27.58,
+      34.46,
+      39.96,
+      48.93
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    }
+   ]
   },
   {
    "id": "us-exportkontrollen-ki-chips",
@@ -3736,7 +4025,169 @@
     }
    ],
    "version": 5,
-   "bildVersucht": true
+   "bildVersucht": true,
+   "ton": [
+    {
+     "k": "Der US-Kongress hat ein weitreichendes Gesetzespaket zur strengeren Kontrolle vo",
+     "d": "1904a92ba8.mp3",
+     "l": 59.04,
+     "s": [
+      0.25,
+      7.45,
+      14.53,
+      20.87,
+      26.79,
+      33.52,
+      40.55,
+      46.36,
+      52.35
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der US-Kongress hat schärfere Gesetze für den Export von Computerchips beschloss",
+     "d": "c4b33baee7.mp3",
+     "l": 17.77,
+     "s": [
+      0.25,
+      5.72,
+      11.35
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der US-Kongress hat neue Regeln für den Verkauf von Computerchips beschlossen. D",
+     "d": "29a7433ed8.mp3",
+     "l": 23.13,
+     "s": [
+      0.25,
+      5.24,
+      9.06,
+      13.7,
+      18.82
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob US-Präsident Donald Trump das Gesetz unterzeichnen wird, ist noch unklar.",
+     "d": "fa1b5ad50f.mp3",
+     "l": 6.11,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Was bedeutet eigentlich Exportkontrolle? Staatliche Vorschriften, die regeln, we",
+     "d": "d67862ed78.mp3",
+     "l": 10.17,
+     "s": [
+      0.25,
+      3.02
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Das US-Repräsentantenhaus hat ein weitreichendes Gesetzespaket zur Kontrolle von",
+     "d": "e51b0f95a2.mp3",
+     "l": 60.33,
+     "s": [
+      0.25,
+      11.09,
+      16.08,
+      23.64,
+      31.43,
+      36.81,
+      43.65,
+      52.29
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Mit dem dritten Gesetz des Pakets, dem sogenannten Match Act, sollen US-Verbünde",
+     "d": "09330993ef.mp3",
+     "l": 72.7,
+     "s": [
+      0.25,
+      12.96,
+      18.26,
+      29.91,
+      36.87,
+      41.87,
+      54.45,
+      65.35
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die vom US-Kongress beschlossenen Neuregelungen treffen neben US-Firmen auch Unt",
+     "d": "fcb480b969.mp3",
+     "l": 78.57,
+     "s": [
+      0.25,
+      6.97,
+      17.04,
+      26.82,
+      37.34,
+      51.25,
+      62.85,
+      67.81
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Auslöser für die Verschärfung der US-Exportvorschriften ist eine Affäre um den U",
+     "d": "32aa35a4b6.mp3",
+     "l": 55.76,
+     "s": [
+      0.25,
+      9.85,
+      19.2,
+      26.36,
+      35.88,
+      44.11
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Exportkontrollen sind staatliche Vorschriften und Genehmigungsverfahren, die den",
+     "d": "b84a8f8018.mp3",
+     "l": 30.76,
+     "s": [
+      0.25,
+      8.81,
+      13.92,
+      21.75
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Europäische Union kritisierte die Beschlüsse des US-Kongresses. EU-Kommissio",
+     "d": "13fbf7d1c5.mp3",
+     "l": 64.01,
+     "s": [
+      0.25,
+      5.79,
+      15.04,
+      22.87,
+      31.34,
+      41.02,
+      50.21
+     ],
+     "g": "w",
+     "w": "Lena"
+    }
+   ]
   },
   {
    "id": "merz-absage-afd-verbot",
@@ -4177,7 +4628,164 @@
     "lon": 13.395
    },
    "version": 5,
-   "bildVersucht": true
+   "bildVersucht": true,
+   "ton": [
+    {
+     "k": "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Bund-Länder-Arb",
+     "d": "722ebb2d54.mp3",
+     "l": 51.64,
+     "s": [
+      0.25,
+      7.49,
+      13.56,
+      18.81,
+      25.97,
+      30.46,
+      36.2,
+      41.06,
+      46.32
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Arbeitsgruppe z",
+     "d": "ecb80762e9.mp3",
+     "l": 17.63,
+     "s": [
+      0.25,
+      6.78,
+      10.79,
+      13.96
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Zwölf Bundesländer wollen ein mögliches AfD-Verbot prüfen lassen. Bundeskanzler ",
+     "d": "ff5476100e.mp3",
+     "l": 20.37,
+     "s": [
+      0.25,
+      5.03,
+      8.91,
+      12.95,
+      17.07
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob Bund und Länder trotz der Absage des Kanzlers noch zu einer gemeinsamen Einig",
+     "d": "b75e9a5e13.mp3",
+     "l": 7.63,
+     "s": [
+      0.25
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Was bedeutet eigentlich Bundesrat? Ein Verfassungsorgan, durch das die sechzehn ",
+     "d": "1bfa4c6364.mp3",
+     "l": 10.03,
+     "s": [
+      0.25,
+      2.56
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Das Ringen um ein mögliches Verfahren zum Verbot der Partei AfD beschäftigt die ",
+     "d": "137450fd7b.mp3",
+     "l": 55.96,
+     "s": [
+      0.25,
+      8.5,
+      15.66,
+      22.3,
+      28.65,
+      35.75,
+      39.6,
+      47.35
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Der Antrag im Bundesrat war nach monatelangen Beratungen partei- und länderüberg",
+     "d": "af9307b9ef.mp3",
+     "l": 53.73,
+     "s": [
+      0.25,
+      6.6,
+      16.85,
+      23.93,
+      28.15,
+      35.35,
+      43.74,
+      49.94
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Hintergrund der Debatte ist die rechtsextreme Einstufung von Teilen der AfD durc",
+     "d": "0965a42d91.mp3",
+     "l": 46.74,
+     "s": [
+      0.25,
+      7.39,
+      17.36,
+      26.52,
+      38.0
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Der Bundesrat ist ein Verfassungsorgan der Bundesrepublik Deutschland, durch das",
+     "d": "efb8b55dc8.mp3",
+     "l": 19.59,
+     "s": [
+      0.25,
+      7.99,
+      12.97
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "SPD-Generalsekretär Tim Klüssendorf forderte die Umsetzung des Bundesratsbeschlu",
+     "d": "f0483997b3.mp3",
+     "l": 46.69,
+     "s": [
+      0.25,
+      5.92,
+      11.34,
+      18.21,
+      21.79,
+      26.15,
+      32.43,
+      36.58
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "In den Berichten wird angekündigt, dass Bund und Länder die Gespräche über den w",
+     "d": "ebdfa70014.mp3",
+     "l": 20.64,
+     "s": [
+      0.25,
+      7.25,
+      13.69
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    }
+   ]
   },
   {
    "id": "handball-em-finale-deutschland",
@@ -4589,11 +5197,11 @@
     {
      "k": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Fra",
      "d": "1bf8731583.mp3",
-     "l": 15.8,
+     "l": 15.72,
      "s": [
       0.25,
       7.41,
-      12.26
+      12.24
      ],
      "g": "w",
      "w": "Lena"
