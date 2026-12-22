@@ -1,9 +1,6 @@
 {
- "stand": "2026-12-22T08:46:33.628Z",
+ "stand": "2026-12-22T16:40:42.881Z",
  "gepusht": [
-  "us-angriffe-iran-hormus",
-  "tod-jesus-de-miguel",
-  "hubert-aiwanger-tot",
   "paraguay-praesident-pena-amtsenthebung",
   "schuesse-krakau",
   "israel-regierungsbildung-eisenkot",
@@ -80,7 +77,10 @@
   "breitscheidplatz-zehnter-jahrestag-gedenken",
   "rumaenien-russland-angriffe-handelsschiffe",
   "explosion-sprengstofffabrik-serbien-russland",
-  "proteste-israel-regierung-eisenkot"
+  "proteste-israel-regierung-eisenkot",
+  "festnahme-terrorverdacht-suedbaden",
+  "us-exportkontrollen-ki-chips",
+  "merz-absage-afd-verbot"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -92,10 +92,13 @@
   "breitscheidplatz-zehnter-jahrestag-gedenken",
   "rumaenien-russland-angriffe-handelsschiffe",
   "explosion-sprengstofffabrik-serbien-russland",
-  "proteste-israel-regierung-eisenkot"
+  "proteste-israel-regierung-eisenkot",
+  "festnahme-terrorverdacht-suedbaden",
+  "us-exportkontrollen-ki-chips",
+  "merz-absage-afd-verbot"
  ],
  "wetter": {
-  "stand": "2026-12-22T08:46:33.628Z",
+  "stand": "2026-12-22T16:40:42.881Z",
   "morgenTag": "Mittwoch",
   "orte": [
    {
@@ -104,15 +107,15 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 4,
-     "code": 45,
-     "gefuehlt": 1,
+     "grad": 5,
+     "code": 3,
+     "gefuehlt": 2,
      "wind": 8,
-     "windAus": 135,
-     "feuchte": 100,
-     "druck": 1006,
+     "windAus": 131,
+     "feuchte": 95,
+     "druck": 1011,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
@@ -122,21 +125,21 @@
      "regen": 5,
      "menge": 0,
      "wind": 9,
-     "windAus": 137,
-     "uv": 0.3,
+     "windAus": 139,
+     "uv": 0.4,
      "auf": "08:34",
      "unter": "16:02"
     },
     "morgen": {
      "datum": "2026-12-23",
      "code": 80,
-     "max": 7,
-     "min": 4,
+     "max": 8,
+     "min": 3,
      "regen": 80,
-     "menge": 4,
-     "wind": 15,
-     "windAus": 208,
-     "uv": 0.7,
+     "menge": 4.3,
+     "wind": 18,
+     "windAus": 212,
+     "uv": 0.6,
      "auf": "08:35",
      "unter": "16:03"
     },
@@ -149,73 +152,73 @@
       "regen": 5,
       "menge": 0,
       "wind": 9,
-      "windAus": 137,
-      "uv": 0.3,
+      "windAus": 139,
+      "uv": 0.4,
       "auf": "08:34",
       "unter": "16:02"
      },
      {
       "datum": "2026-12-23",
       "code": 80,
-      "max": 7,
-      "min": 4,
+      "max": 8,
+      "min": 3,
       "regen": 80,
-      "menge": 4,
-      "wind": 15,
-      "windAus": 208,
-      "uv": 0.7,
+      "menge": 4.3,
+      "wind": 18,
+      "windAus": 212,
+      "uv": 0.6,
       "auf": "08:35",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-24",
-      "code": 81,
-      "max": 9,
-      "min": 7,
-      "regen": 82,
-      "menge": 3.7,
-      "wind": 18,
-      "windAus": 278,
-      "uv": 0.3,
+      "code": 80,
+      "max": 10,
+      "min": 8,
+      "regen": 93,
+      "menge": 2.4,
+      "wind": 20,
+      "windAus": 276,
+      "uv": 0.7,
       "auf": "08:35",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-25",
-      "code": 51,
+      "code": 61,
       "max": 11,
-      "min": 7,
-      "regen": 15,
-      "menge": 0.1,
-      "wind": 10,
-      "windAus": 229,
-      "uv": 0.2,
+      "min": 8,
+      "regen": 43,
+      "menge": 1.2,
+      "wind": 9,
+      "windAus": 235,
+      "uv": 0.3,
       "auf": "08:35",
       "unter": "16:04"
      },
      {
       "datum": "2026-12-26",
       "code": 61,
-      "max": 13,
-      "min": 7,
-      "regen": 58,
-      "menge": 2.3,
-      "wind": 19,
-      "windAus": 226,
-      "uv": 0.9,
+      "max": 12,
+      "min": 10,
+      "regen": 30,
+      "menge": 0,
+      "wind": 15,
+      "windAus": 222,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 9,
+      "max": 10,
       "min": 5,
-      "regen": 65,
-      "menge": 2.8,
+      "regen": 56,
+      "menge": 2.7,
       "wind": 20,
-      "windAus": 245,
-      "uv": 0.9,
+      "windAus": 246,
+      "uv": 0.8,
       "auf": "08:36",
       "unter": "16:05"
      },
@@ -224,64 +227,16 @@
       "code": 61,
       "max": 10,
       "min": 9,
-      "regen": 31,
+      "regen": 28,
       "menge": 1.5,
       "wind": 21,
       "windAus": 257,
-      "uv": 0.2,
+      "uv": 0.3,
       "auf": "08:36",
       "unter": "16:06"
      }
     ],
     "stunden": [
-     {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 4,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 4,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "17:00",
       "grad": 5,
@@ -290,13 +245,13 @@
      },
      {
       "zeit": "18:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
@@ -346,37 +301,85 @@
       "zeit": "03:00",
       "grad": 4,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
-      "regen": 5
+      "regen": 3
      },
      {
       "zeit": "05:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
-      "regen": 13
+      "regen": 5
      },
      {
       "zeit": "06:00",
       "grad": 4,
       "code": 3,
-      "regen": 28
+      "regen": 8
      },
      {
       "zeit": "07:00",
       "grad": 4,
       "code": 3,
-      "regen": 40
+      "regen": 8
      },
      {
       "zeit": "08:00",
-      "grad": 4,
+      "grad": 5,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "09:00",
+      "grad": 5,
       "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "10:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 53
+     },
+     {
+      "zeit": "11:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
+      "code": 3,
       "regen": 48
+     },
+     {
+      "zeit": "13:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "14:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "16:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 35
      }
     ]
    },
@@ -390,62 +393,62 @@
      "code": 3,
      "gefuehlt": -1,
      "wind": 8,
-     "windAus": 121,
-     "feuchte": 95,
-     "druck": 1006,
+     "windAus": 101,
+     "feuchte": 94,
+     "druck": 1010,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
-     "code": 3,
+     "code": 51,
      "max": 5,
      "min": 2,
      "regen": 3,
      "menge": 0,
      "wind": 10,
-     "windAus": 131,
-     "uv": 0.9,
+     "windAus": 128,
+     "uv": 0.7,
      "auf": "08:15",
      "unter": "15:54"
     },
     "morgen": {
      "datum": "2026-12-23",
      "code": 61,
-     "max": 5,
-     "min": 2,
-     "regen": 63,
-     "menge": 1.5,
-     "wind": 12,
-     "windAus": 211,
-     "uv": 1,
+     "max": 6,
+     "min": 1,
+     "regen": 98,
+     "menge": 2.9,
+     "wind": 13,
+     "windAus": 202,
+     "uv": 0.9,
      "auf": "08:15",
      "unter": "15:55"
     },
     "tage": [
      {
       "datum": "2026-12-22",
-      "code": 3,
+      "code": 51,
       "max": 5,
       "min": 2,
       "regen": 3,
       "menge": 0,
       "wind": 10,
-      "windAus": 131,
-      "uv": 0.9,
+      "windAus": 128,
+      "uv": 0.7,
       "auf": "08:15",
       "unter": "15:54"
      },
      {
       "datum": "2026-12-23",
       "code": 61,
-      "max": 5,
-      "min": 2,
-      "regen": 63,
-      "menge": 1.5,
-      "wind": 12,
-      "windAus": 211,
-      "uv": 1,
+      "max": 6,
+      "min": 1,
+      "regen": 98,
+      "menge": 2.9,
+      "wind": 13,
+      "windAus": 202,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "15:55"
      },
@@ -453,11 +456,11 @@
       "datum": "2026-12-24",
       "code": 80,
       "max": 8,
-      "min": 5,
-      "regen": 80,
-      "menge": 5,
-      "wind": 16,
-      "windAus": 273,
+      "min": 6,
+      "regen": 90,
+      "menge": 7.9,
+      "wind": 20,
+      "windAus": 277,
       "uv": 0.2,
       "auf": "08:16",
       "unter": "15:55"
@@ -465,12 +468,12 @@
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 9,
+      "max": 10,
       "min": 5,
-      "regen": 25,
-      "menge": 2.1,
+      "regen": 30,
+      "menge": 0.8,
       "wind": 6,
-      "windAus": 200,
+      "windAus": 193,
       "uv": 0.2,
       "auf": "08:16",
       "unter": "15:56"
@@ -478,26 +481,26 @@
      {
       "datum": "2026-12-26",
       "code": 61,
-      "max": 11,
-      "min": 9,
-      "regen": 16,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 216,
-      "uv": 0.5,
+      "max": 12,
+      "min": 8,
+      "regen": 20,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 225,
+      "uv": 0.4,
       "auf": "08:16",
       "unter": "15:57"
      },
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 10,
-      "min": 5,
-      "regen": 48,
-      "menge": 4.2,
-      "wind": 19,
-      "windAus": 253,
-      "uv": 0.9,
+      "max": 9,
+      "min": 6,
+      "regen": 46,
+      "menge": 1.5,
+      "wind": 17,
+      "windAus": 237,
+      "uv": 0.8,
       "auf": "08:17",
       "unter": "15:57"
      },
@@ -506,159 +509,159 @@
       "code": 61,
       "max": 10,
       "min": 7,
-      "regen": 39,
+      "regen": 20,
       "menge": 0.9,
       "wind": 18,
       "windAus": 251,
-      "uv": 0.2,
+      "uv": 0.9,
       "auf": "08:17",
       "unter": "15:58"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "17:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 2,
+      "code": 51,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 4,
-      "code": 3,
+      "grad": 2,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 4,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 3,
-      "code": 3,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 3,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 1,
+      "code": 45,
       "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 2,
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
       "code": 51,
       "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 1,
+      "code": 51,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 1,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "14:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 58
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 98
      }
     ]
    },
@@ -668,25 +671,25 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
-     "code": 2,
-     "gefuehlt": 2,
-     "wind": 5,
-     "windAus": 176,
-     "feuchte": 85,
-     "druck": 995,
+     "grad": 5,
+     "code": 0,
+     "gefuehlt": 3,
+     "wind": 3,
+     "windAus": 103,
+     "feuchte": 84,
+     "druck": 998,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
-     "code": 45,
-     "max": 7,
-     "min": 1,
+     "code": 3,
+     "max": 8,
+     "min": 2,
      "regen": 3,
      "menge": 0,
      "wind": 7,
-     "windAus": 151,
+     "windAus": 153,
      "uv": 1.1,
      "auf": "08:13",
      "unter": "16:04"
@@ -695,11 +698,11 @@
      "datum": "2026-12-23",
      "code": 61,
      "max": 6,
-     "min": 2,
-     "regen": 88,
-     "menge": 2.4,
-     "wind": 13,
-     "windAus": 223,
+     "min": 1,
+     "regen": 85,
+     "menge": 2.5,
+     "wind": 14,
+     "windAus": 217,
      "uv": 0.7,
      "auf": "08:13",
      "unter": "16:05"
@@ -707,13 +710,13 @@
     "tage": [
      {
       "datum": "2026-12-22",
-      "code": 45,
-      "max": 7,
-      "min": 1,
+      "code": 3,
+      "max": 8,
+      "min": 2,
       "regen": 3,
       "menge": 0,
       "wind": 7,
-      "windAus": 151,
+      "windAus": 153,
       "uv": 1.1,
       "auf": "08:13",
       "unter": "16:04"
@@ -722,11 +725,11 @@
       "datum": "2026-12-23",
       "code": 61,
       "max": 6,
-      "min": 2,
-      "regen": 88,
-      "menge": 2.4,
-      "wind": 13,
-      "windAus": 223,
+      "min": 1,
+      "regen": 85,
+      "menge": 2.5,
+      "wind": 14,
+      "windAus": 217,
       "uv": 0.7,
       "auf": "08:13",
       "unter": "16:05"
@@ -734,13 +737,13 @@
      {
       "datum": "2026-12-24",
       "code": 80,
-      "max": 9,
+      "max": 10,
       "min": 6,
-      "regen": 91,
-      "menge": 6.7,
+      "regen": 85,
+      "menge": 6.8,
       "wind": 17,
-      "windAus": 273,
-      "uv": 0.3,
+      "windAus": 265,
+      "uv": 0.2,
       "auf": "08:14",
       "unter": "16:06"
      },
@@ -748,12 +751,12 @@
       "datum": "2026-12-25",
       "code": 61,
       "max": 10,
-      "min": 6,
-      "regen": 28,
-      "menge": 2.1,
-      "wind": 6,
-      "windAus": 221,
-      "uv": 0.3,
+      "min": 7,
+      "regen": 48,
+      "menge": 2.7,
+      "wind": 7,
+      "windAus": 232,
+      "uv": 0.2,
       "auf": "08:14",
       "unter": "16:06"
      },
@@ -761,24 +764,24 @@
       "datum": "2026-12-26",
       "code": 3,
       "max": 12,
-      "min": 9,
-      "regen": 14,
+      "min": 7,
+      "regen": 19,
       "menge": 0,
-      "wind": 10,
-      "windAus": 212,
-      "uv": 1.2,
+      "wind": 7,
+      "windAus": 222,
+      "uv": 0.9,
       "auf": "08:14",
       "unter": "16:07"
      },
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 10,
+      "max": 9,
       "min": 5,
-      "regen": 43,
-      "menge": 3.6,
-      "wind": 25,
-      "windAus": 259,
+      "regen": 32,
+      "menge": 1.1,
+      "wind": 16,
+      "windAus": 235,
       "uv": 0.8,
       "auf": "08:15",
       "unter": "16:08"
@@ -788,159 +791,159 @@
       "code": 61,
       "max": 9,
       "min": 6,
-      "regen": 34,
+      "regen": 16,
       "menge": 0.9,
       "wind": 21,
       "windAus": 242,
-      "uv": 0.4,
+      "uv": 1,
       "auf": "08:15",
       "unter": "16:08"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 0,
-      "regen": 0
-     },
-     {
       "zeit": "17:00",
-      "grad": 5,
+      "grad": 6,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 4,
+      "grad": 5,
       "code": 0,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 3,
-      "code": 1,
+      "grad": 4,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 2,
-      "code": 45,
+      "grad": 4,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 1,
-      "code": 45,
+      "grad": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 1,
-      "code": 45,
+      "grad": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 1,
-      "code": 45,
+      "grad": 2,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "00:00",
       "grad": 2,
-      "code": 45,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 2,
-      "code": 45,
+      "grad": 3,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "02:00",
       "grad": 2,
-      "code": 45,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "03:00",
       "grad": 2,
-      "code": 45,
+      "code": 0,
       "regen": 0
      },
      {
       "zeit": "04:00",
       "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 2,
       "code": 1,
       "regen": 0
      },
      {
+      "zeit": "05:00",
+      "grad": 1,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 1,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 1,
+      "code": 0,
+      "regen": 0
+     },
+     {
       "zeit": "08:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
       "grad": 2,
       "code": 3,
       "regen": 3
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 55
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "15:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 75
+     },
+     {
+      "zeit": "16:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 40
      }
     ]
    },
@@ -950,25 +953,25 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
+     "grad": 9,
      "code": 3,
-     "gefuehlt": 4,
-     "wind": 12,
-     "windAus": 132,
-     "feuchte": 85,
-     "druck": 998,
+     "gefuehlt": 7,
+     "wind": 8,
+     "windAus": 187,
+     "feuchte": 78,
+     "druck": 1004,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
-     "code": 51,
-     "max": 8,
+     "code": 3,
+     "max": 9,
      "min": 6,
-     "regen": 12,
-     "menge": 0.3,
+     "regen": 35,
+     "menge": 0,
      "wind": 15,
-     "windAus": 140,
+     "windAus": 146,
      "uv": 0.6,
      "auf": "08:33",
      "unter": "16:28"
@@ -976,26 +979,26 @@
     "morgen": {
      "datum": "2026-12-23",
      "code": 53,
-     "max": 10,
-     "min": 6,
-     "regen": 47,
-     "menge": 1.8,
-     "wind": 19,
-     "windAus": 230,
-     "uv": 1.2,
+     "max": 9,
+     "min": 7,
+     "regen": 71,
+     "menge": 0.9,
+     "wind": 15,
+     "windAus": 232,
+     "uv": 1.1,
      "auf": "08:33",
      "unter": "16:29"
     },
     "tage": [
      {
       "datum": "2026-12-22",
-      "code": 51,
-      "max": 8,
+      "code": 3,
+      "max": 9,
       "min": 6,
-      "regen": 12,
-      "menge": 0.3,
+      "regen": 35,
+      "menge": 0,
       "wind": 15,
-      "windAus": 140,
+      "windAus": 146,
       "uv": 0.6,
       "auf": "08:33",
       "unter": "16:28"
@@ -1003,39 +1006,39 @@
      {
       "datum": "2026-12-23",
       "code": 53,
-      "max": 10,
-      "min": 6,
-      "regen": 47,
-      "menge": 1.8,
-      "wind": 19,
-      "windAus": 230,
-      "uv": 1.2,
+      "max": 9,
+      "min": 7,
+      "regen": 71,
+      "menge": 0.9,
+      "wind": 15,
+      "windAus": 232,
+      "uv": 1.1,
       "auf": "08:33",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-24",
-      "code": 53,
+      "code": 51,
       "max": 11,
-      "min": 10,
-      "regen": 47,
-      "menge": 2.6,
-      "wind": 26,
-      "windAus": 264,
-      "uv": 1.2,
+      "min": 9,
+      "regen": 63,
+      "menge": 0.3,
+      "wind": 25,
+      "windAus": 262,
+      "uv": 1.1,
       "auf": "08:33",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-25",
-      "code": 53,
+      "code": 51,
       "max": 12,
-      "min": 11,
-      "regen": 44,
-      "menge": 1.1,
+      "min": 10,
+      "regen": 52,
+      "menge": 1.6,
       "wind": 19,
-      "windAus": 251,
-      "uv": 0.5,
+      "windAus": 258,
+      "uv": 0.4,
       "auf": "08:34",
       "unter": "16:30"
      },
@@ -1043,11 +1046,11 @@
       "datum": "2026-12-26",
       "code": 51,
       "max": 11,
-      "min": 6,
-      "regen": 61,
-      "menge": 1.1,
-      "wind": 19,
-      "windAus": 217,
+      "min": 7,
+      "regen": 67,
+      "menge": 0.4,
+      "wind": 13,
+      "windAus": 200,
       "uv": 1.2,
       "auf": "08:34",
       "unter": "16:30"
@@ -1055,36 +1058,132 @@
      {
       "datum": "2026-12-27",
       "code": 51,
-      "max": 7,
+      "max": 8,
       "min": 3,
-      "regen": 59,
+      "regen": 62,
       "menge": 0.4,
-      "wind": 17,
-      "windAus": 252,
-      "uv": 1.1,
+      "wind": 14,
+      "windAus": 266,
+      "uv": 0.5,
       "auf": "08:34",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-28",
-      "code": 3,
-      "max": 8,
-      "min": 1,
-      "regen": 22,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 215,
-      "uv": 0.4,
+      "code": 51,
+      "max": 9,
+      "min": 2,
+      "regen": 16,
+      "menge": 0.4,
+      "wind": 10,
+      "windAus": 218,
+      "uv": 1,
       "auf": "08:34",
       "unter": "16:32"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 2
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 4
+     },
+     {
+      "zeit": "01:00",
       "grad": 7,
       "code": 51,
-      "regen": 3
+      "regen": 8
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 53,
+      "regen": 13
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 51,
+      "regen": 27
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 44
+     },
+     {
+      "zeit": "06:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 64
+     },
+     {
+      "zeit": "07:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 71
+     },
+     {
+      "zeit": "08:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 55
+     },
+     {
+      "zeit": "09:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 26
      },
      {
       "zeit": "10:00",
@@ -1094,135 +1193,39 @@
      },
      {
       "zeit": "11:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 4
+      "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 8,
       "code": 3,
-      "regen": 2
+      "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 8,
       "code": 3,
-      "regen": 1
+      "regen": 14
      },
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 3,
-      "regen": 1
+      "code": 51,
+      "regen": 33
      },
      {
       "zeit": "16:00",
       "grad": 8,
       "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 7,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 9
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 51,
-      "regen": 20
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 51,
-      "regen": 29
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 38
-     },
-     {
-      "zeit": "06:00",
-      "grad": 7,
-      "code": 51,
-      "regen": 46
-     },
-     {
-      "zeit": "07:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 47
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 36
+      "regen": 43
      }
     ]
    },
@@ -1232,25 +1235,25 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 5,
+     "grad": 6,
      "code": 3,
-     "gefuehlt": 3,
-     "wind": 6,
-     "windAus": 101,
-     "feuchte": 91,
-     "druck": 994,
+     "gefuehlt": 4,
+     "wind": 4,
+     "windAus": 110,
+     "feuchte": 88,
+     "druck": 999,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
      "code": 3,
      "max": 7,
-     "min": 4,
+     "min": 3,
      "regen": 40,
      "menge": 0,
      "wind": 9,
-     "windAus": 114,
+     "windAus": 112,
      "uv": 1.1,
      "auf": "08:22",
      "unter": "16:25"
@@ -1259,11 +1262,11 @@
      "datum": "2026-12-23",
      "code": 61,
      "max": 8,
-     "min": 4,
-     "regen": 65,
-     "menge": 2.1,
-     "wind": 18,
-     "windAus": 227,
+     "min": 3,
+     "regen": 68,
+     "menge": 0.2,
+     "wind": 17,
+     "windAus": 226,
      "uv": 1.2,
      "auf": "08:22",
      "unter": "16:26"
@@ -1273,11 +1276,11 @@
       "datum": "2026-12-22",
       "code": 3,
       "max": 7,
-      "min": 4,
+      "min": 3,
       "regen": 40,
       "menge": 0,
       "wind": 9,
-      "windAus": 114,
+      "windAus": 112,
       "uv": 1.1,
       "auf": "08:22",
       "unter": "16:25"
@@ -1286,23 +1289,23 @@
       "datum": "2026-12-23",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 65,
-      "menge": 2.1,
-      "wind": 18,
-      "windAus": 227,
+      "min": 3,
+      "regen": 68,
+      "menge": 0.2,
+      "wind": 17,
+      "windAus": 226,
       "uv": 1.2,
       "auf": "08:22",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-24",
-      "code": 61,
-      "max": 10,
+      "code": 80,
+      "max": 11,
       "min": 7,
-      "regen": 70,
-      "menge": 2.1,
-      "wind": 14,
+      "regen": 68,
+      "menge": 7,
+      "wind": 18,
       "windAus": 237,
       "uv": 0.8,
       "auf": "08:22",
@@ -1311,25 +1314,25 @@
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 9,
+      "max": 10,
       "min": 7,
-      "regen": 20,
-      "menge": 2.8,
-      "wind": 11,
-      "windAus": 221,
-      "uv": 0.5,
+      "regen": 39,
+      "menge": 3.6,
+      "wind": 12,
+      "windAus": 220,
+      "uv": 0.3,
       "auf": "08:23",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-26",
-      "code": 61,
-      "max": 11,
-      "min": 9,
-      "regen": 17,
-      "menge": 0.5,
-      "wind": 15,
-      "windAus": 215,
+      "code": 3,
+      "max": 10,
+      "min": 7,
+      "regen": 8,
+      "menge": 0,
+      "wind": 7,
+      "windAus": 221,
       "uv": 1.3,
       "auf": "08:23",
       "unter": "16:28"
@@ -1338,11 +1341,11 @@
       "datum": "2026-12-27",
       "code": 61,
       "max": 9,
-      "min": 4,
-      "regen": 26,
-      "menge": 2.5,
-      "wind": 15,
-      "windAus": 225,
+      "min": 5,
+      "regen": 25,
+      "menge": 1.4,
+      "wind": 13,
+      "windAus": 226,
       "uv": 0.7,
       "auf": "08:23",
       "unter": "16:28"
@@ -1352,159 +1355,159 @@
       "code": 3,
       "max": 9,
       "min": 7,
-      "regen": 25,
+      "regen": 10,
       "menge": 0,
       "wind": 15,
       "windAus": 222,
-      "uv": 1.1,
+      "uv": 1.2,
       "auf": "08:23",
       "unter": "16:29"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "17:00",
-      "grad": 7,
-      "code": 2,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 6,
-      "code": 2,
+      "grad": 5,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 5,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 5,
-      "code": 3,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 5,
-      "code": 3,
+      "grad": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
+      "grad": 3,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
+      "grad": 3,
+      "code": 45,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 8
+      "regen": 3
      },
      {
       "zeit": "04:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 20
+      "regen": 10
      },
      {
       "zeit": "05:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 38
+      "regen": 18
      },
      {
       "zeit": "06:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 40
+      "regen": 23
      },
      {
       "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 50
+      "grad": 4,
+      "code": 61,
+      "regen": 23
      },
      {
       "zeit": "08:00",
       "grad": 5,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "09:00",
+      "grad": 5,
       "code": 3,
-      "regen": 38
+      "regen": 13
+     },
+     {
+      "zeit": "10:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "16:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 28
      }
     ]
    },
@@ -1514,15 +1517,15 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 3,
+     "grad": 5,
      "code": 3,
-     "gefuehlt": 1,
-     "wind": 2,
-     "windAus": 189,
-     "feuchte": 90,
-     "druck": 976,
+     "gefuehlt": 3,
+     "wind": 4,
+     "windAus": 180,
+     "feuchte": 80,
+     "druck": 981,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
@@ -1532,21 +1535,21 @@
      "regen": 0,
      "menge": 0,
      "wind": 5,
-     "windAus": 177,
-     "uv": 1.3,
+     "windAus": 178,
+     "uv": 1.2,
      "auf": "08:14",
      "unter": "16:29"
     },
     "morgen": {
      "datum": "2026-12-23",
      "code": 61,
-     "max": 7,
-     "min": 5,
-     "regen": 56,
-     "menge": 0.6,
-     "wind": 16,
-     "windAus": 228,
-     "uv": 1.1,
+     "max": 8,
+     "min": 3,
+     "regen": 43,
+     "menge": 0,
+     "wind": 18,
+     "windAus": 227,
+     "uv": 1.2,
      "auf": "08:14",
      "unter": "16:30"
     },
@@ -1559,59 +1562,59 @@
       "regen": 0,
       "menge": 0,
       "wind": 5,
-      "windAus": 177,
-      "uv": 1.3,
+      "windAus": 178,
+      "uv": 1.2,
       "auf": "08:14",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-23",
       "code": 61,
-      "max": 7,
-      "min": 5,
-      "regen": 56,
-      "menge": 0.6,
-      "wind": 16,
-      "windAus": 228,
-      "uv": 1.1,
+      "max": 8,
+      "min": 3,
+      "regen": 43,
+      "menge": 0,
+      "wind": 18,
+      "windAus": 227,
+      "uv": 1.2,
       "auf": "08:14",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-24",
-      "code": 61,
+      "code": 80,
       "max": 9,
-      "min": 6,
-      "regen": 77,
-      "menge": 9.8,
-      "wind": 24,
-      "windAus": 260,
-      "uv": 1.1,
+      "min": 7,
+      "regen": 83,
+      "menge": 6.1,
+      "wind": 20,
+      "windAus": 252,
+      "uv": 1,
       "auf": "08:14",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-25",
-      "code": 61,
-      "max": 8,
-      "min": 6,
-      "regen": 33,
-      "menge": 2.8,
-      "wind": 12,
-      "windAus": 217,
-      "uv": 0.9,
+      "code": 63,
+      "max": 9,
+      "min": 7,
+      "regen": 59,
+      "menge": 14.9,
+      "wind": 6,
+      "windAus": 237,
+      "uv": 0.3,
       "auf": "08:15",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-26",
       "code": 45,
-      "max": 12,
+      "max": 11,
       "min": 7,
-      "regen": 17,
+      "regen": 4,
       "menge": 0,
-      "wind": 8,
-      "windAus": 200,
+      "wind": 5,
+      "windAus": 192,
       "uv": 1.4,
       "auf": "08:15",
       "unter": "16:32"
@@ -1621,11 +1624,11 @@
       "code": 61,
       "max": 8,
       "min": 4,
-      "regen": 32,
-      "menge": 1.9,
-      "wind": 20,
-      "windAus": 257,
-      "uv": 1.1,
+      "regen": 34,
+      "menge": 0.7,
+      "wind": 12,
+      "windAus": 243,
+      "uv": 0.8,
       "auf": "08:15",
       "unter": "16:32"
      },
@@ -1634,159 +1637,159 @@
       "code": 3,
       "max": 9,
       "min": 5,
-      "regen": 31,
+      "regen": 11,
       "menge": 0.2,
       "wind": 13,
       "windAus": 234,
-      "uv": 1.3,
+      "uv": 0.6,
       "auf": "08:16",
       "unter": "16:33"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
       "zeit": "17:00",
-      "grad": 5,
-      "code": 2,
+      "grad": 6,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 4,
-      "code": 3,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 5,
-      "code": 3,
+      "grad": 4,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 5,
+      "grad": 3,
       "code": 3,
-      "regen": 10
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 10
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 8
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 10
+      "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 5,
       "code": 3,
-      "regen": 33
+      "regen": 10
      },
      {
       "zeit": "06:00",
-      "grad": 6,
+      "grad": 5,
       "code": 3,
-      "regen": 35
+      "regen": 13
      },
      {
       "zeit": "07:00",
       "grad": 6,
       "code": 3,
-      "regen": 40
+      "regen": 10
      },
      {
       "zeit": "08:00",
       "grad": 6,
       "code": 3,
+      "regen": 28
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 61,
       "regen": 43
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -1796,15 +1799,15 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 1,
-     "code": 3,
-     "gefuehlt": -2,
-     "wind": 5,
-     "windAus": 86,
-     "feuchte": 97,
-     "druck": 944,
+     "grad": 2,
+     "code": 51,
+     "gefuehlt": 0,
+     "wind": 3,
+     "windAus": 300,
+     "feuchte": 90,
+     "druck": 949,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-22",
@@ -1813,8 +1816,8 @@
      "min": 0,
      "regen": 3,
      "menge": 0,
-     "wind": 7,
-     "windAus": 142,
+     "wind": 6,
+     "windAus": 133,
      "uv": 1.4,
      "auf": "08:01",
      "unter": "16:22"
@@ -1823,12 +1826,12 @@
      "datum": "2026-12-23",
      "code": 61,
      "max": 5,
-     "min": 1,
-     "regen": 70,
-     "menge": 1.5,
-     "wind": 18,
-     "windAus": 248,
-     "uv": 0.7,
+     "min": 0,
+     "regen": 93,
+     "menge": 0.3,
+     "wind": 19,
+     "windAus": 249,
+     "uv": 0.5,
      "auf": "08:02",
      "unter": "16:23"
     },
@@ -1840,8 +1843,8 @@
       "min": 0,
       "regen": 3,
       "menge": 0,
-      "wind": 7,
-      "windAus": 142,
+      "wind": 6,
+      "windAus": 133,
       "uv": 1.4,
       "auf": "08:01",
       "unter": "16:22"
@@ -1850,25 +1853,25 @@
       "datum": "2026-12-23",
       "code": 61,
       "max": 5,
-      "min": 1,
-      "regen": 70,
-      "menge": 1.5,
-      "wind": 18,
-      "windAus": 248,
-      "uv": 0.7,
+      "min": 0,
+      "regen": 93,
+      "menge": 0.3,
+      "wind": 19,
+      "windAus": 249,
+      "uv": 0.5,
       "auf": "08:02",
       "unter": "16:23"
      },
      {
       "datum": "2026-12-24",
       "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 88,
-      "menge": 11.3,
+      "max": 8,
+      "min": 4,
+      "regen": 93,
+      "menge": 14.4,
       "wind": 28,
-      "windAus": 261,
-      "uv": 1,
+      "windAus": 262,
+      "uv": 0.9,
       "auf": "08:02",
       "unter": "16:24"
      },
@@ -1876,10 +1879,10 @@
       "datum": "2026-12-25",
       "code": 61,
       "max": 7,
-      "min": 5,
-      "regen": 65,
-      "menge": 15.3,
-      "wind": 12,
+      "min": 4,
+      "regen": 85,
+      "menge": 20,
+      "wind": 15,
       "windAus": 256,
       "uv": 0.1,
       "auf": "08:02",
@@ -1888,12 +1891,12 @@
      {
       "datum": "2026-12-26",
       "code": 61,
-      "max": 10,
+      "max": 9,
       "min": 5,
-      "regen": 26,
-      "menge": 2.8,
+      "regen": 56,
+      "menge": 0.9,
       "wind": 8,
-      "windAus": 226,
+      "windAus": 235,
       "uv": 1.5,
       "auf": "08:03",
       "unter": "16:25"
@@ -1903,11 +1906,11 @@
       "code": 61,
       "max": 6,
       "min": 0,
-      "regen": 52,
-      "menge": 1.5,
-      "wind": 25,
-      "windAus": 270,
-      "uv": 0.7,
+      "regen": 38,
+      "menge": 0.3,
+      "wind": 14,
+      "windAus": 258,
+      "uv": 0.4,
       "auf": "08:03",
       "unter": "16:26"
      },
@@ -1916,168 +1919,168 @@
       "code": 3,
       "max": 8,
       "min": 2,
-      "regen": 53,
+      "regen": 34,
       "menge": 0,
       "wind": 13,
       "windAus": 242,
-      "uv": 1.3,
+      "uv": 1.2,
       "auf": "08:03",
       "unter": "16:26"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 0,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 1,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 2,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 3,
-      "code": 45,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "17:00",
-      "grad": 3,
+      "grad": 2,
       "code": 51,
       "regen": 0
      },
      {
       "zeit": "18:00",
-      "grad": 3,
+      "grad": 2,
       "code": 51,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 3,
+      "grad": 2,
       "code": 51,
       "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 2,
-      "code": 51,
+      "grad": 1,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "21:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 1,
-      "code": 3,
+      "code": 51,
       "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 1,
+      "grad": 0,
       "code": 51,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 1,
-      "code": 51,
+      "grad": 0,
+      "code": 56,
       "regen": 0
      },
      {
       "zeit": "01:00",
-      "grad": 1,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 2,
+      "grad": 0,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 2,
+      "grad": 1,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 3,
+      "grad": 2,
       "code": 3,
-      "regen": 5
+      "regen": 3
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 23
+      "grad": 2,
+      "code": 3,
+      "regen": 25
      },
      {
       "zeit": "08:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 50
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "10:00",
       "grad": 4,
       "code": 61,
-      "regen": 43
+      "regen": 80
+     },
+     {
+      "zeit": "11:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 78
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 48
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 4 und 8 Grad.",
+   "Heute liegen die Höchstwerte zwischen 4 und 9 Grad.",
    "Die Vorhersage für morgen, Mittwoch, im ganzen Land: leichter Regen.",
-   "Die Temperaturen erreichen dann 5 bis 10 Grad.",
-   "Am wärmsten wird es in Köln mit 10 Grad.",
+   "Die Temperaturen erreichen dann 5 bis 9 Grad.",
+   "Am wärmsten wird es in Köln mit 9 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
@@ -2089,20 +2092,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 7,
-       "regen": 4
+       "grad": 8,
+       "regen": 4.3
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 0.3
+       "regen": 1.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 7,
-       "regen": 0.8
+       "regen": 0.9
       }
      ]
     },
@@ -2112,19 +2115,19 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 1.5
+       "grad": 6,
+       "regen": 2.9
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 7,
-       "regen": 0.3
+       "grad": 6,
+       "regen": 0.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
+       "grad": 4,
        "regen": 0.7
       }
      ]
@@ -2136,19 +2139,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 2.4
+       "regen": 2.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 0.4
+       "grad": 7,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 0.3
+       "grad": 6,
+       "regen": 0.5
       }
      ]
     },
@@ -2159,19 +2162,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 1.1
+       "regen": 1.9
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 0.2
+       "grad": 9,
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 0.8
+       "grad": 8,
+       "regen": 2.3
       }
      ]
     },
@@ -2182,19 +2185,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 2.1
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 8,
-       "regen": 0.5
+       "regen": 0.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 8,
-       "regen": 0.4
+       "regen": 0.7
       }
      ]
     },
@@ -2204,14 +2207,14 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 7,
-       "regen": 0.6
+       "grad": 8,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 0.5
+       "regen": 0.6
       },
       {
        "name": "ECMWF",
@@ -2228,19 +2231,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 1.5
+       "regen": 0.3
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 3,
-       "regen": 1.4
+       "regen": 1.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 0.3
+       "grad": 4,
+       "regen": 0.8
       }
      ]
     }
@@ -2249,16 +2252,16 @@
    "uneinigRegen": {
     "ort": "Hamburg",
     "nass": [
-     "ICON"
+     "ICON",
+     "GFS"
     ],
     "trocken": [
-     "GFS",
      "ECMWF"
     ]
    },
    "saetze": [
-    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 5 und 7 Grad.",
-    "Und in Hamburg erwartet ICON Regen, GFS und ECMWF dagegen nicht."
+    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 4 und 6 Grad.",
+    "Und in Hamburg erwartet ICON und GFS Regen, ECMWF dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2266,21 +2269,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 4 und 8 Grad. Die Vorhersage für morgen, M",
-   "d": "d8a9109cf4.mp3",
-   "l": 16.54,
-   "s": [
-    0.25,
-    3.68,
-    8.02,
-    11.01,
-    13.75
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2477,7 +2466,7 @@
    {
     "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, ",
     "d": "26814fd13d.mp3",
-    "l": 12.0,
+    "l": 12,
     "s": [
      0.25,
      3.62,
@@ -2489,7 +2478,7 @@
    {
     "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag,",
     "d": "98c1aeafbe.mp3",
-    "l": 12.0,
+    "l": 12,
     "s": [
      0.25,
      3.56,
@@ -2523,91 +2512,59 @@
   {
    "id": "explosion-sprengstofffabrik-serbien-russland",
    "rubrik": "Welt",
-   "zeit": "2026-12-22T01:22:36.000Z",
-   "aktualisiert": "aktualisiert um 09:46 Uhr",
+   "zeit": "2026-12-22T16:37:20.000Z",
+   "aktualisiert": "aktualisiert um 17:40 Uhr",
    "titel": "Untersuchungen nach Explosion in serbischer Sprengstofffabrik",
-   "vorspann": "Nach einer schweren Explosion in einer Sprengstofffabrik in Serbien ermitteln internationale Behörden zur Ursache. Gleichzeitig sorgt ein diplomatischer Besuch aus Russland für politische Debatten.",
+   "vorspann": "Nach einer schweren Explosion in einer serbischen Sprengstofffabrik beraten internationale Ermittler über die Ursachen. US-Geheimdienste machen laut Medienberichten Russland für den Vorfall verantwortlich, während der Kreml die Anschuldigungen zurückweist.",
    "eil": false,
    "verstaendlich": {
     "stufe": "schwer",
     "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
    },
    "zusammenfassung": [
-    "Nach einer verheerenden Explosion in einer Sprengstofffabrik in Serbien mit 16 Toten ermitteln nationale und europäische Behörden zur Ursache.",
-    "Medienberichten zufolge vermuten US-Geheimdienste den russischen Militärgeheimdienst hinter der Explosion, da die Fabrik Sprengstoff für die Ukraine produzierte.",
-    "Moskau weist die Vorwürfe als unbegründet zurück und bot seinerseits technische Hilfe und Unterstützung beim Wiederaufbau an.",
-    "Ein Besuch des russischen Wirtschaftsministers in Belgrad stieß auf gemischte Reaktionen zwischen internationaler Hilfe, politischer Skepsis und Oppositionsprotest."
+    "Nach einer Explosion in der serbischen Sprengstofffabrik Prva Iskra mit Todesopfern laufen internationale Ermittlungen.",
+    "US-Geheimdienste vermuten laut Medienberichten den russischen Geheimdienst hinter der Katastrophe, während der Kreml dies zurückweist.",
+    "EU-Experten unterstützen die Aufklärung vor Ort, während der russische Wirtschaftsminister Maxim Reschetnikow Serbien Hilfe anbot."
    ],
    "einig": [
     [
-     "Die Explosion in der Sprengstofffabrik ereignete sich am 12. Dezember in Barič bei Belgrad.",
+     "In der serbischen Sprengstofffabrik Prva Iskra ereignete sich eine schwere Explosion mit Toten.",
      [
       "Tagesschau/ARD",
-      "BBC",
+      "ZDFheute",
       "Deutsche Welle"
      ]
     ],
     [
-     "Bei dem Unglück gab es 16 Tote und zahlreiche Verletzte.",
+     "Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad und bot Serbien Katastrophenhilfe an.",
      [
       "Tagesschau/ARD",
-      "BBC",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "US-Geheimdienste vermuten laut Medienberichten den russischen Militärgeheimdienst hinter der Explosion.",
-     [
-      "Tagesschau/ARD",
-      "BBC",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad und bot Unterstützung an.",
-     [
-      "Tagesschau/ARD",
-      "BBC",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "Eurojust-Ermittler unterstützen die serbischen Behörden bei der Aufklärung.",
-     [
-      "Tagesschau/ARD",
-      "BBC",
       "Deutsche Welle"
      ]
     ]
    ],
    "unklar": [
-    "Ob Russland tatsächlich hinter der Explosion in der Sprengstofffabrik steckt.",
-    "Ob die Explosion durch Sabotage, technische Mängel oder Schlamperei ausgelöst wurde.",
-    "Ob die serbische Regierung das erneute russische Hilfsangebot annehmen wird."
+    "Ob russische Geheimdienste hinter der Explosion stecken – US-Geheimdienste vermuten dies laut Medienberichten, während der Kreml dies als haltlose Anschuldigungen zurückweist.",
+    "Was die genaue Ursache der Explosion war – neben Sabotage werden auch andere Ursachen wie technische Mängel in Betracht gezogen."
    ],
    "positionen": [
     [
-     "US-Geheimdienste",
-     "Vermuten den russischen Militärgeheimdienst GRU hinter der Explosion in der Fabrik.",
-     "Tagesschau/ARD, BBC, Deutsche Welle"
+     "Kremlsprecher Dmitri Peskow",
+     "Die Anschuldigungen bezüglich einer russischen Verwicklung sind haltlose Unterstellungen.",
+     "ZDFheute, Deutsche Welle"
     ],
     [
-     "Russisches Außenministerium und Wirtschaftsministerium",
-     "Weisen die Vorwürfe als unbegründete Unterstellungen und Informationsattacken zurück.",
-     "Tagesschau/ARD, BBC, Deutsche Welle"
+     "Russischer Wirtschaftsminister Maxim Reschetnikow",
+     "Es handelt sich um einen Propagandaangriff gegen die russisch-serbischen Beziehungen.",
+     "Tagesschau/ARD, Deutsche Welle"
     ],
     [
      "Serbische Oppositionspartei PSG",
-     "Kritisiert den Besuch des sanktionierten russischen Ministers als unzulässige Nutzung der Tragödie für Propaganda.",
+     "Die Tragödie darf nicht für russische Propaganda missbraucht werden.",
      "Tagesschau/ARD"
-    ],
-    [
-     "Sicherheitspolitik-Experte Predrag Petrovic",
-     "Erklärt, dass Russland ein Motiv und die Logistik für Sabotage besitze, dies aber noch kein Beweis sei.",
-     "Deutsche Welle"
     ]
    ],
-   "fehlend": "Direkte Stellungnahmen der US-Regierung oder der CIA zu den Medienberichten.",
+   "fehlend": "Direkte Stellungnahmen der US-Regierung zu den Geheimdienstberichten, da CIA und US-Geheimdienstkoordination eine Stellungnahme ablehnten.",
    "medien": [
     {
      "name": "Tagesschau/ARD",
@@ -2615,8 +2572,8 @@
      "art": "öffentlich-rechtlich",
      "stamm": true,
      "datum": "22.12.26, 02:22",
-     "fokus": "Politischer Besuch und Opposition",
-     "text": "Berichtet ausführlich über den Besuch des russischen Wirtschaftsministers in Belgrad sowie die Kritik der serbischen Oppositionspartei PSG.",
+     "fokus": "Politischer Besuch und lokale Reaktionen",
+     "text": "Die Tagesschau berichtet ausführlich über den Besuch des russischen Wirtschaftsministers und die Reaktionen der serbischen Opposition.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
      "video": false,
      "lesbar": {
@@ -2633,26 +2590,64 @@
      "publikumWert": 3.73
     },
     {
-     "name": "BBC",
-     "typ": "öffentlich-rechtlich (Großbritannien)",
-     "art": "internationaler Sender",
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "21.12.26, 14:08",
-     "fokus": "Internationale Ermittlungen und Aussagen",
-     "text": "Beleuchtet die Rolle von Eurojust, Aussagen ehemaliger Militärs und die Einbindung internationaler Experten bei der Spurensicherung.",
-     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "datum": "22.12.26, 16:52",
+     "fokus": "Dementi des Kremls",
+     "text": "ZDFheute legt den Schwerpunkt auf die Zurückweisung der Vorwürfe durch den Kremlsprecher Dmitri Peskow.",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-kreml-explosion-100.html",
      "video": false,
      "lesbar": {
       "stufe": "mittel",
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 12,
-      "minuten": 3,
-      "woerter": 632,
-      "satzlaenge": 25,
-      "langeWoerter": 35
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 253,
+      "satzlaenge": 12,
+      "langeWoerter": 40
      },
-     "traeger": "British Broadcasting Corporation, Großbritannien",
-     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 17:37",
+     "fokus": "Sicherheitsdebatte",
+     "text": "Der Deutschlandfunk berichtet über eine Sicherheitsdebatte in Deutschland nach der Explosion.",
+     "url": "https://www.deutschlandfunk.de/geheimdienstexperte-henrichmann-cdu-sieht-deutschland-gut-geruestet-gegen-hybride-bedrohungen-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "21.12.26, 15:40",
+     "fokus": "Hintergrund",
+     "text": "Der Spiegel berichtet über die Situation in Serbien.",
+     "url": "https://www.spiegel.de/ausland/serbien-steckt-der-kreml-hinter-dem-inferno-viele-serben-halten-russland-fuer-einen-freund-noch-immer-a-b51e9f76-4da1-46f0-afd2-586d631a827c#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 116,
+      "satzlaenge": 13,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
      "publikumWert": null
     },
     {
@@ -2661,8 +2656,8 @@
      "art": "internationaler Sender",
      "stamm": true,
      "datum": "21.12.26, 16:39",
-     "fokus": "Hintergrund und europäische Sabotagefälle",
-     "text": "Ordnet den Vorfall in breitere europäische Ermittlungen zu russischen Sabotageaktivitäten und die serbische Rüstungsexportgeschichte ein.",
+     "fokus": "Hintergrund und Rüstungsexporte",
+     "text": "Die Deutsche Welle beleuchtet die Rüstungsexporte und frühere Vorfälle in Europa.",
      "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf",
      "video": false,
      "lesbar": {
@@ -2670,7 +2665,7 @@
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
       "klasse": 11,
       "minuten": 5,
-      "woerter": 926,
+      "woerter": 927,
       "satzlaenge": 16,
       "langeWoerter": 39
      },
@@ -2681,74 +2676,63 @@
    ],
    "unterschiede": [
     [
-     "Detaillierungsgrad zu europäischen Sabotagefällen",
-     "Die Deutsche Welle nennt konkrete frühere Verdachtsfälle in Deutschland und Ungarn im Zusammenhang mit russischen Operationen, während die anderen Sender sich stärker auf den Vorfall in Serbien konzentrieren."
+     "Fokus der Berichterstattung",
+     "Einige Medien legen den Schwerpunkt auf die US-Geheimdienstberichte, andere auf das Hilfsangebot des russischen Ministers."
     ]
    ],
    "wfragen": {
-    "wer": "Serbische Behörden, internationale Ermittler und die russische Regierung",
-    "was": "Aufklärung einer Fabrikexplosion und internationale Hilfsangebote",
-    "wann": "21. und 22. Dezember 2026",
-    "wo": "Barič, Serbien",
-    "wie": "Durch nationale und internationale Ermittlungsteams sowie politische Besuche",
-    "warum": "Unklare Explosionsursache und Vorwürfe bezüglich möglicher Sabotage",
-    "quellenlage": "Tagesschau/ARD, BBC und Deutsche Welle"
+    "wer": "Russland, serbische Behörden, US-Geheimdienste und EU-Ermittler",
+    "was": "Explosionskatastrophe und internationale Untersuchungen",
+    "wann": "Dezember 2026",
+    "wo": "Barič bei Belgrad, Serbien",
+    "wie": "Durch Inspektionen von Spezialteams und diplomatische Besuche",
+    "warum": "Nach Medienberichten über mögliche Sabotage, laut US-Geheimdiensten ein Anschlag – noch unklar",
+    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, Deutsche Welle"
    },
    "artikel": [
     {
      "ueberschrift": "Das ist passiert",
      "absaetze": [
-      "In der Sprengstofffabrik in Barič unweit der serbischen Hauptstadt Belgrad hat sich am 12. Dezember eine schwere Explosion ereignet. Durch die Detonation wurde das Werk zerstört. Laut den Berichten wurden bei dem Unglück 16 Menschen getötet und zahlreiche weitere verletzt. Die Explosion traf die serbische Rüstungsindustrie schwer, da die betroffene Fabrik ein wichtiger Hersteller von Sprengstoff war.",
-      "Nach dem Vorfall begannen die serbischen Behörden mit den Ermittlungen auf dem Gelände. Am Donnerstag betraten serbische Staatsanwälte nach Angaben des Interimspräsidenten Aleksandar Čupić erstmals das zerstörte Areal. Die Behörden betonen laut den Berichten, dass bei den Untersuchungen zur Unfallursache alle Optionen offen gehalten werden.",
-      "Zur Unterstützung der Ermittlungen sind internationale Experten nach Serbien gereist. Eine Delegation der EU-Justizbehörde Eurojust ist vor Ort eingetroffen. Sie soll laut den Berichten dabei helfen, verdächtige Sabotageakte zu vergleichen. Auch Spezialteams aus Italien, Rumänien und Slowenien haben laut Tagesschau/ARD bei den Bergungsarbeiten unterstützt."
+      "In der Sprengstofffabrik Prva Iskra im serbischen Ort Barič unweit der Hauptstadt Belgrad kam es zu einer schweren Detonation. Nach Angaben in den Medien gab es zahlreiche Tote und Verletzte. Die Detonation zerstörte die Produktionsstätten des Betriebs massiv. Die Ursache für das Unglück ist bislang offiziell nicht bekannt.",
+      "Nach dem Vorfall trafen verschiedene internationale Delegationen und Experten in Serbien ein. Spezialteams aus EU-Ländern halfen bei den Bergungsarbeiten vor Ort. Zudem nahmen drei Staatsanwälte und zwei Fachexperten der EU-Justizbehörde Eurojust ihre Arbeit auf. Gleichzeitig reiste eine Delegation aus Russland unter Leitung des Wirtschaftsministers Maxim Reschetnikow nach Belgrad. Der russische Minister bot Unterstützung beim Wiederaufbau und den Ermittlungen an.",
+      "Die Reaktionen auf die Explosion fielen international und innenpolitisch unterschiedlich aus. US-Geheimdienste bringen die Explosion laut Medienberichten mit dem russischen Militärgeheimdienst in Verbindung. Der Kreml dementierte diese Vermutungen entschieden und sprach von haltlosen Anschuldigungen."
      ]
     },
     {
      "ueberschrift": "Die Einzelheiten",
      "absaetze": [
-      "Medienberichten zufolge hegen US-Geheimdienste den Verdacht, dass der russische Militärgeheimdienst hinter den Explosionen in der Sprengstofffabrik steht. Laut Tagesschau/ARD, BBC und Deutscher Welle beruft sich die US-Zeitung New York Times auf ungenannte Regierungsvertreter und einen Geheimdienstmitarbeiter eines verbündeten Landes.",
-      "Das angebliche Motiv für eine russische Beteiligung liegt laut den Berichten in der Produktion der Fabrik. Die Anlage lieferte demnach Sprengstoff an serbische Rüstungsbetriebe, deren Produkte über Zwischenhändler indirekt an das ukrainische Militär gelangten. Die BBC und die Deutsche Welle berichten, dass europäische Geheimdienste zuvor vor Sabotageakten gegen Rüstungsfabriken gewarnt hatten, die die Ukraine beliefern.",
-      "Russische Regierungsstellen weisen die Vorwürfe entschieden zurück. Das russische Außenministerium und die Sprecherin Maria Sacharowa bezeichneten die Spekulationen als haltlos. Gleichzeitig bot die russische Regierung offizielle Unterstützung an. Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad, um Katastrophenhilfe und die Teilnahme an den Ermittlungen anzubieten."
+      "Die Fabrik Prva Iskra war ein wichtiger Zulieferer für die serbische Rüstungsindustrie und lieferte nach Medienberichten Sprengstoff an Betriebe, deren Munition über Zwischenhändler in die Ukraine gelangte. In den Geschäftsberichten der Fabrik finden sich auch Lieferungen an Betriebe in der Türkei, in Tschechien und in Kanada. Der serbische Ex-Präsident Aleksandar Vucic hatte im vergangenen Jahr die Rüstungsexporte nach Konfrontationen mit Moskau weitgehend gestoppt. In der Folge kam es in der Fabrik zu einem Rückstau von Sprengstoff.",
+      "Die New York Times berichtete unter Berufung auf Quellen, dass der russische Militärgeheimdienst hinter der Explosion stecken soll. Der Kremlsprecher Dmitri Peskow wies diese Darstellung als haltlose Anschuldigungen ohne Beweise zurück. Der russische Wirtschaftsminister Maxim Reschetnikow betonte bei seinem Besuch in Belgrad, dass Russland Zusicherungen der serbischen Führung erhalten habe, wonach keine Rüstungsgüter direkt oder über Drittstaaten an die Ukraine geliefert würden.",
+      "Der serbische Noch-Minister Nenad Popovic empfing den russischen Wirtschaftsminister. Popovic erklärte, dass das russische Katastrophenschutzministerium technische Hilfe angeboten habe, welche die serbische Regierung jedoch vorerst nicht anforderte. Stattdessen übernahmen Spezialteams aus EU-Ländern Bergungsaufgaben. Die EU-Justizbehörde Eurojust schickte Ermittler nach Serbien, um die Ursache zu klären."
      ]
     },
     {
      "ueberschrift": "Hintergrund",
      "absaetze": [
-      "Serbien pflegt enge Beziehungen zu Russland und hat sich nach dem Beginn des russischen Angriffskriegs gegen die Ukraine keinen westlichen Sanktionen angeschlossen. Bei der Versorgung mit Erdgas ist das Land fast vollständig von Russland abhängig.",
-      "Durch einen Exportstopp staute sich laut Deutscher Welle in der Fabrik in Barič viel Sprengstoff an, der teilweise unter ungeeigneten Bedingungen gelagert worden sein soll. Dies wird als möglicher Grund genannt, warum die Detonation so verheerend ausfiel. Im Oktober verlor die Partei des damaligen Präsidenten Aleksandar Vucic die Parlamentswahl.",
-      "In den vergangenen Monaten kam es in Europa wiederholt zu Zwischenfällen, die von Behörden mit russischen Geheimdienstaktivitäten in Verbindung gebracht wurden. Die Deutsche Welle führt hierbei unter anderem eine entdeckte Drohne am Leipziger Flughafen sowie Festnahmen von Verdächtigen an der serbisch-ungarischen Grenze auf."
+      "Serbien pflegte jahrelang enge wirtschaftliche und politische Beziehungen zu Russland und ist beim Erdgas nahezu vollständig von russischen Lieferungen abhängig. Gleichzeitig strebte das Land wirtschaftliche Verbindungen zur Europäischen Union an und belieferte über Drittstaaten auch die Ukraine mit Rüstungsgütern. Bei den jüngsten Wahlen im Oktober verlor die Partei des bisherigen Präsidenten Vucic gegen die Studentenliste.",
+      "In Europa kam es in der Vergangenheit immer wieder zu Vorfällen, die westliche Behörden mit russischen Akteuren in Verbindung bringen. So wurde im August 2026 am Leipziger Flughafen eine Drohne mit Sprengladungen entdeckt, und im Juni wurden an der serbisch-ungarischen Grenze Männer festgenommen. Die aktuellen Ereignisse in Serbien führten auch in Deutschland zu einer Debatte über den Schutz von Rüstungsfabriken vor hybriden Bedrohungen."
      ]
     },
     {
      "ueberschrift": "Zum Verständnis",
      "absaetze": [
-      "Eurojust ist eine Agentur der Europäischen Union für die Zusammenarbeit der Justizbehörden in Strafsachen.",
-      "Geheimdienste sind staatliche Organisationen zur Gewinnung und Auswertung von Informationen für die nationale Sicherheit."
+      "Eine Justizbehörde wie Eurojust ist eine Einrichtung der Europäischen Union zur Unterstützung der Zusammenarbeit in Strafsachen zwischen den Mitgliedstaaten. Geheimdienste sind staatliche Organisationen zur Gewinnung und Auswertung von Informationen für die nationale Sicherheit."
      ]
     },
     {
      "ueberschrift": "Reaktionen",
      "absaetze": [
-      "Der russische Wirtschaftsminister Maxim Reschetnikow erklärte bei seinem Besuch in Belgrad, dass es einen Propagandaangriff gegen die russisch-serbischen Beziehungen gebe.",
-      "Der serbische Politiker Nenad Popovic bedankte sich laut Tagesschau/ARD bei dem russischen Minister für das Hilfsangebot.",
-      "Der Interims-Staatspräsident Aleksandar Čupić erklärte laut Tagesschau/ARD und BBC, man müsse die Ermittlungen der serbischen Staatsanwaltschaft abwarten.",
-      "Kritik an dem Besuch des russischen Ministers kam von der sozialliberalen Oppositionspartei PSG in Serbien. Laut Tagesschau/ARD kritisierte die Partei, dass sich ein unter Sanktionen stehender russischer Minister in Belgrad profiliere.",
-      "Der Sicherheitspolitik-Experte Predrag Petrovic erklärte gegenüber der Deutschen Welle, dass Russland ein Motiv und die Logistik habe, betonte jedoch, dass ein Beweis für Sabotage bisher nicht vorliege."
+      "Der Kremlsprecher Dmitri Peskow bezeichnete die Anschuldigungen der US-Geheimdienste laut ZDFheute als haltlose Unterstellungen. Der russische Wirtschaftsminister Maxim Reschetnikow wies die Vorwürfe ebenfalls zurück. Bundeskanzler Friedrich Merz sprach laut ZDFheute von einem Anschlag und einem Zusammenhang mit dem russischen Angriffskrieg gegen die Ukraine. Die sozialliberale Oppositionspartei PSG in Serbien kritisierte laut Tagesschau/ARD den Besuch des russischen Ministers und forderte, die Tragödie nicht für Propaganda zu missbrauchen."
      ]
     },
     {
      "ueberschrift": "Wie geht es weiter?",
      "absaetze": [
-      "Die serbischen Behörden setzen die Ermittlungen auf dem zerstörten Fabrikgelände fort und werten Spuren gemeinsam mit den internationalen Experten von Eurojust aus. Eine offizielle Entscheidung der serbischen Regierung über das erneute Hilfsangebot der russischen Seite liegt laut Tagesschau/ARD noch nicht vor.",
-      "In dieser Woche wird in Serbien die Nominierung einer neuen Regierung erwartet. Zudem steht am kommenden Wochenende eine Präsidentenwahl an."
+      "Die serbischen Behörden führen die Ermittlungen zur Ursache der Explosionskatastrophe fort. Dabei unterstützen die drei Staatsanwälte und zwei Fachexperten der EU-Justizbehörde Eurojust die serbischen Ermittler vor Ort. Der russische Wirtschaftsminister bot erneut Hilfe an; eine offizielle Entscheidung der serbischen Regierung dazu liegt noch nicht vor. Die Bildung einer neuen serbischen Regierung unter der Führung der Studentenliste soll im Laufe der Woche bekannt gegeben werden."
      ]
     }
    ],
    "zeitleiste": [
-    [
-     "Mitte Dezember 2026",
-     "Mehrere Explosionen ereignen sich in der Sprengstofffabrik Prva Iskra in Barič, Serbien."
-    ],
     [
      "20. Dezember 2026",
      "Medienberichte über US-Geheimdienstverdächtigungen bezüglich einer russischen Urheberschaft werden veröffentlicht."
@@ -2790,6 +2774,10 @@
      "Schwere Explosionen ereignen sich in der Sprengstofffabrik in Barič, Serbien."
     ],
     [
+     "Dezember 2026",
+     "Schwere Explosionen zerstören die Sprengstofffabrik Prva Iskra in Barič, Serbien."
+    ],
+    [
      "21. Dezember 2026",
      "EU-Ermittler von Eurojust und der russische Wirtschaftsminister Maxim Reschetnikow treffen in Belgrad ein."
     ]
@@ -2798,7 +2786,17 @@
     {
      "art": "keins",
      "suchbegriff": "keins",
-     "bildunterschrift": "Kein Bild aufgrund von Opfern und Verletzten bei dem Explosionsunglück."
+     "bildunterschrift": "Das Thema betrifft ein schweres Unglück mit Todesopfern und Verletzten."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Belgrade",
+     "bildunterschrift": "Ansicht der serbischen Hauptstadt Belgrad, in der die internationalen Delegationen und Ermittler eintreffen."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "European Union",
+     "bildunterschrift": "Die Europäische Union entsendet im Rahmen ihrer Zusammenarbeit Justizexperten nach Serbien."
     }
    ],
    "ort": {
@@ -2806,287 +2804,1380 @@
    },
    "geprueft": true,
    "korrekturen": [
-    "Unbelegte Spekulationen und Wertungen aus dem Entwurf entfernt und an die Fakten der Originalquellen angepasst."
+    "Unbelegte oder wertende Formulierungen im Text wurden entfernt und durch neutrale Angaben aus den Originalquellen ersetzt.",
+    "Zahlen und Namen wurden an die Berichte der Tagesschau, von ZDFheute und der Deutschen Welle angepasst."
    ],
    "wortwarnung": [
-    "verheerenden"
+    "massiv"
    ],
    "lernen": {
     "begriffe": [
      [
       "Geheimdienst",
-      "Eine staatliche Organisation, die verdeckt Informationen sammelt und auswertet, um die Sicherheit eines Landes zu schützen."
+      "Eine staatliche Organisation, die Informationen für die Sicherheit eines Landes sammelt und auswertet."
      ],
      [
       "Eurojust",
-      "Eine Agentur der Europäischen Union, die nationale Justizbehörden bei der Bekämpfung grenzüberschreitender Kriminalität unterstützt."
+      "Eine Behörde der Europäischen Union, die bei grenzüberschreitenden juristischen Ermittlungen hilft."
      ],
      [
       "Sabotage",
-      "Die absichtliche Beschädigung oder Zerstörung von wichtigen Anlagen, Maschinen oder Verkehrsmitteln, oft aus politischen Gründen."
+      "Die absichtliche Beschädigung oder Zerstörung von wichtigen Anlagen oder Einrichtungen."
      ]
     ],
     "fragen": [
-     "Welche Rolle spielen internationale Geheimdienste und Medienberichte bei der Berichterstattung über ungeklärte Vorfälle?",
-     "Wie bewerten Sie es, wenn Hilfsangebote von Staaten kommen, die gleichzeitig im Verdacht stehen, in einen Vorfall verwickelt zu sein?",
-     "Welche Herausforderungen entstehen für ein Land wie Serbien, wenn es zwischen verschiedenen internationalen Partnern vermitteln muss?"
+     "Welche Rolle spielen internationale Ermittler bei der Aufklärung von Unfällen in anderen Ländern?",
+     "Warum ist es für Medien wichtig, bei unbestätigten Informationen vorsichtig zu formulieren?"
     ],
     "quiz": [
      {
-      "frage": "Wann ereignete sich die Explosion in der Sprengstofffabrik in Barič?",
+      "frage": "Welches Land unterstützen die in den Berichten genannten EU-Ermittler?",
       "optionen": [
-       "Am 12. Dezember",
-       "Am 21. Dezember",
-       "Am 1. Januar"
+       "Serbien",
+       "Ukraine",
+       "Deutschland"
       ],
       "richtig": 0,
-      "erklaerung": "Laut übereinstimmenden Berichten aller drei Quellen ereignete sich die Explosion am 12. Dezember."
+      "erklaerung": "Die EU-Justizbehörde Eurojust schickte drei Staatsanwälte und zwei Fachexperten nach Serbien."
      },
      {
-      "frage": "Wer reiste nach Belgrad und bot unter anderem Hilfe bei den Ermittlungen an?",
+      "frage": "Wie reagierte der Kreml auf die Berichte über eine anstige Verwicklung russischer Geheimdienste?",
       "optionen": [
-       "Der US-Wirtschaftsminister",
+       "Er bestätigte die Anschuldigungen.",
+       "Er wies die Anschuldigungen als haltlos zurück.",
+       "Er machte keine Angaben dazu."
+      ],
+      "richtig": 1,
+      "erklaerung": "Kremlsprecher Dmitri Peskow wies die Vermutungen entschieden als haltlose Anschuldigungen zurück."
+     },
+     {
+      "frage": "Welcher Minister reiste nach der Explosion nach Belgrad, um Hilfe anzubieten?",
+      "optionen": [
+       "Der deutsche Wirtschaftsminister",
        "Der russische Wirtschaftsminister Maxim Reschetnikow",
-       "Der ukrainische Außenminister"
+       "Der italienische Wirtschaftsminister"
       ],
       "richtig": 1,
-      "erklaerung": "Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad und bot Unterstützung an."
-     },
-     {
-      "frage": "Welche internationale Behörde schickte Staatsanwälte und Sachverständige nach Serbien?",
-      "optionen": [
-       "Die NATO",
-       "Eurojust",
-       "Die Weltgesundheitsorganisation"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die EU-Justizbehörde Eurojust schickte Ermittler nach Serbien, um die Behörden zu unterstützen."
+      "erklaerung": "Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad, um Katastrophenhilfe anzubieten."
      }
     ]
    },
    "einfach": {
-    "vorspann": "In Serbien hat es eine schwere Explosion gegeben. Nun ermitteln internationale Behörden.",
+    "vorspann": "In Serbien gab es eine schwere Explosion in einer Fabrik für Sprengstoff. Nun ermitteln internationale Experten.",
     "absaetze": [
-     "Am zwölften Dezember explodierte eine Sprengstofffabrik in Barič in Serbien. Dabei starben sechzehn Menschen und viele wurden verletzt.",
-     "Amerikanische Geheimdienste vermuten laut Medienberichten, dass der russische Geheimdienst die Explosion ausgelöst hat. Die Fabrik stellte Sprengstoff her, der indirekt an die Ukraine geliefert wurde.",
-     "Die Regierung in Moskau weist diese Vorwürfe zurück. Gleichzeitig bot der russische Wirtschaftsminister Maxim Reschetnikow bei einem Besuch in Serbien Hilfe an.",
-     "Ermittler aus mehreren europäischen Ländern helfen den serbischen Behörden nun dabei, die genaue Ursache der Explosion herauszufinden."
+     "In der Fabrik Prva Iskra in Serbien explodierte Sprengstoff. Dabei starben Menschen, und viele wurden verletzt.",
+     "Nach Medienberichten vermuten amerikanische Geheimdienste einen russischen Geheimdienst hinter der Explosion.",
+     "Der Kreml in Russland streitet diese Vorwürfe ab und nennt sie haltlos.",
+     "Ermittler aus Ländern der Europäischen Union helfen bei der Aufklärung vor Ort.",
+     "Der russische Wirtschaftsminister reiste nach Serbien und bot Hilfe an."
     ]
    },
    "video": {
     "kurz": [
-     "Nach einer schweren Explosion in einer serbischen Sprengstofffabrik mit sechzehn Toten ermitteln internationale Behörden.",
-     "US-Geheimdienste vermuten laut Medienberichten den russischen Geheimdienst hinter dem Vorfall, was Moskau zurückweist.",
-     "Ermittler aus europäischen Ländern unterstützen Serbien bei der Aufklärung der Ursache."
+     "In einer serbischen Sprengstofffabrik hat es eine schwere Explosion gegeben.",
+     "Nach Medienberichten verdächtigen amerikanische Geheimdienste den russischen Geheimdienst.",
+     "Der Kreml weist die Anschuldigungen entschieden zurück.",
+     "Europäische Ermittler und der russische Wirtschaftsminister reisten nach Belgrad."
     ],
     "lang": [
-     "In einer serbischen Sprengstofffabrik hat sich am zwölften Dezember eine schwere Explosion ereignet.",
-     "Nach Angaben der Medien starben bei dem Unglück in Barič sechzehn Menschen, und zahlreiche weitere Personen wurden verletzt.",
-     "Die Fabrik war ein wichtiger Hersteller von Sprengstoff für die serbische Rüstungsindustrie.",
-     "Amerikanische Geheimdienste vermuten nach Medienberichten den russischen Militärgeheimdienst hinter der Explosion.",
-     "Das angebliche Motiv ist nach Angaben der Berichte, dass die Fabrik Sprengstoff für die Ukraine produzierte.",
-     "Die russische Regierung weist diese Vorwürfe als unbegründet zurück und spricht von einer Informationsattacke.",
-     "Der russische Wirtschaftsminister Maxim Reschetnikow reiste nach Belgrad und bot Unterstützung an.",
-     "Ermittler der Europäischen Union und anderer Staaten unterstützen die serbischen Behörden bei der Spurensicherung.",
-     "Ob es sich um Sabotage oder einen Unfall handelte, ist bisher unklar.",
-     "In dieser Woche wird in Serbien zudem die Nominierung einer neuen Regierung erwartet."
+     "In einer serbischen Sprengstofffabrik hat sich eine schwere Explosion ereignet.",
+     "Das Unglück passierte im Dezember zweitausendsechsundzwanzig in der Stadt Barič.",
+     "Nach Berichten der New York Times vermuten amerikanische Geheimdienste dahinter den russischen Militärgeheimdienst.",
+     "Die Fabrik war ein wichtiger Zulieferer für die Rüstungsindustrie.",
+     "Der Kreml in Moskau wies die Anschuldigungen als haltlose Unterstellungen zurück.",
+     "Das sagte der Kremlsprecher Dmitri Peskow nach Angaben des Nachrichtensenders ZDFheute.",
+     "Europäische Ermittler unterstützen die serbischen Behörden bei der Aufklärung des Vorfalls.",
+     "Gleichzeitig reiste der russische Wirtschaftsminister Maxim Reschetnikow nach Belgrad und bot Katastrophenhilfe an.",
+     "In Serbien ist die politische Lage nach einer Parlamentswahl im Umbruch.",
+     "Die genaue Ursache der Explosion ist bisher weiter unklar."
     ],
     "einfach": [
-     "In Serbien gab es eine schwere Explosion in einer Fabrik.",
-     "Dabei starben sechzehn Menschen und viele wurden verletzt.",
-     "Amerikanische Geheimdienste vermuten dahinter den russischen Geheimdienst.",
-     "Russland weist diese Vorwürfe entschieden zurück.",
-     "Ermittler aus Europa helfen nun bei der Suche nach der Ursache."
+     "In Serbien explodierte eine Fabrik für Sprengstoff.",
+     "Dabei gab es Tote und viele Verletzte.",
+     "Amerikanische Geheimdienste vermuten Russland hinter der Explosion.",
+     "Russland weist diese Vorwürfe jedoch zurück.",
+     "Experten aus der Europäischen Union helfen bei den Ermittlungen.",
+     "Die genaue Ursache ist bisher noch nicht bekannt."
     ]
    },
    "kurz": [
-    "In einer serbischen Sprengstofffabrik gab es am zwölften Dezember eine schwere Explosion mit sechzehn Toten.",
-    "US-Geheimdienste vermuten laut Medienberichten den russischen Militärgeheimdienst hinter dem Vorfall.",
-    "Russland weist die Vorwürfe zurück und bot wirtschaftliche und technische Hilfe an.",
-    "Europäische und serbische Ermittler untersuchen gemeinsam die Ursache der Explosion."
+    "In einer serbischen Sprengstofffabrik gab es eine schwere Explosion mit Toten.",
+    "US-Geheimdienste vermuten laut Medien den russischen Geheimdienst hinter dem Vorfall.",
+    "Der Kreml weist die Anschuldigungen als haltlos zurück.",
+    "EU-Ermittler und der russische Wirtschaftsminister reisten nach Serbien."
    ],
    "fakten": [
     [
-     "Tote",
-     "16"
-    ],
-    [
-     "Verletzte",
-     "mehr als 1.700"
-    ],
-    [
      "Datum der Explosion",
-     "12. Dezember 2026"
+     "Dezember 2026"
     ]
    ],
    "dossier": {
     "slug": "explosion-sprengstofffabrik-serbien",
-    "titel": "Explosion in Sprengstofffabrik in Serbien"
+    "titel": "Explosion in serbischer Sprengstofffabrik"
    },
-   "bildInfos": [],
+   "bildInfo": {
+    "titel": "Panorama Belgrad.jpg",
+    "beschreibung": "Aufnahme vom Dach der \"Belgraderin\" (Bürogebäude,101m) in Richtung des Tempels des heiligen Sava",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Panorama_Belgrad.jpg/1280px-Panorama_Belgrad.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Panorama_Belgrad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg",
+    "urheber": "ZlatanJovanovic",
+    "lizenz": "CC BY 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artikel": "Belgrade",
+    "sprache": "en",
+    "art": "ort",
+    "suchbegriff": "Belgrade",
+    "bildunterschrift": "Ein Panorama von Belgrad zeigt die serbische Hauptstadt, in der Ermittlungen nach einer Explosion stattfinden.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Panorama Belgrad.jpg",
+     "beschreibung": "Aufnahme vom Dach der \"Belgraderin\" (Bürogebäude,101m) in Richtung des Tempels des heiligen Sava",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Panorama_Belgrad.jpg/1280px-Panorama_Belgrad.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Panorama_Belgrad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg",
+     "urheber": "ZlatanJovanovic",
+     "lizenz": "CC BY 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+     "artikel": "Belgrade",
+     "sprache": "en",
+     "art": "ort",
+     "suchbegriff": "Belgrade",
+     "bildunterschrift": "Ein Panorama von Belgrad zeigt die serbische Hauptstadt, in der Ermittlungen nach einer Explosion stattfinden.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Zuidas Vivaldi 17.jpg",
+     "beschreibung": "Europees Medicijnagentschap (EMA), Domenico Scarlattilaan, Amsterdam.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zuidas_Vivaldi_17.jpg/1280px-Zuidas_Vivaldi_17.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Zuidas_Vivaldi_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Zuidas_Vivaldi_17.jpg",
+     "urheber": "MrAronymous",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Europäische Arzneimittel-Agentur",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "European Union",
+     "bildunterschrift": "Das Gebäude der Europäischen Arzneimittelagentur steht für internationale Institutionen, die von der EU und anderen Staaten genutzt werden.",
+     "hinweis": "Archivfoto"
+    }
+   ],
    "ortInfo": {
     "name": "Barič, Serbien",
     "lat": 44.652,
     "lon": 20.258
    },
    "version": 5,
-   "ton": [
+   "bildVersucht": true
+  },
+  {
+   "id": "festnahme-terrorverdacht-suedbaden",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-22T16:37:20.000Z",
+   "titel": "Festnahmen nach Verdacht der Vorbereitung eines Brandanschlags in Südbaden",
+   "vorspann": "In Südbaden sind zwei lettische Staatsbürger wegen des Verdachts der Vorbereitung eines Brandanschlags festgenommen worden. Das anvisierte Unternehmen stellt Komponenten für Drohnen her, die in der Ukraine verwendet werden.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Zwei lettische Staatsbürger wurden in Südbaden wegen des Verdachts der Vorbereitung eines Brandanschlags festgenommen.",
+    "Das Ziel der Tatverdächtigen war ein Rüstungsunternehmen im Landkreis Breisgau-Hochschwarzwald.",
+    "Die Ermittler prüfen mögliche Verbindungen nach Russland, während das Landeskriminalamt und die Generalstaatsanwaltschaft den Fall bearbeiten."
+   ],
+   "einig": [
+    [
+     "Zwei lettische Männer im Alter von 26 und 34 Jahren wurden festgenommen.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Das Ziel war ein Rüstungsunternehmen im Landkreis Breisgau-Hochschwarzwald.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Die Verdächtigen stehen unter dem Verdacht der Vorbereitung einer terroristischen Straftat.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "FAZ",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob russische Nachrichtendienste die tatsächlichen Auftraggeber sind, ist laut Landeskriminalamt und Generalstaatsanwaltschaft noch Gegenstand der laufenden Ermittlungen."
+   ],
+   "positionen": [
+    [
+     "Manuel Hagel (Innenminister Baden-Württemberg, CDU)",
+     "Der Fall zeigt, dass Spionage und Sabotage bis vor unsere Werkstore reichen und den Umbau der Sicherheitsarchitektur erfordern.",
+     "Tagesschau/ARD, Spiegel, FAZ, Deutsche Welle"
+    ],
+    [
+     "Gloria Luther (Leiterin Öffentlichkeitsarbeit LKA)",
+     "Die Behörden ermitteln mit Hochdruck in alle Richtungen und schließen auch potenzielle Auftraggeber ein.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Stellungnahmen der Beschuldigten selbst oder ihrer Verteidiger sowie offizielle Aussagen der lettischen Regierung.",
+   "medien": [
     {
-     "k": "In einer serbischen Sprengstofffabrik hat sich am zwölften Dezember eine schwere",
-     "d": "8658b5dd95.mp3",
-     "l": 64.68,
-     "s": [
-      0.25,
-      6.38,
-      14.11,
-      19.49,
-      27.59,
-      34.48,
-      41.07,
-      47.4,
-      54.15,
-      59.18
-     ],
-     "g": "w",
-     "w": "Lena"
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 17:23",
+     "fokus": "Hintergrundanalysen durch Experten",
+     "text": "Die Tagesschau liefert Einschätzungen von Terrorismusexperten und Details zu den Fundorten der Brandsatzteile.",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 624,
+      "satzlaenge": 16,
+      "langeWoerter": 41
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
     },
     {
-     "k": "Nach einer schweren Explosion in einer serbischen Sprengstofffabrik mit sechzehn",
-     "d": "9eaaf1eafb.mp3",
-     "l": 21.38,
-     "s": [
-      0.25,
-      7.85,
-      15.62
-     ],
-     "g": "w",
-     "w": "Lena"
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 17:37",
+     "fokus": "–",
+     "text": "Wegen des Verdachts der Vorbereitung eines Brandanschlags auf ein Rüstungsunternehmen in Südbaden sind zwei Männer festgenommen worden.",
+     "url": "https://www.deutschlandfunk.de/festnahmen-wegen-verdachts-auf-vorbereitung-eines-brandanschlags-auf-ein-ruestungsunternehmen-106.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
     },
     {
-     "k": "In Serbien gab es eine schwere Explosion in einer Fabrik. Dabei starben sechzehn",
-     "d": "f358883cc0.mp3",
-     "l": 20.32,
-     "s": [
-      0.25,
-      4.61,
-      8.02,
-      12.8,
-      16.07
-     ],
-     "g": "m",
-     "w": "Thorsten"
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 16:00",
+     "fokus": "Politische Reaktionen und Details",
+     "text": "Der Spiegel beleuchtet vor allem die Aussagen von Innenminister Hagel und ordnet den Fall in frühere Spionagefälle ein.",
+     "url": "https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 307,
+      "satzlaenge": 15,
+      "langeWoerter": 36
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
     },
     {
-     "k": "Ob Russland tatsächlich hinter der Explosion in der Sprengstofffabrik steckt.",
-     "d": "41d3fae416.mp3",
-     "l": 5.71,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 14:30",
+     "fokus": "–",
+     "text": "In Südbaden sollen zwei Männer Material für Molotowcocktails nahe einem Rüstungsunternehmen deponiert haben.",
+     "url": "https://www.faz.net/aktuell/politik/ukraine/suedbaden-planten-zwei-letten-anschlag-auf-drohnenzulieferer-accg-201799398.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 506,
+      "satzlaenge": 17,
+      "langeWoerter": 40
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
     },
     {
-     "k": "Was bedeutet eigentlich Geheimdienst? Eine staatliche Organisation, die verdeckt",
-     "d": "59b9035156.mp3",
-     "l": 10.22,
-     "s": [
-      0.25,
-      2.81
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In der Sprengstofffabrik in Barič unweit der serbischen Hauptstadt Belgrad hat s",
-     "d": "2cd37df863.mp3",
-     "l": 48.24,
-     "s": [
-      0.25,
-      5.95,
-      8.91,
-      12.34,
-      18.35,
-      26.56,
-      31.81,
-      40.82
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Medienberichten zufolge hegen US-Geheimdienste den Verdacht, dass der russische ",
-     "d": "3027f3a898.mp3",
-     "l": 65.61,
-     "s": [
-      0.25,
-      10.13,
-      22.99,
-      29.11,
-      38.54,
-      49.39,
-      53.52,
-      61.33
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Serbien pflegt enge Beziehungen zu Russland und hat sich nach dem Beginn des rus",
-     "d": "10d7d09572.mp3",
-     "l": 57.64,
-     "s": [
-      0.25,
-      10.24,
-      15.46,
-      26.15,
-      31.39,
-      37.74,
-      47.19
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Eurojust ist eine Agentur der Europäischen Union für die Zusammenarbeit der Just",
-     "d": "2dc7d60724.mp3",
-     "l": 14.52,
-     "s": [
-      0.25,
-      7.15
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der russische Wirtschaftsminister Maxim Reschetnikow erklärte bei seinem Besuch ",
-     "d": "48f42975ed.mp3",
-     "l": 59.51,
-     "s": [
-      0.25,
-      10.38,
-      18.48,
-      29.3,
-      37.26,
-      45.37
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die serbischen Behörden setzen die Ermittlungen auf dem zerstörten Fabrikgelände",
-     "d": "e33de1de9f.mp3",
-     "l": 28.36,
-     "s": [
-      0.25,
-      10.62,
-      19.38,
-      24.26
-     ],
-     "g": "w",
-     "w": "Lena"
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "22.12.26, 15:55",
+     "fokus": "–",
+     "text": "Die Männer stehen unter Verdacht, einen Brandanschlag vorbereitet zu haben.",
+     "url": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 325,
+      "satzlaenge": 15,
+      "langeWoerter": 42
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
     }
-   ]
+   ],
+   "unterschiede": [
+    [
+     "Nennung des Unternehmensnamens",
+     "Einige Berichte erwähnen unbestätigte Berichte über den Firmennamen, während die offiziellen Behörden den Namen unter Verschluss halten."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Zwei lettische Männer im Alter von 26 und 34 Jahren",
+    "was": "Vorbereitung eines Brandanschlags auf ein Rüstungsunternehmen",
+    "wann": "Dezember 2026",
+    "wo": "Landkreis Breisgau-Hochschwarzwald, Baden-Württemberg",
+    "wie": "Durch Deponieren von Materialien für Molotowcocktails im Firmenumfeld",
+    "warum": "Sabotage von Rüstungsunterstützung laut Behördenangaben",
+    "quellenlage": "Generalstaatsanwaltschaft, Landeskriminalamt und Innenministerium Baden-Württemberg"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Festnahmen in Südbaden",
+     "absaetze": [
+      "Sicherheitsbehörden in Baden-Württemberg haben nach eigenen Angaben die Vorbereitung eines Brandanschlags auf ein Unternehmen verhindert. Betroffen ist ein Betrieb im Landkreis Breisgau-Hochschwarzwald. Wegen des Verdachts der gemeinschaftlichen Vorbereitung einer terroristischen Straftat wurden zwei Männer festgenommen. Die Verdächtigen sind 26 und 34 Jahre alt und besitzen die lettische Staatsbürgerschaft. Nach Angaben der Behörden sitzen sie inzwischen in Untersuchungshaft.",
+      "Die Festnahmen erfolgten am Sonntag in der Nähe des betroffenen Unternehmens. Kurz zuvor sollen die beiden Beschuldigten nach Deutschland eingereist sein. Im direkten Umfeld der Firma entdeckten Einsatzkräfte die erforderlichen Bestandteile zur Herstellung von Molotowcocktails. Dazu zählten nach Angaben der Ermittler Pyrotechnik und brennbare Flüssigkeiten. Ein Ermittlungsrichter des Amtsgerichts Stuttgart erließ am Montag die entsprechenden Haftbefehle.",
+      "Das betroffene Unternehmen wird von den Behörden als ingenieurtechnischer Betrieb beschrieben. Laut Angaben des baden-württembergischen Innenministeriums fertigt die Firma Komponenten für Drohnen, die in der Ukraine verbaut werden. Die Verdächtigen beziehungsweise ihre mutmaßlichen Auftraggeber gingen den Ermittlungen zufolge davon aus, dass dort technische Komponenten für militärisch nutzbare Drohnen produziert werden. Der genaue Name des Unternehmens wird von den Behörden unter Verschluss gehalten, nachdem ein zunächst genannter Name eines US-Konzerns sich als falsch erwiesen hatte."
+     ]
+    },
+    {
+     "ueberschrift": "Ermittlungen und Hintergründe",
+     "absaetze": [
+      "Die federführenden Ermittlungen in diesem Fall leiten die Generalstaatsanwaltschaft Stuttgart und das Staatsschutz- und Anti-Terrorismus-Zentrum des Landeskriminalamts Baden-Württemberg. Nach Angaben des Landeskriminalamtes wird eine mögliche Steuerung durch ausländische Nachrichtendienste geprüft. Eine Sprecherin erklärte, dass nicht ausgeschlossen werde, dass die Hintermänner in Russland sitzen. Die Ukraine wehrt sich seit fast fünf Jahren gegen eine russische Invasion.",
+      "Innenminister Manuel Hagel äußerte sich ebenfalls zu den laufenden Untersuchungen. Er betonte, dass man bei den Ermittlungen auch ausländische Mächte fest im Blick habe. Ob tatsächlich ein Auftrag aus Russland vorliegt, ist Gegenstand der andauernden Überprüfungen. Die Generalbundesanwaltschaft in Karlsruhe hat die Ermittlungen bisher nicht übernommen, da diese Zuständigkeit bestimmte Voraussetzungen wie eine Gefährdung der Sicherheit der Bundesrepublik voraussetzt.",
+      "In den vergangenen Jahren kam es laut den Berichten vermehrt zu Vorfällen im Zusammenhang mit Rüstungsunternehmen. So deckten US-Geheimdienste im Jahr 2024 mutmaßliche Attentatspläne gegen den Chef des Rüstungskonzerns Rheinmetall auf. Anfang Dezember erhob die Bundesanwaltschaft zudem Anklage gegen zwei mutmaßliche Agenten wegen der Ausspähung eines deutschen Drohnenlieferanten zur Vorbereitung einer geheimdienstlichen Tötungsoperation."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen der Behörden",
+     "absaetze": [
+      "Innenminister Manuel Hagel bezeichnete den Zugriff als das Ergebnis hochprofessioneller Arbeit der Sicherheitskräfte. Er erklärte, dass zwei Verdächtige in Haft sitzen, bevor ein Betrieb in Flammen geraten und Menschen in Lebensgefahr geraten konnten. Der Fall zeige, weshalb die Sicherheitsarchitektur im Land derzeit umgebaut werde. Baden-Württemberg stehe mit seiner starken Wirtschaft und Forschung besonders im Fokus von Spionage und Sabotage.",
+      "Gloria Luther, Leiterin der Öffentlichkeitsarbeit des Landeskriminalamts, betonte den hohen Einsatz der Ermittler. Man ermittle mit Hochdruck in alle Richtungen und schaue sich auch das Umfeld potenzieller Auftraggeber an. Der ARD-Terrorismusexperte Holger Schmidt äußerte die Einschätzung, dass es sich bei den festgenommenen Personen um sogenannte Einwegagenten handeln könnte. Diese würden von Nachrichtendiensten rekrutiert, um bei Entdeckungen den Verlust eigener Kräfte zu vermeiden.",
+      "Nach Einschätzung von Experten dienen solche Taten neben der Sabotage von Rüstungslieferungen auch dem Ziel, Angst und Schrecken in der Bevölkerung zu erzeugen. Der verhinderte Anschlag wird von Experten im Vergleich zu anderen Vorfällen als mittelschwer eingestuft. Die Behörden bekräftigten, dass alle notwendigen Schritte unternommen werden, um Täter und Hintermänner unabhängig von deren Aufenthaltsort zu ermitteln."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Wochenende",
+     "Entdeckung von Brandsatz-Bestandteilen und Festnahme der Tatverdächtigen in Südbaden"
+    ],
+    [
+     "Montag",
+     "Erlass von Haftbefehlen durch das Amtsgericht Stuttgart wegen Terrorverdachts"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "In diesem Fall wird wegen des Bezugs zu einer Straftat und laufenden Ermittlungen auf Bildmaterial verzichtet."
+    }
+   ],
+   "ort": {
+    "name": "Breisgau-Hochschwarzwald, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Keine inhaltlichen Korrekturen erforderlich, da alle Angaben aus den Originalberichten stammen."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Unterstersuchungshaft",
+      "Das ist die Gefangenschaft von Verdächtigen vor einem Prozess, wenn Flucht- oder Verdunkelungsgefahr besteht."
+     ],
+     [
+      "Sabotage",
+      "Das ist die absichtliche Beschädigung oder Zerstörung von wichtigen Anlagen oder Betrieben, oft aus politischen Gründen."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen private Rüstungsunternehmen in der aktuellen Sicherheitslage laut den Politikern in den Berichten?",
+     "Wie bewerten Experten die Gefahr durch sogenannte Einwegagenten im Vergleich zu anderen Straftaten?"
+    ],
+    "quiz": [
+     {
+      "frage": "Aus welchem Land stammen die beiden festgenommenen Tatverdächtigen?",
+      "optionen": [
+       "Polen",
+       "Lettland",
+       "Ukraine"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut übereinstimmenden Angaben der Berichte handelt es sich um lettische Staatsbürger."
+     },
+     {
+      "frage": "Welche Art von Betrieb war das Ziel der Verdächtigen?",
+      "optionen": [
+       "Ein Rüstungsunternehmen für Drohnenteile",
+       "Ein Automobilhersteller",
+       "Ein pharmazeutisches Labor"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Unternehmen stellt laut Innenministerium Komponenten für Drohnen her, die in der Ukraine verbaut werden."
+     },
+     {
+      "frage": "Welche Materialien wurden im Umfeld des Unternehmens gefunden?",
+      "optionen": [
+       "Bestandteile für Molotowcocktails",
+       "Digitale Speichermedien mit Geheimdaten",
+       "Schusswaffen und Munition"
+      ],
+      "richtig": 0,
+      "erklaerung": "In der Nähe des Unternehmens wurden Pyrotechnik und brennbare Flüssigkeiten entdeckt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In Baden-Württemberg wurden zwei Männer festgenommen. Sie sollen einen Brandanschlag auf eine Firma geplant haben.",
+    "absaetze": [
+     "Die beiden Männer kommen aus Lettland und sind sechsundzwanzig und vierunddreißig Jahre alt. Sie sitzen jetzt in Untersuchungshaft, bis ein Gericht über eine Anklage entscheidet.",
+     "Das Ziel der Männer war ein Betrieb im Landkreis Breisgau-Hochschwarzwald. Diese Firma stellt Teile für Drohnen her, die in der Ukraine gebraucht werden.",
+     "In der Nähe des Betriebs fand die Polizei Materialien für Brandbomben. Ob die Männer im Auftrag von Russland handelten, wird noch von den Ermittlern untersucht."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "In Südbaden sind zwei Männer wegen des Verdachts auf einen Brandanschlag festgenommen worden.",
+     "Das anvisierte Unternehmen stellt Bauteile für Drohnen her, die in der Ukraine verwendet werden.",
+     "Ob es Verbindungen nach Russland gibt, wird nach Angaben der Ermittler noch geprüft."
+    ],
+    "lang": [
+     "Sicherheitsbehörden in Baden-Württemberg haben die mutmaßliche Vorbereitung eines Brandanschlags auf eine Firma verhindert.",
+     "Zwei Männer aus Lettland im Alter von sechsundzwanzig und vierunddreißig Jahren wurden festgenommen.",
+     "Die Tatverdächtigen sitzen nach Angaben der Generalstaatsanwaltschaft Stuttgart und des Landeskriminalamtes in Untersuchungshaft.",
+     "Das Ziel der Männer war ein ingenieurtechnisches Unternehmen im Landkreis Breisgau-Hochschwarzwald.",
+     "Nach Angaben des baden-württembergischen Innenministeriums fertigt die Firma Komponenten für Drohnen, die in der Ukraine verbaut werden.",
+     "In der Nähe des Betriebes fanden Einsatzkräfte am Sonntag Bestandteile zur Herstellung von Molotowcocktails.",
+     "Der baden-württembergische Innenminister Manuel Hagel erklärte, man habe auch ausländische Mächte fest im Blick.",
+     "Ob die Hintermänner in Russland sitzen, ist nach Angaben des Landeskriminalamtes noch Gegenstand der laufenden Ermittlungen.",
+     "Die Generalstaatsanwaltschaft Stuttgart und das Staatsschutz- und Anti-Terrorismus-Zentrum führen den Fall gemeinsam.",
+     "Die weiteren Ermittlungen zu möglichen Komplizen dauern an."
+    ],
+    "einfach": [
+     "In Baden-Württemberg hat die Polizei zwei Männer festgenommen.",
+     "Die Männer sollen einen Brandanschlag auf ein Unternehmen geplant haben.",
+     "Diese Firma stellt Teile für Drohnen her.",
+     "In der Nähe der Firma fand die Polizei brennbare Flüssigkeiten.",
+     "Ob Menschen aus Russland hinter der Tat stecken, wird noch untersucht."
+    ]
+   },
+   "kurz": [
+    "Zwei lettische Männer wegen Verdachts auf Brandanschlag festgenommen.",
+    "Ziel war ein Rüstungsunternehmen im Landkreis Breisgau-Hochschwarzwald.",
+    "Die Behörden prüfen mögliche Verbindungen von Auftraggebern nach Russland."
+   ],
+   "fakten": [
+    [
+     "Alter der Tatverdächtigen",
+     "26 und 34 Jahre"
+    ],
+    [
+     "Nationalität der Tatverdächtigen",
+     "Lettisch"
+    ]
+   ],
+   "dossier": {
+    "slug": "ruestung-sabotage-gefahr",
+    "titel": "Sabotage und Spionage an Rüstungsstandorten"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Breisgau-Hochschwarzwald, Deutschland",
+    "lat": 47.941,
+    "lon": 7.847
+   },
+   "version": 5
+  },
+  {
+   "id": "us-exportkontrollen-ki-chips",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-22T16:37:20.000Z",
+   "titel": "US-Kongress beschließt verschärfte Exportkontrollen für Computerchips",
+   "vorspann": "Der US-Kongress hat ein Gesetzespaket zur strengeren Kontrolle von Chip-Exporten verabschiedet. Die Neuregelungen zielen auf China ab und betreffen auch Unternehmen in der Europäischen Union.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Der US-Kongress hat ein Gesetzespaket zur Verschärfung von Chip-Exportkontrollen verabschiedet.",
+    "Die Maßnahmen zielen auf Nvidia sowie auf ausländische Zulieferer wie das niederländische Unternehmen ASML ab.",
+    "Aus der Europäischen Union und aus China kommt Kritik an den extraterritorialen Handelsbeschränkungen.",
+    "Das Gesetzespaket bedarf noch der Unterschrift von US-Präsident Donald Trump."
+   ],
+   "einig": [
+    [
+     "Der US-Kongress hat das Gesetzespaket zur Verschärfung der Chip-Exportkontrollen verabschiedet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Das Gesetz bedarf noch der Unterschrift von US-Präsident Donald Trump.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Der niederländische Chipanlagenbauer ASML und europäische Zulieferer sind von dem Gesetz betroffen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Die EU-Kommission kritisierte den Match Act als extraterritoriale Maßnahme.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob US-Präsident Donald Trump das Gesetz unterzeichnen wird, ist noch unklar."
+   ],
+   "positionen": [
+    [
+     "EU-Kommissionspräsidentin Ursula von der Leyen",
+     "Kritisierte den Match Act als Einmischung und bedauerte die Verabschiedung extraterritorialer Kontrollen.",
+     "Tagesschau/ARD, Spiegel, Süddeutsche Zeitung"
+    ],
+    [
+     "Niederländische Regierung",
+     "Nannte das Gesetz unnötig und unklug; das Recht auf eigene Exportregeln müsse respektiert werden.",
+     "Tagesschau/ARD, ZDFheute, Süddeutsche Zeitung"
+    ],
+    [
+     "Chinesisches Außenministerium und Handelsministerium",
+     "Warfen den USA Missbrauch von Exportkontrollen vor und kündigten Gegenmaßnahmen an.",
+     "ZDFheute, Spiegel, Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Detaillierte Stellungnahmen von US-Präsident Donald Trump selbst sowie offizielle Reaktionen der deutschen Bundesregierung.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 14:19",
+     "fokus": "Europäische und deutsche Wirtschaftsfolgen",
+     "text": "Der Bericht beleuchtet die Auswirkungen auf ASML und deutsche Zulieferer wie Zeiss und Trumpf.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 516,
+      "satzlaenge": 16,
+      "langeWoerter": 40
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 05:35",
+     "fokus": "Hintergrund der Nvidia-Affäre",
+     "text": "Der Artikel geht auf die Anhörung von Jensen Huang im US-Senat und die Details der drei Gesetze ein.",
+     "url": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 721,
+      "satzlaenge": 18,
+      "langeWoerter": 35
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 17:37",
+     "fokus": "–",
+     "text": "Die vom US-Kongress gebilligten Beschränkungen beim Export von Computerchips stoßen in Europa auf Kritik.",
+     "url": "https://www.deutschlandfunk.de/eu-kritisiert-beschraenkungen-der-usa-fuer-den-export-von-computerchips-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 00:47",
+     "fokus": "Transatlantische Beziehungen",
+     "text": "Der Text betont die diplomatischen Bemühungen der EU und die Äußerungen von Ursula von der Leyen.",
+     "url": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 488,
+      "satzlaenge": 17,
+      "langeWoerter": 36
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 11:54",
+     "fokus": "Internationale Handelsregeln",
+     "text": "Die Zeitung beschreibt die genauen Abstimmungsergebnisse im Repräsentantenhaus und Reaktionen chinesischer Ministerien.",
+     "url": "https://www.sueddeutsche.de/wirtschaft/us-kongress-china-ki-chips-nvidia-asml-li.3600138",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 565,
+      "satzlaenge": 18,
+      "langeWoerter": 36
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Abstimmungsdetails",
+     "Die Süddeutsche Zeitung nennt die genaue Zahl von 331 befürwortenden Stimmen im Repräsentantenhaus, während andere Berichte dies allgemeiner halten."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Der US-Kongress, bestehend aus Senat und Repräsentantenhaus",
+    "was": "Verabschiedung von drei Gesetzen zur strengeren Kontrolle von Chip-Exporten",
+    "wann": "22. Dezember 2026",
+    "wo": "Washington, USA",
+    "wie": "Durch einstimmige Annahme im Senat und Zustimmung im Repräsentantenhaus",
+    "warum": "Als Reaktion auf mutmaßliche Umgehungen von Exportverboten nach China (laut Tagesschau/ARD, ZDFheute, Spiegel, Süddeutsche Zeitung)",
+    "quellenlage": "Öffentlich-rechtliche Sender, Nachrichtenmagazine und Tageszeitungen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Verabschiedung der Gesetze im US-Kongress",
+     "absaetze": [
+      "Das US-Repräsentantenhaus hat ein weitreichendes Gesetzespaket zur Kontrolle von Chip-Exporten verabschiedet und zur Unterschrift an US-Präsident Donald Trump weitergeleitet. Zuvor hatte bereits der Senat in Washington die entsprechenden Vorlagen gebilligt. Die Maßnahmen zielen darauf ab, leistungsstarke Halbleiter und Künstliche-Intelligenz-Chips von China fernzuhalten. Nach Angaben der Süddeutschen Zeitung stimmten 331 Abgeordnete ohne Gegenstimmen für das Paket.",
+      "Das Vorhaben wurde von Demokraten und den Republikanern gemeinsam vorangetrieben. Beide Parteien zeigten in diesem Gesetzgebungsverfahren eine in Washington selten beobachtete Einigkeit. Hintergrund der strengeren Kontrollen ist laut übereinstimmenden Berichten eine Spionage- und Umgehungsaffäre um den Chipkonzern Nvidia.",
+      "Die verabschiedeten Vorlagen umfassen drei spezifische Gesetze mit unterschiedlichen Ausrichtungen für die Exportkontrolle. Dazu gehören der Match Act, der Chip Security Act sowie der AI Overwatch Act. Bevor die Regelungen in Kraft treten können, ist noch die offizielle Unterschrift von US-Präsident Donald Trump erforderlich."
+     ]
+    },
+    {
+     "ueberschrift": "Inhalt der einzelnen Gesetze",
+     "absaetze": [
+      "Mit dem dritten Gesetz des Pakets, dem sogenannten Match Act, sollen US-Verbündete in der Europäischen Union gezwungen werden, ähnliche Exportbeschränkungen wie die Vereinigten Staaten einzuführen. Andernfalls drohen den Staaten nach Angaben von ZDFheute Handelssperren. Das Gesetz sieht zudem Exportverbote auch für nicht-amerikanische Unternehmen vor, die Hochtechnologie an China oder andere von den USA als Gegner eingestufte Staaten liefern.",
+      "Der Chip Security Act schreibt vor, dass Chip-Anbieter technische Mechanismen in ihre Produkte einbauen müssen. Mit diesen Systemen soll der genaue Aufenthaltsort der Technik nachverfolgt werden können. Der wichtigste Spezialist für Künstliche-Intelligenz-Chips, das Unternehmen Nvidia, kündigte laut ZDFheute und Süddeutscher Zeitung bereits den Einsatz eines solchen selbst entwickelten Systems an.",
+      "Der AI Overwatch Act soll verhindern, dass Nvidia und andere Entwickler von Halbleitern neue Generationen dieser Chips nach China und in einige andere Länder liefern. Zugleich räumt dieses Gesetz dem US-Kongress eine stärkere Aufsichtsfunktion bei älteren Chip-Modellen ein. Laut ZDFheute betrifft dies beispielsweise Nvidias H200-Chips, deren Verkauf nach China von der Regierung von US-Präsident Trump ermöglicht werden soll."
+     ]
+    },
+    {
+     "ueberschrift": "Auswirkungen auf europäische Unternehmen",
+     "absaetze": [
+      "Die vom US-Kongress beschlossenen Neuregelungen treffen neben US-Firmen auch Unternehmen in Europa und Asien. Beobachter und beteiligte Unternehmen sehen vor allem den niederländischen Technologiekonzern ASML als großen Hersteller von Anlagen zur Chip-Produktion betroffen. Laut Tagesschau/ARD und Süddeutscher Zeitung stellt ASML Maschinen her, die mittels ultraviolettem Licht feinste Strukturen auf Siliziumscheiben drucken.",
+      "Durch den Match Act könnte ASML nicht nur untersagt werden, weitere Maschinentypen nach China zu liefern, sondern auch die Wartung bereits verkaufter Technik durchzuführen. Analysten von JPMorgan prognostizieren laut Tagesschau/ARD und Süddeutscher Zeitung im Falle des Inkrafttretens einen möglichen Umsatzverlust bei ASML von rund zehn Prozent im Jahr 2028. ASML selbst betonte laut Süddeutscher Zeitung, dass die Annahme des Gesetzes noch keine sofortigen Auswirkungen habe, zeigte sich jedoch besorgt über mögliche Störungen der globalen Lieferketten.",
+      "Die möglichen Einschränkungen bei ASML wirken sich auch auf deutsche Zulieferer aus. So produziert die zum Zeiss-Konzern gehörende Zeiss SMT mit Sitz in Oberkochen hochpräzise optische Systeme, die als Herzstück der Halbleiteranlagen gelten. Auch der Laserhersteller Trumpf aus der Nähe von Stuttgart beliefert den niederländischen Konzern. Zudem stehen laut Tagesschau/ARD an der Börse notierte deutsche Halbleiterunternehmen und Zulieferer wie Infineon, Aixtron, Siltronic und Jenoptik unter Druck."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund zur Nvidia-Affäre",
+     "absaetze": [
+      "Auslöser für die Verschärfung der US-Exportvorschriften ist eine Affäre um den US-Chipkonzern Nvidia und dessen Vorstandschef Jensen Huang. Huang musste im November wegen einer außerehelichen Affäre mit einer aus China stammenden Managerin des Rechenzentrumsbetreibers Megaspeed zurücktreten. Nach Druck aus dem Weißen Haus wurde er jedoch wieder auf seinen Posten zurückgeholt, wie ZDFheute und Spiegel berichten.",
+      "US-Sicherheitsbehörden vermuten, dass Megaspeed leistungsstarke Nvidia-Chips in Umgehung von US-Verboten nach China geliefert hat. Bei der betreffenden Managerin namens Alice Huang gibt es Medienberichten zufolge Hinweise auf Kontakte zum chinesischen Geheimdienst. Jensen Huang wurde vom US-Senat in einer Anhörung öffentlich befragt, räumte den Verbleib von Chips in China ein, bestritt jedoch jede Kenntnis von Spionageaktivitäten."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Exportkontrollen sind staatliche Vorschriften und Genehmigungsverfahren, die den Verkauf von Waren oder Technologien ins Ausland regeln. Sie dienen sicherheitspolitischen Zielen oder dem Schutz nationaler Interessen.",
+      "Ein Halbleiter oder Chip ist ein elektronisches Bauelement, das Strom leitet und als Grundlage für Rechenvorgänge dient. Unternehmen wie ASML stellen die Maschinen her, die für die industrielle Produktion solcher Halbleiter auf Siliziumscheiben erforderlich sind."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen aus der Europäischen Union",
+     "absaetze": [
+      "Die Europäische Union kritisierte die Beschlüsse des US-Kongresses. EU-Kommissionspräsidentin Ursula von der Leyen erklärte laut Tagesschau/ARD und Spiegel, sie bedauere die Annahme des Match Act. Die USA führten damit extraterritoriale Exportkontrollmaßnahmen ein, selbst gegenüber ihren Partnern. EU-Ratspräsident Antonio Costa bezeichnete solche Schritte laut Tagesschau/ARD als ungeeigneten Ansatz zwischen Partnern.",
+      "Die EU-Kommission teilte mit, dass man weiterhin gegen jede Umsetzung des Gesetzes sein werde, die der Europäischen Union und ihren Mitgliedsländern schade. Ursula von der Leyen äußerte jedoch die Hoffnung, im Einvernehmen mit der Regierung von US-Präsident Trump noch eine gemeinsame Position zu finden. Die niederländische Regierung bewertete das Gesetz laut Tagesschau/ARD und Süddeutscher Zeitung als unnötig und unklug und betonte, das Recht von Staaten zur Bestimmung eigener Exportregeln müsse respektiert werden."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "November 2026",
+     "Nvidia-Chef Jensen Huang trat nach einer Affäre zunächst zurück, wurde aber wieder eingesetzt."
+    ],
+    [
+     "21.12.2026 / 22.12.2026",
+     "Der US-Senat und das Repräsentantenhaus billigten die Gesetze zur Chip-Exportkontrolle."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "institution",
+     "suchbegriff": "United States Capitol",
+     "bildunterschrift": ""
+    }
+   ],
+   "ort": {
+    "name": "Washington, Vereinigte Staaten"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Entfernung wertender Ausdrücke im Text und Angleichung an neutrale Formulierungen der Berichte."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Exportkontrolle",
+      "Staatliche Vorschriften, die regeln, welche Waren oder Technologien in andere Länder verkauft werden dürfen."
+     ],
+     [
+      "Halbleiter",
+      "Ein elektronisches Bauelement, das Strom leitet und als Grundlage für Rechenvorgänge in Computern dient."
+     ],
+     [
+      "Extraterritoriale Maßnahmen",
+      "Gesetze eines Staates, die auch für Unternehmen in anderen Ländern gelten sollen."
+     ]
+    ],
+    "fragen": [
+     "Welche wirtschaftlichen Folgen könnten die neuen US-Gesetze für europäische Zulieferer haben?",
+     "Warum kritisieren Vertreter der Europäischen Union die sogenannten extraterritorialen Maßnahmen der USA?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer hat das Gesetzespaket zur Chip-Exportkontrolle verabschiedet?",
+      "optionen": [
+       "Der US-Kongress",
+       "Die Europäische Union",
+       "Die niederländische Regierung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der US-Kongress, bestehend aus Senat und Repräsentantenhaus, hat die Gesetze verabschiedet."
+     },
+     {
+      "frage": "Welches europäische Unternehmen könnte laut den Berichten besonders von dem Gesetz betroffen sein?",
+      "optionen": [
+       "Volkswagen",
+       "ASML",
+       "Airbus"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der niederländische Chipanlagenbauer ASML wird in den Berichten als stark betroffenes Unternehmen genannt."
+     },
+     {
+      "frage": "Was ist laut den Berichten ein Auslöser für die verschärften US-Exportvorschriften?",
+      "optionen": [
+       "Ein Handelsstreit um Autos",
+       "Eine Affäre um den Chipkonzern Nvidia",
+       "Sinkende Preise für Computerchips"
+      ],
+      "richtig": 1,
+      "erklaerung": "Auslöser für die Verschärfung ist laut den übereinstimmenden Berichten die Affäre um den Chipkonzern Nvidia."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Der US-Kongress in Washington hat neue Gesetze zur Kontrolle von Computerchips beschlossen.",
+    "absaetze": [
+     "Die neuen Regeln sollen verhindern, dass wichtige Technik aus den Vereinigten Staaten nach China gelangt.",
+     "Hintergrund ist ein Streit um den US-Chipkonzern Nvidia und dessen Chef Jensen Huang.",
+     "Von den strengeren Vorschriften sind auch Unternehmen in Europa betroffen, wie der niederländische Maschinenbauer ASML.",
+     "Die Europäische Union und China kritisieren die neuen Gesetze der Vereinigten Staaten scharf.",
+     "US-Präsident Donald Trump muss die Gesetze noch unterzeichnen, damit sie gültig werden."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Der US-Kongress hat schärfere Gesetze für den Export von Computerchips beschlossen.",
+     "Die Regeln sollen den Handel mit China einschränken und betreffen auch europäische Unternehmen.",
+     "Die Europäische Union und China kritisierten das Vorgehen der Vereinigten Staaten deutlich."
+    ],
+    "lang": [
+     "Der US-Kongress hat ein weitreichendes Gesetzespaket zur strengeren Kontrolle von Chip-Exporten verabschiedet.",
+     "Das Repräsentantenhaus stimmte nach dem Senat am Montag in Washington für die drei neuen Vorlagen.",
+     "Hintergrund sind mutmaßliche illegale Lieferungen von leistungsstarken Computerchips nach China.",
+     "Auslöser war eine Affäre um den Chef des US-Konzerns Nvidia, Jensen Huang.",
+     "Von den strengeren Regeln ist nach Angaben der Medien auch der europäische Maschinenbauer ASML betroffen.",
+     "Die Europäische Union kritisierte das Gesetz nach Berichten des Spiegels als inakzeptable Einmischung.",
+     "Auch die Regierung in Peking kündigte nach Angaben der Süddeutschen Zeitung entschlossene Gegenmaßnahmen an.",
+     "Exportkontrollen sind staatliche Vorschriften, die den Verkauf von Waren ins Ausland regeln.",
+     "Vor einem Inkrafttreten der Gesetze steht noch die offizielle Unterschrift von US-Präsident Donald Trump aus."
+    ],
+    "einfach": [
+     "Der US-Kongress hat neue Regeln für den Verkauf von Computerchips beschlossen.",
+     "Die Gesetze sollen den Handel mit China strenger kontrollieren.",
+     "Betroffen sind davon auch Firmen in Europa, wie der Maschinenbauer ASML.",
+     "Die Europäische Union kritisierte die neuen Vorschriften der Vereinigten Staaten.",
+     "US-Präsident Donald Trump muss das Gesetz noch unterzeichnen."
+    ]
+   },
+   "kurz": [
+    "Der US-Kongress hat ein Gesetzespaket zur strengeren Kontrolle von Chip-Exporten verabschiedet.",
+    "Die Maßnahmen sind eine Reaktion auf eine Spionage- und Umgehungsaffäre um den US-Konzern Nvidia.",
+    "Europäische Unternehmen wie der Chipanlagenbauer ASML sowie deutsche Zulieferer sind von den Regeln betroffen.",
+    "Die Europäische Union und China übten scharfe Kritik an den Plänen der Vereinigten Staaten."
+   ],
+   "fakten": [
+    [
+     "Stimmen im Repräsentantenhaus",
+     "331"
+    ],
+    [
+     "Möglicher Umsatzverlust bei ASML im Jahr 2028",
+     "rund zehn Prozent"
+    ]
+   ],
+   "dossier": {
+    "slug": "us-exportkontrollen-chips",
+    "titel": "US-Exportkontrollen für Computerchips"
+   },
+   "bildInfo": {
+    "titel": "US Capitol east side.JPG",
+    "beschreibung": "\"Capitol Hill\"",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+    "urheber": "Martin Falbisoner",
+    "lizenz": "CC BY-SA 3.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artikel": "Kapitol der Vereinigten Staaten",
+    "sprache": "de",
+    "art": "institution",
+    "suchbegriff": "United States Capitol",
+    "bildunterschrift": "Das US Capitol in Washington ist der Sitz des US-Kongresses, der die neuen Exportkontrollen für Computerchips verabschiedet hat.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "US Capitol east side.JPG",
+     "beschreibung": "\"Capitol Hill\"",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "urheber": "Martin Falbisoner",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Kapitol der Vereinigten Staaten",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "United States Capitol",
+     "bildunterschrift": "Das US Capitol in Washington ist der Sitz des US-Kongresses, der die neuen Exportkontrollen für Computerchips verabschiedet hat.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "merz-absage-afd-verbot",
+   "rubrik": "Deutschland",
+   "zeit": "2026-12-22T15:42:59.000Z",
+   "titel": "Debatte über ein mögliches AfD-Verbotsverfahren und Absage von Bundeskanzler Merz",
+   "vorspann": "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab. Dies führt zu Kritik aus mehreren Parteien.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab.",
+    "Zwölf Bundesländer hatten im Bundesrat zuvor für eine solche Vorprüfung gestimmt, während Merz auf die Eigenständigkeit der Länder verweist.",
+    "Die Entscheidung führt zu Kritik aus der SPD, von den Grünen und der Linken sowie zu Diskussionen innerhalb der Union.",
+    "Ehemalige Verfassungsrichter und Politiker der CSU halten eine Arbeitsgruppe ebenfalls für unnötig und betonen die Notwendigkeit der inhaltlichen Auseinandersetzung."
+   ],
+   "einig": [
+    [
+     "Zwölf der sechzehn Bundesländer stimmten im Bundesrat für die Einsetzung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots.",
+     [
+      "Tagesschau/ARD",
+      "FAZ"
+     ]
+    ],
+    [
+     "Bundeskanzler Friedrich Merz lehnte die vom Bundesrat geforderte Arbeitsgruppe ab.",
+     [
+      "Tagesschau/ARD",
+      "FAZ"
+     ]
+    ],
+    [
+     "Manuela Schwesig forderte die Bundesregierung auf, den Beschluss des Bundesrates ernst zu nehmen.",
+     [
+      "Tagesschau/ARD",
+      "FAZ"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob Bund und Länder trotz der Absage des Kanzlers noch zu einer gemeinsamen Einigung über ein Prüfgremium gelangen, ist unklar."
+   ],
+   "positionen": [
+    [
+     "Friedrich Merz (Bundeskanzler, CDU)",
+     "Lehnt die Bund-Länder-Arbeitsgruppe ab, da der Bundesrat selbst handeln kann und kein Erkenntnisdefizit vorliegt.",
+     "Tagesschau/ARD, FAZ"
+    ],
+    [
+     "Manuela Schwesig (Ministerpräsidentin Mecklenburg-Vorpommern, SPD)",
+     "Fordert die Bundesregierung auf, den Wunsch von zwölf Landesregierungen ernst zu nehmen und Gespräche zu führen.",
+     "Tagesschau/ARD, FAZ"
+    ],
+    [
+     "Alexander Hoffmann (CSU-Landesgruppenchef)",
+     "Betont, dass der Bund nicht die Problemhalde der Länder ist und die Beweise für ein Verbot nicht ausreichen.",
+     "FAZ"
+    ],
+    [
+     "Peter Müller (Ehemaliger Bundesverfassungsrichter, CDU)",
+     "Hält eine Arbeitsgruppe für nicht plausibel, da alle Fakten bereits vorliegen.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Stellungnahmen der AfD zu der Debatte über das mögliche Verbotsverfahren.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "22.12.26, 16:17",
+     "fokus": "Reaktionen und Zitate der Länder",
+     "text": "Die Tagesschau beleuchtet ausführlich die Kritik aus verschiedenen Parteien und Ländern an Merz sowie die Einschätzung ehemaliger Verfassungsrichter.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 590,
+      "satzlaenge": 16,
+      "langeWoerter": 37
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 16:37",
+     "fokus": "–",
+     "text": "Der Kanzler will nicht, dass die Chancen eines AfD-Verbots geprüft werden, wie es die eigenen Leute im Bundesrat beschlossen haben.",
+     "url": "https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 1,
+      "woerter": 122,
+      "satzlaenge": 14,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 14:15",
+     "fokus": "–",
+     "text": "Zwölf Bundesländer trugen im Bundesrat die Idee mit, die extrem rechte Partei genauer zu prüfen.",
+     "url": "https://www.sueddeutsche.de/meinung/merz-bundesrat-afd-verbotsverfahren-csu-unfrieden-kommentar-li.3600030",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 5,
+      "minuten": 1,
+      "woerter": 137,
+      "satzlaenge": 12,
+      "langeWoerter": 23
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "22.12.26, 16:42",
+     "fokus": "Koalitionsspannungen und juristische Details",
+     "text": "Die FAZ analysiert die Spannungen in der Koalition, Reaktionen von SPD-Politikern und die genauen rechtlichen Möglichkeiten eines Parteiverbots.",
+     "url": "https://www.faz.net/aktuell/politik/inland/debatte-um-afd-verbot-friedrich-merz-stellt-sich-gegen-ministerpraesidenten-accg-201797807.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 5,
+      "woerter": 947,
+      "satzlaenge": 19,
+      "langeWoerter": 33
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Welt",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": false,
+     "datum": "22.12.26, 16:39",
+     "fokus": "–",
+     "text": "Kanzler Merz stoppt den Vorstoß der Länder zur Überprüfung der Voraussetzungen für ein AfD-Verbot.",
+     "url": "https://www.welt.de/politik/deutschland/plus6b2a392b9418357c2b2fc5cb/pruefung-eines-verbotsverfahrens-bruchlandung-im-ringen-mit-der-afd.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "WeltN24 GmbH, gehört zur Axel Springer SE",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Schwerpunktsetzung",
+     "Einige Medien legen den Fokus stark auf die parteiübergreifenden Reaktionen der Länder, während andere die juristischen Voraussetzungen und die Rolle der Bundesregierung betonen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Bundeskanzler Friedrich Merz und zwölf Bundesländer",
+    "was": "Ablehnung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
+    "wann": "Dezember 2026",
+    "wo": "Berlin, Deutschland",
+    "wie": "durch eine Absage im Podcast Machtwechsel und Reaktionen in den Ländern",
+    "warum": "laut Merz, weil der Bundesrat selbst handeln kann und kein Erkenntnisdefizit vorliegt",
+    "quellenlage": "Tagesschau/ARD, Spiegel, Süddeutsche Zeitung, FAZ, Welt"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Das Ringen um ein mögliches Verfahren zum Verbot der Partei AfD beschäftigt die Politik im Dezember 2026. Bundeskanzler Friedrich Merz hat eine vom Bundesrat geforderte Vorprüfung durch eine Bund-Länder-Arbeitsgruppe abgelehnt. Der Bundesrat hatte zuvor mit einer Mehrheit von zwölf der sechzehn Länder beschlossen, eine solche Arbeitsgruppe einzurichten. Diese sollte die Erfolgsaussichten eines Verbotsverfahrens sowie den Ausschluss von staatlichen Geldern prüfen.",
+      "Die Entscheidung des Bundeskanzlers hat zu Gegenwind aus mehreren Parteien und von zahlreichen Ministerpräsidenten geführt. Insbesondere die SPD äußerte sich irritiert über das Vorgehen. Mehrere Landesregierungen fordern, dass die Bundesregierung den Beschluss des Bundesrates ernst nimmt und sich gemeinsam an einen Tisch setzt. Bundeskanzler Merz begründete seine Absage im Podcast Machtwechsel damit, dass der Bundesrat selbst einen Antrag auf Verbot stellen könne.",
+      "Laut dem Bundeskanzler verfügen die Mitglieder des Bundesrates und die Landesregierungen bereits über alle notwendigen Erkenntnisse. Es gebe kein Defizit an Informationen. Zudem lehnte Merz den Vorschlag von Bundesinnenminister Alexander Dobrindt über ein Gremium aus sechs unabhängigen Richtern ab. Die Bundesregierung werde sich zum gegenwärtigen Zeitpunkt nicht beteiligen, da ein Verbot die politische Auseinandersetzung mit der AfD nicht ersetze."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der Antrag im Bundesrat war nach monatelangen Beratungen partei- und länderübergreifend eingebracht worden. Zwölf der sechzehn Bundesländer stimmten dem Vorstoß zu, darunter auch fünf CDU-Ministerpräsidenten wie Hendrik Wüst aus Nordrhein-Westfalen und Daniel Günther aus Schleswig-Holstein. Nur Bayern und das AfD-regierte Sachsen-Anhalt unterstützten den Vorstoß nicht, während Hessen und Sachsen sich enthielten.",
+      "Die Reaktionen auf die Absage des Kanzlers fielen unterschiedlich aus. SPD-Generalsekretär Tim Klüssendorf betonte, dass alle Akteure aufgerufen seien, den Beschluss umzusetzen. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig erklärte, die Bundesregierung solle den Wunsch von zwölf Landesregierungen ernst nehmen. Niedersachsens Ministerpräsident Olaf Lies hielt ebenfalls an der Forderung nach der Arbeitsgruppe fest.",
+      "Kritik kam auch von weiteren Politikern und Ländern. Bremens Bürgermeister Andreas Bovenschulte nannte das Nein des Kanzlers gegenüber dem Spiegel unverständlich und forderte Respekt vor dem Verfassungsorgan Bundesrat. Die saarländische Ministerpräsidentin Anke Rehlinger plädierte dafür, dass sich Bund und Länder zusammensetzen, ohne öffentlich zu streiten. Hamburgs Innensenator Andy Grote warnte gegenüber der FAZ vor einer Belastung für das Bund-Länder-Verhältnis.",
+      "Aus den Reihen der Grünen forderte Baden-Württembergs Ministerpräsident Cem Özdemir Gespräche. Die Frage solle nicht das Ob, sondern das Wie betreffen. Linken-Fraktionsvorsitzende Heidi Reichinnek nannte die Äußerungen des Kanzlers gegenüber der Rheinischen Post unverantwortlich. Der sächsische Ministerpräsident Michael Kretschmer argumentierte hingegen, der Umgang mit der Partei habe ihr genützt und man müsse über die Ursachen ihres Erstarkens sprechen.",
+      "Ehemalige Bundesverfassungsrichter stehen einer Vorprüfung ebenfalls kritisch gegenüber. Der ehemalige saarländische Ministerpräsident und Verfassungsrichter Peter Müller erklärte dem Handelsblatt, es lägen bereits alle Fakten auf dem Tisch. Er verwies auf das über eintausendseitige Gutachten des Bundesamtes für Verfassungsschutz, einen siebenhundertseitigen Schriftsatz vor dem Verwaltungsgericht Köln sowie ein fünfzehnhundertseitiges Gutachten der Gesellschaft für Freiheitsrechte. Eine Arbeitsgruppe sei daher nicht plausibel, und Richter seien Ratgeber.",
+      "CSU-Landesgruppenchef Alexander Hoffmann erklärte laut dpa, der Bund sei nicht die Problemhalde der Länder. Die Länder könnten ein Verbotsverfahren und eine Arbeitsgruppe auch ohne den Bund einleiten. Hoffmann ist der Ansicht, dass es nicht genügend Beweise für ein Verbot gibt, und plädiert dafür, die Partei inhaltlich zu stellen. Kanzler Merz betonte im Interview, er wolle und werde mit der AfD nicht zusammenarbeiten, da sie das atlantische Bündnis ablehne und völkische Politik wolle."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Hintergrund der Debatte ist die rechtsextreme Einstufung von Teilen der AfD durch das Bundesamt für Verfassungsschutz. Der Bundesrat prüft in diesem Zusammenhang den Umgang mit der Partei, einschließlich möglicher Schritte wie eines Parteiverbots oder des Ausschlusses von staatlichen Finanzmitteln. Ein Antrag auf Parteiverbot beim Bundesverfassungsgericht kann von der Bundesregierung, dem Bundestag oder dem Bundesrat allein oder gemeinsam gestellt werden.",
+      "Ein historisches Beispiel für ein solches Verfahren ist das Verfahren gegen die NPD aus dem Jahr 2013, welches der Bundesrat damals im Alleingang ohne Beteiligung der Bundesregierung anstieß. Die Richter stuften die NPD 2017 zwar als verfassungsfeindlich ein, sahen jedoch wegen deren geringer Bedeutung von einem Verbot ab."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Der Bundesrat ist ein Verfassungsorgan der Bundesrepublik Deutschland, durch das die Länder bei der Gesetzgebung und Verwaltung des Bundes mitwirken. Die Ministerpräsidenten und Mitglieder der Landesregierungen bilden dieses Gremium. Parteiverbote in Deutschland sind im Grundgesetz verankert und werden vom Bundesverfassungsgericht verhandelt."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "SPD-Generalsekretär Tim Klüssendorf forderte die Umsetzung des Bundesratsbeschlusses. Manuela Schwesig und Olaf Lies verlangten gemeinsame Gespräche von Bund und Ländern. Andreas Bovenschulte und Anke Rehlinger kritisierten die Absage des Kanzlers und riefen zu Zusammenarbeit auf.",
+      "Cem Özdemir forderte Gespräche über das Wie eines Vorgehens. Heidi Reichinnek bezeichnete Merz' Absage als unverantwortlich. Alexander Hoffmann erklärte, die Länder müssten selbst handeln und es gebe nicht genügend Beweise für ein Verbot. Michael Kretschmer warnte vor einem hysterischen Umgang mit der AfD.",
+      "Kanzleramtsministerin Nina Warken erklärte dagegen, der Kanzler sei offen für einen Kompromiss und es gebe den Vorschlag von Innenminister Alexander Dobrindt für ein Expertengremium."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "In den Berichten wird angekündigt, dass Bund und Länder die Gespräche über den weiteren Umgang mit der AfD fortführen werden. Laut Ministerpräsident Dietmar Woidke wird es zu diesem Thema noch viel zwischen Bund und Ländern zu besprechen geben. Ob es zu einer gemeinsamen Lösung außerhalb der vom Bundesrat geforderten Arbeitsgruppe kommt, bleibt abzuwarten."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2013",
+     "Der Bundesrat strengte ein Verbotsverfahren gegen die NPD an."
+    ],
+    [
+     "2017",
+     "Das Bundesverfassungsgericht stufte die NPD als verfassungsfeindlich ein, sah aber von einem Verbot ab."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Friedrich Merz politician",
+     "bildunterschrift": "Bundeskanzler Friedrich Merz lehnte die vom Bundesrat geforderte Arbeitsgruppe zur Prüfung eines AfD-Verbots ab."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bundesrat building Berlin",
+     "bildunterschrift": "Der Bundesrat hatte mit einer Mehrheit von zwölf Ländern eine gemeinsame Arbeitsgruppe gefordert."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Manuela Schwesig politician",
+     "bildunterschrift": "Manuela Schwesig forderte die Bundesregierung auf, den Beschluss der Länder ernst zu nehmen."
+    },
+    {
+     "art": "gebäude",
+     "suchbegriff": "Bundesverfassungsgericht Karlsruhe",
+     "bildunterschrift": "Über einen Antrag auf Parteiverbot entscheidet im Ernstfall das Bundesverfassungsgericht."
+    }
+   ],
+   "ort": {
+    "name": "Berlin, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Wertende und drastische Formulierungen im Text (wie 'krachend' oder 'skandalös') entfernt und durch neutrale Ausdrücke ersetzt.",
+    "Zahlen und Fakten streng an die mitgelieferten Berichte angepasst."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Bundesrat",
+      "Ein Verfassungsorgan, durch das die sechzehn deutschen Bundesländer bei der Gesetzgebung und Verwaltung des Bundes mitwirken."
+     ],
+     [
+      "Parteiverbot",
+      "Ein rechtlicher Schritt, bei dem das Bundesverfassungsgericht entscheidet, ob eine Partei verboten und aufgelöst wird, weil sie die Verfassung bekämpft."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente nennen Befürworter und Gegner einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots?",
+     "Warum ist das Verhältnis zwischen dem Bundeskanzler und den Bundesländern in dieser Frage angespannt?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie viele Bundesländer stimmten im Bundesrat für die Einsetzung einer Arbeitsgruppe?",
+      "optionen": [
+       "Acht Bundesländer",
+       "Zwölf Bundesländer",
+       "Alle sechzehn Bundesländer"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Tagesschau und FAZ stimmten zwölf der sechzehn Bundesländer im Bundesrat für die Einsetzung einer Arbeitsgruppe."
+     },
+     {
+      "frage": "Wer lehnte die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab?",
+      "optionen": [
+       "Bundeskanzler Friedrich Merz",
+       "Bundesinnenminister Alexander Dobrindt",
+       "Der Bundespräsident"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bundeskanzler Friedrich Merz lehnte die vom Bundesrat geforderte Arbeitsgruppe ab, wie in den Berichten von Tagesschau und FAZ steht."
+     },
+     {
+      "frage": "Welches Organ entscheidet in Deutschland über das Verbot einer Partei?",
+      "optionen": [
+       "Der Bundestag",
+       "Der Bundesrat",
+       "Das Bundesverfassungsgericht"
+      ],
+      "richtig": 2,
+      "erklaerung": "Parteiverbote in Deutschland werden ausschließlich vom Bundesverfassungsgericht verhandelt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In Deutschland wird darüber gestritten, ob die Partei AfD verboten werden könnte.",
+    "absaetze": [
+     "Zwölf Bundesländer wollen das in einer Gruppe prüfen lassen.",
+     "Bundeskanzler Friedrich Merz lehnt diese Gruppe aber ab.",
+     "Er sagt, der Bundesrat könne selbst einen Antrag auf ein Verbot stellen.",
+     "Viele Politiker aus anderen Parteien kritisieren die Absage des Kanzlers.",
+     "Andere Experten finden eine solche Gruppe ebenfalls nicht nötig."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Arbeitsgruppe zu einem AfD-Verbot ab.",
+     "Zwölf Bundesländer hatten zuvor für eine solche Vorprüfung gestimmt.",
+     "Die Entscheidung führt zu Kritik aus mehreren Parteien.",
+     "Bund und Länder werden weiter über das Thema sprechen."
+    ],
+    "lang": [
+     "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zu einem AfD-Verbot ab.",
+     "Das Thema beschäftigt die Politik im Dezember zweitausendsechs und und in der Bundeshauptstadt Berlin.",
+     "Zwölf von sechzehn Bundesländern hatten im Bundesrat für eine gemeinsame Vorprüfung gestimmt.",
+     "Merz begründet seine Absage im Podcast Machtwechsel damit, dass der Bundesrat einen Antrag auch selbst stellen kann.",
+     "Nach Angaben aus seinen Berichten gibt es bereits ausreichend Erkenntnisse.",
+     "Mehrere SPD-Politiker und Ministerpräsidenten kritisieren die Entscheidung des Kanzlers deutlich.",
+     "Ehemalige Bundesverfassungsrichter halten eine Arbeitsgruppe ebenfalls für unnötig.",
+     "Der Bundesrat ist ein Verfassungsorgan, in dem die Bundesländer bei der Gesetzgebung mitwirken.",
+     "Ob Bund und Länder noch zu einer gemeinsamen Einigung gelangen, bleibt vorerst unklar."
+    ],
+    "einfach": [
+     "Zwölf Bundesländer wollen ein mögliches AfD-Verbot prüfen lassen.",
+     "Bundeskanzler Friedrich Merz ist gegen diese Arbeitsgruppe.",
+     "Er sagt, die Länder können selbst einen Antrag stellen.",
+     "Viele Politiker kritisieren diese Entscheidung des Kanzlers.",
+     "Bund und Länder sprechen weiter über den Streit."
+    ]
+   },
+   "kurz": [
+    "Bundeskanzler Friedrich Merz lehnt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zu einem AfD-Verbot ab.",
+    "Zwölf der sechzehn Bundesländer hatten zuvor für eine gemeinsame Vorprüfung gestimmt.",
+    "Die Entscheidung sorgt für deutliche Kritik aus mehreren Parteien und bei Ministerpräsidenten.",
+    "Bund und Länder wollen die Gespräche über den weiteren Umgang mit der Partei fortführen."
+   ],
+   "fakten": [
+    [
+     "Bundesländer für den Antrag",
+     "12 von 16"
+    ],
+    [
+     "Jahr des NPD-Verbotsverfahrens",
+     "2013"
+    ]
+   ],
+   "dossier": {
+    "slug": "afd-verbot-bundesrat-2026",
+    "titel": "Debatte um ein mögliches AfD-Verbotsverfahren"
+   },
+   "bildInfo": {
+    "titel": "2024-08-21 Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (3x4 cropped).jpg",
+    "beschreibung": "Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024: Friedrich Merz (CDU-Parteivorsitzender)",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg/1280px-2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
+    "urheber": "Steffen Prößdorf",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artikel": "Friedrich Merz",
+    "sprache": "en",
+    "art": "person",
+    "suchbegriff": "Friedrich Merz politician",
+    "bildunterschrift": "Friedrich Merz, der Bundeskanzler und CDU-Parteivorsitzende, lehnt eine Arbeitsgruppe zu einem AfD-Verbot ab.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "2024-08-21 Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (3x4 cropped).jpg",
+     "beschreibung": "Event, CDU, Wahlkampf mit Friedrich Merz in Erfurt 2024: Friedrich Merz (CDU-Parteivorsitzender)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg/1280px-2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
+     "urheber": "Steffen Prößdorf",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Friedrich Merz",
+     "sprache": "en",
+     "art": "person",
+     "suchbegriff": "Friedrich Merz politician",
+     "bildunterschrift": "Friedrich Merz, der Bundeskanzler und CDU-Parteivorsitzende, lehnt eine Arbeitsgruppe zu einem AfD-Verbot ab.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Reichstagsgebäude von Westen.jpg",
+     "beschreibung": "Reichstag building, seen from west",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+     "urheber": "Jörg Braukmann",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Reichstagsgebäude",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "Bundesrat building Berlin",
+     "bildunterschrift": "Das Reichstagsgebäude in Berlin symbolisiert die Arbeit der Bundespolitik und politischer Institutionen in Deutschland.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Berlin, Deutschland",
+    "lat": 52.517,
+    "lon": 13.395
+   },
+   "version": 5,
+   "bildVersucht": true
   },
   {
    "id": "handball-em-finale-deutschland",
