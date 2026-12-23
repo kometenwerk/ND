@@ -1,8 +1,6 @@
 {
- "stand": "2026-12-23T09:51:11.359Z",
+ "stand": "2026-12-23T17:12:34.065Z",
  "gepusht": [
-  "paraguay-praesident-pena-amtsenthebung",
-  "schuesse-krakau",
   "israel-regierungsbildung-eisenkot",
   "zugunglueck-aegypten",
   "klimakonferenz-antalya-cop31",
@@ -80,7 +78,9 @@
   "proteste-israel-regierung-eisenkot",
   "festnahme-terrorverdacht-suedbaden",
   "us-exportkontrollen-ki-chips",
-  "merz-absage-afd-verbot"
+  "merz-absage-afd-verbot",
+  "ukraine-angriffe-vor-waffenruhe",
+  "trump-eisenkot-treffen"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -89,13 +89,14 @@
   "ice-unfall-brandenburg",
   "breitscheidplatz-zehnter-jahrestag-gedenken",
   "explosion-sprengstofffabrik-serbien-russland",
-  "proteste-israel-regierung-eisenkot",
   "festnahme-terrorverdacht-suedbaden",
   "us-exportkontrollen-ki-chips",
-  "merz-absage-afd-verbot"
+  "merz-absage-afd-verbot",
+  "ukraine-angriffe-vor-waffenruhe",
+  "trump-eisenkot-treffen"
  ],
  "wetter": {
-  "stand": "2026-12-23T09:51:11.359Z",
+  "stand": "2026-12-23T17:12:34.065Z",
   "morgenTag": "Donnerstag",
   "orte": [
    {
@@ -104,26 +105,26 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 6,
-     "code": 51,
+     "grad": 7,
+     "code": 3,
      "gefuehlt": 3,
-     "wind": 10,
-     "windAus": 234,
-     "feuchte": 94,
-     "druck": 1015,
+     "wind": 16,
+     "windAus": 225,
+     "feuchte": 87,
+     "druck": 1012,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
-     "code": 63,
+     "code": 61,
      "max": 8,
      "min": 4,
-     "regen": 95,
-     "menge": 7,
-     "wind": 19,
-     "windAus": 207,
-     "uv": 0.8,
+     "regen": 100,
+     "menge": 2.9,
+     "wind": 18,
+     "windAus": 206,
+     "uv": 0.7,
      "auf": "08:35",
      "unter": "16:03"
     },
@@ -131,26 +132,26 @@
      "datum": "2026-12-24",
      "code": 80,
      "max": 10,
-     "min": 7,
-     "regen": 85,
-     "menge": 0.9,
-     "wind": 20,
-     "windAus": 273,
-     "uv": 0.9,
+     "min": 8,
+     "regen": 95,
+     "menge": 2.6,
+     "wind": 21,
+     "windAus": 274,
+     "uv": 0.8,
      "auf": "08:35",
      "unter": "16:03"
     },
     "tage": [
      {
       "datum": "2026-12-23",
-      "code": 63,
+      "code": 61,
       "max": 8,
       "min": 4,
-      "regen": 95,
-      "menge": 7,
-      "wind": 19,
-      "windAus": 207,
-      "uv": 0.8,
+      "regen": 100,
+      "menge": 2.9,
+      "wind": 18,
+      "windAus": 206,
+      "uv": 0.7,
       "auf": "08:35",
       "unter": "16:03"
      },
@@ -158,24 +159,24 @@
       "datum": "2026-12-24",
       "code": 80,
       "max": 10,
-      "min": 7,
-      "regen": 85,
-      "menge": 0.9,
-      "wind": 20,
-      "windAus": 273,
-      "uv": 0.9,
+      "min": 8,
+      "regen": 95,
+      "menge": 2.6,
+      "wind": 21,
+      "windAus": 274,
+      "uv": 0.8,
       "auf": "08:35",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 11,
+      "max": 12,
       "min": 8,
-      "regen": 53,
-      "menge": 1.4,
-      "wind": 9,
-      "windAus": 226,
+      "regen": 60,
+      "menge": 1.6,
+      "wind": 10,
+      "windAus": 243,
       "uv": 0.3,
       "auf": "08:35",
       "unter": "16:04"
@@ -185,10 +186,10 @@
       "code": 3,
       "max": 12,
       "min": 10,
-      "regen": 24,
+      "regen": 16,
       "menge": 0,
-      "wind": 13,
-      "windAus": 220,
+      "wind": 15,
+      "windAus": 216,
       "uv": 0.3,
       "auf": "08:36",
       "unter": "16:05"
@@ -198,11 +199,11 @@
       "code": 61,
       "max": 10,
       "min": 6,
-      "regen": 63,
-      "menge": 2.8,
-      "wind": 20,
-      "windAus": 243,
-      "uv": 0.8,
+      "regen": 73,
+      "menge": 1.6,
+      "wind": 16,
+      "windAus": 240,
+      "uv": 0.9,
       "auf": "08:36",
       "unter": "16:05"
      },
@@ -210,12 +211,12 @@
       "datum": "2026-12-28",
       "code": 80,
       "max": 9,
-      "min": 7,
-      "regen": 69,
-      "menge": 6.1,
-      "wind": 22,
+      "min": 6,
+      "regen": 71,
+      "menge": 4.3,
+      "wind": 21,
       "windAus": 261,
-      "uv": 0.3,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:06"
      },
@@ -224,75 +225,27 @@
       "code": 80,
       "max": 8,
       "min": 7,
-      "regen": 48,
+      "regen": 67,
       "menge": 2.7,
       "wind": 20,
       "windAus": 240,
-      "uv": 0.4,
+      "uv": 0.6,
       "auf": "08:36",
       "unter": "16:07"
      }
     ],
     "stunden": [
      {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 51,
-      "regen": 88
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 20
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 43
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 90
-     },
-     {
       "zeit": "18:00",
       "grad": 7,
-      "code": 3,
-      "regen": 60
+      "code": 61,
+      "regen": 58
      },
      {
       "zeit": "19:00",
       "grad": 7,
       "code": 3,
-      "regen": 48
+      "regen": 35
      },
      {
       "zeit": "20:00",
@@ -304,13 +257,13 @@
       "zeit": "21:00",
       "grad": 7,
       "code": 61,
-      "regen": 73
+      "regen": 88
      },
      {
       "zeit": "22:00",
       "grad": 7,
-      "code": 63,
-      "regen": 95
+      "code": 61,
+      "regen": 100
      },
      {
       "zeit": "23:00",
@@ -321,62 +274,110 @@
      {
       "zeit": "00:00",
       "grad": 8,
-      "code": 80,
-      "regen": 83
+      "code": 61,
+      "regen": 90
      },
      {
       "zeit": "01:00",
       "grad": 8,
       "code": 80,
-      "regen": 83
+      "regen": 68
      },
      {
       "zeit": "02:00",
       "grad": 9,
       "code": 80,
-      "regen": 85
+      "regen": 68
      },
      {
       "zeit": "03:00",
-      "grad": 9,
+      "grad": 10,
       "code": 80,
-      "regen": 75
+      "regen": 95
      },
      {
       "zeit": "04:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 63
+      "grad": 10,
+      "code": 3,
+      "regen": 70
      },
      {
       "zeit": "05:00",
       "grad": 9,
       "code": 3,
-      "regen": 58
+      "regen": 75
      },
      {
       "zeit": "06:00",
       "grad": 9,
-      "code": 80,
-      "regen": 55
+      "code": 3,
+      "regen": 68
      },
      {
       "zeit": "07:00",
       "grad": 9,
       "code": 3,
-      "regen": 48
+      "regen": 50
      },
      {
       "zeit": "08:00",
       "grad": 9,
-      "code": 3,
-      "regen": 38
+      "code": 2,
+      "regen": 33
      },
      {
       "zeit": "09:00",
       "grad": 9,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "10:00",
+      "grad": 9,
       "code": 3,
-      "regen": 28
+      "regen": 13
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "13:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "15:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -386,25 +387,25 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 1,
+     "grad": 4,
      "code": 3,
-     "gefuehlt": -2,
-     "wind": 8,
-     "windAus": 199,
-     "feuchte": 92,
-     "druck": 1015,
+     "gefuehlt": 2,
+     "wind": 7,
+     "windAus": 205,
+     "feuchte": 94,
+     "druck": 1014,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
      "code": 61,
      "max": 6,
      "min": 0,
-     "regen": 88,
-     "menge": 1,
-     "wind": 14,
-     "windAus": 201,
+     "regen": 95,
+     "menge": 0.9,
+     "wind": 13,
+     "windAus": 198,
      "uv": 0.8,
      "auf": "08:15",
      "unter": "15:55"
@@ -415,9 +416,9 @@
      "max": 9,
      "min": 6,
      "regen": 100,
-     "menge": 5.6,
+     "menge": 7.2,
      "wind": 19,
-     "windAus": 268,
+     "windAus": 266,
      "uv": 0.9,
      "auf": "08:16",
      "unter": "15:55"
@@ -428,10 +429,10 @@
       "code": 61,
       "max": 6,
       "min": 0,
-      "regen": 88,
-      "menge": 1,
-      "wind": 14,
-      "windAus": 201,
+      "regen": 95,
+      "menge": 0.9,
+      "wind": 13,
+      "windAus": 198,
       "uv": 0.8,
       "auf": "08:15",
       "unter": "15:55"
@@ -442,9 +443,9 @@
       "max": 9,
       "min": 6,
       "regen": 100,
-      "menge": 5.6,
+      "menge": 7.2,
       "wind": 19,
-      "windAus": 268,
+      "windAus": 266,
       "uv": 0.9,
       "auf": "08:16",
       "unter": "15:55"
@@ -452,12 +453,12 @@
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 8,
-      "min": 4,
-      "regen": 33,
-      "menge": 0.7,
-      "wind": 8,
-      "windAus": 200,
+      "max": 10,
+      "min": 6,
+      "regen": 25,
+      "menge": 1,
+      "wind": 9,
+      "windAus": 212,
       "uv": 1,
       "auf": "08:16",
       "unter": "15:56"
@@ -465,26 +466,26 @@
      {
       "datum": "2026-12-26",
       "code": 3,
-      "max": 11,
+      "max": 12,
       "min": 8,
-      "regen": 22,
+      "regen": 21,
       "menge": 0,
-      "wind": 8,
-      "windAus": 216,
-      "uv": 0.7,
+      "wind": 9,
+      "windAus": 213,
+      "uv": 0.4,
       "auf": "08:16",
       "unter": "15:57"
      },
      {
       "datum": "2026-12-27",
-      "code": 61,
-      "max": 10,
-      "min": 6,
-      "regen": 28,
-      "menge": 0.5,
-      "wind": 15,
-      "windAus": 241,
-      "uv": 0.9,
+      "code": 3,
+      "max": 9,
+      "min": 4,
+      "regen": 21,
+      "menge": 0.3,
+      "wind": 18,
+      "windAus": 234,
+      "uv": 0.7,
       "auf": "08:17",
       "unter": "15:57"
      },
@@ -492,12 +493,12 @@
       "datum": "2026-12-28",
       "code": 80,
       "max": 9,
-      "min": 5,
-      "regen": 55,
-      "menge": 7,
+      "min": 4,
+      "regen": 70,
+      "menge": 4.8,
       "wind": 18,
-      "windAus": 246,
-      "uv": 0.6,
+      "windAus": 243,
+      "uv": 0.3,
       "auf": "08:17",
       "unter": "15:58"
      },
@@ -506,69 +507,21 @@
       "code": 80,
       "max": 8,
       "min": 7,
-      "regen": 31,
+      "regen": 30,
       "menge": 2.4,
       "wind": 17,
       "windAus": 237,
-      "uv": 0.4,
+      "uv": 0.6,
       "auf": "08:17",
       "unter": "15:59"
      }
     ],
     "stunden": [
      {
-      "zeit": "10:00",
-      "grad": 0,
-      "code": 51,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 1,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 2,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 3
-     },
-     {
-      "zeit": "15:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "16:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 50
-     },
-     {
       "zeit": "18:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 3
+      "regen": 8
      },
      {
       "zeit": "19:00",
@@ -578,39 +531,39 @@
      },
      {
       "zeit": "20:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 35
+      "regen": 5
      },
      {
       "zeit": "21:00",
       "grad": 5,
       "code": 61,
-      "regen": 88
+      "regen": 85
      },
      {
       "zeit": "22:00",
       "grad": 5,
       "code": 61,
-      "regen": 88
+      "regen": 95
      },
      {
       "zeit": "23:00",
       "grad": 6,
       "code": 61,
-      "regen": 75
+      "regen": 63
      },
      {
       "zeit": "00:00",
       "grad": 6,
       "code": 61,
-      "regen": 83
+      "regen": 85
      },
      {
       "zeit": "01:00",
       "grad": 6,
       "code": 61,
-      "regen": 93
+      "regen": 100
      },
      {
       "zeit": "02:00",
@@ -620,21 +573,21 @@
      },
      {
       "zeit": "03:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 100
+      "grad": 6,
+      "code": 61,
+      "regen": 95
      },
      {
       "zeit": "04:00",
       "grad": 7,
-      "code": 61,
-      "regen": 88
+      "code": 80,
+      "regen": 80
      },
      {
       "zeit": "05:00",
-      "grad": 8,
-      "code": 80,
-      "regen": 73
+      "grad": 7,
+      "code": 3,
+      "regen": 75
      },
      {
       "zeit": "06:00",
@@ -645,20 +598,68 @@
      {
       "zeit": "07:00",
       "grad": 8,
-      "code": 61,
-      "regen": 58
+      "code": 80,
+      "regen": 70
      },
      {
       "zeit": "08:00",
       "grad": 8,
-      "code": 3,
-      "regen": 60
+      "code": 61,
+      "regen": 68
      },
      {
       "zeit": "09:00",
       "grad": 8,
       "code": 61,
-      "regen": 43
+      "regen": 58
+     },
+     {
+      "zeit": "10:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 80,
+      "regen": 23
+     },
+     {
+      "zeit": "12:00",
+      "grad": 9,
+      "code": 80,
+      "regen": 30
+     },
+     {
+      "zeit": "13:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "14:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "15:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 38
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 33
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 25
      }
     ]
    },
@@ -668,38 +669,38 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 3,
+     "grad": 5,
      "code": 3,
-     "gefuehlt": 0,
-     "wind": 9,
-     "windAus": 208,
-     "feuchte": 84,
+     "gefuehlt": 2,
+     "wind": 11,
+     "windAus": 211,
+     "feuchte": 85,
      "druck": 1006,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
      "code": 61,
      "max": 6,
      "min": 0,
-     "regen": 95,
-     "menge": 1,
+     "regen": 100,
+     "menge": 0.3,
      "wind": 13,
-     "windAus": 214,
-     "uv": 0.6,
+     "windAus": 216,
+     "uv": 0.5,
      "auf": "08:13",
      "unter": "16:05"
     },
     "morgen": {
      "datum": "2026-12-24",
      "code": 80,
-     "max": 10,
+     "max": 11,
      "min": 6,
-     "regen": 95,
-     "menge": 7,
+     "regen": 100,
+     "menge": 7.9,
      "wind": 19,
-     "windAus": 261,
+     "windAus": 258,
      "uv": 0.9,
      "auf": "08:14",
      "unter": "16:06"
@@ -710,23 +711,23 @@
       "code": 61,
       "max": 6,
       "min": 0,
-      "regen": 95,
-      "menge": 1,
+      "regen": 100,
+      "menge": 0.3,
       "wind": 13,
-      "windAus": 214,
-      "uv": 0.6,
+      "windAus": 216,
+      "uv": 0.5,
       "auf": "08:13",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-24",
       "code": 80,
-      "max": 10,
+      "max": 11,
       "min": 6,
-      "regen": 95,
-      "menge": 7,
+      "regen": 100,
+      "menge": 7.9,
       "wind": 19,
-      "windAus": 261,
+      "windAus": 258,
       "uv": 0.9,
       "auf": "08:14",
       "unter": "16:06"
@@ -735,12 +736,12 @@
       "datum": "2026-12-25",
       "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 46,
-      "menge": 2.3,
-      "wind": 6,
-      "windAus": 224,
-      "uv": 0.2,
+      "min": 8,
+      "regen": 65,
+      "menge": 7.3,
+      "wind": 5,
+      "windAus": 244,
+      "uv": 0.1,
       "auf": "08:14",
       "unter": "16:06"
      },
@@ -748,25 +749,25 @@
       "datum": "2026-12-26",
       "code": 3,
       "max": 12,
-      "min": 8,
-      "regen": 13,
-      "menge": 0.1,
-      "wind": 6,
-      "windAus": 210,
+      "min": 9,
+      "regen": 18,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 206,
       "uv": 0.6,
       "auf": "08:14",
       "unter": "16:07"
      },
      {
       "datum": "2026-12-27",
-      "code": 61,
+      "code": 3,
       "max": 10,
-      "min": 6,
-      "regen": 27,
-      "menge": 0.1,
-      "wind": 12,
-      "windAus": 239,
-      "uv": 1.1,
+      "min": 3,
+      "regen": 25,
+      "menge": 0,
+      "wind": 16,
+      "windAus": 240,
+      "uv": 0.2,
       "auf": "08:15",
       "unter": "16:08"
      },
@@ -774,12 +775,12 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 8,
-      "min": 5,
-      "regen": 32,
-      "menge": 5.2,
+      "min": 3,
+      "regen": 60,
+      "menge": 5,
       "wind": 20,
-      "windAus": 247,
-      "uv": 0.8,
+      "windAus": 242,
+      "uv": 0.5,
       "auf": "08:15",
       "unter": "16:08"
      },
@@ -788,64 +789,16 @@
       "code": 61,
       "max": 9,
       "min": 7,
-      "regen": 15,
+      "regen": 18,
       "menge": 0.4,
       "wind": 21,
       "windAus": 242,
-      "uv": 0.4,
+      "uv": 1.1,
       "auf": "08:15",
       "unter": "16:09"
      }
     ],
     "stunden": [
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 0
-     },
      {
       "zeit": "18:00",
       "grad": 5,
@@ -856,91 +809,139 @@
       "zeit": "19:00",
       "grad": 5,
       "code": 3,
-      "regen": 33
+      "regen": 15
      },
      {
       "zeit": "20:00",
       "grad": 5,
       "code": 3,
-      "regen": 70
+      "regen": 58
      },
      {
       "zeit": "21:00",
       "grad": 6,
       "code": 3,
-      "regen": 28
+      "regen": 33
      },
      {
       "zeit": "22:00",
       "grad": 6,
       "code": 3,
-      "regen": 20
+      "regen": 8
      },
      {
       "zeit": "23:00",
       "grad": 6,
       "code": 61,
-      "regen": 50
+      "regen": 40
      },
      {
       "zeit": "00:00",
       "grad": 6,
       "code": 61,
-      "regen": 88
+      "regen": 95
      },
      {
       "zeit": "01:00",
       "grad": 6,
       "code": 61,
-      "regen": 95
+      "regen": 100
      },
      {
       "zeit": "02:00",
       "grad": 6,
-      "code": 61,
-      "regen": 83
+      "code": 63,
+      "regen": 93
      },
      {
       "zeit": "03:00",
       "grad": 7,
       "code": 61,
-      "regen": 73
+      "regen": 80
      },
      {
       "zeit": "04:00",
       "grad": 7,
-      "code": 3,
-      "regen": 43
+      "code": 61,
+      "regen": 45
      },
      {
       "zeit": "05:00",
       "grad": 8,
       "code": 3,
-      "regen": 43
+      "regen": 20
      },
      {
       "zeit": "06:00",
       "grad": 8,
-      "code": 3,
-      "regen": 75
+      "code": 61,
+      "regen": 48
      },
      {
       "zeit": "07:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
+      "grad": 9,
       "code": 61,
       "regen": 88
      },
      {
+      "zeit": "08:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 85
+     },
+     {
       "zeit": "09:00",
       "grad": 9,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "10:00",
+      "grad": 9,
       "code": 80,
-      "regen": 80
+      "regen": 83
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 80,
+      "regen": 38
+     },
+     {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 2,
+      "regen": 23
+     },
+     {
+      "zeit": "13:00",
+      "grad": 10,
+      "code": 2,
+      "regen": 13
+     },
+     {
+      "zeit": "14:00",
+      "grad": 10,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "15:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "16:00",
+      "grad": 10,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 2,
+      "regen": 5
      }
     ]
    },
@@ -950,25 +951,25 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
+     "grad": 8,
      "code": 3,
-     "gefuehlt": 4,
-     "wind": 10,
-     "windAus": 207,
-     "feuchte": 75,
-     "druck": 1014,
+     "gefuehlt": 5,
+     "wind": 12,
+     "windAus": 226,
+     "feuchte": 81,
+     "druck": 1012,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
      "code": 61,
-     "max": 8,
+     "max": 9,
      "min": 7,
-     "regen": 76,
-     "menge": 2.6,
+     "regen": 96,
+     "menge": 1.8,
      "wind": 16,
-     "windAus": 225,
+     "windAus": 226,
      "uv": 1,
      "auf": "08:33",
      "unter": "16:29"
@@ -977,12 +978,12 @@
      "datum": "2026-12-24",
      "code": 61,
      "max": 11,
-     "min": 8,
-     "regen": 88,
-     "menge": 6.7,
-     "wind": 25,
-     "windAus": 261,
-     "uv": 0.7,
+     "min": 9,
+     "regen": 94,
+     "menge": 5.6,
+     "wind": 24,
+     "windAus": 263,
+     "uv": 0.8,
      "auf": "08:33",
      "unter": "16:29"
     },
@@ -990,12 +991,12 @@
      {
       "datum": "2026-12-23",
       "code": 61,
-      "max": 8,
+      "max": 9,
       "min": 7,
-      "regen": 76,
-      "menge": 2.6,
+      "regen": 96,
+      "menge": 1.8,
       "wind": 16,
-      "windAus": 225,
+      "windAus": 226,
       "uv": 1,
       "auf": "08:33",
       "unter": "16:29"
@@ -1004,12 +1005,12 @@
       "datum": "2026-12-24",
       "code": 61,
       "max": 11,
-      "min": 8,
-      "regen": 88,
-      "menge": 6.7,
-      "wind": 25,
-      "windAus": 261,
-      "uv": 0.7,
+      "min": 9,
+      "regen": 94,
+      "menge": 5.6,
+      "wind": 24,
+      "windAus": 263,
+      "uv": 0.8,
       "auf": "08:33",
       "unter": "16:29"
      },
@@ -1017,25 +1018,25 @@
       "datum": "2026-12-25",
       "code": 51,
       "max": 12,
-      "min": 10,
-      "regen": 86,
-      "menge": 0.7,
-      "wind": 18,
-      "windAus": 263,
+      "min": 9,
+      "regen": 100,
+      "menge": 1.1,
+      "wind": 19,
+      "windAus": 264,
       "uv": 0.4,
       "auf": "08:34",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-26",
-      "code": 51,
+      "code": 3,
       "max": 12,
-      "min": 6,
-      "regen": 52,
-      "menge": 0.1,
+      "min": 7,
+      "regen": 16,
+      "menge": 0,
       "wind": 14,
-      "windAus": 192,
-      "uv": 1.2,
+      "windAus": 186,
+      "uv": 1.1,
       "auf": "08:34",
       "unter": "16:30"
      },
@@ -1043,12 +1044,12 @@
       "datum": "2026-12-27",
       "code": 51,
       "max": 9,
-      "min": 6,
-      "regen": 63,
-      "menge": 0.3,
-      "wind": 18,
-      "windAus": 258,
-      "uv": 1,
+      "min": 4,
+      "regen": 43,
+      "menge": 0.9,
+      "wind": 20,
+      "windAus": 253,
+      "uv": 0.9,
       "auf": "08:34",
       "unter": "16:31"
      },
@@ -1056,12 +1057,12 @@
       "datum": "2026-12-28",
       "code": 3,
       "max": 10,
-      "min": 8,
-      "regen": 29,
+      "min": 4,
+      "regen": 22,
       "menge": 0,
-      "wind": 19,
-      "windAus": 256,
-      "uv": 0.4,
+      "wind": 18,
+      "windAus": 244,
+      "uv": 0.3,
       "auf": "08:34",
       "unter": "16:32"
      },
@@ -1073,7 +1074,7 @@
       "regen": 56,
       "menge": 0.6,
       "wind": 20,
-      "windAus": 240,
+      "windAus": 239,
       "uv": 0.6,
       "auf": "08:35",
       "unter": "16:33"
@@ -1081,148 +1082,148 @@
     ],
     "stunden": [
      {
-      "zeit": "10:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 53,
-      "regen": 25
-     },
-     {
-      "zeit": "15:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 59
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 76
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 60
-     },
-     {
       "zeit": "18:00",
       "grad": 8,
       "code": 3,
-      "regen": 28
+      "regen": 32
      },
      {
       "zeit": "19:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
-      "regen": 4
+      "regen": 2
      },
      {
       "zeit": "20:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
-      "regen": 0
+      "regen": 2
      },
      {
       "zeit": "21:00",
       "grad": 8,
       "code": 3,
-      "regen": 4
+      "regen": 15
      },
      {
       "zeit": "22:00",
       "grad": 8,
       "code": 3,
-      "regen": 10
+      "regen": 25
      },
      {
       "zeit": "23:00",
       "grad": 8,
       "code": 3,
-      "regen": 15
+      "regen": 28
      },
      {
       "zeit": "00:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
-      "regen": 21
+      "regen": 29
      },
      {
       "zeit": "01:00",
       "grad": 9,
-      "code": 3,
-      "regen": 25
+      "code": 51,
+      "regen": 27
      },
      {
       "zeit": "02:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
-      "regen": 25
+      "regen": 21
      },
      {
       "zeit": "03:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
-      "regen": 24
+      "regen": 12
      },
      {
       "zeit": "04:00",
-      "grad": 9,
+      "grad": 10,
       "code": 3,
-      "regen": 24
+      "regen": 10
      },
      {
       "zeit": "05:00",
       "grad": 10,
       "code": 3,
-      "regen": 26
+      "regen": 18
      },
      {
       "zeit": "06:00",
       "grad": 10,
       "code": 3,
-      "regen": 28
+      "regen": 33
      },
      {
       "zeit": "07:00",
       "grad": 10,
-      "code": 51,
-      "regen": 33
+      "code": 53,
+      "regen": 47
      },
      {
       "zeit": "08:00",
-      "grad": 10,
+      "grad": 11,
       "code": 51,
-      "regen": 43
+      "regen": 62
      },
      {
       "zeit": "09:00",
       "grad": 10,
       "code": 53,
-      "regen": 54
+      "regen": 77
+     },
+     {
+      "zeit": "10:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 84
+     },
+     {
+      "zeit": "11:00",
+      "grad": 10,
+      "code": 55,
+      "regen": 77
+     },
+     {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 62
+     },
+     {
+      "zeit": "13:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 47
+     },
+     {
+      "zeit": "14:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 33
+     },
+     {
+      "zeit": "15:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "16:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 12
+     },
+     {
+      "zeit": "17:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 11
      }
     ]
    },
@@ -1232,38 +1233,38 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 6,
-     "code": 3,
-     "gefuehlt": 3,
-     "wind": 12,
-     "windAus": 227,
-     "feuchte": 95,
+     "grad": 7,
+     "code": 61,
+     "gefuehlt": 4,
+     "wind": 15,
+     "windAus": 214,
+     "feuchte": 78,
      "druck": 1009,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
      "code": 61,
      "max": 9,
      "min": 4,
-     "regen": 53,
-     "menge": 0.1,
-     "wind": 16,
-     "windAus": 223,
-     "uv": 1.1,
+     "regen": 38,
+     "menge": 0,
+     "wind": 15,
+     "windAus": 220,
+     "uv": 1.2,
      "auf": "08:22",
      "unter": "16:26"
     },
     "morgen": {
      "datum": "2026-12-24",
-     "code": 80,
+     "code": 61,
      "max": 10,
-     "min": 7,
-     "regen": 95,
-     "menge": 10.1,
+     "min": 8,
+     "regen": 80,
+     "menge": 7,
      "wind": 18,
-     "windAus": 229,
+     "windAus": 230,
      "uv": 0.4,
      "auf": "08:22",
      "unter": "16:26"
@@ -1274,23 +1275,23 @@
       "code": 61,
       "max": 9,
       "min": 4,
-      "regen": 53,
-      "menge": 0.1,
-      "wind": 16,
-      "windAus": 223,
-      "uv": 1.1,
+      "regen": 38,
+      "menge": 0,
+      "wind": 15,
+      "windAus": 220,
+      "uv": 1.2,
       "auf": "08:22",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-24",
-      "code": 80,
+      "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 95,
-      "menge": 10.1,
+      "min": 8,
+      "regen": 80,
+      "menge": 7,
       "wind": 18,
-      "windAus": 229,
+      "windAus": 230,
       "uv": 0.4,
       "auf": "08:22",
       "unter": "16:26"
@@ -1300,11 +1301,11 @@
       "code": 61,
       "max": 11,
       "min": 8,
-      "regen": 63,
-      "menge": 1.4,
-      "wind": 12,
-      "windAus": 228,
-      "uv": 0.3,
+      "regen": 68,
+      "menge": 1.1,
+      "wind": 11,
+      "windAus": 226,
+      "uv": 0.4,
       "auf": "08:23",
       "unter": "16:27"
      },
@@ -1312,25 +1313,25 @@
       "datum": "2026-12-26",
       "code": 3,
       "max": 11,
-      "min": 9,
-      "regen": 5,
+      "min": 8,
+      "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 206,
-      "uv": 1.3,
+      "wind": 9,
+      "windAus": 209,
+      "uv": 1.1,
       "auf": "08:23",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-27",
       "code": 3,
-      "max": 10,
-      "min": 5,
-      "regen": 23,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 242,
-      "uv": 0.7,
+      "max": 9,
+      "min": 3,
+      "regen": 38,
+      "menge": 0.3,
+      "wind": 12,
+      "windAus": 246,
+      "uv": 0.8,
       "auf": "08:23",
       "unter": "16:28"
      },
@@ -1338,12 +1339,12 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 7,
-      "min": 4,
-      "regen": 18,
-      "menge": 2.4,
+      "min": 3,
+      "regen": 16,
+      "menge": 2.3,
       "wind": 15,
-      "windAus": 222,
-      "uv": 0.1,
+      "windAus": 220,
+      "uv": 0.2,
       "auf": "08:23",
       "unter": "16:29"
      },
@@ -1352,141 +1353,93 @@
       "code": 61,
       "max": 9,
       "min": 7,
-      "regen": 29,
+      "regen": 17,
       "menge": 0.9,
       "wind": 17,
       "windAus": 219,
-      "uv": 0.7,
+      "uv": 0.4,
       "auf": "08:24",
       "unter": "16:30"
      }
     ],
     "stunden": [
      {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 5
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 28
-     },
-     {
       "zeit": "18:00",
       "grad": 7,
       "code": 3,
-      "regen": 38
+      "regen": 30
      },
      {
       "zeit": "19:00",
       "grad": 7,
-      "code": 3,
-      "regen": 8
+      "code": 61,
+      "regen": 3
      },
      {
       "zeit": "20:00",
       "grad": 7,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 7,
       "code": 3,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "22:00",
       "grad": 7,
       "code": 3,
-      "regen": 23
+      "regen": 13
      },
      {
       "zeit": "23:00",
       "grad": 7,
-      "code": 61,
-      "regen": 53
+      "code": 3,
+      "regen": 38
      },
      {
       "zeit": "00:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 83
+      "grad": 8,
+      "code": 3,
+      "regen": 70
      },
      {
       "zeit": "01:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 95
+      "grad": 8,
+      "code": 3,
+      "regen": 80
      },
      {
       "zeit": "02:00",
-      "grad": 7,
+      "grad": 8,
       "code": 61,
-      "regen": 88
+      "regen": 75
      },
      {
       "zeit": "03:00",
       "grad": 8,
       "code": 61,
-      "regen": 55
+      "regen": 38
      },
      {
       "zeit": "04:00",
       "grad": 8,
       "code": 61,
-      "regen": 35
+      "regen": 40
      },
      {
       "zeit": "05:00",
       "grad": 8,
       "code": 3,
-      "regen": 20
+      "regen": 28
      },
      {
       "zeit": "06:00",
       "grad": 8,
-      "code": 80,
-      "regen": 20
+      "code": 61,
+      "regen": 10
      },
      {
       "zeit": "07:00",
@@ -1497,14 +1450,62 @@
      {
       "zeit": "08:00",
       "grad": 9,
-      "code": 61,
-      "regen": 40
+      "code": 3,
+      "regen": 28
      },
      {
       "zeit": "09:00",
       "grad": 9,
+      "code": 3,
+      "regen": 40
+     },
+     {
+      "zeit": "10:00",
+      "grad": 9,
       "code": 61,
-      "regen": 48
+      "regen": 60
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 78
+     },
+     {
+      "zeit": "13:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "14:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "15:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 45
+     },
+     {
+      "zeit": "16:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "17:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 15
      }
     ]
    },
@@ -1514,15 +1515,15 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 7,
+     "grad": 6,
      "code": 3,
-     "gefuehlt": 5,
-     "wind": 5,
-     "windAus": 234,
-     "feuchte": 83,
-     "druck": 993,
+     "gefuehlt": 2,
+     "wind": 11,
+     "windAus": 198,
+     "feuchte": 75,
+     "druck": 994,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
@@ -1531,8 +1532,8 @@
      "min": 3,
      "regen": 40,
      "menge": 0,
-     "wind": 16,
-     "windAus": 219,
+     "wind": 15,
+     "windAus": 218,
      "uv": 1.1,
      "auf": "08:14",
      "unter": "16:30"
@@ -1542,11 +1543,11 @@
      "code": 61,
      "max": 9,
      "min": 6,
-     "regen": 93,
-     "menge": 5.3,
-     "wind": 19,
-     "windAus": 237,
-     "uv": 0.6,
+     "regen": 88,
+     "menge": 4.4,
+     "wind": 18,
+     "windAus": 234,
+     "uv": 0.7,
      "auf": "08:14",
      "unter": "16:30"
     },
@@ -1558,8 +1559,8 @@
       "min": 3,
       "regen": 40,
       "menge": 0,
-      "wind": 16,
-      "windAus": 219,
+      "wind": 15,
+      "windAus": 218,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:30"
@@ -1569,11 +1570,11 @@
       "code": 61,
       "max": 9,
       "min": 6,
-      "regen": 93,
-      "menge": 5.3,
-      "wind": 19,
-      "windAus": 237,
-      "uv": 0.6,
+      "regen": 88,
+      "menge": 4.4,
+      "wind": 18,
+      "windAus": 234,
+      "uv": 0.7,
       "auf": "08:14",
       "unter": "16:30"
      },
@@ -1582,11 +1583,11 @@
       "code": 61,
       "max": 10,
       "min": 8,
-      "regen": 90,
-      "menge": 7,
-      "wind": 14,
-      "windAus": 269,
-      "uv": 0.3,
+      "regen": 98,
+      "menge": 8.1,
+      "wind": 7,
+      "windAus": 231,
+      "uv": 0.2,
       "auf": "08:15",
       "unter": "16:31"
      },
@@ -1595,10 +1596,10 @@
       "code": 45,
       "max": 12,
       "min": 7,
-      "regen": 5,
+      "regen": 2,
       "menge": 0,
-      "wind": 5,
-      "windAus": 189,
+      "wind": 4,
+      "windAus": 179,
       "uv": 1.4,
       "auf": "08:15",
       "unter": "16:32"
@@ -1606,13 +1607,13 @@
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 9,
-      "min": 5,
-      "regen": 29,
-      "menge": 0,
-      "wind": 7,
-      "windAus": 285,
-      "uv": 1,
+      "max": 8,
+      "min": 2,
+      "regen": 28,
+      "menge": 0.3,
+      "wind": 15,
+      "windAus": 270,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "16:32"
      },
@@ -1620,12 +1621,12 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 7,
-      "min": 4,
-      "regen": 11,
-      "menge": 0.3,
+      "min": 2,
+      "regen": 23,
+      "menge": 1.2,
       "wind": 18,
       "windAus": 228,
-      "uv": 0.8,
+      "uv": 0.7,
       "auf": "08:16",
       "unter": "16:33"
      },
@@ -1634,64 +1635,16 @@
       "code": 3,
       "max": 9,
       "min": 6,
-      "regen": 17,
+      "regen": 6,
       "menge": 0,
       "wind": 17,
       "windAus": 223,
-      "uv": 0.2,
+      "uv": 0.8,
       "auf": "08:16",
       "unter": "16:34"
      }
     ],
     "stunden": [
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "18:00",
       "grad": 6,
@@ -1708,7 +1661,7 @@
       "zeit": "20:00",
       "grad": 6,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "21:00",
@@ -1720,73 +1673,121 @@
       "zeit": "22:00",
       "grad": 6,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": 6,
       "code": 3,
-      "regen": 25
+      "regen": 3
      },
      {
       "zeit": "00:00",
       "grad": 6,
-      "code": 61,
-      "regen": 48
+      "code": 3,
+      "regen": 23
      },
      {
       "zeit": "01:00",
       "grad": 6,
-      "code": 61,
-      "regen": 85
+      "code": 3,
+      "regen": 75
      },
      {
       "zeit": "02:00",
-      "grad": 6,
+      "grad": 7,
       "code": 61,
-      "regen": 93
+      "regen": 85
      },
      {
       "zeit": "03:00",
       "grad": 7,
       "code": 61,
-      "regen": 90
+      "regen": 88
      },
      {
       "zeit": "04:00",
       "grad": 7,
-      "code": 61,
-      "regen": 65
+      "code": 3,
+      "regen": 63
      },
      {
       "zeit": "05:00",
       "grad": 8,
-      "code": 61,
-      "regen": 40
+      "code": 3,
+      "regen": 23
      },
      {
       "zeit": "06:00",
       "grad": 8,
       "code": 3,
-      "regen": 25
+      "regen": 13
      },
      {
       "zeit": "07:00",
       "grad": 8,
       "code": 3,
-      "regen": 25
+      "regen": 8
      },
      {
       "zeit": "08:00",
       "grad": 8,
       "code": 3,
-      "regen": 15
+      "regen": 5
      },
      {
       "zeit": "09:00",
       "grad": 8,
       "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "10:00",
+      "grad": 8,
+      "code": 3,
       "regen": 10
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 25
+     },
+     {
+      "zeit": "12:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 43
+     },
+     {
+      "zeit": "13:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 50
+     },
+     {
+      "zeit": "14:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 48
+     },
+     {
+      "zeit": "15:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "16:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 28
+     },
+     {
+      "zeit": "17:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 20
      }
     ]
    },
@@ -1796,25 +1797,25 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 4,
+     "grad": 5,
      "code": 61,
      "gefuehlt": 1,
-     "wind": 9,
-     "windAus": 248,
-     "feuchte": 89,
-     "druck": 962,
-     "niederschlag": 0,
-     "tag": 1
+     "wind": 14,
+     "windAus": 258,
+     "feuchte": 85,
+     "druck": 963,
+     "niederschlag": 0.1,
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-23",
      "code": 61,
-     "max": 5,
+     "max": 6,
      "min": 0,
      "regen": 98,
-     "menge": 0.4,
+     "menge": 0.7,
      "wind": 15,
-     "windAus": 246,
+     "windAus": 248,
      "uv": 0.2,
      "auf": "08:02",
      "unter": "16:23"
@@ -1825,9 +1826,9 @@
      "max": 8,
      "min": 3,
      "regen": 100,
-     "menge": 15.9,
-     "wind": 27,
-     "windAus": 261,
+     "menge": 11.2,
+     "wind": 25,
+     "windAus": 259,
      "uv": 0.4,
      "auf": "08:02",
      "unter": "16:24"
@@ -1836,12 +1837,12 @@
      {
       "datum": "2026-12-23",
       "code": 61,
-      "max": 5,
+      "max": 6,
       "min": 0,
       "regen": 98,
-      "menge": 0.4,
+      "menge": 0.7,
       "wind": 15,
-      "windAus": 246,
+      "windAus": 248,
       "uv": 0.2,
       "auf": "08:02",
       "unter": "16:23"
@@ -1852,35 +1853,35 @@
       "max": 8,
       "min": 3,
       "regen": 100,
-      "menge": 15.9,
-      "wind": 27,
-      "windAus": 261,
+      "menge": 11.2,
+      "wind": 25,
+      "windAus": 259,
       "uv": 0.4,
       "auf": "08:02",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-25",
-      "code": 61,
+      "code": 63,
       "max": 7,
-      "min": 5,
+      "min": 6,
       "regen": 100,
-      "menge": 37,
-      "wind": 20,
-      "windAus": 259,
+      "menge": 33.7,
+      "wind": 24,
+      "windAus": 265,
       "uv": 0.1,
       "auf": "08:02",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-26",
-      "code": 61,
-      "max": 9,
+      "code": 45,
+      "max": 10,
       "min": 5,
-      "regen": 68,
-      "menge": 2.4,
-      "wind": 10,
-      "windAus": 236,
+      "regen": 57,
+      "menge": 0,
+      "wind": 9,
+      "windAus": 203,
       "uv": 1.2,
       "auf": "08:03",
       "unter": "16:25"
@@ -1888,13 +1889,13 @@
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 7,
-      "min": 4,
-      "regen": 53,
+      "max": 6,
+      "min": 0,
+      "regen": 43,
       "menge": 1.2,
-      "wind": 8,
-      "windAus": 255,
-      "uv": 0.3,
+      "wind": 13,
+      "windAus": 273,
+      "uv": 0.5,
       "auf": "08:03",
       "unter": "16:26"
      },
@@ -1902,12 +1903,12 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 5,
-      "min": 1,
-      "regen": 24,
-      "menge": 0.9,
+      "min": 0,
+      "regen": 29,
+      "menge": 1.4,
       "wind": 24,
-      "windAus": 249,
-      "uv": 1.1,
+      "windAus": 246,
+      "uv": 1.3,
       "auf": "08:03",
       "unter": "16:26"
      },
@@ -1916,81 +1917,33 @@
       "code": 3,
       "max": 8,
       "min": 3,
-      "regen": 19,
+      "regen": 21,
       "menge": 0,
       "wind": 22,
       "windAus": 245,
-      "uv": 1.2,
+      "uv": 0.8,
       "auf": "08:03",
       "unter": "16:27"
      }
     ],
     "stunden": [
      {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "11:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "12:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 93
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 58
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 20
-     },
-     {
       "zeit": "18:00",
       "grad": 5,
-      "code": 3,
-      "regen": 13
+      "code": 61,
+      "regen": 8
      },
      {
       "zeit": "19:00",
       "grad": 4,
-      "code": 3,
-      "regen": 3
+      "code": 61,
+      "regen": 10
      },
      {
       "zeit": "20:00",
       "grad": 4,
       "code": 3,
-      "regen": 0
+      "regen": 3
      },
      {
       "zeit": "21:00",
@@ -2006,37 +1959,37 @@
      },
      {
       "zeit": "23:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "00:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
-      "regen": 15
+      "regen": 0
      },
      {
       "zeit": "01:00",
       "grad": 4,
       "code": 3,
-      "regen": 53
+      "regen": 40
      },
      {
       "zeit": "02:00",
       "grad": 4,
       "code": 61,
-      "regen": 80
+      "regen": 78
      },
      {
       "zeit": "03:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
-      "regen": 93
+      "regen": 98
      },
      {
       "zeit": "04:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
       "regen": 100
      },
@@ -2048,36 +2001,84 @@
      },
      {
       "zeit": "06:00",
-      "grad": 4,
+      "grad": 5,
       "code": 61,
-      "regen": 95
+      "regen": 100
      },
      {
       "zeit": "07:00",
       "grad": 5,
       "code": 61,
-      "regen": 85
+      "regen": 95
      },
      {
       "zeit": "08:00",
-      "grad": 6,
+      "grad": 5,
       "code": 61,
-      "regen": 48
+      "regen": 73
      },
      {
       "zeit": "09:00",
       "grad": 6,
       "code": 61,
-      "regen": 48
+      "regen": 43
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 28
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 55
+     },
+     {
+      "zeit": "13:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 80
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 83
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 93
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 5 und 9 Grad.",
+   "Heute liegen die Höchstwerte zwischen 6 und 9 Grad.",
    "Die Vorhersage für morgen, Donnerstag: im Norden und Osten Regenschauer, im Süden und Westen leichter Regen.",
    "Die Temperaturen erreichen dann 8 bis 11 Grad.",
-   "Am wärmsten wird es in Köln mit 11 Grad.",
+   "Am wärmsten wird es in Leipzig mit 11 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
@@ -2090,19 +2091,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 0.9
+       "regen": 2.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 11.3
+       "grad": 10,
+       "regen": 8.9
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 7.3
+       "grad": 10,
+       "regen": 10.2
       }
      ]
     },
@@ -2113,19 +2114,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 9,
-       "regen": 5.6
+       "regen": 7.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 18.4
+       "regen": 15.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 8,
-       "regen": 13.4
+       "regen": 11
       }
      ]
     },
@@ -2135,20 +2136,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 7
+       "grad": 11,
+       "regen": 7.9
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 8.3
+       "regen": 8.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 10,
-       "regen": 11.2
+       "regen": 9.5
       }
      ]
     },
@@ -2159,19 +2160,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 12,
-       "regen": 13
+       "regen": 5.6
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 12,
-       "regen": 0.6
+       "grad": 11,
+       "regen": 1.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 11,
-       "regen": 3.6
+       "regen": 2.2
       }
      ]
     },
@@ -2182,19 +2183,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 10,
-       "regen": 10.1
+       "regen": 7
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 10,
-       "regen": 0.1
+       "regen": 1.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 6.8
+       "grad": 10,
+       "regen": 3.5
       }
      ]
     },
@@ -2205,19 +2206,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 9,
-       "regen": 5.3
+       "regen": 4.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 0
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 8,
-       "regen": 1.4
+       "regen": 2.4
       }
      ]
     },
@@ -2228,37 +2229,37 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 15.9
+       "regen": 11.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 8,
-       "regen": 5.7
+       "regen": 8.7
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 6,
-       "regen": 8.2
+       "regen": 7
       }
      ]
     }
    ],
    "spanneGrad": 2,
    "uneinigRegen": {
-    "ort": "Hamburg",
+    "ort": "Stuttgart",
     "nass": [
-     "GFS",
+     "ICON",
      "ECMWF"
     ],
     "trocken": [
-     "ICON"
+     "GFS"
     ]
    },
    "saetze": [
-    "Für München gehen die Modelle am weitesten auseinander: zwischen 6 und 8 Grad.",
-    "Und in Hamburg erwartet GFS und ECMWF Regen, ICON dagegen nicht."
+    "Für Leipzig gehen die Modelle am weitesten auseinander: zwischen 9 und 11 Grad.",
+    "Und in Stuttgart erwartet ICON und ECMWF Regen, GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2266,21 +2267,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 5 und 9 Grad. Die Vorhersage für morgen, D",
-   "d": "22330845d4.mp3",
-   "l": 19.06,
-   "s": [
-    0.25,
-    3.6,
-    10.5,
-    13.75,
-    16.38
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2309,7 +2296,7 @@
    {
     "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Seku",
     "d": "b032e972f1.mp3",
-    "l": 13.0,
+    "l": 13,
     "s": [
      0.25,
      3.63,
@@ -2520,6 +2507,730 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "ukraine-angriffe-vor-waffenruhe",
+   "rubrik": "Welt",
+   "zeit": "2026-12-23T17:07:41.000Z",
+   "titel": "Gegenseitige Angriffe vor geplanter Waffenruhe in der Ukraine und in Russland",
+   "vorspann": "Kurz vor Beginn einer vereinbarten Feuerpause haben Russland und die Ukraine gegenseitige Angriffe gemeldet. Dabei wurden nach Behördenangaben mehrere Menschen getötet und die Infrastruktur beschädigt.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Kurz vor einer vereinbarten Weihnachtswaffenruhe haben Russland und die Ukraine massive Angriffe gemeldet.",
+    "In Städten wie Kiew und Saporischschja wurden nach Behördenangaben mehrere Menschen getötet und die Energieversorgung beschädigt.",
+    "Russland meldete seinerseits die Abwehr ukrainischer Drohnen in mehreren Regionen.",
+    "Internationale Politiker und Experten äusserten sich skeptisch über die Aussichten auf dauerhafte Friedensverhandlungen."
+   ],
+   "einig": [
+    [
+     "Russland und die Ukraine haben kurz vor einer vereinbarten Weihnachtswaffenruhe gegenseitige Angriffe gemeldet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Zeit",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "In Kiew und Saporischschja kam es zu Einschlägen, Toten und Ausfällen bei der Stromversorgung.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Gesamtzahl der Opfer schwankt in den Berichten je nach Quelle zwischen mindestens 17 und mindestens 19 Toten in der Ukraine.",
+    "Ob die Waffenruhe dauerhaft eingehalten wird oder zu Verhandlungen führt, ist unklar."
+   ],
+   "positionen": [
+    [
+     "Wolodymyr Selenskyj (Präsident Ukraine)",
+     "Verurteilt die Angriffe und wirft Russland Zerstörung der Energieinfrastruktur vor.",
+     "Deutsche Welle,ZDFheute"
+    ],
+    [
+     "Dmitri Peskow (Kreml-Sprecher)",
+     "Kündigt bei Verstössen gegen die Waffenruhe eine sofortige und massive Reaktion an.",
+     "Deutsche Welle"
+    ],
+    [
+     "Johann Wadephul (Bundesaußenminister / CDU)",
+     "Rechnet nicht mit raschen Friedensverhandlungen und vermutet ein taktisches Manöver Russlands.",
+     "ZDFheute,Deutsche Welle"
+    ]
+   ],
+   "fehlend": "Stimmen aus der russischen Bevölkerung abseits von Umfragen sowie offizielle Stellungnahmen der US-Regierung als Vermittler fehlen im Detail.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 16:06",
+     "fokus": "Opferzahlen und Infrastrukturschäden",
+     "text": "Der Bericht konzentriert sich auf die Opfer in Saporischschja und Kiew sowie auf Stromausfälle und militärische Details.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 460,
+      "satzlaenge": 12,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 09:31",
+     "fokus": "Politische Reaktionen und Expertenmeinungen",
+     "text": "Der Artikel beleuchtet neben den Angriffen auch die Einschätzungen deutscher Politiker und Militärexperten zur Waffenruhe.",
+     "url": "https://www.zdfheute.de/politik/ausland/angriffe-weihnachten-waffenruhe-ukraine-krieg-russland-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 582,
+      "satzlaenge": 15,
+      "langeWoerter": 36
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 18:07",
+     "fokus": "–",
+     "text": "Kurz vor der geplanten Waffenruhe über Weihnachten hat das russische Militär stundenlang Ziele in der Ukraine mit Raketen und Drohnen angegriffen. Mindestens 17 Menschen wurden getötet, viele wurden verletzt, wie die ukrainischen Behörden mitteilten.",
+     "url": "https://www.deutschlandfunk.de/kurz-vor-weihnachtswaffenruhe-kiew-und-moskau-melden-angriffe-mindestens-17-tote-in-der-ukraine-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "23.12.26, 17:25",
+     "fokus": "–",
+     "text": "Wenige Stunden vor Beginn einer vereinbarten Waffenruhe über Weihnachten sind bei russischen Angriffen auf die Ukraine nach Angaben der örtlichen Behörden mindestens 19 Menschen getötet worden.",
+     "url": "https://www.zeit.de/video/2026-12/ukraine-mindestens-19-tote-bei-russischen-angriffen-vor-weihnachtswaffenruhe",
+     "video": true,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "23.12.26, 16:37",
+     "fokus": "Internationale Vereinbarung und Statements",
+     "text": "Die DW hebt die Rolle der US-Vermittlung und die Drohungen des Kremls bei eventuellen Verstössen hervor.",
+     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 689,
+      "satzlaenge": 17,
+      "langeWoerter": 41
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Opferzahlen",
+     "Die Gesamtzahl der Toten wird in den Berichten unterschiedlich beziffert (Deutschlandfunk und ZDFheute nennen mindestens 17, Zeit nennt mindestens 19 Tote)."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Russland und die Ukraine",
+    "was": "Gegenseitige Angriffe kurz vor der Waffenruhe",
+    "wann": "Dezember 2026",
+    "wo": "Ukraine und Russland",
+    "wie": "Durch Raketen, Drohnen und Artillerie",
+    "warum": "Laut Berichten vor Inkrafttreten der vereinbarten Feiertagsfeuerpause",
+    "quellenlage": "Behörden, Zivilschutz, Militär und Nachrichtenagenturen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Kurz vor einer geplanten Waffenruhe haben Russland und die Ukraine gegenseitige Angriffe gemeldet. Die Berichte stammen unter anderem von Behörden, dem Zivilschutz und dem Militär beider Länder. Nach Angaben der lokalen Behörden wurden in der Ukraine zahlreiche Menschen getötet. Betroffen waren unter anderem die Hauptstadt Kiew und die südliche Industriestadt Saporischschja. In beiden Städten kam es zu Einschränkungen bei der Strom- und Wasserversorgung.",
+      "Die russische Armee setzte nach Angaben der Quellen ballistische Raketen, Marschflugkörper, Gleitbomben und Drohnen ein. Die ukrainische Seite erwiderte die Angriffe laut Berichten ebenfalls mit Drohnen. Davon waren nach Angaben des russischen Verteidigungsministeriums mehrere Regionen und die annektierte Krim betroffen. An Flughäfen in Moskau und anderen Städten kam es zu zeitweisen Einschränkungen des Betriebs. Auch in der Region Leningrad wurde laut Behördenangaben ein Angriff abgewehrt.",
+      "Die Vorbereitungen für eine begrenzte Waffenruhe liefen unter internationaler Vermittlung. Die erste von drei zweitägigen Feuerpausen sollte in der Nacht auf Heiligabend in Kraft treten. Die Vereinbarung sieht Unterbrechungen der Kampfhandlungen während des westlichen Weihnachtsfestes, des Jahreswechsels und des orthodoxen Weihnachtsfestes vor. Die beteiligten Regierungen hatten sich zuvor auf diesen Zeitplan verständigt."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "In der Hauptstadt Kiew registrierte die Nachrichtenagentur Unian etwa 15 Einschläge durch ballistische Raketen. Laut dem ukrainischen Präsidenten Wolodymyr Selenskyj setzte Russland insgesamt sechs Angriffswellen mit 36 ballistischen Raketen, etwa 40 Marschflugkörpern und 240 Drohnen ein. Bürgermeister Vitali Klitschko berichtete von Beschädigungen an Infrastrukturobjekten und Wohnblöcken. Zu den Zielen zählte laut Selenskyj auch die Nordbrücke über den Dnipro sowie das Damm- und Kraftwerksgelände. Das private Energieunternehmen DTEK und Behörden meldeten, dass mehr als 330.000 Haushalte ohne Strom waren. Zudem fielen in mehreren Stadtteilen Wasser und Heizung aus.",
+      "In der südukrainischen Stadt Saporischschja dauerte ein Angriff mit Gleitbomben nach Angaben des Zivilschutzes fast drei Stunden. Dabei wurden Wohnhäuser, Autos, ein Geschäft und ein Büro des Roten Kreuzes beschädigt. Nach Angaben des ukrainischen Zivilschutzes und weiterer Berichte starben in Saporischschja mehrere Menschen. Fast 60.000 Stromkunden waren dort zeitweise ohne Versorgung. In der Region Dnipropetrowsk kamen laut dem regionalen Gouverneur Oleksandr Hanzha drei Menschen durch Artillerie- und Drohnenangriffe ums Leben. Auch in der Region Odessa und im Hafen von Tschornomorsk meldete das russische Verteidigungsministerium Treffer an militärischer Ladung und Brücken.",
+      "Das russische Verteidigungsministerium erklärte laut ZDFheute und Tagesschau/ARD, dass in der Nacht mehr als 850 ukrainische Drohnen über rund 20 Regionen und der Krim abgefangen worden seien. Der Moskauer Bürgermeister Sergej Sobjanin teilte mit, dass allein in der Region Moskau etwa 50 Drohnen abgeschossen wurden. In dem von Russland besetzten Teil der Region Saporischschja wurde laut dem eingesetzten Gouverneur Jewgeni Balizki eine Frau durch einen Drohnenangriff getötet. Ein Sprecher des Gouverneurs in der Region Leningrad, Alexander Drosdenko, berichtete zudem von einem abgewehrten Raketenangriff."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Russland hatte den Krieg gegen die Ukraine im Februar 2022 begonnen. Seitdem kommt es fast täglich zu Luftangriffen mit Drohnen und Raketen auf ukrainisches Gebiet. Die Ukraine reagiert darauf regelmässig mit Angriffen auf Ziele in Russland. Saporischschja liegt rund 20 Kilometer von der Front entfernt und steht unter ukrainischer Kontrolle. Die Stadt war in den vergangenen Monaten wiederholt Ziel von Angriffen geworden.",
+      "Die Vereinbarung über die Feiertagsfeuerpausen wurde laut Deutscher Welle unter Vermittlung der USA getroffen. In den kommenden drei Wochen sind demnach drei Abschnitte mit jeweils 48 Stunden Waffenruhe vorgesehen: zu Weihnachten, zum Jahreswechsel und Anfang Januar zum orthodoxen Weihnachtsfest. Eine frühere Waffenruhe Ende Oktober war laut Berichten nach wenigen Tagen gescheitert.",
+      "Das katholische Hilfswerk Caritas teilte mit, die humanitäre Situation in der Ukraine sei sehr angespannt. Laut der Organisation benötigten 10,8 Millionen Menschen Hilfe. Von Juni bis November seien nach Angaben der Caritas mehr als 2.000 Zivilisten getötet und 12.400 verletzt worden, was einem Anstieg im Vergleich zum Vorjahreszeitraum entspreche."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Waffenruhe oder Feuerpause bezeichnet die vertraglich oder einseitig vereinbarte Einstellung von Kampfhandlungen zwischen Konfliktparteien für einen bestimmten Zeitraum. Sie dient oft humanitären Zwecken oder der Entlastung der Zivilbevölkerung. Solche Vereinbarungen können zeitlich befristet sein und gelten häufig für bestimmte Feiertage oder Regionen.",
+      "Ballistische Raketen sind Flugkörper, die nach einem angetriebenen Steigflug eine ballistische Flugbahn beschreiben und ihr Ziel im ungesteuerten Gleit- oder Sturzflug erreichen. Marschflugkörper sind unbemannte, lenkbare Flugkörper, die meist in geringer Höhe fliegen, um Radarsysteme zu unterlaufen. Gleitbomben sind Lenkwaffen mit Flügeln, die aus grösserer Entfernung abgeworfen werden und Ziele präzise treffen können."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der ukrainische Präsident Wolodymyr Selenskyj bezeichnete die Angriffe laut Deutscher Welle als bösartig und als Verlangen, Leben zu zerstören. Er warf Russland vor, gezielt Energie- und Wasserinfrastruktur sowie Brücken zerstören zu wollen.",
+      "Kreml-Sprecher Dmitri Peskow drohte der Regierung in Kiew laut Deutscher Welle mit einer sofortigen und massiven Reaktion, falls die ukrainische Seite versuchen sollte, die Waffenruhe zu verletzen.",
+      "Deutschlands Außenminister Johann Wadephul (CDU) äusserte sich laut ZDFheute skeptisch hinsichtlich dauerhafter Verhandlungen. Er rechne nicht mit einem raschen Beginn von Friedensgesprächen und befürchte, dass Russland die Feuerpause nutze, um Verhandlungen vorzutäuschen. Dennoch begrüsste er die Waffenruhe als Entlastung für die Bevölkerung.",
+      "Sicherheitsexpertin Claudia Major bezeichnete die Waffenpause laut ZDFheute als taktisches Manöver. Der Militärhistoriker Sönke Neitzel erklärte ebenfalls laut ZDFheute, er rechne auch im Jahr 2027 mit anhaltendem Krieg und sehe bei Russlands Präsident Wladimir Putin keine Bereitschaft zur Beendigung des Konflikts."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "In der Nacht auf Heiligabend soll laut den Berichten die erste von drei zweitägigen Feuerpausen zwischen Russland und lauten Berichten die Ukraine in Kraft treten. Die Vereinbarung umfasst das westliche Weihnachtsfest, den Jahreswechsel sowie das orthodoxe Weihnachtsfest im Januar."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Dezember 2026",
+     "Schwere Luftangriffe auf Kiew und Saporischschja kurz vor der geplanten Waffenruhe."
+    ],
+    [
+     "Dezember 2026",
+     "Inkrafttreten der ersten von drei zweitägigen Feiertagsfeuerpausen."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Es wird kein Bild angezeigt, da der Artikel Berichte über Opfer und Gewalttaten beinhaltet."
+    }
+   ],
+   "ort": {
+    "name": "Kiew und Saporischschja, Ukraine"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Schreibweisen von 'Kjiw' im Text korrigiert zu 'Kiew'."
+   ],
+   "wortwarnung": [
+    "massive"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "Ballistische Raketen",
+      "Das sind Flugkörper, die nach einem Antrieb in einem Bogen auf ihr Ziel stürzen."
+     ],
+     [
+      "Waffenruhe",
+      "Das ist eine zeitlich begrenzte Vereinbarung, um die Kampfhandlungen zwischen Feinden einzustellen."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen internationale Vermittler bei solchen Waffenruhen?",
+     "Warum ist es laut Experten schwierig, aus einer kurzen Feuerpause dauerhaften Frieden zu machen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welche Städte in der Ukraine waren besonders von den Angriffen betroffen?",
+      "optionen": [
+       "Kiew und Saporischschja",
+       "Berlin und Paris",
+       "Moskau und Sankt Petersburg"
+      ],
+      "richtig": 0,
+      "erklaerung": "In den Berichten wird genannt, dass Kiew und Saporischschja Ziel schwerer Angriffe waren."
+     },
+     {
+      "frage": "Wie lange soll die erste vereinbarte Waffenruhe dauern?",
+      "optionen": [
+       "24 Stunden",
+       "48 Stunden",
+       "Eine ganze Woche"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut den Berichten sind Feuerpausen von jeweils 48 Stunden vereinbart worden."
+     },
+     {
+      "frage": "Was meldete das russische Verteidigungsministerium in der Nacht?",
+      "optionen": [
+       "Einen vollständigen Rückzug der Truppen",
+       "Die Abwehr von Hunderten ukrainischen Drohnen",
+       "Den Beginn von Friedensverhandlungen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Ministerium erklärte, mehr als 850 ukrainische Drohnen abgefangen zu haben."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Kurz vor einer geplanten Waffenruhe haben Russland und die Ukraine sich gegenseitig mit Raketen und Drohnen angegriffen.",
+    "absaetze": [
+     "In mehreren ukrainischen Städten wie Kiew und Saporischschja gab es Tote und Verletzte. Viele Menschen verloren dort den Strom und das Wasser.",
+     "Das russische Verteidigungsministerium erklärte, dass auch in Russland zahlreiche Drohnen abgewehrt wurden.",
+     "Die Angriffe fanden kurz vor einer vereinbarten Feuerpause statt, die für die Feiertage geplant ist.",
+     "Politiker und Experten zeigten sich skeptisch, ob die Waffenruhe zu echten Friedensverhandlungen führt."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Russland und die Ukraine haben kurz vor einer geplanten Waffenruhe gegenseitige Angriffe gemeldet.",
+     "In Städten wie Kiew starben nach Behördenangaben mehrere Menschen, und der Strom fiel aus.",
+     "Die Konfliktparteien hatten zuvor drei Feuerpausen für die Feiertage vereinbart."
+    ],
+    "lang": [
+     "Kurz vor einer geplanten Waffenruhe haben Russland und die Ukraine gegenseitige Angriffe gemeldet.",
+     "Das teilten Behörden und Medien am Dezember zweitausendsechsundzwanzig mit.",
+     "In der ukrainischen Hauptstadt Kiew und in Saporischschja schlugen Raketen ein.",
+     "Dabei wurden nach Behördenangaben mindestens siebzehn bis neunzehn Menschen getötet.",
+     "In Kiew waren mehr als dreihundertdreißigtausend Haushalte zeitweise ohne Strom.",
+     "Russland meldete gleichzeitig die Abwehr von mehr als achthundertfünfzig ukrainischen Drohnen.",
+     "Der ukrainische Präsident Wolodymyr Selenskyj verurteilte die Angriffe nach Angaben der Deutschen Welle als bösartig.",
+     "Der deutsche Außenminister Johann Wadephul äußerte sich skeptisch und sprach von einem möglichen taktischen Manöver.",
+     "Die Vereinbarung sieht drei Feuerpausen von jeweils achtundvierzig Stunden über die Feiertage vor.",
+     "Ob dies zu dauerhaften Verhandlungen führt, bleibt nach Angaben von Experten unklar."
+    ],
+    "einfach": [
+     "Vor einer Waffenruhe haben Russland und die Ukraine sich angegriffen.",
+     "In Kiew und Saporischschja starben nach Behördenangaben mehrere Menschen.",
+     "Dort fiel in vielen Häusern der Strom aus.",
+     "Russland meldete gleichzeitig die Abwehr vieler ukrainischer Drohnen.",
+     "Experten wissen noch nicht, ob die Waffenruhe zu dauerhaftem Frieden führt."
+    ]
+   },
+   "kurz": [
+    "Vor einer geplanten Waffenruhe haben Russland und die Ukraine schwere Angriffe gemeldet.",
+    "In Städten wie Kiew und Saporischschja gab es Tote und große Stromausfälle.",
+    "Russland meldete zudem die Abwehr zahlreicher ukrainischer Drohnen.",
+    "Politiker äusserten sich skeptisch über dauerhafte Friedensverhandlungen."
+   ],
+   "fakten": [
+    [
+     "Mindesttote in der Ukraine laut Berichten",
+     "17 bis 19"
+    ],
+    [
+     "Ohne Strom in Kiew",
+     "330.000 Haushalte"
+    ],
+    [
+     "Abgefangene Drohnen laut Russland",
+     "Mehr als 850"
+    ],
+    [
+     "Dauer je Waffenruhe",
+     "48 Stunden"
+    ]
+   ],
+   "dossier": {
+    "slug": "krieg-in-der-ukraine",
+    "titel": "Krieg in der Ukraine"
+   },
+   "bildInfos": [],
+   "version": 5
+  },
+  {
+   "id": "trump-eisenkot-treffen",
+   "rubrik": "Welt",
+   "zeit": "2026-12-23T17:07:41.000Z",
+   "titel": "US-Präsident Trump empfängt Israels Premier Eisenkot in Florida",
+   "vorspann": "US-Präsident Donald Trump und Israels neuer Ministerpräsident Gadi Eisenkot haben sich zu Beratungen in Florida getroffen. Nach dem Gespräch erklärten beide Seiten, dass derzeit keine unmittelbaren Pläne für neue Militärschläge gegen Iran vorliegen.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Israels neuer Ministerpräsident Gadi Eisenkot hat bei seinem Antrittsbesuch in den USA Donald Trump auf dessen Anwesen in Florida getroffen.",
+    "Beide Seiten erklärten nach den Gesprächen übereinstimmend, dass aktuell keine unmittelbaren Militärschläge gegen Iran geplant seien.",
+    "Trump forderte von Eisenkot den Rückzug israelischer Truppen aus Syrien und stellte eine Einstellung der jährlichen US-Finanzhilfen an Israel in den Raum.",
+    "Im Gazastreifen soll Trumps Friedensplan umgesetzt werden, wobei Israel den Wiederaufbau an eine Entwaffnung der Hamas knüpft."
+   ],
+   "einig": [
+    [
+     "Trump empfing Eisenkot auf seinem Anwesen Mar-a-Lago in Florida zu dessen Antrittsbesuch",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Es gibt aktuell keinen unmittelbaren Plan für neue Militärschläge der USA und Israels gegen Iran",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Trump begründete das Abwarten damit, dass Iran wirtschaftlich und militärisch angeschlagen sei",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Eisenkot bezeichnete Donald Trump vor Reportern als besten Freund Israels",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Netanjahu warf Eisenkots Regierung vor, Angriffspläne gegen Iran gestoppt zu haben, was Eisenkot zurückwies",
+     [
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Trump forderte den Rückzug israelischer Soldaten aus Syrien nach Aufhebung der US-Sanktionen",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Zu den Gesprächsthemen zählten Trumps 20-Punkte-Plan für den Gazastreifen und die Stabilität im Westjordanland",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Israel griff Iran seit 2025 in zwei Wellen an; Ende Februar begann nach US-israelischen Schlägen der Iran-Krieg",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Westliche Staaten werfen Iran das Streben nach Nuklearwaffen vor, was Teheran unter Verweis auf zivile Nutzung bestreitet",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob Eisenkot während des Treffens einem vollständigen Rückzug israelischer Truppen aus syrischen Gebieten zugestimmt hat, blieb laut dem Spiegel offen.",
+    "Laut ZDFheute kündigte Trump ein Ende der jährlichen Finanzhilfen von 3,8 Milliarden Dollar an; andere Quellen erwähnen dieses Thema nicht."
+   ],
+   "positionen": [
+    [
+     "Donald Trump (US-Präsident)",
+     "Es gibt keinen unmittelbaren Plan für Angriffe auf Iran, da das Land geschwächt ist; Israel sollte Truppen aus Syrien abziehen",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Gadi Eisenkot (Ministerpräsident Israels)",
+     "Bezeichnet Trump als besten Freund; befürwortet die Umsetzung des Friedensplans, fordert aber vorab die Entwaffnung der Hamas",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Benjamin Netanjahu (israelischer Ex-Premier)",
+     "Wirft der neuen Regierung vor, geplante Angriffe auf Iran gestoppt zu haben, und bezeichnet sie als linksgerichtet",
+     "ZDFheute"
+    ],
+    [
+     "Iranische Regierung (Aussage Teherans)",
+     "Bestreitet das Streben nach Atomwaffen und erklärt, das eigene Atomprogramm diene nur zivilen Zwecken",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Vertreter der neuen syrischen Übergangsregierung, Vertreter der Hamas sowie offizielle Sprecher der iranischen Regierung kommen in den Berichten nicht direkt zu Wort.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 02:22",
+     "fokus": "Treffen und regionale Themen",
+     "text": "Betont die Dauer des Treffens und thematisiert kurz iranische Angriffe auf Kuwait. Hebt Trumps Aufforderung zum Truppenabzug aus Syrien hervor.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 407,
+      "satzlaenge": 15,
+      "langeWoerter": 35
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 08:16",
+     "fokus": "Finanzhilfen und Netanjahu-Streit",
+     "text": "Berichtet ausführlich über Trumps Aussage zu den jährlichen 3,8 Milliarden Dollar US-Hilfen. Betont die Proteste von Netanjahu-Anhängern in Israel.",
+     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 3,
+      "woerter": 613,
+      "satzlaenge": 17,
+      "langeWoerter": 32
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "23.12.26, 18:07",
+     "fokus": "Iran-Strategie in Kürze",
+     "text": "Fasst die Erklärung Trumps in einer sehr kurzen Meldung zusammen. Hebt hervor, dass weder die USA noch Israel Atomwaffen in iranischer Hand dulden.",
+     "url": "https://www.deutschlandfunk.de/usa-und-israel-planen-laut-trump-keine-neuen-angriffe-auf-den-iran-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "23.12.26, 07:15",
+     "fokus": "Gaza-Plan und Syrien-Golan",
+     "text": "Fokussiert sich auf die Bedingungen für einen Abzug aus Gaza und die Entwaffnung der Hamas. Geht auf die Drusen-Minderheit und Verhandlungen mit Saudi-Arabien ein.",
+     "url": "https://www.spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 681,
+      "satzlaenge": 19,
+      "langeWoerter": 34
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "23.12.26, 11:44",
+     "fokus": "Netanjahu-Konflikt und Innenpolitik",
+     "text": "Beleuchtet ausführlich Netanjahus Sabotageversuche und dessen Rhetorik gegen Eisenkots Koalition. Zitiert Eisenkots Warnung vor dem Einsatz unkonventioneller Waffen.",
+     "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 701,
+      "satzlaenge": 17,
+      "langeWoerter": 37
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Finanzhilfen für Israel",
+     "Nur ZDFheute berichtet über Trumps Aussage, wonach Israel die jährlichen 3,8 Milliarden Dollar US-Finanzhilfen nicht mehr benötige und verliere."
+    ],
+    [
+     "Arabisch-israelische Abgeordnete",
+     "Nur Deutsche Welle erwähnt, dass Netanjahu die neue Regierung delegitimiert, weil Eisenkot mit Stimmen arabisch-israelischer Abgeordneter gewählt wurde."
+    ],
+    [
+     "Saudi-Arabien und Drusen",
+     "Nur der Spiegel berichtet über eine mögliche Annäherung an Saudi-Arabien sowie die Frage nach dem Schutz der drusischen Minderheit in Südsyrien."
+    ],
+    [
+     "Angriff auf Kuwait",
+     "Nur Tagesschau/ARD erwähnt einen erneuten iranischen Angriff auf Kuwait und vorangegangene US-Angriffe im Irak."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Donald Trump und Gadi Eisenkot",
+    "was": "Erstes persönliches Treffen zu Iran, Syrien und Gaza",
+    "wann": "Dienstag, 22. Dezember 2026",
+    "wo": "Mar-a-Lago, Florida, USA",
+    "wie": "Mehr als einstündiges Gespräch mit anschließenden Erklärungen vor Journalisten",
+    "warum": "Laut Trump sei Iran derzeit militärisch und wirtschaftlich geschwächt",
+    "quellenlage": "Aussagen von Trump, Eisenkot, Netanjahu sowie Angaben aus dem Weißen Haus"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "US-Präsident Donald Trump hat den neuen israelischen Ministerpräsidenten Gadi Eisenkot in seinem Anwesen Mar-a-Lago im US-Bundesstaat Florida empfangen. Nach Angaben der Berichterstatter handelte es sich um den Antrittsbesuch des israelischen Regierungschefs, der sich seit zwölf Tagen im Amt befand. Das persönliche Gespräch dauerte nach Informationen der Tagesschau mehr als eine Stunde. Im Mittelpunkt der Unterredung standen der anhaltende Konflikt mit Iran sowie die Lage im Gazastreifen, in Syrien und im Libanon. Vor versammelten Journalisten äußerten sich beide Politiker im Anschluss an die Beratungen zu den Ergebnissen ihres Austauschs.",
+      "Nach dem Treffen erklärte US-Präsident Trump vor Medienvertretern, es gebe derzeit keinen unmittelbaren Plan für ein erneutes militärisches Vorgehen gegen Iran. Man werde abwarten, wie sich die Situation weiter entwickle, da man aktuell nichts Unmittelbares anstrebe. Trump begründete diese Haltung damit, dass Iran sowohl militärisch als auch wirtschaftlich schwer angeschlagen sei. Daher bestehe zum gegenwärtigen Zeitpunkt keine Notwendigkeit für weitere Angriffe. Gleichzeitig mahnte der US-Präsident die Führung in Teheran, sich künftig besser zu benehmen.",
+      "Israels Ministerpräsident Eisenkot trat vor den Journalisten nur kurz auf und bezeichnete Donald Trump als besten Freund Israels. Er sprach dem US-Präsidenten seinen Dank für dessen Beitrag zur nationalen Sicherheit und zum Wohlstand Israels aus und bewertete das Treffen als sehr gut. Laut Berichten israelischer Medien richtete Eisenkot zudem eine Warnung an nicht näher benannte Akteure, wonach jeder Angriff mit chemischen oder nicht-konventionellen Waffen einen hohen Preis nach sich ziehen werde. Nach dem kurzen Auftritt in Florida plante der israelische Regierungschef seine direkte Rückreise nach Israel."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Zu Beginn des Aufeinandertreffens begrüßte Trump den Gast aus Israel per Handschlag und äußerte sich positiv über dessen Auftreten. Trump bezeichnete Eisenkot vor den anwesenden Reportern als netten Mann und fügte hinzu, er habe gehört, dass der frühere Generalstabschef ziemlich hartgesotten sei. Trotz der freundlichen Begrüßung kamen während des Treffens auch strittige Themen zur Sprache. Laut Angaben aus dem Umfeld des Weißen Hauses erörterten die Delegationen die Umsetzung von Trumps 20-Punkte-Plan für das Palästinensergebiet Gazastreifen sowie die Wahrung der Stabilität im Westjordanland. Zudem berieten beide Seiten über Perspektiven für einen umfassenderen regionalen Frieden im Nahen Osten.",
+      "Im Hinblick auf den Gazastreifen betonte Trump laut dem Magazin Spiegel, er würde ein erneutes militärisches Eingreifen Israels unterstützen, falls die Hamas ihre Waffen nicht abgebe. Eisenkot bekräftigte die Absicht, den Friedensplan umzusetzen, knüpfte den Wiederaufbau des Gazastreifens jedoch an eine vollständige Entwaffnung der Hamas. Nach Darstellung des Magazins Spiegel verlangt die israelische Regierung, dass vor einem vollständigen Truppenabzug die militärischen und zivilen Strukturen der Hamas zerschlagen sein müssen. Der Friedensrat erklärte über die Plattform X, die Entwaffnung solle vorzugsweise auf diplomatischem Wege erfolgen. Rund zwei Millionen Palästinenser leben in dem abgeriegelten Küstengebiet unter katastrophalen Bedingungen.",
+      "Ein weiterer Schwerpunkt der Unterredung war die Lage in Syrien und der mögliche Rückzug israelischer Einheiten. Trump forderte Eisenkot auf, die israelischen Streitkräfte aus dem Nachbarland abzuziehen, und zeigte sich zuversichtlich, dass Israel das betroffene Gebiet an Syrien zurückgeben werde. Die US-Regierung habe die Sanktionen gegen Damaskus aufgehoben, um der dortigen Übergangsregierung Handlungsspielraum zu verschaffen. Laut Trump geht es Syrien derzeit gut, weshalb eine Normalisierung der Beziehungen zwischen beiden Nachbarstaaten angestrebt werden solle. Wie ZDFheute berichtet, stellte Trump zudem ein Ende der jährlichen US-Militärhilfen in Höhe von 3,8 Milliarden Dollar in Aussicht, da Israel diese Unterstützung nicht mehr benötige."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Konflikt zwischen Israel, den USA und Iran reicht weit zurück und eskalierte in den vergangenen Monaten erheblich. Unter Eisenkots Amtsvorgänger Benjamin Netanjahu hatte Israel Iran seit 2025 in zwei Wellen militärisch angegriffen. Ende Februar dieses Jahres führten gemeinsame Luftschläge der Vereinigten Staaten und Israels zum Ausbruch des offenen Iran-Krieges. Israel und westliche Staaten werfen der iranischen Führung seit vielen Jahren vor, heimlich nach Atomwaffen zu streben. Die Regierung in Teheran weist diese Vorwürfe stets zurück und beteuert, das eigene Nuklearprogramm diene ausschließlich zivilen Zwecken.",
+      "In Syrien waren israelische Streitkräfte nach dem Sturz des langjährigen Machthabers Baschar al-Assad im Dezember 2024 aktiv geworden. Israelische Einheiten rückten damals in eine neutrale UN-Pufferzone auf den syrischen Golanhöhen ein und führten wiederholt Angriffe tief im syrischen Landesinneren durch. Die damalige rechtsreligiöse Regierung unter Netanjahu rechtfertigte diesen Schritt mit dem Schutz vor Sicherheitsbedrohungen. Aktuell verhandelt Israel über Sicherheitsvereinbarungen an der gemeinsamen Grenze. Offen sind laut dem Spiegel weiterhin Fragen zum Grenzschutz sowie zum Schutz der Minderheit der Drusen in Südsyrien.",
+      "Eisenkots Antrittsbesuch in den USA fand vor dem Hintergrund schwerer innenpolitischer Spannungen in Israel statt. Sein Vorgänger Netanjahu war zuvor abgewählt worden, nachdem Eisenkot eine Regierung mit Unterstützung arabisch-israelischer Abgeordneter bilden konnte. Netanjahu sprach der neuen Koalition die Legitimität ab und bezeichnete sie öffentlich als linksgerichtet und terrorunterstützend. In den vergangenen Tagen rief Netanjahu seine Anhänger zu Protesten auf, die teils in Gewalt umschlugen und den Einsatz von Wasserwerfern durch die israelische Polizei erforderlich machten. Eisenkots eigene Partei hatte vor dessen Amtsantritt erklärt, eine neue Offensive gegen Iran mitzutragen, wenn die USA beteiligt seien."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Ein Antrittsbesuch ist ein traditioneller diplomatischer Brauch, bei dem ein neu gewähltes oder ernanntes Staatsoberhaupt oder ein Regierungschef kurz nach dem Amtsantritt wichtige Verbündete bereist. Solche Treffen dienen dazu, persönliche Arbeitsbeziehungen aufzubauen und gemeinsame politische Leitlinien abzustimmen. Die Vereinigten Staaten und Israel unterhalten seit Jahrzehnten eine enge strategische Partnerschaft. Diese Kooperation umfasst regelmäßige bilaterale Konsultationen, finanzielle Unterstützung und eine enge Abstimmung in der regionalen Sicherheitspolitik. Pufferzonen, wie sie nach Waffenstillstandsabkommen eingerichtet werden, sollen durch neutrale Kontrollen direkte militärische Konfrontationen zwischen benachbarten Staaten verhindern."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der frühere israelische Ministerpräsident Benjamin Netanjahu warf der neuen Führung vor, Vorbereitungen für einen geplanten Militärschlag gegen Iran gestoppt zu haben. Eisenkot wies diesen Vorwurf entschieden zurück. Auf Netanjahus Kritik angesprochen, erklärte Trump, er glaube nicht, dass Israel unter Netanjahu jemals ohne Beteiligung der USA angegriffen hätte. Trump betonte zugleich, dass sowohl Netanjahu als auch Eisenkot fest entschlossen seien, den Bau einer iranischen Atomwaffe zu verhindern. In einem Interview mit dem Portal Axios äußerte Trump jedoch den Verdacht, Netanjahu versuche gezielt, die neue israelische Regierung durch Proteste zu untergraben.",
+      "US-Botschafter Mike Huckabee bewertete das Zusammentreffen von Eisenkot und Trump auf der Plattform X positiv und schrieb vom Aufbau einer sehr herzlichen Beziehung zwischen beiden Politikern. Hinsichtlich einer Annäherung Israels an die arabische Welt betonte Trump laut dem Magazin Spiegel, dass Saudi-Arabien sehr nah an einer Einigung sei. Bereits im Jahr 2020 hatte Trump mit den sogenannten Abraham-Abkommen die Normalisierung der Beziehungen mehrerer Staaten zu Israel moderiert. Für Saudi-Arabien gilt jedoch die Eröffnung glaubhafter Schritte zu einem eigenen Palästinenserstaat weiterhin als eine unverzichtbare Grundvoraussetzung."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Hinsichtlich der weiteren US-Strategie kündigte Trump an, im neuen Jahr eine formelle Entscheidung über das weitere Vorgehen im Iran-Konflikt zu fällen. Eine solche Festlegung werde getroffen, sofern sich nicht zuvor praktische Lösungen ergäben. In Syrien stehen weitere Verhandlungen über Sicherheitsvereinbarungen und den von Trump angemahnten Truppenabzug an. Unklar blieb nach den Gesprächen in Florida, ob Eisenkot einer Räumung der syrischen Pufferzone bereits zugestimmt hat. Gleichzeitig beobachten internationale Vermittler die Lage im Gazastreifen, wo die Entwaffnung der Hamas und Trumps 20-Punkte-Plan vorangetrieben werden sollen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Dezember 2024",
+     "Sturz von Machthaber Baschar al-Assad in Syrien und Einmarsch israelischer Truppen in die UN-Pufferzone"
+    ],
+    [
+     "2025",
+     "Israel greift Ziele in Iran in zwei militärischen Wellen an"
+    ],
+    [
+     "Ende Februar 2026",
+     "Gemeinsame Angriffe der USA und Israels lösen den Iran-Krieg aus"
+    ],
+    [
+     "Dezember 2026",
+     "Gadi Eisenkot übernimmt das Amt des Ministerpräsidenten nach der Abwahl von Benjamin Netanjahu"
+    ],
+    [
+     "22. Dezember 2026",
+     "Donald Trump empfängt Gadi Eisenkot auf seinem Anwesen Mar-a-Lago in Florida"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Gadi Eisenkot",
+     "bildunterschrift": "Gadi Eisenkot, Israels neuer Ministerpräsident, traf bei seinem Antrittsbesuch in den USA mit Donald Trump zusammen."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump empfing den neuen israelischen Regierungschef in seinem Anwesen in Florida."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Mar-a-Lago",
+     "bildunterschrift": "Das Anwesen Mar-a-Lago in Palm Beach, Florida, diente als Ort für die bilateralen Gespräche."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Golan Heights",
+     "bildunterschrift": "Die Golanhöhen zwischen Israel und Syrien bilden eine Pufferzone, deren künftiger Status verhandelt wird."
+    }
+   ],
+   "ort": {
+    "name": "Palm Beach, Vereinigte Staaten"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [
+    "katastrophalen"
+   ],
+   "bildInfos": [],
+   "version": 5
+  },
   {
    "id": "explosion-sprengstofffabrik-serbien-russland",
    "rubrik": "Welt",
@@ -6374,588 +7085,6 @@
      ],
      "g": "w",
      "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "proteste-israel-regierung-eisenkot",
-   "rubrik": "Welt",
-   "zeit": "2026-12-20T13:43:41.000Z",
-   "aktualisiert": "aktualisiert um 09:47 Uhr",
-   "titel": "Ausschreitungen bei Protesten gegen israelische Regierung",
-   "vorspann": "Bei regierungskritischen Demonstrationen in Tel Aviv ist es zu gewaltsamen Ausschreitungen gekommen. Die Polizei ging mit Wasserwerfern und Blendgranaten gegen Demonstrierende vor.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
-   },
-   "zusammenfassung": [
-    "In Tel Aviv ist es bei Demonstrationen der rechten Opposition gegen die neue israelische Regierung zu schweren Ausschreitungen gekommen.",
-    "Demonstrierende blockierten Straßen, zündeten Feuerwerkskörper und griffen Einsatzkräfte an, woraufhin die Polizei mit Wasserwerfern und Blendgranaten reagierte.",
-    "Der ehemalige Premierminister Benjamin Netanjahu hatte zuvor zum anhaltenden Protest bis zum Sturz der Regierung aufgerufen.",
-    "Regierungsvertreter wie Premierminister Gadi Eisenkot verurteilten die Gewalt scharf und warnten vor einer Gefährdung der Stabilität des Landes."
-   ],
-   "einig": [
-    [
-     "Tausende Demonstrierende versammelten sich am Samstagabend in Tel Aviv gegen die neue Regierung unter Premierminister Gadi Eisenkot.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Benjamin Netanjahu rief seine Anhänger dazu auf, gegen die neue Regierung zu demonstrieren.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Demonstrierende blockierten eine Autobahn, entzündeten Lagerfeuer und warfen Steine auf Polizisten.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Die Polizei setzte Wasserwerfer ein und es gab Dutzende Festnahmen sowie verletzte Beamte.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Die Minderheitsregierung Eisenkots verfügt über 54 von 120 Sitzen und ist auf arabische Abgeordnete angewiesen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Die genaue Anzahl der verletzten Demonstrierenden oder Beteiligten wird unterschiedlich oder nur teilweise genannt (Tagesschau nennt 43 verletzte Polizisten und 45 Festnahmen; ZDFheute nennt mehr als 40 verletzte Beamte und dutzende Festnahmen)."
-   ],
-   "positionen": [
-    [
-     "Gadi Eisenkot (Premierminister)",
-     "Das Demonstrationsrecht ist geschützt, aber Gewalt gegen Polizisten ist eine unzulässige rote Linie.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Benjamin Netanjahu (Ehemaliger Premierminister)",
-     "Die Regierung aus Linken und Terrorismusbefürwortern muss durch anhaltenden Protest gestürzt werden.",
-     "Tagesschau/ARD, ZDFheute"
-    ],
-    [
-     "Jair Golan (Sicherheitsminister)",
-     "Angriffe auf Polizisten, Journalisten und Lynchjustiz sind kein legitimer Protest oder Meinungsfreiheit.",
-     "Tagesschau/ARD, ZDFheute"
-    ]
-   ],
-   "fehlend": "Stimmen direkt aus den arabischen Parteien im Parlament (Raam und Vereinte Liste) zu ihrer Rolle als Tolerierungspartner.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 12:20",
-     "fokus": "Politische Einordnung und Expertenanalysen",
-     "text": "Die Tagesschau beleuchtet ausführlich die Hintergründe der Proteste, zitiert Politikwissenschaftler und ordnet Netanjahus Rhetorik historisch ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 3,
-      "woerter": 674,
-      "satzlaenge": 15,
-      "langeWoerter": 38
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 09:12",
-     "fokus": "Ablauf der Proteste und Polizeieinsatz",
-     "text": "ZDFheute konzentriert sich auf die Darstellung der Kundgebungen vor Ort, den Einsatz von Wasserwerfern und Reaktionen auf X.",
-     "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 12,
-      "minuten": 3,
-      "woerter": 602,
-      "satzlaenge": 15,
-      "langeWoerter": 42
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Süddeutsche Zeitung",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "20.12.26, 14:43",
-     "fokus": "Atmosphäre und visuelle Eindrücke",
-     "text": "Die Süddeutsche Zeitung beschreibt detailliert die Stimmung auf der Straße, das Auftreten der Jugendlichen und den festivalartigen Charakter des Protests.",
-     "url": "https://www.sueddeutsche.de/politik/israel-netanjahu-tel-aviv-proteste-eisenkot-li.3599074",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 1,
-      "woerter": 113,
-      "satzlaenge": 14,
-      "langeWoerter": 36
-     },
-     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Atmosphärische Beschreibungen",
-     "Die Süddeutsche Zeitung schildert das Geschehen auf der Straße sehr anschaulich mit Details zu Musik und jugendlichen Demonstrierenden, während Tagesschau und ZDFheute stärker den Fokus auf politische Aussagen und Polizeiberichte legen."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Rechte Opposition und Anhänger von Benjamin Netanjahu",
-    "was": "Gewaltsame Proteste gegen die neue Regierung",
-    "wann": "20. Dezember 2026",
-    "wo": "Tel Aviv, Israel",
-    "wie": "Durch Straßenschlachten, Autobahnblockaden und Feuerwerkskörper",
-    "warum": "Aus Protest gegen die neue Minderheitsregierung, laut Tagesschau und ZDFheute",
-    "quellenlage": "Polizeiberichte, Medien und offizielle Erklärungen"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Bei Protesten der rechten Opposition ist es in Israel zu schweren Ausschreitungen gekommen. Nach Angaben der Berichte versammelten sich Tausende Demonstrierende in Tel Aviv. Die Kundgebung richtete sich gegen die am 10. Dezember vereidigte neue Regierung unter Premierminister Gadi Eisenkot. Die Teilnehmenden kritisierten insbesondere die parlamentarische Abhängigkeit der Regierung von arabischen Parteien bei Abstimmungen. Der frühere Premierminister Benjamin Netanjahu hatte seine Anhänger zuvor dazu aufgerufen, die Proteste bis zum Sturz der Regierung fortzusetzen.",
-      "Im Verlauf der Versammlungen kam es zu gewaltsamen Auseinandersetzungen mit den Einsatzkräften. Demonstrierende blockierten eine Autobahn und zündeten dort Lagerfeuer sowie Feuerwerkskörper. Laut Polizeiangaben wurden Steine, Metallstangen und Absperrgitter auf Polizisten und Polizeipferde geworfen. Zudem wurden Bäume und ein Polizeifahrzeug in Brand gesteckt. Die Polizei in Tel Aviv verstärkte ihre Einsatzkräfte und sperrte einen Abschnitt der Stadtautobahn Ayalon.",
-      "Bei den Zusammenstößen gab es nach Angaben der Berichte etliche Festnahmen und Verletzte. Laut Tagesschau wurden 45 Menschen festgenommen und 43 Polizisten verletzt. Das ZDFheute berichtete unter Berufung auf Medienberichte, dass es sich um die größten und gewaltsamsten Proteste seit dem Regierungswechsel handelte. Die Polizei setzte zur Auflösung der Blockaden Wasserwerfer und Blendgranaten ein."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Die Proteste fanden am Samstagabend an der Kaplan-Kreuzung in Tel Aviv statt. Die Stadtverwaltung hatte diesen Ort im Jahr 2023 in Platz der Demokratie umbenannt. Demonstrierende vereinnahmten den Platz und weitere Orte, die als Symbole der früheren Protestbewegung gelten. Laut Berichten der Süddeutschen Zeitung glich der Protest teilweise einem Festival mit lauter Musik, tanzenden Menschen und geschwenkten Landesfahnen. Unter den Anwesenden befanden sich viele Jugendliche und junge Männer mit Kippa.",
-      "Die Polizei meldete erheblichen Sachschaden und eine Gefährdung von Menschenleben. Nach Medienberichten sangen einige Demonstrierende antiarabische Lieder und riefen 'Tod den Arabern'. Zudem kam es laut Tagesschau in diesem Kontext immer wieder zu Angriffen auf arabische Auto- und Busfahrer. Laut ZDFheute mussten Polizisten zudem den Parlamentspräsidenten Matan Kahana vor Demonstrierenden schützen, nachdem eine Menschenmenge ihn vier Stunden lang am Verlassen eines Hauses gehindert hatte.",
-      "Die Minderheitsregierung von Premierminister Gadi Eisenkot verfügt über 54 der 120 Sitze im Parlament. Sie wird von verschiedenen Parteien getragen und ist bei Abstimmungen auf die Unterstützung arabischer Abgeordneter angewiesen. Die arabischen Parteien Raam und Vereinte Liste gehören der Regierung jedoch nicht an. Der Machtwechsel hatte am 10. Dezember stattgefunden, nachdem Netanjahu abgewählt worden war."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Die politische Situation in Israel ist durch starke gesellschaftliche Spannungen geprägt. Kritiker werfen dem früheren Regierungschef Benjamin Netanjahu vor, das Land bereits im Jahr 2023 mit einer umstrittenen Justizreform in eine Krise gestürzt zu haben. Die daraus resultierende Spaltung habe die Sicherheit des Landes geschwächt. Nach dem Hamas-Massaker vom 7. Oktober 2023 und dem darauffolgenden Regierungswechsel setzte eine neue politische Konstellation unter Premierminister Gadi Eisenkot ein.",
-      "Benjamin Netanjahu akzeptiert den Machtwechsel nicht und fordert den Sturz der aktuellen Regierung. Er wirft der Koalition vor, aus Linken und Terrorismusbefürwortern zu bestehen. Nach Darstellung von Experten zielt das Vorgehen darauf ab, die Stabilität des Landes zu erschüttern und die Legitimität der neuen Führung zu untergraben. Experten warnten vor einer Eskalation, die im Extremfall zu einer schweren Krise oder angetrieben durch Gewalt zu anarischen Zuständen führen könnte."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Eine Minderheitsregierung ist eine Regierung in einem parlamentarischen System, das nicht über die absolute Mehrheit der Sitze im Parlament verfügt.",
-      "Das Demonstrationsrecht ist ein grundlegendes Recht in demokratischen Staaten. Es erlaubt Bürgerinnen und Bürgern, sich friedlich zu versammeln und ihre Meinung öffentlich kundzutun."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Premierminister Gadi Eisenkot erklärte bei einer Kabinettssitzung in Jerusalem, das Demonstrationsrecht sei gewährleistet, aber Gewalt gegen Polizisten sei eine rote Linie. Wer Gewalt schüre, um eine politische Agenda voranzutreiben, tue etwas sehr Gefährliches. Premierminister Eisenkot rief zu Sachlichkeit und Versöhnung auf.",
-      "Der frühere Ministerpräsident Benjamin Netanjahu rief seine Anhänger auf, den Kampf auf den Straßen und in der Knesset fortzusetzen. In einer Videoübertragung rief er dazu auf, ohne Gewalt zu demonstrieren, während er in einer anderen Ansprache der Regierung vorwarf, Israel zerstören zu wollen.",
-      "Sicherheitsminister Jair Golan erklärte auf der Plattform X, es gebe eine klare Grenze zwischen Protest und Gewalt. Angriffe auf Polizisten und Journalisten seien keine Meinungsfreiheit. Die Politikerin Michal Rozin warnte vor einer Delegitimierung politischer Rivalen. Die Politikwissenschaftlerin Ilana Shpaizman erklärte, Netanjahus Ziel sei es, die Stabilität des Landes zu erschüttern."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Die politische Auseinandersetzung zwischen der Regierung und den Anhängern der Opposition dauert an. Die Polizei kündigte an, die Sicherheitsvorkehrungen bei weiteren Versammlungen aufrechtzuerhalten. Die Regierung steht vor der Herausforderung, die innere Sicherheit zu gewährleisten und gleichzeitig die Proteste im Rahmen der Gesetze zu kontrollieren."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "10. Dezember 2026",
-     "Gadi Eisenkot wird als neuer israelischer Ministerpräsident vereidigt."
-    ],
-    [
-     "20. Dezember 2026",
-     "Schwere Ausschreitungen bei regierungskritischen Protesten in Tel Aviv."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "keins",
-     "bildunterschrift": "Bei dem Bericht handelt es sich um gewaltsame Ausschreitungen mit verletzten Personen."
-    }
-   ],
-   "ort": {
-    "name": "Tel Aviv, Israel"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Abschnitt 'Zum Verständnis' gekürzt, um strittige oder unbelegte Zusatzinformationen zu entfernen."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Minderheitsregierung",
-      "Eine Regierung in einem Parlament, die keine eigene absolute Mehrheit der Stimmen besitzt und deshalb auf andere Abgeordnete angewiesen ist."
-     ],
-     [
-      "Demonstrationsrecht",
-      "Das Recht von Bürgerinnen und Bürgern, sich friedlich zu versammeln und gemeinsam ihre Meinung öffentlich zu äußern."
-     ]
-    ],
-    "fragen": [
-     "Welche Argumente nennen Regierungsvertreter und Opposition in den Berichten zur Rechtfertigung ihrer Positionen?",
-     "Wie unterscheiden sich die Darstellungen der verschiedenen Medien bezüglich der Stimmung und des Ablaufs der Proteste?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wer ist der neue Premierminister von Israel?",
-      "optionen": [
-       "Benjamin Netanjahu",
-       "Gadi Eisenkot",
-       "Jair Golan"
-      ],
-      "richtig": 1,
-      "erklaerung": "Gadi Eisenkot wird in den übereinstimmenden Berichten als neuer Premierminister genannt."
-     },
-     {
-      "frage": "Wie viele Parlamentssitze hat die Minderheitsregierung von Eisenkot?",
-      "optionen": [
-       "54 Sitze",
-       "120 Sitze",
-       "45 Sitze"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut Tagesschau und ZDFheute verfügt die Minderheitsregierung über 54 von insgesamt 120 Sitzen."
-     },
-     {
-      "frage": "Welche Hilfsmittel setzte die Polizei bei den Protesten ein?",
-      "optionen": [
-       "Tränengas und Hubschrauber",
-       "Wasserwerfer und Blendgranaten",
-       "Schusswaffen und Panzer"
-      ],
-      "richtig": 1,
-      "erklaerung": "Das ZDFheute berichtet übereinstimmend mit weiteren Angaben, dass die Polizei Wasserwerfer und Blendgranaten nutzte."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "In der Stadt Tel Aviv in Israel hat es bei großen Demonstrationen heftige Zusammenstöße gegeben.",
-    "absaetze": [
-     "Tausende Menschen protestierten am Samstagabend gegen die neue Regierung des Landes.",
-     "Die Regierung wird von Premierminister Gadi Eisenkot angeführt.",
-     "Der frühere Premierminister Benjamin Netanjahu hatte seine Anhänger dazu aufgerufen, gegen die neue Führung zu protestieren.",
-     "Einige Demonstranten warfen Steine auf Polizisten und zündeten Feuerwerkskörper und Autos an.",
-     "Die Polizei setzte Wasserwerfer ein und nahm mehrere Menschen fest."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "In Israel ist es bei gewaltsamen Protesten zu schweren Ausschreitungen gekommen.",
-     "Anhänger des abgewählten Premierministers Netanjahu demonstrierten in Tel Aviv gegen die neue Regierung von Premierminister Eisenkot.",
-     "Die Polizei setzte Wasserwerfer ein, nachdem Demonstranten Straßen blockierten und Polizisten mit Steinen warfen.",
-     "Regierungsvertreter verurteilten die Gewalt als gefährlich für das Land."
-    ],
-    "lang": [
-     "Bei regierungskritischen Demonstrationen in der israelischen Stadt Tel Aviv ist es zu schweren Ausschreitungen gekommen.",
-     "Tausende Anhänger der rechten Opposition versammelten sich am zwanzigsten Dezember zu Kundgebungen.",
-     "Die Demonstranten richteten sich gegen die neue Minderheitsregierung unter Premierminister Gadi Eisenkot.",
-     "Der frühere Premierminister Benjamin Netanjahu hatte zuvor dazu aufgerufen, die Proteste bis zum Sturz der Regierung fortzusetzen.",
-     "Während der Versammlungen blockierten Demonstranten eine Autobahn und zündeten Feuerwerkskörper sowie Fahrzeuge an.",
-     "Nach Angaben der Polizei wurden Steine auf Einsatzkräfte geworfen, woraufhin die Polizei Wasserwerfer und Blendgranaten einsetzte.",
-     "Laut Medienberichten gab es Dutzende Festnahmen und mehr als vierzig verletzte Polizeibeamte.",
-     "Premierminister Eisenkot erklärte nach Angaben der Tagesschau, dass Gewalt gegen Polizisten eine rote Linie sei.",
-     "Experten warnen nach übereinstimmenden Berichten vor einer schweren gesellschaftlichen Krise in dem Land.",
-     "Wie sich die Sicherheitslage in den kommenden Tagen entwickeln wird, bleibt zunächst offen."
-    ],
-    "einfach": [
-     "In Israel gab es heftige Proteste gegen die neue Regierung.",
-     "Tausende Menschen versammelten sich am Samstagabend in der Stadt Tel Aviv.",
-     "Der ehemalige Regierungschef Netanjahu hatte zu den Protesten aufgerufen.",
-     "Einige Demonstranten warfen Steine und griffen Polizisten an.",
-     "Die Polizei setzte Wasserwerfer ein und nahm mehrere Menschen fest.",
-     "Premierminister Eisenkot nannte die Gewalt auf den Straßen sehr gefährlich."
-    ]
-   },
-   "kurz": [
-    "Bei gewaltsamen Protesten in Tel Aviv kam es zu Zusammenstößen zwischen Demonstranten und Polizei.",
-    "Der abgewählte Ministerpräsident Netanjahu hatte zuvor zum anhaltenden Protest gegen die neue Regierung aufgerufen.",
-    "Die Polizei setzte Wasserwerfer und Blendgranaten ein, es gab Dutzende Festnahmen und verletzte Beamte.",
-    "Premierminister Eisenkot verurteilte die Gewalt als rote Linie und warnte vor einer Gefährdung der Stabilität."
-   ],
-   "fakten": [
-    [
-     "Sitze im Parlament",
-     "120"
-    ],
-    [
-     "Sitze der Minderheitsregierung Eisenkot",
-     "54"
-    ],
-    [
-     "Festgenommene Personen laut Polizei",
-     "45"
-    ],
-    [
-     "Verletzte Polizisten laut Polizei",
-     "43"
-    ]
-   ],
-   "dossier": {
-    "slug": "proteste-israel-2026",
-    "titel": "Politische Krise und Proteste in Israel"
-   },
-   "bildInfo": {
-    "titel": "Gadi Eisenkot 2 (cropped).jpg",
-    "beschreibung": "גדי איזנקוט",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-    "urheber": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artikel": "Gadi Eisenkot",
-    "sprache": "en",
-    "art": "person",
-    "suchbegriff": "Gadi Eisenkot politician",
-    "bildunterschrift": "Gadi Eisenkot, ein beteiligter Politiker im Kontext der politischen Entwicklungen in Israel.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Gadi Eisenkot 2 (cropped).jpg",
-     "beschreibung": "גדי איזנקוט",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-     "urheber": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "artikel": "Gadi Eisenkot",
-     "sprache": "en",
-     "art": "person",
-     "suchbegriff": "Gadi Eisenkot politician",
-     "bildunterschrift": "Gadi Eisenkot, ein beteiligter Politiker im Kontext der politischen Entwicklungen in Israel.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Benjamin Netanyahu, February 2023 (cropped).jpg",
-     "beschreibung": "Official portrait of Israel's 9th Prime Minister, Benjamin Netanyahu",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Benjamin_Netanyahu%2C_February_2023_%28cropped%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Benjamin_Netanyahu%2C_February_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped).jpg",
-     "urheber": "Avi Ohayon",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "artikel": "Haftbefehle gegen Benjamin Netanjahu und Joaw Galant",
-     "sprache": "de",
-     "art": "person",
-     "suchbegriff": "Benjamin Netanyahu politician",
-     "bildunterschrift": "Der israelische Premierminister Benjamin Netanyahu.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "PikiWiki Israel 48828 Religion in Israel.jpg",
-     "beschreibung": "Religion in Israel",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/PikiWiki_Israel_48828_Religion_in_Israel.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/PikiWiki_Israel_48828_Religion_in_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_48828_Religion_in_Israel.jpg",
-     "urheber": "שגב ביטון",
-     "lizenz": "CC BY 2.5",
-     "lizenzUrl": "https://creativecommons.org/licenses/by/2.5",
-     "artikel": "Hassan-Bek-Moschee (Tel Aviv-Jaffa)",
-     "sprache": "de",
-     "art": "ort",
-     "suchbegriff": "Tel Aviv skyline",
-     "bildunterschrift": "Die Skyline von Tel Aviv, dem Ort der Proteste und Ausschreitungen.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Tel Aviv, Israel",
-    "lat": 32.085,
-    "lon": 34.782
-   },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Bei regierungskritischen Demonstrationen in der israelischen Stadt Tel Aviv ist ",
-     "d": "9756cb3ee4.mp3",
-     "l": 64.88,
-     "s": [
-      0.25,
-      7.22,
-      13,
-      18.7,
-      26.4,
-      32.81,
-      40.39,
-      46.67,
-      53.67,
-      59.76
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Israel ist es bei gewaltsamen Protesten zu schweren Ausschreitungen gekommen.",
-     "d": "625607ba93.mp3",
-     "l": 24.11,
-     "s": [
-      0.25,
-      4.97,
-      13.01,
-      19.8
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Israel gab es heftige Proteste gegen die neue Regierung. Tausende Menschen ve",
-     "d": "515e97365a.mp3",
-     "l": 27.54,
-     "s": [
-      0.25,
-      4.34,
-      9.11,
-      14.26,
-      18.38,
-      22.86
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die genaue Anzahl der verletzten Demonstrierenden oder Beteiligten wird untersch",
-     "d": "b1fe78621b.mp3",
-     "l": 13.98,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Minderheitsregierung? Eine Regierung in einem Parlament,",
-     "d": "6d195cbe3d.mp3",
-     "l": 11.31,
-     "s": [
-      0.25,
-      2.96
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Bei Protesten der rechten Opposition ist es in Israel zu schweren Ausschreitunge",
-     "d": "04dce1e9bb.mp3",
-     "l": 45.05,
-     "s": [
-      0.25,
-      5.61,
-      10.15,
-      12.87,
-      17.45,
-      25.04,
-      33.45,
-      38.99
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Proteste fanden am Samstagabend an der Kaplan-Kreuzung in Tel Aviv statt. Di",
-     "d": "e6bbb772f0.mp3",
-     "l": 48.76,
-     "s": [
-      0.25,
-      5.48,
-      12.01,
-      18.46,
-      26.98,
-      31.68,
-      36.4,
-      42.39
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die politische Situation in Israel ist durch starke gesellschaftliche Spannungen",
-     "d": "d562694849.mp3",
-     "l": 51.84,
-     "s": [
-      0.25,
-      5.04,
-      15.62,
-      20.19,
-      22.46,
-      32.22,
-      38.23,
-      43.18
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Eine Minderheitsregierung ist eine Regierung in einem parlamentarischen System, ",
-     "d": "1d6bdcddff.mp3",
-     "l": 19.09,
-     "s": [
-      0.25,
-      8.29,
-      12.91
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Premierminister Gadi Eisenkot erklärte bei einer Kabinettssitzung in Jerusalem, ",
-     "d": "2fb8cf048c.mp3",
-     "l": 52.13,
-     "s": [
-      0.25,
-      9.7,
-      14.95,
-      19.22,
-      27.2,
-      35.94,
-      42.69,
-      46.83
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die politische Auseinandersetzung zwischen der Regierung und den Anhängern der O",
-     "d": "b922f0377d.mp3",
-     "l": 19.32,
-     "s": [
-      0.25,
-      5.8,
-      11.31
-     ],
-     "g": "m",
-     "w": "Thorsten"
     }
    ]
   }
