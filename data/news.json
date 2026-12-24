@@ -1,10 +1,6 @@
 {
- "stand": "2026-12-24T11:23:49.022Z",
+ "stand": "2026-12-24T18:40:37.533Z",
  "gepusht": [
-  "israel-regierungsbildung-eisenkot",
-  "zugunglueck-aegypten",
-  "klimakonferenz-antalya-cop31",
-  "spionage-verdacht-nvidia-huang",
   "hochhausbrand-taiyuan-china",
   "papst-leo-argentinien-milei",
   "kriegsdienstverweigerung-deutschland-anstieg",
@@ -80,7 +76,11 @@
   "us-exportkontrollen-ki-chips",
   "merz-absage-afd-verbot",
   "ukraine-angriffe-vor-waffenruhe",
-  "trump-eisenkot-treffen"
+  "trump-eisenkot-treffen",
+  "gerichtsurteil-meta-ki-brillen-niederlande",
+  "selbstmordanschlag-pakistan-trauerfeier",
+  "usa-china-verlaengerung-zollstreit-pause",
+  "un-kommissarische-generalsekretaerin-pollard"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -90,10 +90,14 @@
   "us-exportkontrollen-ki-chips",
   "merz-absage-afd-verbot",
   "ukraine-angriffe-vor-waffenruhe",
-  "trump-eisenkot-treffen"
+  "trump-eisenkot-treffen",
+  "gerichtsurteil-meta-ki-brillen-niederlande",
+  "selbstmordanschlag-pakistan-trauerfeier",
+  "usa-china-verlaengerung-zollstreit-pause",
+  "un-kommissarische-generalsekretaerin-pollard"
  ],
  "wetter": {
-  "stand": "2026-12-24T11:23:49.022Z",
+  "stand": "2026-12-24T18:40:37.533Z",
   "morgenTag": "Freitag",
   "orte": [
    {
@@ -102,15 +106,15 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 9,
+     "grad": 8,
      "code": 3,
      "gefuehlt": 6,
-     "wind": 17,
-     "windAus": 287,
-     "feuchte": 80,
-     "druck": 1011,
+     "wind": 7,
+     "windAus": 254,
+     "feuchte": 92,
+     "druck": 1014,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-24",
@@ -120,20 +124,20 @@
      "regen": 98,
      "menge": 5.2,
      "wind": 22,
-     "windAus": 272,
+     "windAus": 271,
      "uv": 0.8,
      "auf": "08:35",
      "unter": "16:03"
     },
     "morgen": {
      "datum": "2026-12-25",
-     "code": 61,
+     "code": 80,
      "max": 11,
      "min": 8,
-     "regen": 88,
-     "menge": 1.8,
+     "regen": 98,
+     "menge": 1.2,
      "wind": 11,
-     "windAus": 249,
+     "windAus": 247,
      "uv": 0.3,
      "auf": "08:35",
      "unter": "16:04"
@@ -147,20 +151,20 @@
       "regen": 98,
       "menge": 5.2,
       "wind": 22,
-      "windAus": 272,
+      "windAus": 271,
       "uv": 0.8,
       "auf": "08:35",
       "unter": "16:03"
      },
      {
       "datum": "2026-12-25",
-      "code": 61,
+      "code": 80,
       "max": 11,
       "min": 8,
-      "regen": 88,
-      "menge": 1.8,
+      "regen": 98,
+      "menge": 1.2,
       "wind": 11,
-      "windAus": 249,
+      "windAus": 247,
       "uv": 0.3,
       "auf": "08:35",
       "unter": "16:04"
@@ -169,37 +173,37 @@
       "datum": "2026-12-26",
       "code": 3,
       "max": 12,
-      "min": 10,
-      "regen": 1,
-      "menge": 0,
+      "min": 11,
+      "regen": 4,
+      "menge": 0.1,
       "wind": 13,
-      "windAus": 211,
-      "uv": 0.9,
+      "windAus": 213,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-27",
-      "code": 3,
+      "code": 61,
       "max": 11,
-      "min": 4,
-      "regen": 49,
-      "menge": 0,
-      "wind": 12,
+      "min": 5,
+      "regen": 65,
+      "menge": 3.5,
+      "wind": 19,
       "windAus": 250,
-      "uv": 0.8,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:05"
      },
      {
       "datum": "2026-12-28",
       "code": 61,
-      "max": 8,
-      "min": 4,
-      "regen": 78,
-      "menge": 1.8,
-      "wind": 20,
-      "windAus": 237,
+      "max": 9,
+      "min": 5,
+      "regen": 98,
+      "menge": 4.9,
+      "wind": 21,
+      "windAus": 251,
       "uv": 0.5,
       "auf": "08:36",
       "unter": "16:06"
@@ -208,12 +212,12 @@
       "datum": "2026-12-29",
       "code": 61,
       "max": 10,
-      "min": 7,
-      "regen": 38,
-      "menge": 1.4,
+      "min": 6,
+      "regen": 48,
+      "menge": 1.6,
       "wind": 20,
-      "windAus": 230,
-      "uv": 0.6,
+      "windAus": 238,
+      "uv": 0.9,
       "auf": "08:36",
       "unter": "16:07"
      },
@@ -222,657 +226,51 @@
       "code": 61,
       "max": 9,
       "min": 4,
-      "regen": 63,
+      "regen": 50,
       "menge": 9.4,
       "wind": 20,
       "windAus": 224,
-      "uv": 0.1,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:08"
      }
     ],
     "stunden": [
      {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "14:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "19:00",
       "grad": 8,
       "code": 3,
-      "regen": 23
+      "regen": 18
      },
      {
       "zeit": "20:00",
       "grad": 8,
       "code": 3,
-      "regen": 40
+      "regen": 65
      },
      {
       "zeit": "21:00",
       "grad": 8,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "22:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 75
-     },
-     {
-      "zeit": "23:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "01:00",
-      "grad": 8,
-      "code": 61,
+      "code": 3,
       "regen": 83
      },
      {
-      "zeit": "02:00",
+      "zeit": "22:00",
       "grad": 8,
-      "code": 61,
+      "code": 51,
       "regen": 88
      },
      {
-      "zeit": "03:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 75
-     },
-     {
-      "zeit": "04:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 38
-     },
-     {
-      "zeit": "05:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 23
-     },
-     {
-      "zeit": "06:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 8
-     },
-     {
-      "zeit": "07:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 13
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 30
-     },
-     {
-      "zeit": "09:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 13
-     },
-     {
-      "zeit": "11:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 3
-     }
-    ]
-   },
-   {
-    "name": "Berlin",
-    "lat": 52.52,
-    "lon": 13.4,
-    "teil": "Osten",
-    "jetzt": {
-     "grad": 9,
-     "code": 61,
-     "gefuehlt": 5,
-     "wind": 18,
-     "windAus": 277,
-     "feuchte": 81,
-     "druck": 1007,
-     "niederschlag": 0,
-     "tag": 1
-    },
-    "heute": {
-     "datum": "2026-12-24",
-     "code": 80,
-     "max": 9,
-     "min": 6,
-     "regen": 100,
-     "menge": 8.8,
-     "wind": 21,
-     "windAus": 262,
-     "uv": 0.6,
-     "auf": "08:16",
-     "unter": "15:55"
-    },
-    "morgen": {
-     "datum": "2026-12-25",
-     "code": 80,
-     "max": 8,
-     "min": 5,
-     "regen": 55,
-     "menge": 1.4,
-     "wind": 9,
-     "windAus": 172,
-     "uv": 0.9,
-     "auf": "08:16",
-     "unter": "15:56"
-    },
-    "tage": [
-     {
-      "datum": "2026-12-24",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 100,
-      "menge": 8.8,
-      "wind": 21,
-      "windAus": 262,
-      "uv": 0.6,
-      "auf": "08:16",
-      "unter": "15:55"
-     },
-     {
-      "datum": "2026-12-25",
-      "code": 80,
-      "max": 8,
-      "min": 5,
-      "regen": 55,
-      "menge": 1.4,
-      "wind": 9,
-      "windAus": 172,
-      "uv": 0.9,
-      "auf": "08:16",
-      "unter": "15:56"
-     },
-     {
-      "datum": "2026-12-26",
-      "code": 61,
-      "max": 11,
-      "min": 8,
-      "regen": 13,
-      "menge": 0.2,
-      "wind": 8,
-      "windAus": 220,
-      "uv": 0.5,
-      "auf": "08:16",
-      "unter": "15:57"
-     },
-     {
-      "datum": "2026-12-27",
-      "code": 3,
-      "max": 9,
-      "min": 6,
-      "regen": 18,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 189,
-      "uv": 0.9,
-      "auf": "08:17",
-      "unter": "15:57"
-     },
-     {
-      "datum": "2026-12-28",
-      "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 55,
-      "menge": 0.6,
-      "wind": 14,
-      "windAus": 241,
-      "uv": 0.4,
-      "auf": "08:17",
-      "unter": "15:58"
-     },
-     {
-      "datum": "2026-12-29",
-      "code": 61,
-      "max": 9,
-      "min": 6,
-      "regen": 27,
-      "menge": 1.2,
-      "wind": 16,
-      "windAus": 223,
-      "uv": 0.5,
-      "auf": "08:17",
-      "unter": "15:59"
-     },
-     {
-      "datum": "2026-12-30",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 53,
-      "menge": 3.1,
-      "wind": 16,
-      "windAus": 210,
-      "uv": 0.2,
-      "auf": "08:17",
-      "unter": "16:00"
-     }
-    ],
-    "stunden": [
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 8
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 18
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "18:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 8
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "07:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "08:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "09:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 15
-     }
-    ]
-   },
-   {
-    "name": "Leipzig",
-    "lat": 51.34,
-    "lon": 12.37,
-    "teil": "Osten",
-    "jetzt": {
-     "grad": 10,
-     "code": 2,
-     "gefuehlt": 7,
-     "wind": 12,
-     "windAus": 289,
-     "feuchte": 77,
-     "druck": 1001,
-     "niederschlag": 0,
-     "tag": 1
-    },
-    "heute": {
-     "datum": "2026-12-24",
-     "code": 81,
-     "max": 10,
-     "min": 6,
-     "regen": 100,
-     "menge": 13.4,
-     "wind": 20,
-     "windAus": 256,
-     "uv": 1.1,
-     "auf": "08:14",
-     "unter": "16:06"
-    },
-    "morgen": {
-     "datum": "2026-12-25",
-     "code": 80,
-     "max": 10,
-     "min": 8,
-     "regen": 98,
-     "menge": 8.2,
-     "wind": 5,
-     "windAus": 247,
-     "uv": 0.2,
-     "auf": "08:14",
-     "unter": "16:06"
-    },
-    "tage": [
-     {
-      "datum": "2026-12-24",
-      "code": 81,
-      "max": 10,
-      "min": 6,
-      "regen": 100,
-      "menge": 13.4,
-      "wind": 20,
-      "windAus": 256,
-      "uv": 1.1,
-      "auf": "08:14",
-      "unter": "16:06"
-     },
-     {
-      "datum": "2026-12-25",
-      "code": 80,
-      "max": 10,
-      "min": 8,
-      "regen": 98,
-      "menge": 8.2,
-      "wind": 5,
-      "windAus": 247,
-      "uv": 0.2,
-      "auf": "08:14",
-      "unter": "16:06"
-     },
-     {
-      "datum": "2026-12-26",
-      "code": 3,
-      "max": 12,
-      "min": 8,
-      "regen": 15,
-      "menge": 0,
-      "wind": 8,
-      "windAus": 206,
-      "uv": 0.5,
-      "auf": "08:14",
-      "unter": "16:07"
-     },
-     {
-      "datum": "2026-12-27",
-      "code": 3,
-      "max": 10,
-      "min": 8,
-      "regen": 16,
-      "menge": 0.3,
-      "wind": 8,
-      "windAus": 207,
-      "uv": 0.9,
-      "auf": "08:15",
-      "unter": "16:08"
-     },
-     {
-      "datum": "2026-12-28",
-      "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 40,
-      "menge": 0.6,
-      "wind": 15,
-      "windAus": 244,
-      "uv": 0.3,
-      "auf": "08:15",
-      "unter": "16:08"
-     },
-     {
-      "datum": "2026-12-29",
-      "code": 3,
-      "max": 10,
-      "min": 5,
-      "regen": 5,
-      "menge": 0,
-      "wind": 17,
-      "windAus": 224,
-      "uv": 0.5,
-      "auf": "08:15",
-      "unter": "16:09"
-     },
-     {
-      "datum": "2026-12-30",
-      "code": 61,
-      "max": 9,
-      "min": 6,
-      "regen": 24,
-      "menge": 2.8,
-      "wind": 19,
-      "windAus": 214,
-      "uv": 0.4,
-      "auf": "08:15",
-      "unter": "16:10"
-     }
-    ],
-    "stunden": [
-     {
-      "zeit": "12:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 20
-     },
-     {
-      "zeit": "13:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 5
-     },
-     {
-      "zeit": "14:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 10,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 10,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "21:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 20
-     },
-     {
-      "zeit": "22:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 63
-     },
-     {
       "zeit": "23:00",
       "grad": 8,
       "code": 61,
-      "regen": 80
+      "regen": 93
      },
      {
       "zeit": "00:00",
       "grad": 8,
       "code": 61,
-      "regen": 95
+      "regen": 98
      },
      {
       "zeit": "01:00",
@@ -884,53 +282,617 @@
       "zeit": "02:00",
       "grad": 8,
       "code": 61,
-      "regen": 95
+      "regen": 93
+     },
+     {
+      "zeit": "03:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "04:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "05:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "06:00",
+      "grad": 9,
+      "code": 51,
+      "regen": 23
+     },
+     {
+      "zeit": "07:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "08:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "09:00",
+      "grad": 9,
+      "code": 53,
+      "regen": 20
+     },
+     {
+      "zeit": "10:00",
+      "grad": 9,
+      "code": 53,
+      "regen": 8
+     },
+     {
+      "zeit": "11:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 8
+     },
+     {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 5
+     }
+    ]
+   },
+   {
+    "name": "Berlin",
+    "lat": 52.52,
+    "lon": 13.4,
+    "teil": "Osten",
+    "jetzt": {
+     "grad": 8,
+     "code": 2,
+     "gefuehlt": 5,
+     "wind": 16,
+     "windAus": 288,
+     "feuchte": 81,
+     "druck": 1011,
+     "niederschlag": 0,
+     "tag": 0
+    },
+    "heute": {
+     "datum": "2026-12-24",
+     "code": 80,
+     "max": 10,
+     "min": 6,
+     "regen": 100,
+     "menge": 8.5,
+     "wind": 21,
+     "windAus": 263,
+     "uv": 0.5,
+     "auf": "08:16",
+     "unter": "15:55"
+    },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 61,
+     "max": 9,
+     "min": 5,
+     "regen": 43,
+     "menge": 0.4,
+     "wind": 8,
+     "windAus": 183,
+     "uv": 0.6,
+     "auf": "08:16",
+     "unter": "15:56"
+    },
+    "tage": [
+     {
+      "datum": "2026-12-24",
+      "code": 80,
+      "max": 10,
+      "min": 6,
+      "regen": 100,
+      "menge": 8.5,
+      "wind": 21,
+      "windAus": 263,
+      "uv": 0.5,
+      "auf": "08:16",
+      "unter": "15:55"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 61,
+      "max": 9,
+      "min": 5,
+      "regen": 43,
+      "menge": 0.4,
+      "wind": 8,
+      "windAus": 183,
+      "uv": 0.6,
+      "auf": "08:16",
+      "unter": "15:56"
+     },
+     {
+      "datum": "2026-12-26",
+      "code": 61,
+      "max": 12,
+      "min": 9,
+      "regen": 13,
+      "menge": 0,
+      "wind": 10,
+      "windAus": 215,
+      "uv": 0.4,
+      "auf": "08:16",
+      "unter": "15:57"
+     },
+     {
+      "datum": "2026-12-27",
+      "code": 61,
+      "max": 10,
+      "min": 4,
+      "regen": 25,
+      "menge": 1.7,
+      "wind": 20,
+      "windAus": 241,
+      "uv": 0.8,
+      "auf": "08:17",
+      "unter": "15:57"
+     },
+     {
+      "datum": "2026-12-28",
+      "code": 61,
+      "max": 7,
+      "min": 3,
+      "regen": 78,
+      "menge": 4.3,
+      "wind": 15,
+      "windAus": 230,
+      "uv": 0.3,
+      "auf": "08:17",
+      "unter": "15:58"
+     },
+     {
+      "datum": "2026-12-29",
+      "code": 3,
+      "max": 9,
+      "min": 6,
+      "regen": 38,
+      "menge": 1.3,
+      "wind": 16,
+      "windAus": 233,
+      "uv": 0.6,
+      "auf": "08:17",
+      "unter": "15:59"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 80,
+      "max": 9,
+      "min": 6,
+      "regen": 58,
+      "menge": 3.1,
+      "wind": 16,
+      "windAus": 210,
+      "uv": 0.5,
+      "auf": "08:17",
+      "unter": "16:00"
+     }
+    ],
+    "stunden": [
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 0
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 5
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 3
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 45,
+      "regen": 5
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "11:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "13:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 25
+     },
+     {
+      "zeit": "14:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 25
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 28
+     }
+    ]
+   },
+   {
+    "name": "Leipzig",
+    "lat": 51.34,
+    "lon": 12.37,
+    "teil": "Osten",
+    "jetzt": {
+     "grad": 8,
+     "code": 3,
+     "gefuehlt": 6,
+     "wind": 8,
+     "windAus": 252,
+     "feuchte": 84,
+     "druck": 1004,
+     "niederschlag": 0,
+     "tag": 0
+    },
+    "heute": {
+     "datum": "2026-12-24",
+     "code": 81,
+     "max": 10,
+     "min": 6,
+     "regen": 100,
+     "menge": 13.3,
+     "wind": 20,
+     "windAus": 256,
+     "uv": 1.1,
+     "auf": "08:14",
+     "unter": "16:06"
+    },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 80,
+     "max": 11,
+     "min": 8,
+     "regen": 100,
+     "menge": 10.5,
+     "wind": 6,
+     "windAus": 250,
+     "uv": 0.1,
+     "auf": "08:14",
+     "unter": "16:06"
+    },
+    "tage": [
+     {
+      "datum": "2026-12-24",
+      "code": 81,
+      "max": 10,
+      "min": 6,
+      "regen": 100,
+      "menge": 13.3,
+      "wind": 20,
+      "windAus": 256,
+      "uv": 1.1,
+      "auf": "08:14",
+      "unter": "16:06"
+     },
+     {
+      "datum": "2026-12-25",
+      "code": 80,
+      "max": 11,
+      "min": 8,
+      "regen": 100,
+      "menge": 10.5,
+      "wind": 6,
+      "windAus": 250,
+      "uv": 0.1,
+      "auf": "08:14",
+      "unter": "16:06"
+     },
+     {
+      "datum": "2026-12-26",
+      "code": 80,
+      "max": 13,
+      "min": 9,
+      "regen": 15,
+      "menge": 0.1,
+      "wind": 10,
+      "windAus": 208,
+      "uv": 0.4,
+      "auf": "08:14",
+      "unter": "16:07"
+     },
+     {
+      "datum": "2026-12-27",
+      "code": 61,
+      "max": 10,
+      "min": 3,
+      "regen": 28,
+      "menge": 0.1,
+      "wind": 20,
+      "windAus": 240,
+      "uv": 0.8,
+      "auf": "08:15",
+      "unter": "16:08"
+     },
+     {
+      "datum": "2026-12-28",
+      "code": 61,
+      "max": 7,
+      "min": 3,
+      "regen": 52,
+      "menge": 1.5,
+      "wind": 15,
+      "windAus": 231,
+      "uv": 0.7,
+      "auf": "08:15",
+      "unter": "16:08"
+     },
+     {
+      "datum": "2026-12-29",
+      "code": 3,
+      "max": 10,
+      "min": 7,
+      "regen": 25,
+      "menge": 0.3,
+      "wind": 16,
+      "windAus": 230,
+      "uv": 0.8,
+      "auf": "08:15",
+      "unter": "16:09"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "regen": 33,
+      "menge": 2.8,
+      "wind": 19,
+      "windAus": 214,
+      "uv": 0.6,
+      "auf": "08:15",
+      "unter": "16:10"
+     }
+    ],
+    "stunden": [
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 48
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
      },
      {
       "zeit": "03:00",
       "grad": 8,
       "code": 61,
-      "regen": 95
+      "regen": 100
      },
      {
       "zeit": "04:00",
       "grad": 8,
       "code": 61,
-      "regen": 90
+      "regen": 100
      },
      {
       "zeit": "05:00",
       "grad": 8,
       "code": 61,
-      "regen": 83
+      "regen": 98
      },
      {
       "zeit": "06:00",
       "grad": 8,
       "code": 61,
-      "regen": 80
+      "regen": 98
      },
      {
       "zeit": "07:00",
       "grad": 8,
       "code": 61,
-      "regen": 78
+      "regen": 90
      },
      {
       "zeit": "08:00",
       "grad": 8,
       "code": 61,
-      "regen": 78
+      "regen": 75
      },
      {
       "zeit": "09:00",
       "grad": 8,
-      "code": 61,
-      "regen": 73
+      "code": 3,
+      "regen": 70
      },
      {
       "zeit": "10:00",
-      "grad": 8,
+      "grad": 9,
       "code": 61,
       "regen": 75
      },
@@ -938,7 +900,49 @@
       "zeit": "11:00",
       "grad": 9,
       "code": 61,
-      "regen": 80
+      "regen": 73
+     },
+     {
+      "zeit": "12:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "13:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 78
+     },
+     {
+      "zeit": "14:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 70
+     },
+     {
+      "zeit": "15:00",
+      "grad": 9,
+      "code": 53,
+      "regen": 60
+     },
+     {
+      "zeit": "16:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 43
+     },
+     {
+      "zeit": "17:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 43
+     },
+     {
+      "zeit": "18:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 28
      }
     ]
    },
@@ -950,13 +954,13 @@
     "jetzt": {
      "grad": 11,
      "code": 3,
-     "gefuehlt": 7,
-     "wind": 22,
-     "windAus": 276,
-     "feuchte": 89,
+     "gefuehlt": 9,
+     "wind": 14,
+     "windAus": 253,
+     "feuchte": 80,
      "druck": 1013,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-24",
@@ -964,9 +968,9 @@
      "max": 12,
      "min": 10,
      "regen": 100,
-     "menge": 10.4,
+     "menge": 11.4,
      "wind": 25,
-     "windAus": 263,
+     "windAus": 261,
      "uv": 0.8,
      "auf": "08:33",
      "unter": "16:29"
@@ -977,10 +981,10 @@
      "max": 13,
      "min": 10,
      "regen": 100,
-     "menge": 0.9,
+     "menge": 1.4,
      "wind": 18,
-     "windAus": 270,
-     "uv": 0.4,
+     "windAus": 269,
+     "uv": 0.3,
      "auf": "08:34",
      "unter": "16:30"
     },
@@ -991,9 +995,9 @@
       "max": 12,
       "min": 10,
       "regen": 100,
-      "menge": 10.4,
+      "menge": 11.4,
       "wind": 25,
-      "windAus": 263,
+      "windAus": 261,
       "uv": 0.8,
       "auf": "08:33",
       "unter": "16:29"
@@ -1004,62 +1008,62 @@
       "max": 13,
       "min": 10,
       "regen": 100,
-      "menge": 0.9,
+      "menge": 1.4,
       "wind": 18,
-      "windAus": 270,
-      "uv": 0.4,
+      "windAus": 269,
+      "uv": 0.3,
       "auf": "08:34",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-26",
-      "code": 51,
+      "code": 3,
       "max": 13,
-      "min": 7,
-      "regen": 28,
-      "menge": 0.1,
+      "min": 11,
+      "regen": 25,
+      "menge": 0,
       "wind": 14,
-      "windAus": 198,
+      "windAus": 193,
       "uv": 1.2,
       "auf": "08:34",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-27",
-      "code": 51,
-      "max": 8,
+      "code": 53,
+      "max": 11,
       "min": 3,
-      "regen": 37,
-      "menge": 0.2,
-      "wind": 12,
-      "windAus": 230,
-      "uv": 1.1,
+      "regen": 47,
+      "menge": 1.6,
+      "wind": 20,
+      "windAus": 259,
+      "uv": 0.9,
       "auf": "08:34",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-28",
-      "code": 3,
+      "code": 51,
       "max": 9,
-      "min": 2,
-      "regen": 31,
-      "menge": 0,
-      "wind": 15,
-      "windAus": 232,
+      "min": 3,
+      "regen": 22,
+      "menge": 0.9,
+      "wind": 18,
+      "windAus": 241,
       "uv": 0.3,
       "auf": "08:34",
       "unter": "16:32"
      },
      {
       "datum": "2026-12-29",
-      "code": 51,
-      "max": 10,
+      "code": 53,
+      "max": 11,
       "min": 8,
-      "regen": 36,
-      "menge": 0.8,
-      "wind": 20,
-      "windAus": 230,
-      "uv": 0.3,
+      "regen": 51,
+      "menge": 4,
+      "wind": 22,
+      "windAus": 231,
+      "uv": 0.9,
       "auf": "08:35",
       "unter": "16:33"
      },
@@ -1069,80 +1073,38 @@
       "max": 9,
       "min": 5,
       "regen": 51,
-      "menge": 5.2,
-      "wind": 17,
+      "menge": 8.3,
+      "wind": 22,
       "windAus": 225,
-      "uv": 0.2,
+      "uv": 0.5,
       "auf": "08:35",
       "unter": "16:34"
      }
     ],
     "stunden": [
      {
-      "zeit": "12:00",
-      "grad": 11,
-      "code": 61,
-      "regen": 97
-     },
-     {
-      "zeit": "13:00",
-      "grad": 11,
-      "code": 3,
-      "regen": 90
-     },
-     {
-      "zeit": "14:00",
-      "grad": 11,
-      "code": 3,
-      "regen": 70
-     },
-     {
-      "zeit": "15:00",
+      "zeit": "19:00",
       "grad": 12,
-      "code": 3,
-      "regen": 44
-     },
-     {
-      "zeit": "16:00",
-      "grad": 12,
-      "code": 3,
-      "regen": 24
-     },
-     {
-      "zeit": "17:00",
-      "grad": 12,
-      "code": 3,
-      "regen": 14
-     },
-     {
-      "zeit": "18:00",
-      "grad": 11,
       "code": 3,
       "regen": 10
-     },
-     {
-      "zeit": "19:00",
-      "grad": 11,
-      "code": 3,
-      "regen": 16
      },
      {
       "zeit": "20:00",
       "grad": 11,
       "code": 3,
-      "regen": 40
+      "regen": 35
      },
      {
       "zeit": "21:00",
       "grad": 10,
-      "code": 51,
-      "regen": 73
+      "code": 53,
+      "regen": 72
      },
      {
       "zeit": "22:00",
       "grad": 10,
-      "code": 55,
-      "regen": 98
+      "code": 51,
+      "regen": 100
      },
      {
       "zeit": "23:00",
@@ -1160,67 +1122,109 @@
       "zeit": "01:00",
       "grad": 10,
       "code": 51,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "02:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 85
+      "grad": 11,
+      "code": 51,
+      "regen": 93
      },
      {
       "zeit": "03:00",
       "grad": 11,
-      "code": 3,
-      "regen": 67
+      "code": 51,
+      "regen": 82
      },
      {
       "zeit": "04:00",
       "grad": 11,
       "code": 51,
-      "regen": 51
+      "regen": 69
      },
      {
       "zeit": "05:00",
       "grad": 11,
       "code": 51,
-      "regen": 41
+      "regen": 51
      },
      {
       "zeit": "06:00",
       "grad": 11,
       "code": 51,
-      "regen": 34
+      "regen": 32
      },
      {
       "zeit": "07:00",
       "grad": 12,
       "code": 3,
-      "regen": 29
+      "regen": 18
      },
      {
       "zeit": "08:00",
       "grad": 12,
-      "code": 51,
-      "regen": 27
+      "code": 3,
+      "regen": 16
      },
      {
       "zeit": "09:00",
       "grad": 12,
-      "code": 3,
-      "regen": 28
+      "code": 51,
+      "regen": 21
      },
      {
       "zeit": "10:00",
       "grad": 12,
       "code": 3,
-      "regen": 27
+      "regen": 24
      },
      {
       "zeit": "11:00",
       "grad": 12,
       "code": 3,
       "regen": 22
+     },
+     {
+      "zeit": "12:00",
+      "grad": 13,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "13:00",
+      "grad": 13,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "14:00",
+      "grad": 13,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "15:00",
+      "grad": 13,
+      "code": 3,
+      "regen": 7
+     },
+     {
+      "zeit": "16:00",
+      "grad": 13,
+      "code": 3,
+      "regen": 6
+     },
+     {
+      "zeit": "17:00",
+      "grad": 13,
+      "code": 51,
+      "regen": 10
+     },
+     {
+      "zeit": "18:00",
+      "grad": 13,
+      "code": 51,
+      "regen": 18
      }
     ]
    },
@@ -1231,14 +1235,14 @@
     "teil": "Westen",
     "jetzt": {
      "grad": 10,
-     "code": 61,
+     "code": 3,
      "gefuehlt": 8,
-     "wind": 13,
-     "windAus": 241,
-     "feuchte": 87,
-     "druck": 1008,
-     "niederschlag": 0.1,
-     "tag": 1
+     "wind": 11,
+     "windAus": 226,
+     "feuchte": 88,
+     "druck": 1009,
+     "niederschlag": 0,
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-24",
@@ -1246,10 +1250,10 @@
      "max": 10,
      "min": 8,
      "regen": 100,
-     "menge": 3.4,
+     "menge": 3.1,
      "wind": 17,
-     "windAus": 229,
-     "uv": 0.4,
+     "windAus": 228,
+     "uv": 0.3,
      "auf": "08:22",
      "unter": "16:26"
     },
@@ -1258,11 +1262,11 @@
      "code": 61,
      "max": 12,
      "min": 8,
-     "regen": 90,
-     "menge": 0.2,
-     "wind": 12,
-     "windAus": 222,
-     "uv": 0.3,
+     "regen": 83,
+     "menge": 0.4,
+     "wind": 11,
+     "windAus": 225,
+     "uv": 0.5,
      "auf": "08:23",
      "unter": "16:27"
     },
@@ -1273,10 +1277,10 @@
       "max": 10,
       "min": 8,
       "regen": 100,
-      "menge": 3.4,
+      "menge": 3.1,
       "wind": 17,
-      "windAus": 229,
-      "uv": 0.4,
+      "windAus": 228,
+      "uv": 0.3,
       "auf": "08:22",
       "unter": "16:26"
      },
@@ -1285,50 +1289,50 @@
       "code": 61,
       "max": 12,
       "min": 8,
-      "regen": 90,
-      "menge": 0.2,
-      "wind": 12,
-      "windAus": 222,
-      "uv": 0.3,
+      "regen": 83,
+      "menge": 0.4,
+      "wind": 11,
+      "windAus": 225,
+      "uv": 0.5,
       "auf": "08:23",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-26",
-      "code": 45,
+      "code": 3,
       "max": 11,
       "min": 9,
       "regen": 0,
       "menge": 0,
-      "wind": 7,
-      "windAus": 208,
-      "uv": 1.2,
+      "wind": 8,
+      "windAus": 209,
+      "uv": 1.3,
       "auf": "08:23",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-27",
-      "code": 3,
+      "code": 61,
       "max": 9,
-      "min": 5,
-      "regen": 43,
-      "menge": 0.3,
-      "wind": 12,
-      "windAus": 229,
-      "uv": 1,
+      "min": 2,
+      "regen": 46,
+      "menge": 1,
+      "wind": 18,
+      "windAus": 236,
+      "uv": 1.2,
       "auf": "08:23",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-28",
-      "code": 61,
-      "max": 5,
+      "code": 3,
+      "max": 6,
       "min": 2,
-      "regen": 18,
+      "regen": 33,
       "menge": 0.3,
-      "wind": 12,
-      "windAus": 221,
-      "uv": 0.1,
+      "wind": 15,
+      "windAus": 220,
+      "uv": 0.2,
       "auf": "08:23",
       "unter": "16:29"
      },
@@ -1336,12 +1340,12 @@
       "datum": "2026-12-29",
       "code": 61,
       "max": 8,
-      "min": 4,
-      "regen": 16,
-      "menge": 0.3,
+      "min": 6,
+      "regen": 37,
+      "menge": 0.8,
       "wind": 14,
-      "windAus": 213,
-      "uv": 0.5,
+      "windAus": 215,
+      "uv": 0.7,
       "auf": "08:24",
       "unter": "16:30"
      },
@@ -1350,145 +1354,103 @@
       "code": 80,
       "max": 8,
       "min": 4,
-      "regen": 64,
+      "regen": 78,
       "menge": 3.9,
       "wind": 17,
       "windAus": 207,
-      "uv": 0.2,
+      "uv": 0.4,
       "auf": "08:24",
       "unter": "16:31"
      }
     ],
     "stunden": [
      {
-      "zeit": "12:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "13:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "14:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "15:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 78
-     },
-     {
-      "zeit": "16:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "17:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
+      "zeit": "19:00",
       "grad": 10,
       "code": 3,
       "regen": 3
      },
      {
-      "zeit": "19:00",
+      "zeit": "20:00",
       "grad": 10,
       "code": 3,
-      "regen": 23
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 50
+      "regen": 20
      },
      {
       "zeit": "21:00",
       "grad": 9,
       "code": 3,
-      "regen": 75
+      "regen": 45
      },
      {
       "zeit": "22:00",
       "grad": 9,
-      "code": 3,
-      "regen": 85
+      "code": 61,
+      "regen": 80
      },
      {
       "zeit": "23:00",
-      "grad": 8,
+      "grad": 9,
       "code": 61,
-      "regen": 88
+      "regen": 70
      },
      {
       "zeit": "00:00",
       "grad": 8,
       "code": 61,
-      "regen": 90
+      "regen": 83
      },
      {
       "zeit": "01:00",
       "grad": 8,
       "code": 61,
-      "regen": 75
+      "regen": 70
      },
      {
       "zeit": "02:00",
       "grad": 8,
-      "code": 61,
-      "regen": 58
+      "code": 3,
+      "regen": 28
      },
      {
       "zeit": "03:00",
       "grad": 9,
       "code": 3,
-      "regen": 23
+      "regen": 5
      },
      {
       "zeit": "04:00",
       "grad": 9,
       "code": 3,
-      "regen": 13
+      "regen": 0
      },
      {
       "zeit": "05:00",
       "grad": 9,
       "code": 3,
-      "regen": 5
+      "regen": 3
      },
      {
       "zeit": "06:00",
       "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "07:00",
       "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 10,
+      "grad": 9,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 10,
+      "grad": 9,
       "code": 3,
       "regen": 0
      },
@@ -1502,6 +1464,48 @@
       "zeit": "11:00",
       "grad": 11,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 11,
+      "code": 61,
       "regen": 0
      }
     ]
@@ -1512,26 +1516,26 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 10,
-     "code": 61,
-     "gefuehlt": 5,
-     "wind": 22,
-     "windAus": 251,
-     "feuchte": 68,
+     "grad": 9,
+     "code": 3,
+     "gefuehlt": 6,
+     "wind": 8,
+     "windAus": 205,
+     "feuchte": 79,
      "druck": 993,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-24",
      "code": 61,
      "max": 10,
      "min": 6,
-     "regen": 65,
+     "regen": 50,
      "menge": 0.1,
      "wind": 22,
-     "windAus": 236,
-     "uv": 0.5,
+     "windAus": 233,
+     "uv": 0.6,
      "auf": "08:14",
      "unter": "16:30"
     },
@@ -1540,10 +1544,10 @@
      "code": 61,
      "max": 11,
      "min": 8,
-     "regen": 100,
-     "menge": 5.2,
-     "wind": 12,
-     "windAus": 252,
+     "regen": 98,
+     "menge": 2.7,
+     "wind": 9,
+     "windAus": 242,
      "uv": 0.3,
      "auf": "08:15",
      "unter": "16:31"
@@ -1554,11 +1558,11 @@
       "code": 61,
       "max": 10,
       "min": 6,
-      "regen": 65,
+      "regen": 50,
       "menge": 0.1,
       "wind": 22,
-      "windAus": 236,
-      "uv": 0.5,
+      "windAus": 233,
+      "uv": 0.6,
       "auf": "08:14",
       "unter": "16:30"
      },
@@ -1567,36 +1571,36 @@
       "code": 61,
       "max": 11,
       "min": 8,
-      "regen": 100,
-      "menge": 5.2,
-      "wind": 12,
-      "windAus": 252,
+      "regen": 98,
+      "menge": 2.7,
+      "wind": 9,
+      "windAus": 242,
       "uv": 0.3,
       "auf": "08:15",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-26",
-      "code": 80,
-      "max": 12,
+      "code": 51,
+      "max": 13,
       "min": 9,
-      "regen": 25,
-      "menge": 0.2,
-      "wind": 5,
-      "windAus": 153,
-      "uv": 1.3,
+      "regen": 10,
+      "menge": 0,
+      "wind": 6,
+      "windAus": 165,
+      "uv": 1.4,
       "auf": "08:15",
       "unter": "16:32"
      },
      {
       "datum": "2026-12-27",
-      "code": 3,
+      "code": 61,
       "max": 9,
-      "min": 4,
-      "regen": 31,
-      "menge": 0.2,
-      "wind": 14,
-      "windAus": 258,
+      "min": 2,
+      "regen": 44,
+      "menge": 0.9,
+      "wind": 17,
+      "windAus": 265,
       "uv": 1.2,
       "auf": "08:15",
       "unter": "16:32"
@@ -1604,13 +1608,13 @@
      {
       "datum": "2026-12-28",
       "code": 3,
-      "max": 6,
-      "min": 4,
-      "regen": 8,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 223,
-      "uv": 1.4,
+      "max": 7,
+      "min": 2,
+      "regen": 15,
+      "menge": 0.3,
+      "wind": 13,
+      "windAus": 220,
+      "uv": 1.1,
       "auf": "08:16",
       "unter": "16:33"
      },
@@ -1618,12 +1622,12 @@
       "datum": "2026-12-29",
       "code": 3,
       "max": 9,
-      "min": 5,
-      "regen": 4,
+      "min": 6,
+      "regen": 15,
       "menge": 0,
       "wind": 14,
-      "windAus": 213,
-      "uv": 1.3,
+      "windAus": 215,
+      "uv": 1,
       "auf": "08:16",
       "unter": "16:34"
      },
@@ -1632,141 +1636,99 @@
       "code": 61,
       "max": 9,
       "min": 6,
-      "regen": 43,
+      "regen": 63,
       "menge": 1.5,
       "wind": 19,
       "windAus": 214,
-      "uv": 0.7,
+      "uv": 1,
       "auf": "08:16",
       "unter": "16:35"
      }
     ],
     "stunden": [
      {
-      "zeit": "12:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 38
-     },
-     {
-      "zeit": "13:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "14:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 50
-     },
-     {
-      "zeit": "15:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 33
-     },
-     {
-      "zeit": "16:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "17:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 3
-     },
-     {
-      "zeit": "18:00",
-      "grad": 10,
+      "zeit": "19:00",
+      "grad": 9,
       "code": 3,
       "regen": 0
      },
      {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 5
-     },
-     {
       "zeit": "20:00",
-      "grad": 9,
+      "grad": 8,
       "code": 3,
-      "regen": 10
+      "regen": 3
      },
      {
       "zeit": "21:00",
       "grad": 9,
       "code": 3,
-      "regen": 28
+      "regen": 8
      },
      {
       "zeit": "22:00",
       "grad": 9,
       "code": 3,
-      "regen": 45
+      "regen": 15
      },
      {
       "zeit": "23:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 65
+      "grad": 10,
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "00:00",
       "grad": 9,
       "code": 61,
-      "regen": 85
+      "regen": 80
      },
      {
       "zeit": "01:00",
       "grad": 8,
       "code": 61,
-      "regen": 100
+      "regen": 95
      },
      {
       "zeit": "02:00",
       "grad": 8,
       "code": 61,
-      "regen": 100
+      "regen": 98
      },
      {
       "zeit": "03:00",
       "grad": 8,
       "code": 61,
-      "regen": 100
+      "regen": 95
      },
      {
       "zeit": "04:00",
-      "grad": 8,
+      "grad": 9,
       "code": 61,
-      "regen": 88
+      "regen": 65
      },
      {
       "zeit": "05:00",
       "grad": 9,
       "code": 61,
-      "regen": 55
+      "regen": 50
      },
      {
       "zeit": "06:00",
       "grad": 9,
       "code": 61,
-      "regen": 43
+      "regen": 38
      },
      {
       "zeit": "07:00",
       "grad": 10,
-      "code": 61,
-      "regen": 18
+      "code": 3,
+      "regen": 13
      },
      {
       "zeit": "08:00",
       "grad": 10,
       "code": 3,
-      "regen": 5
+      "regen": 3
      },
      {
       "zeit": "09:00",
@@ -1778,13 +1740,55 @@
       "zeit": "10:00",
       "grad": 10,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "11:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
       "grad": 11,
       "code": 3,
-      "regen": 8
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "15:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 11,
+      "code": 61,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 11,
+      "code": 61,
+      "regen": 0
      }
     ]
    },
@@ -1794,15 +1798,15 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 7,
+     "grad": 6,
      "code": 61,
-     "gefuehlt": 2,
-     "wind": 22,
-     "windAus": 268,
-     "feuchte": 77,
-     "druck": 960,
+     "gefuehlt": 3,
+     "wind": 15,
+     "windAus": 265,
+     "feuchte": 89,
+     "druck": 961,
      "niederschlag": 0.1,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-24",
@@ -1810,10 +1814,10 @@
      "max": 8,
      "min": 4,
      "regen": 100,
-     "menge": 9.5,
-     "wind": 22,
-     "windAus": 262,
-     "uv": 0.4,
+     "menge": 9.6,
+     "wind": 23,
+     "windAus": 261,
+     "uv": 0.3,
      "auf": "08:02",
      "unter": "16:24"
     },
@@ -1823,8 +1827,8 @@
      "max": 8,
      "min": 6,
      "regen": 100,
-     "menge": 24.9,
-     "wind": 23,
+     "menge": 16.1,
+     "wind": 25,
      "windAus": 272,
      "uv": 0.1,
      "auf": "08:02",
@@ -1837,10 +1841,10 @@
       "max": 8,
       "min": 4,
       "regen": 100,
-      "menge": 9.5,
-      "wind": 22,
-      "windAus": 262,
-      "uv": 0.4,
+      "menge": 9.6,
+      "wind": 23,
+      "windAus": 261,
+      "uv": 0.3,
       "auf": "08:02",
       "unter": "16:24"
      },
@@ -1850,8 +1854,8 @@
       "max": 8,
       "min": 6,
       "regen": 100,
-      "menge": 24.9,
-      "wind": 23,
+      "menge": 16.1,
+      "wind": 25,
       "windAus": 272,
       "uv": 0.1,
       "auf": "08:02",
@@ -1860,26 +1864,26 @@
      {
       "datum": "2026-12-26",
       "code": 80,
-      "max": 9,
+      "max": 10,
       "min": 6,
-      "regen": 40,
-      "menge": 1.7,
+      "regen": 25,
+      "menge": 0.2,
       "wind": 11,
-      "windAus": 261,
-      "uv": 1,
+      "windAus": 240,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 8,
-      "min": 4,
-      "regen": 45,
+      "max": 7,
+      "min": 0,
+      "regen": 44,
       "menge": 0.1,
-      "wind": 12,
-      "windAus": 250,
-      "uv": 0.5,
+      "wind": 20,
+      "windAus": 267,
+      "uv": 0.9,
       "auf": "08:03",
       "unter": "16:26"
      },
@@ -1887,25 +1891,25 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 5,
-      "min": 2,
-      "regen": 16,
-      "menge": 0.2,
-      "wind": 8,
-      "windAus": 262,
-      "uv": 1.4,
+      "min": 0,
+      "regen": 33,
+      "menge": 0.3,
+      "wind": 14,
+      "windAus": 242,
+      "uv": 1.3,
       "auf": "08:03",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-29",
       "code": 3,
-      "max": 7,
-      "min": 2,
-      "regen": 11,
+      "max": 8,
+      "min": 3,
+      "regen": 23,
       "menge": 0,
-      "wind": 12,
-      "windAus": 228,
-      "uv": 1.3,
+      "wind": 14,
+      "windAus": 244,
+      "uv": 1.1,
       "auf": "08:03",
       "unter": "16:27"
      },
@@ -1914,58 +1918,16 @@
       "code": 61,
       "max": 7,
       "min": 1,
-      "regen": 33,
+      "regen": 61,
       "menge": 1.9,
       "wind": 15,
       "windAus": 203,
-      "uv": 1,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:28"
      }
     ],
     "stunden": [
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "16:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
      {
       "zeit": "19:00",
       "grad": 6,
@@ -1982,35 +1944,35 @@
       "zeit": "21:00",
       "grad": 7,
       "code": 61,
-      "regen": 90
+      "regen": 95
      },
      {
       "zeit": "22:00",
       "grad": 7,
       "code": 61,
-      "regen": 65
+      "regen": 55
      },
      {
       "zeit": "23:00",
       "grad": 8,
       "code": 61,
-      "regen": 60
+      "regen": 40
      },
      {
       "zeit": "00:00",
       "grad": 8,
-      "code": 3,
-      "regen": 73
+      "code": 61,
+      "regen": 53
      },
      {
       "zeit": "01:00",
       "grad": 7,
       "code": 61,
-      "regen": 93
+      "regen": 95
      },
      {
       "zeit": "02:00",
-      "grad": 7,
+      "grad": 6,
       "code": 61,
       "regen": 98
      },
@@ -2036,13 +1998,13 @@
       "zeit": "06:00",
       "grad": 6,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "07:00",
       "grad": 6,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "08:00",
@@ -2054,19 +2016,61 @@
       "zeit": "09:00",
       "grad": 6,
       "code": 61,
-      "regen": 98
+      "regen": 95
      },
      {
       "zeit": "10:00",
-      "grad": 6,
+      "grad": 7,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "11:00",
       "grad": 7,
       "code": 61,
-      "regen": 98
+      "regen": 100
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "13:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "15:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "16:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "17:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 68
      }
     ]
    }
@@ -2088,19 +2092,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 11,
-       "regen": 1.8
+       "regen": 1.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
-       "regen": 0.1
+       "grad": 11,
+       "regen": 1.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 11,
-       "regen": 1.6
+       "regen": 3
       }
      ]
     },
@@ -2110,14 +2114,14 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 8,
-       "regen": 1.4
+       "grad": 9,
+       "regen": 0.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 0.5
+       "regen": 0.7
       },
       {
        "name": "ECMWF",
@@ -2133,20 +2137,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 8.2
+       "grad": 11,
+       "regen": 10.5
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 2
+       "regen": 4.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 7
+       "regen": 8.7
       }
      ]
     },
@@ -2157,19 +2161,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 13,
-       "regen": 1.1
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 12,
-       "regen": 0.5
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 12,
-       "regen": 4.8
+       "regen": 5.1
       }
      ]
     },
@@ -2180,19 +2184,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 12,
-       "regen": 0.2
+       "regen": 0.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 10,
-       "regen": 1.4
+       "regen": 1.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 12,
-       "regen": 1.5
+       "grad": 13,
+       "regen": 0.8
       }
      ]
     },
@@ -2203,19 +2207,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 11,
-       "regen": 5.2
+       "regen": 2.7
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 5.4
+       "grad": 10,
+       "regen": 6.9
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 11,
-       "regen": 3.2
+       "regen": 3.3
       }
      ]
     },
@@ -2226,37 +2230,37 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 24.9
+       "regen": 16.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 21.7
+       "regen": 16.3
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 7,
-       "regen": 14.9
+       "regen": 15.6
       }
      ]
     }
    ],
-   "spanneGrad": 2,
+   "spanneGrad": 3,
    "uneinigRegen": {
-    "ort": "Hamburg",
+    "ort": "Köln",
     "nass": [
-     "ICON",
      "ECMWF"
     ],
     "trocken": [
+     "ICON",
      "GFS"
     ]
    },
    "saetze": [
-    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 10 und 12 Grad.",
-    "Und in Hamburg erwartet ICON und ECMWF Regen, GFS dagegen nicht."
+    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 10 und 13 Grad.",
+    "Und in Köln erwartet ECMWF Regen, ICON und GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2264,21 +2268,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 8 und 12 Grad. Die Vorhersage für morgen, ",
-   "d": "720caf1aaa.mp3",
-   "l": 19.54,
-   "s": [
-    0.25,
-    3.59,
-    10.62,
-    13.98,
-    16.88
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2479,7 +2469,7 @@
     "s": [
      0.25,
      3.36,
-     7.0
+     7
     ],
     "g": "m",
     "w": "Thorsten"
@@ -2518,6 +2508,1769 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "gerichtsurteil-meta-ki-brillen-niederlande",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-24T18:17:46.000Z",
+   "titel": "Gericht in Amsterdam untersagt den Verkauf von Meta-Kamerabrillen in den Niederlanden",
+   "vorspann": "Ein Gericht in den Niederlanden hat dem Technologiekonzern Meta den Verkauf von Smart Glasses mit Kameras untersagt. Die Entscheidung wurde mit dem Schutz der Privatsphäre von Personen begründet.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf von Smart Glasses mit Kameras in den Niederlanden verboten.",
+    "Als Grund nannten die Richter eine erhebliche Gefährdung der Privatsphäre und unbemerkte Aufnahmen durch das unauffällige Design der Brillen.",
+    "Zudem darf Meta keine Aufnahmen von niederländischen Bürgern mehr verarbeiten oder für das Training von KI-Modellen nutzen.",
+    "Bei Missachtung der Vorgaben drohen ab dem 18. Januar 2027 tägliche Zwangsgelder von bis zu zehn Millionen Euro insgesamt.",
+    "Meta wies die Vorwürfe zurück und kündigte an, gegen die Entscheidung in Berufung zu gehen."
+   ],
+   "einig": [
+    [
+     "Ein Gericht in Amsterdam hat den Verkauf von Meta-Kamerabrillen in den Niederlanden verboten.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Spiegel",
+      "BBC"
+     ]
+    ],
+    [
+     "Meta darf keine Aufnahmen von Menschen in den Niederlanden mehr verarbeiten oder für KI-Trainings nutzen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "BBC"
+     ]
+    ],
+    [
+     "Bei Verstößen drohen ab dem 18. Januar 2027 Zwangsgelder von 100.000 Euro täglich bis zu einer Obergrenze von 10 Millionen Euro.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "BBC"
+     ]
+    ],
+    [
+     "Die Klage wurde von Verbraucher- und Bürgerrechtsorganisationen eingereicht.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "BBC"
+     ]
+    ],
+    [
+     "Meta kündigte an, gegen das Urteil in Berufung zu gehen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel",
+      "BBC"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob das Urteil als direkter Präzedenzfall für andere europäische Länder wirkt, ist laut den Berichten noch offen."
+   ],
+   "positionen": [
+    [
+     "Bezirksgericht Amsterdam (Richter)",
+     "Die Brillen greifen durch unauffälliges Design und unbemerkte Aufnahmen massiv in die Privatsphäre ein und verstoßen gegen Datenschutzvorgaben.",
+     "Tagesschau/ARD,Spiegel,BBC"
+    ],
+    [
+     "Meta (Unternehmensvertreter)",
+     "Die Produkte erfüllen alle geltenden Vorschriften und die Datenschutz-Vorkehrungen gehen über die von Smartphones hinaus; Nutzer seien selbst für Missbrauch verantwortlich.",
+     "Tagesschau/ARD,Spiegel,BBC"
+    ],
+    [
+     "Verbraucherschutz- und Bürgerrechtsorganisationen",
+     "Die Kamerabrillen stellen eine erhebliche Bedrohung für die Gesellschaft und die Privatsphäre aller Menschen dar.",
+     "Tagesschau/ARD,Spiegel,BBC"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von Konkurrenten wie Google oder Apple, die ebenfalls Smart Glasses herstellen oder planen, zu diesem spezifischen Gerichtsurteil.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 15:16",
+     "fokus": "Begründung des Gerichts zur Privatsphäre",
+     "text": "Die Tagesschau konzentriert sich stark auf die Argumente der Richter zur menschlichen Unbefangenheit.",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 318,
+      "satzlaenge": 16,
+      "langeWoerter": 36
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 19:17",
+     "fokus": "–",
+     "text": "Ein Gericht in Amsterdam hat den Verkauf der Kamerabrille des US-Konzerns Meta verboten.",
+     "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "24.12.26, 13:10",
+     "fokus": "Rechtliche Details und Signalwirkung",
+     "text": "Der Spiegel hebt die Signalcharakteristik des Urteils und die Details der einstweiligen Verfügung hervor.",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 12,
+      "minuten": 1,
+      "woerter": 270,
+      "satzlaenge": 18,
+      "langeWoerter": 40
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "24.12.26, 15:33",
+     "fokus": "–",
+     "text": "Die Verarbeitung heimlicher Aufnahmen für das KI-Training wurde ebenfalls verboten.",
+     "url": "https://www.faz.net/video/gericht-untersagt-meta-weiteren-verkauf-von-ki-brillen-201804493.html",
+     "video": true,
+     "lesbar": null,
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "24.12.26, 17:40",
+     "fokus": "Internationale Einordnung und Reaktionen",
+     "text": "Die BBC ergänzt Reaktionen von Branchenkennern und Details über Tests anderer Datenschutzbehörden in den Niederlanden.",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 3,
+      "woerter": 590,
+      "satzlaenge": 27,
+      "langeWoerter": 26
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detailreichtum",
+     "Während Deutschlandfunk nur in einem kurzen Nachrichtensatz über das Urteil berichtet, liefern Tagesschau, Spiegel und BBC sehr ausführliche Hintergrundinformationen zu den Klägern und Argumenten."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Ein Bezirksgericht in Amsterdam und der US-Konzern Meta",
+    "was": "Gerichtliches Verkaufsverbot für KI-Kamerabrillen",
+    "wann": "2024-12-24",
+    "wo": "Amsterdam, Niederlande",
+    "wie": "Mittels einer einstweiligen Verfügung mit Zwangsgeldandrohung bei Zuwiderhandlung",
+    "warum": "Zum Schutz der Privatsphäre, laut Gericht und Verbraucherschützern",
+    "quellenlage": "Tagesschau/ARD, Deutschlandfunk, Spiegel, FAZ, BBC"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf von sogenannten Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen stellen laut dem Gericht eine Gefahr für die Privatsphäre von Menschen dar. Der Schritt diene dem Schutz der Bürger, teilte das Gericht in Amsterdam mit. Das Verbot gilt nach Angaben des Spiegels mit sofortiger Wirkung als einstweilige Verfügung.",
+      "Zusätzlich darf Meta keine Aufnahmen von in den Niederlanden ansässigen Personen mehr verarbeiten, die mit solchen Brillen erstellt wurden. Auch die Verwendung dieser Aufnahmen zum Trainieren von Künstlicher Intelligenz beziehungsweise KI-Modellen wurde dem Konzern untersagt. Dies geht aus den übereinstimmenden Berichten der Tagesschau/ARD und des Spiegels hervor.",
+      "Sollte sich Meta nicht an diese Verbote halten, muss das Unternehmen laut dem Amsterdamer Gericht ab dem 18. Januar 2027 ein Zwangsgeld zahlen. Die Summe beläuft sich auf 100.000 Euro pro Tag und ist auf eine Obergrenze von insgesamt zehn Millionen Euro begrenzt. Meta hat laut der Tagesschau/ARD und der BBC bereits angekündigt, Berufung gegen das Verkaufsverbot einzulegen."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten des Verfahrens",
+     "absaetze": [
+      "Geklagt hatten zwei Stiftungen beziehungsweise Bürgerrechtsgruppen und eine Verbraucherschutzorganisation in zwei Verfahren gegen Meta und den Brillenanbieter Luxottica. Laut dem Spiegel und der BBC wurde die Klage von dem niederländischen Verbraucherverband Consumentenbond sowie den Bürgerrechtsgruppen Offlimits und The Firewall eingereicht. Die Richter urteilten, dass Meta mit dem Verkauf der Kamerabrille rechtswidrig handele.",
+      "Das Gericht begründete seine Entscheidung mit dem unauffälligen Design der Brillen, durch das die Hemmschwelle für unbemerkte Aufnahmen sinke. Zudem sei das Signallicht, das eine laufende Aufnahme anzeigen soll, nicht zuverlässig genug. Laut der Tagesschau/ARD wird in Medienberichten über Hunderte von Frauen berichtet, die heimlich mit Kamerabrillen gefilmt worden seien.",
+      "Das Tragen von Meta-Brillen führe im Alltag dazu, dass Menschen fortan damit rechnen müssten, dass jede normal aussehende Brille möglicherweise eine Meta-Brille sei, so die Richter laut Tagesschau/ARD. Die Unbefangenheit, die beim Schutz der Privatsphäre im Mittelpunkt stehe, werde dadurch in ihrem Kern getroffen. Das Urteil ist auf die Niederlande beschränkt, gilt jedoch laut dem Spiegel als eine der weltweit weitreichendsten Einschränkungen für Datenbrillen mit Kameras."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund und Argumente",
+     "absaetze": [
+      "Meta hatte im Verfahren argumentiert, dass die Nutzer selbst für einen potenziellen Missbrauch der Brillen verantwortlich seien. Diese Argumentation wies das Bezirksgericht Amsterdam jedoch zurück. Zwar seien die einzelnen Nutzer für rechtswidriges Verhalten haftbar, Meta trage jedoch die Verantwortung dafür, dass der Konzern die Brillen ohne ausreichend wirksame Vorkehrungen zum Schutz der Privatsphäre anderer Menschen anbiete.",
+      "Meta erklärte laut der BBC in einer Stellungnahme, dass die Brillen mit Privatsphären-Vorkehrungen gebaut worden seien, die weit über das hinausgehen, was jedes Smartphone biete. Zudem erfülle das Unternehmen anwendbare Vorschriften, einschließlich der Datenschutz-Grundverordnung, kurz DSGVO. Meta-Sprecher teilten laut dem Spiegel mit, dass man europäische Vorschriften erfülle und die Vorkehrungen höher seien als bei Smartphones.",
+      "Die BBC berichtet ergänzend, dass im November eine niederländische Datenschutzbehörde Menschen bereits geraten hatte, keine Smart Glasses zu kaufen. Die Behörde hatte damals sechs auf dem Markt befindliche Brillen getestet und dabei unter anderem festgestellt, dass die Geräte Anleitungen zum Daten von Kindern gaben, Medikamentenhinweise falsch lasen oder fälschlicherweise behaupteten, einen Krankenwagen gerufen zu haben. Die Behörde nannte Meta damals allerdings nicht namentlich und forderte kein Verbot."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Smart Glasses oder auch KI-Brillen sind tragbare elektronische Brillen, die mit Computertechnik, Kameras, Mikrofonen und oft auch mit Systemen der Künstlichen Intelligenz ausgerüstet sind.",
+      "Die Datenschutz-Grundverordnung, oft als DSGVO abgekürzt, ist eine Verordnung der Europäischen Union zur Vereinheitlichung des Datenschutzes.",
+      "Eine einstweilige Verfügung ist eine gerichtliche Eilentscheidung in einem Zivilverfahren zur vorläufigen Sicherung von Rechten."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Mirjam de Witte, Sprecherin des niederländischen Verbraucherverbands Consumentenbond, bezeichnete das Urteil gegenüber Reuters laut der BBC als fantastische Nachrichten für die Niederlande.",
+      "Tom Ffiske, Herausgeber des Newsletters The Immersive Wire, sagte laut der BBC, dass das Urteil ein Aufbäumen der öffentlichen Stimmung gegen Smart Glasses aus Sicht des Datenschutzes darstelle.",
+      "Meta kündigte an, rechtliche Schritte gegen das Urteil einzulegen, da dieses auf einer inkorrekten Einschätzung beruhe."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Meta hat angekündigt, Berufung gegen die einstweilige Entscheidung des Amsterdamer Gerichts einzulegen.",
+      "Sollte sich das Unternehmen bis zum 18. Januar 2027 nicht an die gerichtlichen Verbote halten, drohen Zwangsgelder von 100.000 Euro pro Tag bis zu zehn Millionen Euro.",
+      "Ob das Urteil als Präzedenzfall für andere europäische Länder dienen wird, ist laut den Berichten noch offen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2026-11",
+     "Die niederländische Datenschutzbehörde riet vom Kauf von Smart Glasses ab."
+    ],
+    [
+     "2026-12-24",
+     "Das Bezirksgericht Amsterdam untersagte Meta den Verkauf von KI-Brillen per einstweiliger Verfügung."
+    ],
+    [
+     "2027-01-18",
+     "Ab diesem Tag drohen Meta Zwangsgelder bei Nichteinhaltung des Verbots."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Mark Zuckerberg",
+     "bildunterschrift": "Meta-Chef Mark Zuckerberg, dessen Unternehmen von dem Gerichtsurteil betroffen ist."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Amsterdam District Court",
+     "bildunterschrift": "Das Bezirksgericht in Amsterdam, an dem das Verfahren verhandelt wurde."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Meta Platforms",
+     "bildunterschrift": "Das Firmenlogo des Technologiekonzerns Meta."
+    }
+   ],
+   "ort": {
+    "name": "Amsterdam, Niederlande"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Fremde Agenturmeldungen (Pakistan, Musikverein) aus der FAZ-Quelle wurden ignoriert, da sie nicht zum Thema gehören."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Smart Glasses",
+      "Elektronische Brillen mit eingebauten Kameras, Mikrofonen und Computertechnik, die oft auch Künstliche Intelligenz nutzen."
+     ],
+     [
+      "Einstweilige Verfügung",
+      "Eine gerichtliche Eilentscheidung, die schnell vorläufige Regeln festlegt, bevor ein Prozess vollständig geklärt ist."
+     ],
+     [
+      "Datenschutz-Grundverordnung",
+      "Einheitliche Regeln der Europäischen Union zum Schutz von personenbezogenen Daten."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente führen das Gericht und der Konzern Meta im Streit um die Kamerabrillen an?",
+     "Welche Folgen könnte ein solches Verkaufsverbot für die Entwicklung neuer Technik haben?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welches Gericht hat den Verkauf der Meta-Brillen in den Niederlanden verboten?",
+      "optionen": [
+       "Ein Gericht in Amsterdam",
+       "Ein Gericht in Berlin",
+       "Ein Gericht in Brüssel"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut übereinstimmenden Berichten von Tagesschau, Spiegel und BBC hat das Bezirksgericht in Amsterdam das Verbot erlassen."
+     },
+     {
+      "frage": "Was darf Meta laut dem Gericht nicht mehr mit den Aufnahmen tun?",
+      "optionen": [
+       "Die Aufnahmen löschen",
+       "Die Aufnahmen für das Training von KI-Modellen nutzen",
+       "Die Aufnahmen an Fernsehsender verkaufen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Gericht untersagte Meta laut Tagesschau, Spiegel und BBC, die Aufnahmen für das Training von KI zu nutzen."
+     },
+     {
+      "frage": "Wie hoch ist die Obergrenze für das drohende Zwangsgeld bei Missachtung des Verbots?",
+      "optionen": [
+       "1 Million Euro",
+       "10 Millionen Euro",
+       "100 Millionen Euro"
+      ],
+      "richtig": 1,
+      "erklaerung": "Ab dem 18. Januar 2027 droht ein Zwangsgeld mit einer Obergrenze von 10 Millionen Euro, wie mehrere Quellen übereinstimmend berichten."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Ein Gericht in Amsterdam hat dem Konzern Meta verboten, bestimmte Kamerabrillen in den Niederlanden zu verkaufen.",
+    "absaetze": [
+     "Die Brillen haben eine Kamera und ein Mikrofon eingebaut.",
+     "Nach Ansicht des Gerichts gefährden sie die Privatsphäre der Menschen, weil man damit unbemerkt filmen kann.",
+     "Zudem darf Meta gesammelte Bilder nicht mehr für Künstliche Intelligenz nutzen.",
+     "Meta hält die Vorwürfe für falsch und will gegen das Urteil vorgehen.",
+     "Bei Verstößen drohen dem Unternehmen ab dem achtzehnten Januar zweitausendsiebenundzwanzig hohe Geldstrafen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Ein Gericht in Amsterdam hat den Verkauf von Meta-Kamerabrillen in den Niederlanden verboten.",
+     "Das Gericht begründete die Entscheidung mit Gefahren für die Privatsphäre.",
+     "Meta hat angekündigt, gegen das Urteil in Berufung zu gehen."
+    ],
+    "lang": [
+     "Ein Gericht in den Niederlanden hat dem Technologiekonzern Meta den Verkauf von Kamerabrillen untersagt.",
+     "Das Bezirksgericht in Amsterdam entschied am vierundzwanzigsten Dezember, dass die Brillen die Privatsphäre gefährden.",
+     "Nach Angaben des Gerichts ermöglichen die Brillen unbemerkte Aufnahmen im Alltag.",
+     "Zudem untersagte das Gericht dem Unternehmen, Aufnahmen von Menschen in den Niederlanden für künstliche Intelligenz zu nutzen.",
+     "Bei Verstößen drohen Meta nach Angaben von Medienberichten ab dem achtzehnten Januar zweitausendsiebenundzwanzig tägliche Zwangsgelder.",
+     "Die Obergrenze liegt bei zehn Millionen Euro.",
+     "Nach Angaben von Meta erfüllen die Produkte europäische Vorschriften und bieten Schutz.",
+     "Das Unternehmen kündigte an, juristische Schritte gegen die Entscheidung einzulegen.",
+     "Die Klage wurde von Verbraucher- und Bürgerrechtsorganisationen eingereicht.",
+     "Ob das Urteil als Präzedenzfall für andere europäische Länder dient, ist noch unklar."
+    ],
+    "einfach": [
+     "Ein Gericht in den Niederlanden hat den Verkauf von Meta-Kamerabrillen verboten.",
+     "Diese Brillen haben eine versteckte Kamera.",
+     "Das Gericht sagt, dass diese Brillen die Privatsphäre der Menschen stören.",
+     "Man kann andere Personen damit heimlich filmen.",
+     "Meta darf die Aufnahmen auch nicht für Computerprogramme nutzen.",
+     "Das Unternehmen will sich dagegen wehren."
+    ]
+   },
+   "kurz": [
+    "Ein Gericht in Amsterdam hat den Verkauf von Meta-Kamerabrillen in den Niederlanden verboten.",
+    "Grund für das Verbot sind Bedenken hinsichtlich des Datenschutzes und der Privatsphäre.",
+    "Meta darf zudem keine Aufnahmen von Menschen vor Ort für das Training von KI nutzen.",
+    "Bei Verstößen drohen ab Januar 2027 tägliche Zwangsgelder von bis zu zehn Millionen Euro."
+   ],
+   "fakten": [
+    [
+     "Zwangsgeld pro Tag",
+     "100.000 Euro"
+    ],
+    [
+     "Zwangsgeld Obergrenze",
+     "10 Millionen Euro"
+    ],
+    [
+     "Stichtag für Zwangsgelder",
+     "18. Januar 2027"
+    ]
+   ],
+   "dossier": {
+    "slug": "meta-kamerabrillen-gerichtsurteil",
+    "titel": "Gerichtsurteil zu Meta-Kamerabrillen in den Niederlanden"
+   },
+   "bildInfo": {
+    "titel": "Mark Zuckerberg F8 2018 Keynote (cropped).jpg",
+    "beschreibung": "Mark Zuckerberg F8 2018 Keynote",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg/1280px-Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2018_Keynote_(cropped).jpg",
+    "urheber": "Anthony Quintano from Honolulu, HI, United States",
+    "lizenz": "CC BY 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artikel": "Mark Zuckerberg",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Mark Zuckerberg",
+    "bildunterschrift": "Mark Zuckerberg leitet den Technologiekonzern Meta, dessen Kamerabrillen Gegenstand des Gerichtsurteils sind.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Mark Zuckerberg F8 2018 Keynote (cropped).jpg",
+     "beschreibung": "Mark Zuckerberg F8 2018 Keynote",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg/1280px-Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mark_Zuckerberg_F8_2018_Keynote_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2018_Keynote_(cropped).jpg",
+     "urheber": "Anthony Quintano from Honolulu, HI, United States",
+     "lizenz": "CC BY 2.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+     "artikel": "Mark Zuckerberg",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Mark Zuckerberg",
+     "bildunterschrift": "Mark Zuckerberg leitet den Technologiekonzern Meta, dessen Kamerabrillen Gegenstand des Gerichtsurteils sind.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Aerial view of Facebook campus in Menlo Park, September 2019.JPG",
+     "beschreibung": "Aerial view of the Facebook campus in Menlo Park in September 2019",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG/1280px-Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Facebook_campus_in_Menlo_Park,_September_2019.JPG",
+     "urheber": "Pi.1415926535",
+     "lizenz": "CC BY-SA 3.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "artikel": "Meta Platforms",
+     "sprache": "de",
+     "art": "institution",
+     "suchbegriff": "Meta Platforms",
+     "bildunterschrift": "Luftaufnahme des Unternehmenssitzes von Meta Platforms im kalifornischen Menlo Park.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Amsterdam, Niederlande",
+    "lat": 52.373,
+    "lon": 4.892
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "selbstmordanschlag-pakistan-trauerfeier",
+   "rubrik": "Welt",
+   "zeit": "2026-12-24T18:17:46.000Z",
+   "titel": "Selbstmordanschlag während einer Trauerfeier im Nordwesten Pakistans",
+   "vorspann": "Bei einem Sprengstoffanschlag auf eine Trauergesellschaft im Nordwesten Pakistans sind laut übereinstimmenden Medienberichten mehrere Menschen getötet und verletzt worden. Bislang hat sich keine Gruppe zu der Tat bekannt, während die Regierung des Landes die pakistanischen Taliban verantwortlich macht.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Im Nordwesten Pakistans hat ein Selbstmordattentat während einer Trauerfeier zahlreiche Menschenleben gefordert.",
+    "Die Angaben zu den Opfern variieren zwischen mindestens 19 und 27 Toten sowie Dutzenden Verletzten.",
+    "Bislang hat sich niemand zu der Tat bekannt, während die Regierung die pakistanischen Taliban verantwortlich macht.",
+    "Die pakistanischen Taliban wiesen jede Beteiligung an dem Sprengstoffanschlag zurück."
+   ],
+   "einig": [
+    [
+     "Ein Attentäter zündete während einer Trauerfeier im Nordwesten Pakistans eine Sprengstoffweste.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Bislang hat sich keine Gruppe zu dem Anschlag bekannt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Die pakistanischen Taliban wiesen eine Beteiligung an der Tat zurück.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Präsident Asif Ali Zardari verurteilte den Anschlag als feige und unmenschlich.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Zahl der Todesopfer und Verletzten (unterschiedliche Angaben von Polizei, Rettungsdiensten und Agenturen zwischen 19 und 27 Toten).",
+    "Die Verantwortlichkeit für den Anschlag (Regierung macht pakistanische Taliban verantwortlich, diese bestreiten die Tat, kein Bekennerschreiben)."
+   ],
+   "positionen": [
+    [
+     "Regierung Pakistans",
+     "Macht laut Tagesschau und ZDFheute die pakistanischen Taliban für den Selbstmordanschlag verantwortlich.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Pakistanische Taliban",
+     "Bestreiten laut Tagesschau und ZDFheute jede Beteiligung an dem Anschlag.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Asif Ali Zardari (Präsident Pakistan)",
+     "Verurteilt laut Tagesschau, ZDFheute und BBC den Anschlag auf die Trauerfeier als extrem feige und unmenschlich.",
+     "Tagesschau/ARD,ZDFheute,BBC"
+    ],
+    [
+     "Shehbaz Sharif (Premierminister Pakistan)",
+     "Betont laut Tagesschau und BBC, die Verantwortlichen seien Feinde der Menschlichkeit, und ordnet laut ZDFheute und BBC Untersuchungen sowie medizinische Versorgung an.",
+     "Tagesschau/ARD,ZDFheute,BBC"
+    ]
+   ],
+   "fehlend": "Stimmen der afghanischen Regierung oder offizieller afghanischer Taliban-Vertreter direkt zu dem konkreten Anschlag.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 12:51",
+     "fokus": "Opferzahlen und politische Reaktionen",
+     "text": "Die Tagesschau berichtet detailliert über die abweichenden Opferzahlen verschiedener Agenturen und zitiert die Reaktionen der Staatsspitze sowie den Streit mit den Taliban.",
+     "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 308,
+      "satzlaenge": 14,
+      "langeWoerter": 42
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 14:59",
+     "fokus": "Hintergrund und Regionalpolitik",
+     "text": "ZDFheute beleuchtet zusätzlich den Besuch des Bundesaußenministers, die politische Unterstellung der Provinz im Oktober und die Einbindung lokaler Ableger des IS.",
+     "url": "https://www.zdfheute.de/politik/ausland/pakistan-anschlag-tote-verletzte-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 13,
+      "minuten": 2,
+      "woerter": 340,
+      "satzlaenge": 14,
+      "langeWoerter": 45
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 19:17",
+     "fokus": "-",
+     "text": "Bei einem mutmaßlichen Selbstmordattentat im Nordwesten Pakistans sind mindestens 27 Menschen getötet worden.",
+     "url": "https://www.deutschlandfunk.de/mindestens-27-tote-nach-mutmasslichem-selbstmordattentat-in-pakistan-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "24.12.26, 13:50",
+     "fokus": "-",
+     "text": "Bei einem mutmaßlichen Selbstmordanschlag in Pakistan sind mindestens 13 Menschen getötet worden.",
+     "url": "https://www.faz.net/video/mehrere-tote-nach-angriffen-der-taliban-201804388.html",
+     "video": true,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 13,
+      "minuten": 1,
+      "woerter": 66,
+      "satzlaenge": 17,
+      "langeWoerter": 41
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "24.12.26, 16:31",
+     "fokus": "Augenzeugenberichte und Rettungsarbeiten",
+     "text": "Die BBC liefert detaillierte Beschreibungen von Augenzeugen vor Ort sowie Informationen über den Bombenentschärfungseinsatz und die Reaktionen des Provinzgouverneurs.",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 345,
+      "satzlaenge": 23,
+      "langeWoerter": 33
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Opferzahlen",
+     "Tagesschau und ZDFheute nennen mindestens 27 Tote (laut AP/AFP), während Reuters und BBC von mindestens 19 Toten ausgehen."
+    ],
+    [
+     "Zusätzliche Themen",
+     "ZDFheute erwähnt den Besuch des Bundesaußenministers und die Verwaltungsgeschichte der Provinz Khyber Pakhtunkhwa."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Ein Attentäter",
+    "was": "Ein Selbstmordanschlag mit mehreren Toten und Verletzten",
+    "wann": "24.12.2026",
+    "wo": "Dorf Qambar Khel, Provinz Khyber Pakhtunkhwa, Pakistan",
+    "wie": "Durch die Zündung einer Sprengstoffweste während einer Trauerfeier",
+    "warum": "noch unklar",
+    "quellenlage": "Polizei, Rettungsdienste, Behörden und Augenzeugen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Der Anschlag ereignete sich laut Tagesschau im Dorf Qambar Khel in der Provinz Khyber Pakhtunkhwa. Laut übereinstimmenden Berichten der Nachrichtenagenturen AFP und AP gab es laut Tagesschau mindestens 27 Todesopfer. Die Nachrichtenagentur Reuters sprach laut Tagesschau unter Berufung auf Polizeiangaben von mindestens 19 Getöteten, während die BBC ebenfalls von mindestens 19 Toten und mehr als 50 Verletzten berichtete.",
+      "Zu der genauen Zahl der Opfer und der Verletzten gibt es in den Berichten unterschiedliche Angaben. AFP nannte laut Tagesschau mindestens 37 verletzte Personen, AP berichtete von mindestens 20 verletzten Personen. Da sich mehrere der verletzten Personen in kritischem Zustand befinden, könnte die Zahl der Toten laut den Angaben noch steigen. Rettungsdienste und Sicherheitskräfte waren am Ort des Geschehens im Einsatz, um die Verletzten zu versorgen.",
+      "Die Trauerfeier im Gebiet Bara der Provinz Khyber Pakhtunkhwa wurde laut Angaben der BBC für zwei Personen abgehalten, die am vorherigen Tag erschossen worden waren. Ein Augenzeuge schilderte gegenüber AFP laut BBC, dass es direkt nach dem Ende des Trauergebets zu einer plötzlichen Explosion mit verheerenden Folgen kam. Die Teilnehmer befanden sich demnach in großer Trauer, als sie nach Verletzten und Angehörigen suchenden Angaben zufolge am Tatort waren."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Nach Berichten der Nachrichtenagentur AP handelte es sich laut Tagesschau um einen der folgenschwersten Anschläge in Pakistan seit Jahren. Nach der Explosion starteten die Rettungsdienste sofort einen Sucheinsatz am Tatort. Ein Bombenentschärfungsteam arbeitete laut BBC daran, die genaue Art des verwendeten Sprengstoffs zu bestimmen. Laut lokalen Medienberichten wurde an den regionalen Gesundheitseinrichtungen ein Notstand ausgerufen.",
+      "Polizeikräfte untersuchten die Habseligkeiten der Opfer direkt am Ort des Selbstmordanschlags, wie auf Bildern und in Berichten von ZDFheute zu sehen und zu lesen war. Ein regionaler Berater wurde in lokalen Medien laut BBC mit der Aussage zitiert, dass die medizinischen Einrichtungen auf die Versorgung der Verletzten vorbereitet wurden. Der Gouverneur der Provinz Khyber Pakhtunkhwa, Faisal Karim Kundi, erklärte laut BBC, dass der Anschlag den Entschluss der Menschen in der Provinz nicht erschüttern werde.",
+      "Die Provinz Khyber Pakhtunkhwa im Nordwesten des Landes liegt nahe der Grenze zu Afghanistan. Die Region kämpft seit Jahren mit massiv zunehmenden Terrorakten, insbesondere durch radikal-islamische Milizen. Die Provinz war im Oktober laut ZDFheute unter die politische Hoheit der Zentralregierung in Islamabad gestellt worden, da sich die lokale Provinzregierung nach offizieller Begründung nicht ausreichend der Terrorbekämpfung gewidmet habe."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die Grenzregion zwischen Pakistan und Afghanistan gilt laut den Berichten seit Langem als Rückzugsgebiet für radikal-islamische Milizen. Pakistan wirft den in Afghanistan herrschenden Taliban vor, Islamisten und Separatisten Unterschlupf zu gewähren. Nach Angaben aus Islamabad verüben und planen diese Gruppen von afghanischem Territorium aus Anschläge in Pakistan. Die afghanischen Taliban weisen diese Anschuldigungen laut Tagesschau und BBC zurück und erklären, dass die militanten Aktivitäten ein internes Problem Pakistans seien.",
+      "Wegen der anhaltenden Anschläge haben sich die Spannungen zwischen den beiden Nachbarländern in den vergangenen Jahren verschärft. Seit Anfang des vergangenen Jahres ist es laut Tagesschau immer wieder zu Gefechten an der Grenze und gegenseitigen Luftangriffen gekommen. Erst am Mittwoch hatte Pakistan laut ZDFheute Ziele im Nachbarland bombardiert. Afghanistan reklamierte in der Nacht eine Militäraktion für sich, was Pakistan laut ZDFheute dementierte.",
+      "ZDFheute berichtete zudem, dass Bundesaußenminister Wadephul am Tag des Anschlags zu Gast in Pakistan war, um über die Situation der dort lebenden afghanischen Flüchtlinge zu sprechen. Der Anschlag folgt unmittelbar auf die neuerliche Eskalation im Konflikt zwischen den beiden Staaten."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Sprengstoffweste ist ein von Attentätern getragenes Kleidungsstück, das mit Sprengstoff gefüllt ist, um bei der Detonation eine hohe Zahl an Opfern zu verursachen. Selbstmordanschläge zeichnen sich dadurch aus, dass der Täter den Sprengstoff selbst auslöst und dabei stirbt.",
+      "Die Zentralregierung in Islamabad ist die nationale Regierung Pakistans. Sie steuert die Politik und Sicherheitsmaßnahmen des Gesamtstaates, während Provinzen wie Khyber Pakhtunkhwa eigene Verwaltungen besitzen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Bislang hat sich keine Gruppe offiziell zu der Tat bekannt. Die Regierung des Landes machte die pakistanischen Taliban für den Anschlag verantwortlich, wie die Tagesschau/ARD und ZDFheute berichteten. Die pakistanischen Taliban wiesen eine Beteiligung an dem Anschlag jedoch zurück. Örtliche Polizeikräfte bezeichneten die Täter laut BBC als Fitna al Khawarij, einen Begriff, den die pakistanischen Behörden für die pakistanischen Taliban verwenden.",
+      "Pakistans Präsident Asif Ali Zardari verurteilte den Anschlag. Er erklärte in einer Stellungnahme laut Tagesschau/ARD und BBC, dass der Angriff auf Teilnehmende einer Trauerfeier ein Akt extremer Feigheit und Unmenschlichkeit sei. Premierminister Shehbaz Sharif betonte laut Tagesschau/ARD, dass die Verantwortlichen keine Nachsicht verdienen. Laut ZDFheute und BBC ordnete der Premierminister zudem eine Untersuchung des Vorfalls an und wies die Behörden an, die medizinische Behandlung für die Verletzten sicherzustellen."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Sicherheitskräfte und die Polizei führen am Tatort in der Provinz Khyber Pakhtunkhwa weitere Ermittlungen und Spurensicherungen durch. Ein Bombenentschärfungsteam arbeitet an der genauen Analyse des verwendeten Sprengmaterials. Zudem wurden detaillierte Untersuchungen zu dem Vorfall angeordnet, um die Hintergründe aufzuklären."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Mittwoch",
+     "Pakistan bombardierte laut ZDFheute Ziele im Nachbarland Afghanistan."
+    ],
+    [
+     "Donnerstag",
+     "Ein Attentäter zündete während einer Trauerfeier in Khyber Pakhtunkhwa eine Sprengstoffweste."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Bei diesem Beitrag wird wegen des Vorfalls mit getöteten und verletzten Personen auf Bilder verzichtet."
+    }
+   ],
+   "ort": {
+    "name": "Khyber Pakhtunkhwa, Pakistan"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Falsche Quellenangaben in Einig korrigiert und Punkte ohne zwei Quellen entfernt.",
+    "Zitate gekürzt und Aussagen von Politikern und Behörden als solche gekennzeichnet.",
+    "Fremde Themen (FAZ) aus den Berichten entfernt.",
+    "Werte und Opferzahlen zwischen 19 und 27 den jeweiligen Berichten exakt zugeordnet."
+   ],
+   "wortwarnung": [
+    "massiv",
+    "verheerenden"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "Trauerfeier",
+      "Eine Versammlung von Menschen, die gemeinsam um einen verstorbenen Menschen trauern."
+     ],
+     [
+      "Sprengstoffweste",
+      "Ein Kleidungsstück mit verstecktem Sprengstoff, das ein Attentäter am Körper trägt und zündet."
+     ],
+     [
+      "Taliban",
+      "Eine radikal-islamische Gruppe, die in der Region politisch und militärisch aktiv ist."
+     ]
+    ],
+    "fragen": [
+     "Warum ist es für Medien manchmal schwer, direkt nach einem Anschlag die genaue Zahl der Opfer zu nennen?",
+     "Wie bewertet ihr die Tatsache, dass sich oft verschiedene Parteien widersprechen, wer für einen Anschlag verantwortlich ist?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wo ereignete sich der Anschlag laut den Berichten?",
+      "optionen": [
+       "In der Hauptstadt Islamabad",
+       "Im Nordwesten Pakistans",
+       "In der Hauptstadt von Afghanistan"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Anschlag fand in einem Dorf im Nordwesten Pakistans statt."
+     },
+     {
+      "frage": "Wer wurde von der pakistanischen Regierung für den Anschlag verantwortlich gemacht?",
+      "optionen": [
+       "Die pakistanischen Taliban",
+       "Die Polizei",
+       "Eine internationale Hilfsorganisation"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Regierung machte die pakistanischen Taliban verantwortlich, welche die Tat jedoch bestritten."
+     },
+     {
+      "frage": "Wie äußerte sich Präsident Asif Ali Zardari zu dem Anschlag?",
+      "optionen": [
+       "Er lobte die Tat.",
+       "Er verurteilte den Anschlag als feige.",
+       "Er äußerte sich gar nicht dazu."
+      ],
+      "richtig": 1,
+      "erklaerung": "Präsident Zardari verurteilte den Anschlag und nannte ihn einen feigen Akt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Im Nordwesten von Pakistan gab es einen schweren Anschlag.",
+    "absaetze": [
+     "Ein Attentäter zündete bei einer Trauerfeier in einem Dorf eine Sprengstoffweste.",
+     "Bei dem Angriff starben nach Medienangaben mindestens 19 bis 27 Menschen, Dutzende wurden verletzt.",
+     "Bislang hat sich keine Gruppe zu der Tat bekannt.",
+     "Die Regierung von Pakistan macht die pakistanischen Taliban für den Anschlag verantwortlich.",
+     "Die pakistanischen Taliban weisen die Vorwürfe jedoch zurück."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Im Nordwesten Pakistans hat ein Attentäter bei einer Trauerfeier eine Sprengstoffweste gezündet.",
+     "Nach Medienangaben starben dabei mindestens 19 bis 27 Menschen.",
+     "Niemand hat sich zu dem Anschlag bekannt, während die Regierung die pakistanischen Taliban beschuldigt."
+    ],
+    "lang": [
+     "Bei einem Sprengstoffanschlag im Nordwesten Pakistans sind zahlreiche Menschen getötet worden.",
+     "Der Angriff geschah am Donnerstag bei einer Trauerfeier in einem Dorf in der Provinz Khyber Pakhtunkhwa.",
+     "Medien berichten übereinstimmend von mindestens 19 bis 27 Todesopfern und Dutzenden Verletzten.",
+     "Nach Angaben der Nachrichtenagentur AP handelt es sich um einen der schwersten Anschläge seit Jahren.",
+     "Sicherheitskräfte und Rettungsdienste waren sofort im Einsatz am Tatort.",
+     "Bislang hat sich nach Berichten keine Gruppe zu der Tat bekannt.",
+     "Die Regierung Pakistans macht die pakistanischen Taliban für den Anschlag verantwortlich.",
+     "Die pakistanischen Taliban wiesen jede Beteiligung an dem Anschlag jedoch zurück.",
+     "Präsident Asif Ali Zardari verurteilte die Tat als feige und unmenschlich.",
+     "Die Hintergründe und die genaue Opferzahl werden von den Behörden weiter untersucht."
+    ],
+    "einfach": [
+     "In Pakistan gab es einen schlimmen Anschlag bei einer Trauerfeier.",
+     "Ein Attentäter zündete dort eine Bombe.",
+     "Dabei starben nach Medienangaben viele Menschen.",
+     "Die Regierung gibt den pakistanischen Taliban die Schuld daran.",
+     "Die Taliban streiten die Tat jedoch ab.",
+     "Die Polizei untersucht den Vorfall nun genauer."
+    ]
+   },
+   "kurz": [
+    "Ein Attentäter hat bei einer Trauerfeier im Nordwesten Pakistans eine Sprengstoffweste gezündet.",
+    "Je nach Medienbericht werden zwischen 19 und 27 Todesopfer sowie Dutzende Verletzte genannt.",
+    "Bislang hat sich keine Gruppe zu dem Anschlag bekannt.",
+    "Die pakistanische Regierung macht die Taliban verantwortlich, diese bestreiten eine Beteiligung."
+   ],
+   "fakten": [
+    [
+     "Mindesttodesopfer",
+     "19 bis 27"
+    ],
+    [
+     "Datum des Anschlags",
+     "24. Dezember 2026"
+    ]
+   ],
+   "dossier": {
+    "slug": "anschlag-pakistan-khyber",
+    "titel": "Selbstmordanschlag in Pakistan"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Khyber Pakhtunkhwa, Pakistan",
+    "lat": 33.713,
+    "lon": 71.268
+   },
+   "version": 5
+  },
+  {
+   "id": "usa-china-verlaengerung-zollstreit-pause",
+   "rubrik": "Wirtschaft",
+   "zeit": "2026-12-24T18:17:46.000Z",
+   "titel": "Verlängerung der Pause im Handelsstreit zwischen den USA und China",
+   "vorspann": "Die Vereinigten Staaten und China haben die Pause in ihrem Zollkonflikt um sechs Monate verlängert. Damit soll eine Eskalation der Importzölle vorerst vermieden werden.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Die USA und China haben ihre Zollpause im Handelsstreit bis zum 10. Juli 2027 verlängert.",
+    "Die Maßnahme verhindert vorerst eine Eskalation von Importzöllen und chinesischen Exportkontrollen auf seltene Erden.",
+    "US-Finanzminister Scott Bessent begründete den Schritt mit der Vermeidung wirtschaftlicher Belastungen.",
+    "Gleichzeitig sorgen neue US-Gesetzespläne zur Kontrolle von Chip-Exporten für fortbestehende Spannungen zwischen den beiden Staaten."
+   ],
+   "einig": [
+    [
+     "Die USA und China haben die Pause im Handelsstreit um sechs Monate bis zum 10. Juli verlängert.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Zeit",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Der Konflikt war im April 2025 durch Zusatzzölle von über 100 Prozent eskaliert.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "US-Finanzminister Scott Bessent äußerte sich auf der Plattform X zu der wirtschaftlichen Bedeutung der Pause.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob US-Präsident Donald Trump das vom Kongress verabschiedete Gesetzespaket zu Chip-Exporten unterzeichnen wird, ließ er laut ZDFheute zunächst offen."
+   ],
+   "positionen": [
+    [
+     "US-Präsident Donald Trump",
+     "Kündigte die Verlängerung des Handelsfriedens an und warnte vor möglichen schwerwiegenden Folgen durch neue Chip-Gesetze.",
+     "Tagesschau/ARD,ZDFheute,Zeit"
+    ],
+    [
+     "US-Finanzminister Scott Bessent",
+     "Erklärte, die Zollpause solle unnötige Belastungen für die Wirtschaft vermeiden.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Chinesisches Handelsministerium",
+     "Bestätigte die Verlängerung des Abkommens und kritisierte die US-Pläne zur Kontrolle von Chip-Exporten als Versuch eines technologischen Monopols.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "EU-Kommission",
+     "Kritisierte die Neuregelungen der US-Chip-Exportkontrollen.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Stimmen von Vertretern deutscher oder europäischer Unternehmen zu den Auswirkungen der aktuellen Entwicklungen.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 06:26",
+     "fokus": "Wirtschaftliche Folgen für Deutschland",
+     "text": "Der Bericht betont besonders die Auswirkungen auf deutsche Hersteller und Zulieferer sowie die Planungssicherheit bei Rohstoffen wie seltenen Erden.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 388,
+      "satzlaenge": 14,
+      "langeWoerter": 35
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 08:17",
+     "fokus": "Zusätzliche Chip-Gesetze der USA",
+     "text": "Der Artikel beleuchtet neben der Zollpause ausführlich das neue US-Gesetz zur Kontrolle von Chip-Exporten und die Reaktionen darauf.",
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 638,
+      "satzlaenge": 14,
+      "langeWoerter": 34
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 19:17",
+     "fokus": "–",
+     "text": "Die USA und China haben sich in ihrem Zollkonflikt auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.",
+     "url": "https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "24.12.26, 06:05",
+     "fokus": "–",
+     "text": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "24.12.26, 07:09",
+     "fokus": "–",
+     "text": "Im Zollkonflikt der beiden größten Volkswirtschaften zeichnet sich vorerst Entspannung ab. Die Einigung knüpfe an die jüngsten Gespräche von US-Präsident Trump und Chinas Staatschef Xi Jinping in Miami an.",
+     "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-zoelle-pause-li.3593852",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Thematische Breite",
+     "ZDFheute geht zusätzlich ausführlich auf ein neu verabschiedetes US-Gesetz zur Kontrolle von Chip-Exporten ein, während die anderen Quellen primär die Zollpause behandeln."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Die Regierungen der USA und Chinas",
+    "was": "Verlängerung der Zollpause im Handelsstreit",
+    "wann": "24. Dezember 2026",
+    "wo": "Washington und Peking",
+    "wie": "Durch eine offizielle Bestätigung beider Regierungen",
+    "warum": "Vermeidung unnötiger Belastungen für die Wirtschaft laut US-Finanzminister Scott Bessent",
+    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Zeit, Süddeutsche Zeitung"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die USA und China haben sich auf eine Verlängerung ihrer Handelsstreit-Pause geeinigt. Das Abkommen soll nun bis zum 10. Juli 2027 gelten. Dies geht aus übereinstimmenden Mitteilungen beider Regierungen hervor. Zuvor wäre die vereinbarte Frist am 10. Januar abgelaufen.",
+      "US-Präsident Donald Trump kündigte die Verlängerung in einer Rede in Florida an. Das chinesische Handelsministerium bestätigte die Maßnahme am frühen Donnerstagmorgen. Damit wird ein neuerlicher Anstieg der Importzölle auf Produkte beider Länder ausgesetzt.",
+      "Auch die Ausweitung der chinesischen Exportkontrollen auf seltene Erden wird durch die Einigung weiterhin ausgesetzt. US-Finanzminister Scott Bessent erklärte auf der Plattform X, dass durch die Pause unnötige Belastungen für die Wirtschaft vermieden werden sollen. Die Delegationen beider Seiten setzen die erneute Aussetzung im Rahmen früherer Vereinbarungen um."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der Konflikt zwischen den beiden größten Volkswirtschaften war im April 2025 eskaliert. Damals hatten sich die Regierungen gegenseitig mit Zusatzzöllen von über 100 Prozent überzogen. Peking führte im selben Jahr Exportkontrollen auf seltene Erden ein und weitete diese im Herbst aus.",
+      "Technologie und Fachwissen zur Gewinnung und Verarbeitung seltener Erden durften daraufhin nur noch mit Genehmigung weitergegeben werden. Erstmals erfassten diese Regeln auch Produkte außerhalb Chinas, die seltene Erden aus China enthalten. Ende Oktober 2025 hatten sich Trump und Chinas Staatschef Xi Jinping im Vorfeld des Apec-Wirtschaftsgipfels in Busan auf eine einjährige Aussetzung geeinigt.",
+      "Vor Xis Staatsbesuch in Washington im September besiegelten die Chefverhandler einen weiteren Aufschub bis zum 10. Januar. Die nun beschlossene Verlängerung knüpft laut Berichten der Süddeutschen Zeitung auch an jüngste Gespräche von Trump und Xi in Miami an. Einzelheiten zur Umsetzung wollen beide Seiten zu einem späteren Zeitpunkt bekannt geben."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Die Aussetzung der Zölle und Exportkontrollen soll den bilateralen Handel stabilisieren. China nutzt Exportkontrollen für seltene Erden als ein Druckmittel im Handelsstreit, da diese Rohstoffe weltweit für zahlreiche Industrien benötigt werden. Die Kontrollen betreffen laut den Berichten auch Unternehmen in Europa.",
+      "Für deutsche Hersteller und Zulieferer bedeutet die Verlängerung der Pause mehr Planungssicherheit. Im kommenden Halbjahr müssen sie nicht mit plötzlichen neuen Kosten oder Lieferkettenstörungen rechnen. Das Risiko von Engpässen bei kritischen Rohstoffen ist vorerst gesunken.",
+      "Neben den Zollfragen gibt es jedoch weitere Spannungen im Verhältnis beider Staaten. So hat der US-Kongress ein Gesetzespaket zur schärferen Kontrolle von Chip-Exporten verabschiedet. Es soll China den Zugang zu besonders leistungsfähigen Computerchips für Künstliche Intelligenz weiter erschweren."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Zölle sind Steuern, die auf Waren erhoben werden, die über eine Landesgrenze hinweg importiert werden. Sie verteuern ausländische Produkte im Inland, um die heimische Wirtschaft zu schützen.",
+      "Ein Handelsstreit entsteht, wenn Staaten gegenseitig Handelshemmnisse wie Zölle oder Exportkontrollen errichten, um wirtschaftliche oder politische Ziele durchzusetzen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "US-Präsident Donald Trump kündigte die Verlängerung des Handelsfriedens in einer Rede in Florida an. US-Finanzminister Scott Bessent teilte auf der Plattform X mit, dass die Maßnahme unnötige Belastungen für die Wirtschaft verhindern solle.",
+      "Das chinesische Handelsministerium bestätigte die Verlängerung und betonte laut ZDFheute, dass beide Seiten einen konstruktiven Dialog zur Gewährleistung stabiler Wirtschafts- und Handelsbeziehungen pflegen würden. Zuvor hatte bereits die Sprecherin des chinesischen Handelsministeriums, Huang Ling, Mitte Dezember eine mögliche Verlängerung angedeutet.",
+      "Kritik an den US-Plänen zur Chip-Kontrolle kam aus Peking. Das chinesische Handelsministerium warf den USA vor, sich ein technologisches Monopol sichern zu wollen, und kündigte entschlossene Gegenmaßnahmen an, falls Washington an diesem Kurs festhalten sollte."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die vereinbarte Pause im Handelsstreit gilt nun offiziell bis zum zehnten Juli zweitausendsiebenundzwanzig. Bis dahin sollen laut den Berichten keine eskalierenden Importzölle oder erweiterten Exportkontrollen in Kraft treten.",
+      "Zusätzliche Unklarheit besteht bezüglich des US-Gesetzespakets zu Chip-Exporten. US-Präsident Trump ließ zunächst offen, ob er das Gesetz unterzeichnen wird, merkte jedoch an, dass es einen Handelskrieg großen Ausmaßes auslösen könnte. Legt Trump bis zum 1. Januar kein Veto ein, wird die Vorlage auch ohne seine Unterschrift zum Gesetz."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "April 2025",
+     "Der Handelskonflikt eskaliert durch gegenseitige Zusatzzölle von über 100 Prozent."
+    ],
+    [
+     "Herbst 2025",
+     "China weitet Exportkontrollen auf seltene Erden aus."
+    ],
+    [
+     "Ende Oktober 2025",
+     "Trump und Xi vereinbaren in Busan eine einjährige Aussetzung der Zölle."
+    ],
+    [
+     "September 2026",
+     "Chefverhandler besiegeln einen Aufschub bis zum 10. Januar."
+    ],
+    [
+     "24. Dezember 2026",
+     "USA und China verkünden die Verlängerung der Zollpause bis zum zehnten Juli zweitausendsiebenundzwanzig."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump kündigte die Verlängerung der Zollpause in einer Rede an."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Xi Jinping",
+     "bildunterschrift": "Chinas Staatschef Xi Jinping einigte sich zuvor mit den USA auf den Handelsfrieden."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United States Department of the Treasury",
+     "bildunterschrift": "Das US-Finanzministerium ist an der Umsetzung der Wirtschaftspolitik beteiligt."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Beijing",
+     "bildunterschrift": "In Chinas Hauptstadt Peking äußerte sich das Handelsministerium zu den Handelsvereinbarungen."
+    }
+   ],
+   "ort": {
+    "name": "Washington und Peking, USA und China"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Abschnitt zu seltenen Erden unter Zum Verständnis entfernt, da er keine Definition, sondern Aktuelles enthielt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Zoll",
+      "Eine Steuer, die erhoben wird, wenn Waren aus einem anderen Land eingeführt werden."
+     ],
+     [
+      "Seltene Erden",
+      "Chemische Elemente, die für die Herstellung von moderner Technologie und Elektronik benötigt werden."
+     ]
+    ],
+    "fragen": [
+     "Welche Bedeutung hat die Verlängerung der Zollpause für Unternehmen in Deutschland?",
+     "Wie bewerten die beteiligten Regierungen die aktuellen wirtschaftlichen Maßnahmen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Bis zu welchem Datum wurde die Pause im Handelsstreit zwischen den USA und China verlängert?",
+      "optionen": [
+       "10. Juli 2027",
+       "10. Januar 2027",
+       "31. Dezember 2027"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Berichte von Tagesschau/ARD, ZDFheute und weiteren Quellen bestätigen die Verlängerung bis zum 10. Juli 2027."
+     },
+     {
+      "frage": "Wer äußerte sich auf der Plattform X zur wirtschaftlichen Bedeutung der Zollpause?",
+      "optionen": [
+       "US-Präsident Donald Trump",
+       "US-Finanzminister Scott Bessent",
+       "Chinas Staatschef Xi Jinping"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Tagesschau/ARD und ZDFheute schrieb US-Finanzminister Scott Bessent auf der Plattform X über die wirtschaftliche Bedeutung."
+     },
+     {
+      "frage": "Was passierte im April 2025 im Handelskonflikt der beiden Staaten?",
+      "optionen": [
+       "Ein vollständiges Handelsverbot wurde erlassen.",
+       "Der Konflikt eskaliert durch gegenseitige Zusatzzölle von über 100 Prozent.",
+       "Beide Länder traten gemeinsam aus der Welthandelsorganisation aus."
+      ],
+      "richtig": 1,
+      "erklaerung": "Die Quellen Tagesschau/ARD und ZDFheute übereinstimmend berichten, dass der Konflikt im April 2025 durch Zusatzzölle von über 100 Prozent eskaliert war."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Vereinigten Staaten und China haben eine wichtige Vereinbarung getroffen. Sie verlängern ihre Pause im Handelsstreit um sechs Monate.",
+    "absaetze": [
+     "Die beiden großen Länder haben sich darauf geeinigt, den Handelsfrieden bis zum zehnten Juli zweitausendsiebenundzwanzig zu verlängern. Das haben beide Regierungen mitgeteilt.",
+     "Durch diese Einigung steigen die Zölle auf Produkte aus den Ländern vorerst nicht weiter an. Auch strenge Regeln für bestimmte wichtige Rohstoffe werden weiter ausgesetzt.",
+     "US-Finanzminister Scott Bessent erklärte, dass damit unnötige Belastungen für die Wirtschaft vermieden werden sollen.",
+     "Gleichzeitig gibt es neue Streitpunkte wie Gesetze zur Kontrolle von Computerchips aus den Vereinigten Staaten."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die USA und China verlängern ihre Zollpause im Handelsstreit bis zum zehnten Juli zweitausendsiebenundzwanzig. Das teilten beide Regierungen mit. Damit sollen zusätzliche Belastungen für die Wirtschaft vermieden werden. Neue Pläne zur Kontrolle von Computerchips sorgen allerdings weiterhin für Spannungen."
+    ],
+    "lang": [
+     "Die Vereinigten Staaten und China haben ihre Pause im Handelsstreit um sechs Monate verlängert.",
+     "Das gaben die Regierungen beider Staaten bekannt.",
+     "Der Handelsfrieden gilt nun offiziell bis zum zehnten Juli zweitausendsiebenundzwanzig.",
+     "Damit werden höhere Importzölle und strengere Exportkontrollen für wichtige Rohstoffe vorerst ausgesetzt.",
+     "Nach Angaben von US-Finanzminister Scott Bessent dient der Schritt der Vermeidung wirtschaftlicher Belastungen.",
+     "Der Konflikt war im April zweitausendfünfundzwanzig durch gegenseitige Zusatzzölle eskaliert.",
+     "Das chinesische Handelsministerium bestätigte die Verlängerung und betonte die Wichtigkeit eines konstruktiven Dialogs.",
+     "Gleichzeitig sorgen neue Gesetzespläne des US-Kongresses zur Kontrolle von Chip-Exporten für fortbestehende Spannungen.",
+     "Ob US-Präsident Donald Trump dieses neue Gesetz unterzeichnen wird, ließ er zunächst offen.",
+     "Beide Seiten wollen trotz dieser neuen Hürden im Gespräch bleiben."
+    ],
+    "einfach": [
+     "Die USA und China machen eine Pause in ihrem Handelsstreit.",
+     "Diese Pause wird um sechs Monate bis Juli zweitausendsiebenundzwanzig verlängert.",
+     "Zölle sind Steuern auf Waren aus anderen Ländern.",
+     "Solche Zölle sollen vorerst nicht weiter steigen.",
+     "Das hilft der Wirtschaft und sorgt für weniger Streit."
+    ]
+   },
+   "kurz": [
+    "Die USA und China verlängern ihre Zollpause bis zum zehnten Juli zweitausendsiebenundzwanzig.",
+    "Die Maßnahme verhindert vorerst höhere Importzölle und strengere Exportkontrollen.",
+    "Neue US-Pläne zur Kontrolle von Chip-Exporten sorgen jedoch für anhaltende Spannungen."
+   ],
+   "fakten": [
+    [
+     "Verlängerung der Zollpause bis",
+     "10. Juli 2027"
+    ]
+   ],
+   "dossier": {
+    "slug": "handelsstreit-usa-china",
+    "titel": "Handelsstreit zwischen den USA und China"
+   },
+   "bildInfo": {
+    "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "urheber": "Daniel Torok",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "artikel": "Donald Trump",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Donald Trump",
+    "bildunterschrift": "US-Präsident Donald Trump vertritt die Vereinigten Staaten im Handelskonflikt mit China.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+     "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+     "urheber": "Daniel Torok",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Donald Trump",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "US-Präsident Donald Trump vertritt die Vereinigten Staaten im Handelskonflikt mit China.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Xi Jinping in July 2024 (cropped).jpg",
+     "beschreibung": "Xi Jinping, General Secretary of the Chinese Communist Party in Astana",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Xi_Jinping_in_July_2024_%28cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Xi_Jinping_in_July_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_July_2024_(cropped).jpg",
+     "urheber": "Press Service of the President of the Republic of Azerbaijan",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "artikel": "Xi Jinping",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Xi Jinping",
+     "bildunterschrift": "Chinas Staats- und Parteichef Xi Jinping vertritt die Volksrepublik China bei den Zollverhandlungen.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "un-kommissarische-generalsekretaerin-pollard",
+   "rubrik": "Welt",
+   "zeit": "2026-12-24T18:17:46.000Z",
+   "titel": "UN-Vollversammlung bestätigt Catherine Pollard als kommissarische Generalsekretärin",
+   "vorspann": "Die Generalversammlung der Vereinten Nationen hat die Diplomatin Catherine Pollard als Übergangsleiterin der Organisation bestätigt. Die Entscheidung erfolgte nach einer monatelangen Blockade bei der Wahl einer regulären Nachfolge im Sicherheitsrat.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die UN-Vollversammlung hat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin bestätigt. Sie wird das Amt vom 1. Januar bis zum 28. Februar 2027 ausüben.",
+    "Die Einsetzung einer Übergangsleitung wurde notwendig, weil sich der UN-Sicherheitsrat nach elf Probeabstimmungen nicht auf eine Nachfolge für den ausscheidenden Generalsekretär António Guterres einigen konnte.",
+    "Spannungen unter den fünf ständigen Ratsmitgliedern blockierten bisher eine Einigung auf eine dauerhafte Besetzung des Spitzenamtes.",
+    "Pollard kündigte vor der Vollversammlung an, während der zweimonatigen Übergangsphase Stabilität und die kontinuierliche Fortführung der Arbeit der Vereinten Nationen zu sichern."
+   ],
+   "einig": [
+    [
+     "Die UN-Vollversammlung hat Catherine Pollard als kommissarische UN-Generalsekretärin bestätigt.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Deutsche Welle",
+      "SRF"
+     ]
+    ],
+    [
+     "Pollard übernimmt die Amtsgeschäfte übergangsweise für einen Zeitraum von zwei Monaten.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Der bisherige Amtsinhaber António Guterres scheidet Ende des Jahres nach zwei Amtszeiten aus dem Amt aus.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Deutsche Welle"
+     ]
+    ],
+    [
+     "Pollard stammt aus Guyana und war zuvor UN-Untergeneralsekretärin für Verwaltungsstrategie.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle",
+      "SRF"
+     ]
+    ],
+    [
+     "Es ist das erste Mal in der UN-Geschichte, dass eine Frau an der Spitze des Sekretariats steht.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle",
+      "SRF"
+     ]
+    ],
+    [
+     "Der UN-Sicherheitsrat konnte sich zuvor wegen Uneinigkeit der ständigen Mitglieder nicht auf eine reguläre Nachfolge einigen.",
+     [
+      "Deutsche Welle",
+      "SRF"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ein konkreter Termin für die nächste Abstimmung über eine reguläre Nachfolge im UN-Sicherheitsrat steht laut Tagesschau/ARD noch nicht fest."
+   ],
+   "positionen": [
+    [
+     "Catherine Pollard (kommissarische Generalsekretärin)",
+     "Betonte die besondere Natur ihrer Ernennung und erklärte, dass die Arbeit der Organisation in dieser Übergangszeit ohne Unterbrechung fortgeführt werden müsse.",
+     "Tagesschau/ARD, Deutsche Welle, SRF"
+    ],
+    [
+     "António Guterres (scheidender Generalsekretär)",
+     "Begrüßte die erstmalige Führung der Organisation durch eine Frau und bezeichnete Pollard als hervorragend für die Aufgabe qualifiziert.",
+     "Deutsche Welle, SRF"
+    ],
+    [
+     "Khalilur Rahman (Präsident der UN-Vollversammlung)",
+     "Bezeichnete die Bestätigung Pollards als historisch und als Meilenstein für die Organisation sowie für Frauen weltweit.",
+     "Deutsche Welle, SRF"
+    ],
+    [
+     "Auswärtiges Amt / Bundesregierung",
+     "Dankte Pollard für die Bereitschaft zur Amtsübernahme und forderte den Sicherheitsrat auf, schnellstmöglich eine reguläre Nachfolge vorzuschlagen.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Human Rights Watch (Nichtregierungsorganisation)",
+     "Kritisierte die Kandidatur von Lana Nusseibeh und warf ihr das Leugnen und Verschleiern von Menschenrechtsverletzungen im Jemen sowie von Miliz-Unterstützung im Sudan vor.",
+     "Deutsche Welle"
+    ]
+   ],
+   "fehlend": "Vertreter der fünf ständigen Vetomächte sowie die Kandidatinnen Lana Nusseibeh und Rebeca Grynspan äußern sich in den Quellen nicht selbst zu den Vorgängen.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 05:05",
+     "fokus": "Politisches Verfahren und Blockadegründe",
+     "text": "Stellt das zweimonatige Mandat und die Position der Bundesregierung dar. Nennt Details zu Probeabstimmungen und britischen Vorbehalten gegenüber der Kandidatin aus den Emiraten.",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 342,
+      "satzlaenge": 14,
+      "langeWoerter": 38
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "24.12.26, 19:17",
+     "fokus": "Kompakte Faktenmeldung",
+     "text": "Fasst den Vorgang in zwei Sätzen zusammen. Konzentriert sich rein auf die Bestätigung durch die Vollversammlung und das planmäßige Dienstende von Guterres.",
+     "url": "https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-108.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "24.12.26, 10:36",
+     "fokus": "Hintergründe und UN-Aufgaben",
+     "text": "Erläutert die Blockade unter den fünf Vetomächten sowie Vorwürfe gegen andere Kandidatinnen. Schildert die Bedeutung des Generalsekretärsamts und Zitate von Guterres und Rahman.",
+     "url": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 3,
+      "woerter": 578,
+      "satzlaenge": 21,
+      "langeWoerter": 38
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
+     "publikumWert": null
+    },
+    {
+     "name": "SRF",
+     "typ": "öffentlich-rechtlich (Schweiz)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "23.12.26, 22:48",
+     "fokus": "Diplomatischer Kontext und Reaktionen",
+     "text": "Betont die Rolle der Vetomächte bei der gescheiterten Konsensfindung. Hebt Reaktionen von Guterres und Pollard zur historischen Dimension der Personalie hervor.",
+     "url": "https://www.srf.ch/news/international/kommissarische-uno-leitung-catherine-pollard-als-uebergangs-generalsekretaerin-bestaetigt",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 327,
+      "satzlaenge": 20,
+      "langeWoerter": 35
+     },
+     "traeger": "Schweizer Radio und Fernsehen, Teil der SRG SSR",
+     "finanzierung": "Rundfunkabgabe",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Umfang der Berichterstattung",
+     "Deutschlandfunk beschränkt sich auf eine kurze Meldung, während Tagesschau/ARD, Deutsche Welle und SRF ausführlich Hintergründe und Stimmen darstellen."
+    ],
+    [
+     "Reaktion der Bundesregierung",
+     "Wird nur von Tagesschau/ARD erwähnt; Deutsche Welle, SRF und Deutschlandfunk nennen die Erklärung des Auswärtigen Amtes nicht."
+    ],
+    [
+     "Kandidatinnen und Vorwürfe",
+     "Deutsche Welle nennt als einzige Quelle Rebeca Grynspan sowie die Kritik von Human Rights Watch an Lana Nusseibeh; Tagesschau/ARD erwähnt Nusseibeh und die Haltung Großbritanniens."
+    ],
+    [
+     "Verfassungsrechtlicher Rahmen",
+     "Deutsche Welle führt als einzige Quelle an, dass die UN-Charta den Fall einer kommissarischen Generalsekretärin formell nicht vorsieht."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Catherine Pollard aus Guyana und die UN-Vollversammlung",
+    "was": "Bestätigung als kommissarische UN-Generalsekretärin für zwei Monate",
+    "wann": "Ende Dezember 2026",
+    "wo": "New York, Vereinigte Staaten",
+    "wie": "Bestätigung per Akklamation nach Vorschlag des UN-Sicherheitsrats",
+    "warum": "Fehlende Einigung im UN-Sicherheitsrat über eine reguläre Nachfolge",
+    "quellenlage": "Mitteilungen der Vereinten Nationen und Berichte internationaler Medien"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die Vollversammlung der Vereinten Nationen hat die Diplomatin Catherine Pollard offiziell als kommissarische Generalsekretärin bestätigt. Die Entscheidung fiel am Hauptsitz der Weltorganisation in New York per Akklamation, wie die Deutsche Welle meldete. Mit diesem Beschluss folgte das Gremium einer vorherigen Empfehlung des UN-Sicherheitsrates. Der Sicherheitsrat hatte Pollard nominiert, nachdem mehrere Wahlgänge für eine reguläre Nachbesetzung des Chefpostens ohne Ergebnis geblieben waren. Nach der Bestätigung legte die Diplomatin ihren formellen Amtseid vor den Vertretern der Mitgliedsstaaten ab.",
+      "Catherine Pollard wird die Leitung der Vereinten Nationen für einen befristeten Zeitraum von genau zwei Monaten übernehmen. Ihre Amtszeit beginnt laut den Berichten am 1. Januar 2027 und endet am 28. Februar 2027. Pollard folgt auf den bisherigen UN-Generalsekretär António Guterres, der zum 31. Dezember 2026 planmäßig aus dem Amt ausscheidet. Guterres stand der Organisation über zwei volle fünfjährige Amtszeiten hinweg vor. Mit der Ernennung Pollards steht erstmals in der Geschichte der UN vorübergehend eine Frau an der Spitze des Sekretariats.",
+      "In ihrer Rede vor den Mitgliedern der Generalversammlung ging Pollard direkt auf den Ausnahmecharakter ihrer Ernennung ein. Sie sprach laut Tagesschau/ARD von der besonderen Natur dieses Schrittes und betonte die Handlungsfähigkeit der Institution. Die Arbeit der Organisation dürfe trotz der Übergangsphase nicht unterbrochen werden, erklärte Pollard vor dem Plenum. Nach Angaben der Deutschen Welle und des SRF hob sie hervor, dass sie in ihrer zweimonatigen Amtszeit vor allem auf Stabilität und die Erfüllung der Aufgaben setzen wolle."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Catherine Pollard wurde 1960 in Guyana geboren und verfügt über langjährige Erfahrung innerhalb des Apparats der Vereinten Nationen. Vor ihrer Ernennung zur Übergangsleiterin war sie als UN-Untergeneralsekretärin für Verwaltungsstrategie, Verwaltungspolitik und die Einhaltung interner Vorschriften zuständig. Die Deutsche Welle und das Schweizer Radio und Fernsehen berichteten übereinstimmend, dass Pollard bisher vor allem als Verwaltungsexpertin öffentlich in Erscheinung getreten ist. Laut Tagesschau/ARD wird von ihr in der Übergangsphase erwartet, die Haushaltsausgaben der Organisation streng zu kontrollieren. Nach UN-Angaben kann sie sich nicht um das reguläre Amt der Generalsekretärin bewerben.",
+      "Die Einsetzung einer kommissarischen Leitung stellt ein Novum in der Geschichte der Weltorganisation dar. Laut Deutscher Welle und SRF ist es das erste Mal seit Bestehen der UN, dass der Sicherheitsrat wegen fehlender Einigung eine solche Übergangsregelung bestimmt hat. Die Deutsche Welle wies darauf hin, dass die UN-Charta als grundlegendes Regelwerk der Institution die Position einer vorübergehenden Generalsekretärin formell gar nicht vorsieht. Der Vorschlag des Sicherheitsrates für die Personalie Pollard war kurz vor der Bestätigung durch die Vollversammlung gefallen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der UN-Sicherheitsrat suchte bereits seit Juli 2026 nach einer regulären Nachfolge für António Guterres. Wie Tagesschau/ARD berichtete, blieb auch die elfte Probeabstimmung innerhalb des Gremiums in der vergangenen Woche ohne Ergebnis. Als wesentliche Ursache für den Stillstand gelten geopolitische Spannungen zwischen den fünf ständigen Ratsmitgliedern, die jeweils über ein Vetorecht verfügen. Sowohl die Deutsche Welle als auch das SRF führten an, dass Rivalitäten zwischen den ständigen Mitgliedern eine Einigung verhinderten. Insbesondere Gegensätze zwischen Russland und den westlichen Staaten sowie zwischen den USA und China erschwerten einen Kompromiss.",
+      "Als aussichtsreiche Kandidatinnen für das Spitzenamt galten Rebeca Grynspan aus Costa Rica und Lana Nusseibeh aus den Vereinigten Arabischen Emiraten. Beide Bewerberinnen scheiterten jedoch am Widerstand einzelner Ratsmitglieder, wie die Deutsche Welle berichtete. Gegen Grynspan hatten demnach vor allem die USA und Russland Vorbehalte angemeldet. Im Fall von Lana Nusseibeh gab es laut Tagesschau/ARD Bedenken Großbritanniens wegen der mutmaßlichen Rolle der Vereinigten Arabischen Emirate im Bürgerkrieg im Sudan. Die Organisation Human Rights Watch warf Nusseibeh laut Deutscher Welle vor, Menschenrechtsverletzungen der Emirate im Jemen sowie die Unterstützung der sudanesischen RSF-Miliz verschleiert zu haben."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Das Amt an der Spitze des UN-Sekretariats bildet die oberste leitende Funktion innerhalb der Vereinten Nationen. Zu den Aufgaben gehören die organisatorische Führung der Verwaltung mit Zehntausenden Beschäftigten weltweit sowie die diplomatische Vertretung der Weltorganisation nach außen. Die Leitung übernimmt Vermittlungen in Konflikten und kann den Sicherheitsrat auf Bedrohungen für den Frieden hinweisen. Zudem werden hochrangige Funktionäre ernannt und organisatorische Prioritäten gesetzt.",
+      "Das Verfahren zur Besetzung dieser Position beginnt im Sicherheitsrat, der der Vollversammlung eine offizielle Personalempfehlung vorlegen muss. Für einen gültigen Beschluss im Sicherheitsrat sind mindestens neun Stimmen der 15 Mitgliedsstaaten notwendig. Zugleich darf keines der fünf ständigen Ratsmitglieder von seinem Vetorecht Gebrauch machen, da jede Gegenstimme einer Vetomacht die Nominierung stoppt. Nach dieser Empfehlung entscheidet die Vollversammlung über die Ernennung."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der scheidende Generalsekretär António Guterres äußerte sich positiv über die getroffene Übergangslösung. Er erklärte laut Deutscher Welle und SRF, dass mit der Leitung durch eine Frau eine gläserne Decke in der internationalen Diplomatie durchbrochen worden sei. Pollard sei durch ihre langjährige Tätigkeit bei den UN bestens mit den Abläufen vertraut und für die Aufgabe qualifiziert. Guterres hob hervor, zehn Jahre eng mit Pollard zusammengearbeitet zu haben. Auch der Präsident der UN-Vollversammlung, Khalilur Rahman, bezeichnete die Bestätigung Pollards als einen Meilenstein für die Vereinten Nationen.",
+      "Die deutsche Bundesregierung reagierte ebenfalls auf die Einigung in New York. Das Auswärtige Amt in Berlin dankte Pollard für ihre Bereitschaft, Verantwortung für die Institution zu übernehmen. Die Bundesregierung betonte über den Onlinedienst X, dass die Vereinten Nationen eine handlungsfähige Führung benötigen. Zugleich stellte das Ministerium klar, dass die Übergangslösung nicht dauerhaft werden dürfe. Deutschland rief den UN-Sicherheitsrat dazu auf, schnellstmöglich eine reguläre Nachfolge vorzuschlagen."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Mit Beginn des neuen Jahres übernimmt Catherine Pollard die Dienstgeschäfte an der Spitze der UN-Verwaltung. Ihre Amtszeit ist auf zwei Monate bis zum 28. Februar 2027 begrenzt. Nach Angaben von Tagesschau/ARD steht gegenwärtig noch kein Termin für eine weitere offizielle Abstimmung im Sicherheitsrat fest. Experten bewerten laut Deutscher Welle die Verzögerung bei der regulären Nachfolgebesetzung als Vertrauensverlust für die Weltorganisation. Die Beratungen der Mitgliedsstaaten über eine dauerhafte Lösung müssen daher in den kommenden Wochen fortgesetzt werden."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Juli 2026",
+     "Der UN-Sicherheitsrat beginnt mit der Suche nach einer Nachfolge für António Guterres."
+    ],
+    [
+     "Dezember 2026",
+     "Die elfte Probeabstimmung über Kandidaturen im Sicherheitsrat endet ohne Ergebnis."
+    ],
+    [
+     "Kurz vor dem 24. Dezember 2026",
+     "Der Sicherheitsrat schlägt Catherine Pollard als kommissarische Übergangslösung vor."
+    ],
+    [
+     "24. Dezember 2026",
+     "Die UN-Vollversammlung bestätigt Catherine Pollard per Akklamation; Pollard legt den Amtseid ab."
+    ],
+    [
+     "31. Dezember 2026",
+     "António Guterres scheidet nach zwei Amtszeiten regulär aus dem Amt aus."
+    ],
+    [
+     "1. Januar 2027",
+     "Beginn der kommissarischen Amtszeit von Catherine Pollard."
+    ],
+    [
+     "28. Februar 2027",
+     "Vorgesehenes Ende der Übergangsleitung durch Pollard."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Catherine Pollard",
+     "bildunterschrift": "Catherine Pollard aus Guyana wurde von der UN-Vollversammlung als kommissarische Generalsekretärin bestätigt."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "António Guterres",
+     "bildunterschrift": "Der scheidende UN-Generalsekretär António Guterres verlässt sein Amt zum Jahresende nach zwei Amtszeiten."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United Nations General Assembly",
+     "bildunterschrift": "In der Generalversammlung der Vereinten Nationen in New York erfolgte die Bestätigung der Übergangsführung per Akklamation."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "United Nations Security Council",
+     "bildunterschrift": "Der UN-Sicherheitsrat konnte sich zuvor nach mehreren Probeabstimmungen nicht auf eine reguläre Nachfolge einigen."
+    }
+   ],
+   "ort": {
+    "name": "New York, Vereinigte Staaten"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "In 'einig' wurde bei der Einigung der ständigen Ratsmitglieder Tagesschau/ARD entfernt, da dort die Vetomächte nicht als Gesamtgruppe genannt wurden.",
+    "Im Abschnitt 'wfragen' wurde die Zeitangabe auf 'Ende Dezember 2026' verallgemeinert, da die exakten Daten der Abstimmungssitzung in den Berichten variieren.",
+    "In der Zeitleiste wurden die Datumsangaben für den Vorschlag des Sicherheitsrats und die Bestätigung präziser an den Quellentexten ausgerichtet."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Kommissarisch",
+      "Eine Aufgabe oder ein Amt wird nur vorübergehend ausgeübt, bis eine dauerhafte Lösung gefunden ist."
+     ],
+     [
+      "Akklamation",
+      "Ein Beschlussverfahren ohne Stimmzettel, bei dem die Zustimmung durch Zuruf, Beifall oder Handzeichen erfolgt."
+     ],
+     [
+      "Vetorecht",
+      "Das Recht bestimmter ständiger Staaten im Sicherheitsrat, Beschlüsse mit einer einzigen Gegenstimme zu verhindern."
+     ],
+     [
+      "UN-Charta",
+      "Der völkerrechtliche Gründungsvertrag und das wichtigste Regelwerk der Vereinten Nationen."
+     ]
+    ],
+    "fragen": [
+     "Warum ist es für den UN-Sicherheitsrat bei weltpolitischen Spannungen oft schwierig, sich auf Spitzenpersonal zu einigen?",
+     "Welche Vor- und Nachteile hat eine zeitlich befristete Übergangslösung an der Spitze einer internationalen Organisation?",
+     "Inwiefern unterscheidet sich die Berichterstattung einer kurzen Meldung von ausführlichen Hintergrundanalysen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie lange soll Catherine Pollard das Amt der Generalsekretärin kommissarisch ausüben?",
+      "optionen": [
+       "Für genau zwei Monate",
+       "Für ein ganzes Jahr",
+       "Für eine volle Amtszeit von fünf Jahren"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Berichten übernimmt Pollard das Amt vom 1. Januar bis zum 28. Februar 2027, also für zwei Monate."
+     },
+     {
+      "frage": "Aus welchem Land stammt Catherine Pollard?",
+      "optionen": [
+       "Costa Rica",
+       "Guyana",
+       "Vereinigte Arabische Emirate"
+      ],
+      "richtig": 1,
+      "erklaerung": "Catherine Pollard ist eine Diplomatin aus Guyana."
+     },
+     {
+      "frage": "Warum wurde überhaupt eine Übergangsleiterin ernannt?",
+      "optionen": [
+       "Der Sicherheitsrat konnte sich nicht auf eine reguläre Nachfolge einigen",
+       "António Guterres wurde vorzeitig abgewählt",
+       "Die UN-Charta schreibt vor jeder Neuwahl eine Übergangsphase vor"
+      ],
+      "richtig": 0,
+      "erklaerung": "Elf Probeabstimmungen im Sicherheitsrat blieben ohne Einigung, weshalb eine Übergangslösung nötig wurde."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Vereinten Nationen haben für zwei Monate eine Übergangschefin. Sie heißt Catherine Pollard und kommt aus dem Land Guyana.",
+    "absaetze": [
+     "Die Vollversammlung der Vereinten Nationen hat Catherine Pollard gewählt. Sie leitet die Organisation ab Januar für zwei Monate. Der bisherige Chef António Guterres hört nach zehn Jahren planmäßig auf.",
+     "Eigentlich sollte schon eine feste Nachfolge feststehen. Doch der Sicherheitsrat konnte sich nicht einigen. Die wichtigsten Staaten legten gegenseitig Einwände ein.",
+     "Damit die Organisation trotzdem weiterarbeiten kann, gibt es nun diese Notlösung. Zum ersten Mal in der Geschichte der Vereinten Nationen leitet eine Frau die Organisation.",
+     "Pollard ist eine erfahrene Verwaltungsexpertin. In den zwei Monaten müssen die Staaten weiter verhandeln, um eine dauerhafte Chefin oder einen dauerhaften Chef zu finden."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die Vollversammlung der Vereinten Nationen hat Catherine Pollard als Übergangsleiterin bestätigt.",
+     "Die Diplomatin übernimmt das höchste Amt ab Januar für genau zwei Monate.",
+     "Zuvor konnte sich der Sicherheitsrat nicht auf eine feste Leitung einigen.",
+     "Erstmals steht damit vorübergehend eine Frau an der Spitze der Weltorganisation."
+    ],
+    "lang": [
+     "Die Vollversammlung der Vereinten Nationen hat Catherine Pollard als kommissarische Generalsekretärin bestätigt.",
+     "Die Entscheidung fiel am Sitz der Organisation in New York per Akklamation.",
+     "Die Diplomatin aus Guyana übernimmt die Amtsgeschäfte ab dem ersten Januar für zwei Monate.",
+     "Der bisherige Amtsinhaber António Guterres scheidet nach zehn Jahren planmäßig aus seinem Amt aus.",
+     "Der Sicherheitsrat suchte seit Juli nach einer dauerhaften Lösung für die Chefposition.",
+     "Wegen politischer Spannungen zwischen den ständigen Ratsmitgliedern scheiterten elf Probeabstimmungen.",
+     "Mit Pollard steht erstmals in der Geschichte der Vereinten Nationen eine Frau an der Spitze.",
+     "Die deutsche Bundesregierung mahnte, die Übergangslösung dürfe kein Dauerzustand werden.",
+     "Der Sicherheitsrat muss nun in den kommenden Wochen erneut über eine feste Nachfolge beraten."
+    ],
+    "einfach": [
+     "Die Vereinten Nationen bekommen ab Januar eine neue Leiterin.",
+     "Catherine Pollard führt das Amt für zwei Monate kommissarisch.",
+     "Kommissarisch bedeutet, dass sie das Amt nur vorübergehend übernimmt.",
+     "Erstmals steht eine Frau an der Spitze der Weltorganisation.",
+     "Die Mitgliedsstaaten konnten sich bisher nicht auf eine feste Nachfolge einigen.",
+     "Deshalb leitet Pollard die Verwaltung nun bis Ende Februar."
+    ]
+   },
+   "kurz": [
+    "Catherine Pollard leitet die Vereinten Nationen ab Januar für zwei Monate kommissarisch.",
+    "Die UN-Vollversammlung bestätigte die Diplomatin nach einer Blockade im UN-Sicherheitsrat.",
+    "Erstmals in der UN-Geschichte steht vorübergehend eine Frau an der Spitze.",
+    "Eine dauerhafte Nachfolge für António Guterres muss der Sicherheitsrat noch bestimmen."
+   ],
+   "fakten": [
+    [
+     "Dauer der Übergangszeit",
+     "2 Monate"
+    ],
+    [
+     "Beginn der Übergangszeit",
+     "1. Januar 2027"
+    ],
+    [
+     "Ende der Übergangszeit",
+     "28. Februar 2027"
+    ],
+    [
+     "Bisherige Amtszeiten von António Guterres",
+     "2"
+    ],
+    [
+     "Ergebnislose Probeabstimmungen",
+     "11"
+    ],
+    [
+     "Erforderliche Stimmen im Sicherheitsrat",
+     "mindestens 9 von 15"
+    ]
+   ],
+   "dossier": {
+    "slug": "un-generalsekretaer-nachfolge",
+    "titel": "Führungskrise und Nachfolge bei den Vereinten Nationen"
+   },
+   "bildInfo": {
+    "titel": "Catherine Pollard, 2025.jpg",
+    "beschreibung": "Opening of the permanent exhibition and 70th Anniversary of Austria’s United Nation membership event held at the Agency headquarters in Vienna, Austria. 1 October 2025.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Catherine_Pollard%2C_2025.jpg/1280px-Catherine_Pollard%2C_2025.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Catherine_Pollard%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+    "urheber": "Dean Calma / IAEA",
+    "lizenz": "CC BY 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artikel": "Catherine Pollard",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Catherine Pollard",
+    "bildunterschrift": "Catherine Pollard wurde von der UN-Vollversammlung zur kommissarischen Generalsekretärin ernannt.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Catherine Pollard, 2025.jpg",
+     "beschreibung": "Opening of the permanent exhibition and 70th Anniversary of Austria’s United Nation membership event held at the Agency headquarters in Vienna, Austria. 1 October 2025.",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Catherine_Pollard%2C_2025.jpg/1280px-Catherine_Pollard%2C_2025.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Catherine_Pollard%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+     "urheber": "Dean Calma / IAEA",
+     "lizenz": "CC BY 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+     "artikel": "Catherine Pollard",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Catherine Pollard",
+     "bildunterschrift": "Catherine Pollard wurde von der UN-Vollversammlung zur kommissarischen Generalsekretärin ernannt.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "version": 5,
+   "bildVersucht": true
+  },
   {
    "id": "ukraine-angriffe-vor-waffenruhe",
    "rubrik": "Welt",
@@ -3355,23 +5108,8 @@
    "bilder": [
     {
      "art": "person",
-     "suchbegriff": "Gadi Eisenkot",
-     "bildunterschrift": "Gadi Eisenkot, Israels neuer Ministerpräsident, traf bei seinem Antrittsbesuch in den USA mit Donald Trump zusammen."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "US-Präsident Donald Trump empfing den neuen israelischen Regierungschef in seinem Anwesen in Florida."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Mar-a-Lago",
-     "bildunterschrift": "Das Anwesen Mar-a-Lago in Palm Beach, Florida, diente als Ort für die bilateralen Gespräche."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Golan Heights",
-     "bildunterschrift": "Die Golanhöhen zwischen Israel und Syrien bilden eine Pufferzone, deren künftiger Status verhandelt wird."
+     "suchbegriff": "Donald Trump official portrait",
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -3491,7 +5229,8 @@
      "g": "m",
      "w": "Thorsten"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "explosion-sprengstofffabrik-serbien-russland",
