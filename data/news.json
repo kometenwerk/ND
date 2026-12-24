@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T17:12:34.065Z",
+ "stand": "2026-12-24T11:23:49.022Z",
  "gepusht": [
   "israel-regierungsbildung-eisenkot",
   "zugunglueck-aegypten",
@@ -85,9 +85,6 @@
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
  "notified": [
-  "handball-em-finale-deutschland",
-  "ice-unfall-brandenburg",
-  "breitscheidplatz-zehnter-jahrestag-gedenken",
   "explosion-sprengstofffabrik-serbien-russland",
   "festnahme-terrorverdacht-suedbaden",
   "us-exportkontrollen-ki-chips",
@@ -96,8 +93,8 @@
   "trump-eisenkot-treffen"
  ],
  "wetter": {
-  "stand": "2026-12-23T17:12:34.065Z",
-  "morgenTag": "Donnerstag",
+  "stand": "2026-12-24T11:23:49.022Z",
+  "morgenTag": "Freitag",
   "orte": [
    {
     "name": "Hamburg",
@@ -105,65 +102,52 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 7,
+     "grad": 9,
      "code": 3,
-     "gefuehlt": 3,
-     "wind": 16,
-     "windAus": 225,
-     "feuchte": 87,
-     "druck": 1012,
+     "gefuehlt": 6,
+     "wind": 17,
+     "windAus": 287,
+     "feuchte": 80,
+     "druck": 1011,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 8,
-     "min": 4,
-     "regen": 100,
-     "menge": 2.9,
-     "wind": 18,
-     "windAus": 206,
-     "uv": 0.7,
-     "auf": "08:35",
-     "unter": "16:03"
-    },
-    "morgen": {
      "datum": "2026-12-24",
      "code": 80,
      "max": 10,
      "min": 8,
-     "regen": 95,
-     "menge": 2.6,
-     "wind": 21,
-     "windAus": 274,
+     "regen": 98,
+     "menge": 5.2,
+     "wind": 22,
+     "windAus": 272,
      "uv": 0.8,
      "auf": "08:35",
      "unter": "16:03"
     },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 61,
+     "max": 11,
+     "min": 8,
+     "regen": 88,
+     "menge": 1.8,
+     "wind": 11,
+     "windAus": 249,
+     "uv": 0.3,
+     "auf": "08:35",
+     "unter": "16:04"
+    },
     "tage": [
-     {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 8,
-      "min": 4,
-      "regen": 100,
-      "menge": 2.9,
-      "wind": 18,
-      "windAus": 206,
-      "uv": 0.7,
-      "auf": "08:35",
-      "unter": "16:03"
-     },
      {
       "datum": "2026-12-24",
       "code": 80,
       "max": 10,
       "min": 8,
-      "regen": 95,
-      "menge": 2.6,
-      "wind": 21,
-      "windAus": 274,
+      "regen": 98,
+      "menge": 5.2,
+      "wind": 22,
+      "windAus": 272,
       "uv": 0.8,
       "auf": "08:35",
       "unter": "16:03"
@@ -171,12 +155,12 @@
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 12,
+      "max": 11,
       "min": 8,
-      "regen": 60,
-      "menge": 1.6,
-      "wind": 10,
-      "windAus": 243,
+      "regen": 88,
+      "menge": 1.8,
+      "wind": 11,
+      "windAus": 249,
       "uv": 0.3,
       "auf": "08:35",
       "unter": "16:04"
@@ -186,168 +170,73 @@
       "code": 3,
       "max": 12,
       "min": 10,
-      "regen": 16,
+      "regen": 1,
       "menge": 0,
-      "wind": 15,
-      "windAus": 216,
-      "uv": 0.3,
-      "auf": "08:36",
-      "unter": "16:05"
-     },
-     {
-      "datum": "2026-12-27",
-      "code": 61,
-      "max": 10,
-      "min": 6,
-      "regen": 73,
-      "menge": 1.6,
-      "wind": 16,
-      "windAus": 240,
+      "wind": 13,
+      "windAus": 211,
       "uv": 0.9,
       "auf": "08:36",
       "unter": "16:05"
      },
      {
+      "datum": "2026-12-27",
+      "code": 3,
+      "max": 11,
+      "min": 4,
+      "regen": 49,
+      "menge": 0,
+      "wind": 12,
+      "windAus": 250,
+      "uv": 0.8,
+      "auf": "08:36",
+      "unter": "16:05"
+     },
+     {
       "datum": "2026-12-28",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 71,
-      "menge": 4.3,
-      "wind": 21,
-      "windAus": 261,
-      "uv": 0.7,
+      "code": 61,
+      "max": 8,
+      "min": 4,
+      "regen": 78,
+      "menge": 1.8,
+      "wind": 20,
+      "windAus": 237,
+      "uv": 0.5,
       "auf": "08:36",
       "unter": "16:06"
      },
      {
       "datum": "2026-12-29",
-      "code": 80,
-      "max": 8,
+      "code": 61,
+      "max": 10,
       "min": 7,
-      "regen": 67,
-      "menge": 2.7,
+      "regen": 38,
+      "menge": 1.4,
       "wind": 20,
-      "windAus": 240,
+      "windAus": 230,
       "uv": 0.6,
       "auf": "08:36",
       "unter": "16:07"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 61,
+      "max": 9,
+      "min": 4,
+      "regen": 63,
+      "menge": 9.4,
+      "wind": 20,
+      "windAus": 224,
+      "uv": 0.1,
+      "auf": "08:36",
+      "unter": "16:08"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 58
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 35
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 35
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "23:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "01:00",
-      "grad": 8,
-      "code": 80,
-      "regen": 68
-     },
-     {
-      "zeit": "02:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 68
-     },
-     {
-      "zeit": "03:00",
-      "grad": 10,
-      "code": 80,
-      "regen": 95
-     },
-     {
-      "zeit": "04:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 70
-     },
-     {
-      "zeit": "05:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 75
-     },
-     {
-      "zeit": "06:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 68
-     },
-     {
-      "zeit": "07:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 50
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 33
-     },
-     {
-      "zeit": "09:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 15
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 5
-     },
-     {
       "zeit": "12:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 8
+      "grad": 9,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "13:00",
@@ -358,14 +247,14 @@
      {
       "zeit": "14:00",
       "grad": 10,
-      "code": 3,
-      "regen": 3
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 5
+      "grad": 9,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "16:00",
@@ -377,6 +266,114 @@
       "zeit": "17:00",
       "grad": 9,
       "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 40
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 83
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "04:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "05:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 23
+     },
+     {
+      "zeit": "06:00",
+      "grad": 9,
+      "code": 53,
+      "regen": 8
+     },
+     {
+      "zeit": "07:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 13
+     },
+     {
+      "zeit": "08:00",
+      "grad": 9,
+      "code": 51,
+      "regen": 30
+     },
+     {
+      "zeit": "09:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 18
+     },
+     {
+      "zeit": "10:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 13
+     },
+     {
+      "zeit": "11:00",
+      "grad": 10,
+      "code": 61,
       "regen": 3
      }
     ]
@@ -387,92 +384,79 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 2,
-     "wind": 7,
-     "windAus": 205,
-     "feuchte": 94,
-     "druck": 1014,
+     "grad": 9,
+     "code": 61,
+     "gefuehlt": 5,
+     "wind": 18,
+     "windAus": 277,
+     "feuchte": 81,
+     "druck": 1007,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 6,
-     "min": 0,
-     "regen": 95,
-     "menge": 0.9,
-     "wind": 13,
-     "windAus": 198,
-     "uv": 0.8,
-     "auf": "08:15",
-     "unter": "15:55"
-    },
-    "morgen": {
      "datum": "2026-12-24",
      "code": 80,
      "max": 9,
      "min": 6,
      "regen": 100,
-     "menge": 7.2,
-     "wind": 19,
-     "windAus": 266,
-     "uv": 0.9,
+     "menge": 8.8,
+     "wind": 21,
+     "windAus": 262,
+     "uv": 0.6,
      "auf": "08:16",
      "unter": "15:55"
     },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 80,
+     "max": 8,
+     "min": 5,
+     "regen": 55,
+     "menge": 1.4,
+     "wind": 9,
+     "windAus": 172,
+     "uv": 0.9,
+     "auf": "08:16",
+     "unter": "15:56"
+    },
     "tage": [
-     {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 6,
-      "min": 0,
-      "regen": 95,
-      "menge": 0.9,
-      "wind": 13,
-      "windAus": 198,
-      "uv": 0.8,
-      "auf": "08:15",
-      "unter": "15:55"
-     },
      {
       "datum": "2026-12-24",
       "code": 80,
       "max": 9,
       "min": 6,
       "regen": 100,
-      "menge": 7.2,
-      "wind": 19,
-      "windAus": 266,
-      "uv": 0.9,
+      "menge": 8.8,
+      "wind": 21,
+      "windAus": 262,
+      "uv": 0.6,
       "auf": "08:16",
       "unter": "15:55"
      },
      {
       "datum": "2026-12-25",
-      "code": 61,
-      "max": 10,
-      "min": 6,
-      "regen": 25,
-      "menge": 1,
+      "code": 80,
+      "max": 8,
+      "min": 5,
+      "regen": 55,
+      "menge": 1.4,
       "wind": 9,
-      "windAus": 212,
-      "uv": 1,
+      "windAus": 172,
+      "uv": 0.9,
       "auf": "08:16",
       "unter": "15:56"
      },
      {
       "datum": "2026-12-26",
-      "code": 3,
-      "max": 12,
+      "code": 61,
+      "max": 11,
       "min": 8,
-      "regen": 21,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 213,
-      "uv": 0.4,
+      "regen": 13,
+      "menge": 0.2,
+      "wind": 8,
+      "windAus": 220,
+      "uv": 0.5,
       "auf": "08:16",
       "unter": "15:57"
      },
@@ -480,186 +464,199 @@
       "datum": "2026-12-27",
       "code": 3,
       "max": 9,
-      "min": 4,
-      "regen": 21,
-      "menge": 0.3,
-      "wind": 18,
-      "windAus": 234,
-      "uv": 0.7,
+      "min": 6,
+      "regen": 18,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 189,
+      "uv": 0.9,
       "auf": "08:17",
       "unter": "15:57"
      },
      {
       "datum": "2026-12-28",
-      "code": 80,
-      "max": 9,
-      "min": 4,
-      "regen": 70,
-      "menge": 4.8,
-      "wind": 18,
-      "windAus": 243,
-      "uv": 0.3,
+      "code": 61,
+      "max": 8,
+      "min": 5,
+      "regen": 55,
+      "menge": 0.6,
+      "wind": 14,
+      "windAus": 241,
+      "uv": 0.4,
       "auf": "08:17",
       "unter": "15:58"
      },
      {
       "datum": "2026-12-29",
-      "code": 80,
-      "max": 8,
-      "min": 7,
-      "regen": 30,
-      "menge": 2.4,
-      "wind": 17,
-      "windAus": 237,
-      "uv": 0.6,
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "regen": 27,
+      "menge": 1.2,
+      "wind": 16,
+      "windAus": 223,
+      "uv": 0.5,
       "auf": "08:17",
       "unter": "15:59"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 80,
+      "max": 9,
+      "min": 6,
+      "regen": 53,
+      "menge": 3.1,
+      "wind": 16,
+      "windAus": 210,
+      "uv": 0.2,
+      "auf": "08:17",
+      "unter": "16:00"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "21:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 80
-     },
-     {
-      "zeit": "05:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 75
-     },
-     {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 83
-     },
-     {
-      "zeit": "07:00",
-      "grad": 8,
-      "code": 80,
-      "regen": 70
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "09:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 58
-     },
-     {
-      "zeit": "10:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 35
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 23
-     },
-     {
       "zeit": "12:00",
       "grad": 9,
-      "code": 80,
-      "regen": 30
+      "code": 61,
+      "regen": 8
      },
      {
       "zeit": "13:00",
       "grad": 9,
       "code": 61,
-      "regen": 38
+      "regen": 10
      },
      {
       "zeit": "14:00",
       "grad": 9,
-      "code": 3,
-      "regen": 45
+      "code": 80,
+      "regen": 18
      },
      {
       "zeit": "15:00",
       "grad": 9,
       "code": 3,
-      "regen": 38
+      "regen": 5
      },
      {
       "zeit": "16:00",
       "grad": 9,
       "code": 3,
-      "regen": 33
+      "regen": 10
      },
      {
       "zeit": "17:00",
       "grad": 9,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "18:00",
+      "grad": 9,
       "code": 61,
-      "regen": 25
+      "regen": 8
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "11:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 15
      }
     ]
    },
@@ -669,79 +666,66 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
-     "code": 3,
-     "gefuehlt": 2,
-     "wind": 11,
-     "windAus": 211,
-     "feuchte": 85,
-     "druck": 1006,
+     "grad": 10,
+     "code": 2,
+     "gefuehlt": 7,
+     "wind": 12,
+     "windAus": 289,
+     "feuchte": 77,
+     "druck": 1001,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 6,
-     "min": 0,
-     "regen": 100,
-     "menge": 0.3,
-     "wind": 13,
-     "windAus": 216,
-     "uv": 0.5,
-     "auf": "08:13",
-     "unter": "16:05"
-    },
-    "morgen": {
      "datum": "2026-12-24",
-     "code": 80,
-     "max": 11,
+     "code": 81,
+     "max": 10,
      "min": 6,
      "regen": 100,
-     "menge": 7.9,
-     "wind": 19,
-     "windAus": 258,
-     "uv": 0.9,
+     "menge": 13.4,
+     "wind": 20,
+     "windAus": 256,
+     "uv": 1.1,
+     "auf": "08:14",
+     "unter": "16:06"
+    },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 80,
+     "max": 10,
+     "min": 8,
+     "regen": 98,
+     "menge": 8.2,
+     "wind": 5,
+     "windAus": 247,
+     "uv": 0.2,
      "auf": "08:14",
      "unter": "16:06"
     },
     "tage": [
      {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 6,
-      "min": 0,
-      "regen": 100,
-      "menge": 0.3,
-      "wind": 13,
-      "windAus": 216,
-      "uv": 0.5,
-      "auf": "08:13",
-      "unter": "16:05"
-     },
-     {
       "datum": "2026-12-24",
-      "code": 80,
-      "max": 11,
+      "code": 81,
+      "max": 10,
       "min": 6,
       "regen": 100,
-      "menge": 7.9,
-      "wind": 19,
-      "windAus": 258,
-      "uv": 0.9,
+      "menge": 13.4,
+      "wind": 20,
+      "windAus": 256,
+      "uv": 1.1,
       "auf": "08:14",
       "unter": "16:06"
      },
      {
       "datum": "2026-12-25",
-      "code": 61,
+      "code": 80,
       "max": 10,
       "min": 8,
-      "regen": 65,
-      "menge": 7.3,
+      "regen": 98,
+      "menge": 8.2,
       "wind": 5,
-      "windAus": 244,
-      "uv": 0.1,
+      "windAus": 247,
+      "uv": 0.2,
       "auf": "08:14",
       "unter": "16:06"
      },
@@ -749,12 +733,12 @@
       "datum": "2026-12-26",
       "code": 3,
       "max": 12,
-      "min": 9,
-      "regen": 18,
+      "min": 8,
+      "regen": 15,
       "menge": 0,
-      "wind": 9,
+      "wind": 8,
       "windAus": 206,
-      "uv": 0.6,
+      "uv": 0.5,
       "auf": "08:14",
       "unter": "16:07"
      },
@@ -762,12 +746,12 @@
       "datum": "2026-12-27",
       "code": 3,
       "max": 10,
-      "min": 3,
-      "regen": 25,
-      "menge": 0,
-      "wind": 16,
-      "windAus": 240,
-      "uv": 0.2,
+      "min": 8,
+      "regen": 16,
+      "menge": 0.3,
+      "wind": 8,
+      "windAus": 207,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "16:08"
      },
@@ -775,173 +759,186 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 8,
-      "min": 3,
-      "regen": 60,
-      "menge": 5,
-      "wind": 20,
-      "windAus": 242,
-      "uv": 0.5,
+      "min": 5,
+      "regen": 40,
+      "menge": 0.6,
+      "wind": 15,
+      "windAus": 244,
+      "uv": 0.3,
       "auf": "08:15",
       "unter": "16:08"
      },
      {
       "datum": "2026-12-29",
-      "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 18,
-      "menge": 0.4,
-      "wind": 21,
-      "windAus": 242,
-      "uv": 1.1,
+      "code": 3,
+      "max": 10,
+      "min": 5,
+      "regen": 5,
+      "menge": 0,
+      "wind": 17,
+      "windAus": 224,
+      "uv": 0.5,
       "auf": "08:15",
       "unter": "16:09"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "regen": 24,
+      "menge": 2.8,
+      "wind": 19,
+      "windAus": 214,
+      "uv": 0.4,
+      "auf": "08:15",
+      "unter": "16:10"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 15
-     },
-     {
-      "zeit": "20:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 58
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 33
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 63,
-      "regen": 93
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 20
-     },
-     {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "07:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "09:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 83
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 38
-     },
-     {
       "zeit": "12:00",
       "grad": 10,
       "code": 2,
-      "regen": 23
+      "regen": 20
      },
      {
       "zeit": "13:00",
       "grad": 10,
       "code": 2,
-      "regen": 13
+      "regen": 5
      },
      {
       "zeit": "14:00",
       "grad": 10,
       "code": 2,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 10,
-      "code": 3,
-      "regen": 3
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "16:00",
       "grad": 10,
       "code": 2,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 9,
       "code": 2,
-      "regen": 5
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "21:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 20
+     },
+     {
+      "zeit": "22:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 63
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 80
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 95
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 95
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 95
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "05:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 83
+     },
+     {
+      "zeit": "06:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 80
+     },
+     {
+      "zeit": "07:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 78
+     },
+     {
+      "zeit": "08:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 78
+     },
+     {
+      "zeit": "09:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 73
+     },
+     {
+      "zeit": "10:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "11:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 80
      }
     ]
    },
@@ -951,64 +948,51 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 8,
+     "grad": 11,
      "code": 3,
-     "gefuehlt": 5,
-     "wind": 12,
-     "windAus": 226,
-     "feuchte": 81,
-     "druck": 1012,
+     "gefuehlt": 7,
+     "wind": 22,
+     "windAus": 276,
+     "feuchte": 89,
+     "druck": 1013,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 9,
-     "min": 7,
-     "regen": 96,
-     "menge": 1.8,
-     "wind": 16,
-     "windAus": 226,
-     "uv": 1,
-     "auf": "08:33",
-     "unter": "16:29"
-    },
-    "morgen": {
      "datum": "2026-12-24",
      "code": 61,
-     "max": 11,
-     "min": 9,
-     "regen": 94,
-     "menge": 5.6,
-     "wind": 24,
+     "max": 12,
+     "min": 10,
+     "regen": 100,
+     "menge": 10.4,
+     "wind": 25,
      "windAus": 263,
      "uv": 0.8,
      "auf": "08:33",
      "unter": "16:29"
     },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 51,
+     "max": 13,
+     "min": 10,
+     "regen": 100,
+     "menge": 0.9,
+     "wind": 18,
+     "windAus": 270,
+     "uv": 0.4,
+     "auf": "08:34",
+     "unter": "16:30"
+    },
     "tage": [
-     {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 96,
-      "menge": 1.8,
-      "wind": 16,
-      "windAus": 226,
-      "uv": 1,
-      "auf": "08:33",
-      "unter": "16:29"
-     },
      {
       "datum": "2026-12-24",
       "code": 61,
-      "max": 11,
-      "min": 9,
-      "regen": 94,
-      "menge": 5.6,
-      "wind": 24,
+      "max": 12,
+      "min": 10,
+      "regen": 100,
+      "menge": 10.4,
+      "wind": 25,
       "windAus": 263,
       "uv": 0.8,
       "auf": "08:33",
@@ -1017,51 +1001,51 @@
      {
       "datum": "2026-12-25",
       "code": 51,
-      "max": 12,
-      "min": 9,
+      "max": 13,
+      "min": 10,
       "regen": 100,
-      "menge": 1.1,
-      "wind": 19,
-      "windAus": 264,
+      "menge": 0.9,
+      "wind": 18,
+      "windAus": 270,
       "uv": 0.4,
       "auf": "08:34",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-26",
-      "code": 3,
-      "max": 12,
+      "code": 51,
+      "max": 13,
       "min": 7,
-      "regen": 16,
-      "menge": 0,
+      "regen": 28,
+      "menge": 0.1,
       "wind": 14,
-      "windAus": 186,
-      "uv": 1.1,
+      "windAus": 198,
+      "uv": 1.2,
       "auf": "08:34",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-27",
       "code": 51,
-      "max": 9,
-      "min": 4,
-      "regen": 43,
-      "menge": 0.9,
-      "wind": 20,
-      "windAus": 253,
-      "uv": 0.9,
+      "max": 8,
+      "min": 3,
+      "regen": 37,
+      "menge": 0.2,
+      "wind": 12,
+      "windAus": 230,
+      "uv": 1.1,
       "auf": "08:34",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-28",
       "code": 3,
-      "max": 10,
-      "min": 4,
-      "regen": 22,
+      "max": 9,
+      "min": 2,
+      "regen": 31,
       "menge": 0,
-      "wind": 18,
-      "windAus": 244,
+      "wind": 15,
+      "windAus": 232,
       "uv": 0.3,
       "auf": "08:34",
       "unter": "16:32"
@@ -1069,161 +1053,174 @@
      {
       "datum": "2026-12-29",
       "code": 51,
-      "max": 11,
+      "max": 10,
       "min": 8,
-      "regen": 56,
-      "menge": 0.6,
+      "regen": 36,
+      "menge": 0.8,
       "wind": 20,
-      "windAus": 239,
-      "uv": 0.6,
+      "windAus": 230,
+      "uv": 0.3,
       "auf": "08:35",
       "unter": "16:33"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 53,
+      "max": 9,
+      "min": 5,
+      "regen": 51,
+      "menge": 5.2,
+      "wind": 17,
+      "windAus": 225,
+      "uv": 0.2,
+      "auf": "08:35",
+      "unter": "16:34"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 32
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 2
-     },
-     {
-      "zeit": "21:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 15
-     },
-     {
-      "zeit": "22:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "23:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "00:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 29
-     },
-     {
-      "zeit": "01:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 27
-     },
-     {
-      "zeit": "02:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 21
-     },
-     {
-      "zeit": "03:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 12
-     },
-     {
-      "zeit": "04:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "05:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 18
-     },
-     {
-      "zeit": "06:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 33
-     },
-     {
-      "zeit": "07:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 47
-     },
-     {
-      "zeit": "08:00",
-      "grad": 11,
-      "code": 51,
-      "regen": 62
-     },
-     {
-      "zeit": "09:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 77
-     },
-     {
-      "zeit": "10:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 84
-     },
-     {
-      "zeit": "11:00",
-      "grad": 10,
-      "code": 55,
-      "regen": 77
-     },
-     {
       "zeit": "12:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 62
+      "grad": 11,
+      "code": 61,
+      "regen": 97
      },
      {
       "zeit": "13:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 47
+      "grad": 11,
+      "code": 3,
+      "regen": 90
      },
      {
       "zeit": "14:00",
       "grad": 11,
       "code": 3,
-      "regen": 33
+      "regen": 70
      },
      {
       "zeit": "15:00",
-      "grad": 11,
+      "grad": 12,
       "code": 3,
-      "regen": 20
+      "regen": 44
      },
      {
       "zeit": "16:00",
-      "grad": 11,
+      "grad": 12,
       "code": 3,
-      "regen": 12
+      "regen": 24
      },
      {
       "zeit": "17:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 14
+     },
+     {
+      "zeit": "18:00",
       "grad": 11,
       "code": 3,
-      "regen": 11
+      "regen": 10
+     },
+     {
+      "zeit": "19:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 16
+     },
+     {
+      "zeit": "20:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 40
+     },
+     {
+      "zeit": "21:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 73
+     },
+     {
+      "zeit": "22:00",
+      "grad": 10,
+      "code": 55,
+      "regen": 98
+     },
+     {
+      "zeit": "23:00",
+      "grad": 10,
+      "code": 53,
+      "regen": 100
+     },
+     {
+      "zeit": "00:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 100
+     },
+     {
+      "zeit": "01:00",
+      "grad": 10,
+      "code": 51,
+      "regen": 98
+     },
+     {
+      "zeit": "02:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 85
+     },
+     {
+      "zeit": "03:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 67
+     },
+     {
+      "zeit": "04:00",
+      "grad": 11,
+      "code": 51,
+      "regen": 51
+     },
+     {
+      "zeit": "05:00",
+      "grad": 11,
+      "code": 51,
+      "regen": 41
+     },
+     {
+      "zeit": "06:00",
+      "grad": 11,
+      "code": 51,
+      "regen": 34
+     },
+     {
+      "zeit": "07:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 29
+     },
+     {
+      "zeit": "08:00",
+      "grad": 12,
+      "code": 51,
+      "regen": 27
+     },
+     {
+      "zeit": "09:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 28
+     },
+     {
+      "zeit": "10:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 27
+     },
+     {
+      "zeit": "11:00",
+      "grad": 12,
+      "code": 3,
+      "regen": 22
      }
     ]
    },
@@ -1233,65 +1230,52 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
+     "grad": 10,
      "code": 61,
-     "gefuehlt": 4,
-     "wind": 15,
-     "windAus": 214,
-     "feuchte": 78,
-     "druck": 1009,
-     "niederschlag": 0,
-     "tag": 0
+     "gefuehlt": 8,
+     "wind": 13,
+     "windAus": 241,
+     "feuchte": 87,
+     "druck": 1008,
+     "niederschlag": 0.1,
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 9,
-     "min": 4,
-     "regen": 38,
-     "menge": 0,
-     "wind": 15,
-     "windAus": 220,
-     "uv": 1.2,
-     "auf": "08:22",
-     "unter": "16:26"
-    },
-    "morgen": {
      "datum": "2026-12-24",
      "code": 61,
      "max": 10,
      "min": 8,
-     "regen": 80,
-     "menge": 7,
-     "wind": 18,
-     "windAus": 230,
+     "regen": 100,
+     "menge": 3.4,
+     "wind": 17,
+     "windAus": 229,
      "uv": 0.4,
      "auf": "08:22",
      "unter": "16:26"
     },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 61,
+     "max": 12,
+     "min": 8,
+     "regen": 90,
+     "menge": 0.2,
+     "wind": 12,
+     "windAus": 222,
+     "uv": 0.3,
+     "auf": "08:23",
+     "unter": "16:27"
+    },
     "tage": [
-     {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 9,
-      "min": 4,
-      "regen": 38,
-      "menge": 0,
-      "wind": 15,
-      "windAus": 220,
-      "uv": 1.2,
-      "auf": "08:22",
-      "unter": "16:26"
-     },
      {
       "datum": "2026-12-24",
       "code": 61,
       "max": 10,
       "min": 8,
-      "regen": 80,
-      "menge": 7,
-      "wind": 18,
-      "windAus": 230,
+      "regen": 100,
+      "menge": 3.4,
+      "wind": 17,
+      "windAus": 229,
       "uv": 0.4,
       "auf": "08:22",
       "unter": "16:26"
@@ -1299,26 +1283,26 @@
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 11,
+      "max": 12,
       "min": 8,
-      "regen": 68,
-      "menge": 1.1,
-      "wind": 11,
-      "windAus": 226,
-      "uv": 0.4,
+      "regen": 90,
+      "menge": 0.2,
+      "wind": 12,
+      "windAus": 222,
+      "uv": 0.3,
       "auf": "08:23",
       "unter": "16:27"
      },
      {
       "datum": "2026-12-26",
-      "code": 3,
+      "code": 45,
       "max": 11,
-      "min": 8,
+      "min": 9,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 209,
-      "uv": 1.1,
+      "wind": 7,
+      "windAus": 208,
+      "uv": 1.2,
       "auf": "08:23",
       "unter": "16:28"
      },
@@ -1326,186 +1310,199 @@
       "datum": "2026-12-27",
       "code": 3,
       "max": 9,
-      "min": 3,
-      "regen": 38,
+      "min": 5,
+      "regen": 43,
       "menge": 0.3,
       "wind": 12,
-      "windAus": 246,
-      "uv": 0.8,
+      "windAus": 229,
+      "uv": 1,
       "auf": "08:23",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-28",
       "code": 61,
-      "max": 7,
-      "min": 3,
-      "regen": 16,
-      "menge": 2.3,
-      "wind": 15,
-      "windAus": 220,
-      "uv": 0.2,
+      "max": 5,
+      "min": 2,
+      "regen": 18,
+      "menge": 0.3,
+      "wind": 12,
+      "windAus": 221,
+      "uv": 0.1,
       "auf": "08:23",
       "unter": "16:29"
      },
      {
       "datum": "2026-12-29",
       "code": 61,
-      "max": 9,
-      "min": 7,
-      "regen": 17,
-      "menge": 0.9,
-      "wind": 17,
-      "windAus": 219,
-      "uv": 0.4,
+      "max": 8,
+      "min": 4,
+      "regen": 16,
+      "menge": 0.3,
+      "wind": 14,
+      "windAus": 213,
+      "uv": 0.5,
       "auf": "08:24",
       "unter": "16:30"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 80,
+      "max": 8,
+      "min": 4,
+      "regen": 64,
+      "menge": 3.9,
+      "wind": 17,
+      "windAus": 207,
+      "uv": 0.2,
+      "auf": "08:24",
+      "unter": "16:31"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 3
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "23:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 38
-     },
-     {
-      "zeit": "00:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 70
-     },
-     {
-      "zeit": "01:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 80
-     },
-     {
-      "zeit": "02:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 75
-     },
-     {
-      "zeit": "03:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 38
-     },
-     {
-      "zeit": "04:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "07:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "09:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 40
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 60
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 68
-     },
-     {
       "zeit": "12:00",
       "grad": 10,
       "code": 61,
-      "regen": 78
+      "regen": 100
      },
      {
       "zeit": "13:00",
       "grad": 10,
       "code": 61,
-      "regen": 75
+      "regen": 95
      },
      {
       "zeit": "14:00",
       "grad": 10,
       "code": 61,
-      "regen": 68
+      "regen": 95
      },
      {
       "zeit": "15:00",
       "grad": 10,
       "code": 61,
-      "regen": 45
+      "regen": 78
      },
      {
       "zeit": "16:00",
       "grad": 10,
-      "code": 3,
-      "regen": 20
+      "code": 61,
+      "regen": 10
      },
      {
       "zeit": "17:00",
       "grad": 10,
       "code": 3,
-      "regen": 15
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "20:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 50
+     },
+     {
+      "zeit": "21:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 75
+     },
+     {
+      "zeit": "22:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 85
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 75
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 58
+     },
+     {
+      "zeit": "03:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "04:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "05:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "06:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "07:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "08:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "09:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -1515,118 +1512,105 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 6,
-     "code": 3,
-     "gefuehlt": 2,
-     "wind": 11,
-     "windAus": 198,
-     "feuchte": 75,
-     "druck": 994,
+     "grad": 10,
+     "code": 61,
+     "gefuehlt": 5,
+     "wind": 22,
+     "windAus": 251,
+     "feuchte": 68,
+     "druck": 993,
      "niederschlag": 0,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
+     "datum": "2026-12-24",
      "code": 61,
-     "max": 8,
-     "min": 3,
-     "regen": 40,
-     "menge": 0,
-     "wind": 15,
-     "windAus": 218,
-     "uv": 1.1,
+     "max": 10,
+     "min": 6,
+     "regen": 65,
+     "menge": 0.1,
+     "wind": 22,
+     "windAus": 236,
+     "uv": 0.5,
      "auf": "08:14",
      "unter": "16:30"
     },
     "morgen": {
-     "datum": "2026-12-24",
+     "datum": "2026-12-25",
      "code": 61,
-     "max": 9,
-     "min": 6,
-     "regen": 88,
-     "menge": 4.4,
-     "wind": 18,
-     "windAus": 234,
-     "uv": 0.7,
-     "auf": "08:14",
-     "unter": "16:30"
+     "max": 11,
+     "min": 8,
+     "regen": 100,
+     "menge": 5.2,
+     "wind": 12,
+     "windAus": 252,
+     "uv": 0.3,
+     "auf": "08:15",
+     "unter": "16:31"
     },
     "tage": [
      {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 8,
-      "min": 3,
-      "regen": 40,
-      "menge": 0,
-      "wind": 15,
-      "windAus": 218,
-      "uv": 1.1,
-      "auf": "08:14",
-      "unter": "16:30"
-     },
-     {
       "datum": "2026-12-24",
       "code": 61,
-      "max": 9,
+      "max": 10,
       "min": 6,
-      "regen": 88,
-      "menge": 4.4,
-      "wind": 18,
-      "windAus": 234,
-      "uv": 0.7,
+      "regen": 65,
+      "menge": 0.1,
+      "wind": 22,
+      "windAus": 236,
+      "uv": 0.5,
       "auf": "08:14",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-25",
       "code": 61,
-      "max": 10,
+      "max": 11,
       "min": 8,
-      "regen": 98,
-      "menge": 8.1,
-      "wind": 7,
-      "windAus": 231,
-      "uv": 0.2,
+      "regen": 100,
+      "menge": 5.2,
+      "wind": 12,
+      "windAus": 252,
+      "uv": 0.3,
       "auf": "08:15",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-26",
-      "code": 45,
+      "code": 80,
       "max": 12,
-      "min": 7,
-      "regen": 2,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 179,
-      "uv": 1.4,
+      "min": 9,
+      "regen": 25,
+      "menge": 0.2,
+      "wind": 5,
+      "windAus": 153,
+      "uv": 1.3,
       "auf": "08:15",
       "unter": "16:32"
      },
      {
       "datum": "2026-12-27",
-      "code": 61,
-      "max": 8,
-      "min": 2,
-      "regen": 28,
-      "menge": 0.3,
-      "wind": 15,
-      "windAus": 270,
-      "uv": 0.9,
+      "code": 3,
+      "max": 9,
+      "min": 4,
+      "regen": 31,
+      "menge": 0.2,
+      "wind": 14,
+      "windAus": 258,
+      "uv": 1.2,
       "auf": "08:15",
       "unter": "16:32"
      },
      {
       "datum": "2026-12-28",
-      "code": 61,
-      "max": 7,
-      "min": 2,
-      "regen": 23,
-      "menge": 1.2,
-      "wind": 18,
-      "windAus": 228,
-      "uv": 0.7,
+      "code": 3,
+      "max": 6,
+      "min": 4,
+      "regen": 8,
+      "menge": 0,
+      "wind": 6,
+      "windAus": 223,
+      "uv": 1.4,
       "auf": "08:16",
       "unter": "16:33"
      },
@@ -1634,160 +1618,173 @@
       "datum": "2026-12-29",
       "code": 3,
       "max": 9,
-      "min": 6,
-      "regen": 6,
+      "min": 5,
+      "regen": 4,
       "menge": 0,
-      "wind": 17,
-      "windAus": 223,
-      "uv": 0.8,
+      "wind": 14,
+      "windAus": 213,
+      "uv": 1.3,
       "auf": "08:16",
       "unter": "16:34"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 61,
+      "max": 9,
+      "min": 6,
+      "regen": 43,
+      "menge": 1.5,
+      "wind": 19,
+      "windAus": 214,
+      "uv": 0.7,
+      "auf": "08:16",
+      "unter": "16:35"
      }
     ],
     "stunden": [
      {
+      "zeit": "12:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "13:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 45
+     },
+     {
+      "zeit": "14:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 50
+     },
+     {
+      "zeit": "15:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 33
+     },
+     {
+      "zeit": "16:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 10
+     },
+     {
+      "zeit": "17:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 3
+     },
+     {
       "zeit": "18:00",
-      "grad": 6,
+      "grad": 10,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 23
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 75
-     },
-     {
-      "zeit": "02:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "04:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 63
-     },
-     {
-      "zeit": "05:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 23
-     },
-     {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "07:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
+      "grad": 9,
       "code": 3,
       "regen": 5
      },
      {
-      "zeit": "09:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "10:00",
-      "grad": 8,
+      "zeit": "20:00",
+      "grad": 9,
       "code": 3,
       "regen": 10
      },
      {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 43
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 50
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 43
-     },
-     {
-      "zeit": "16:00",
+      "zeit": "21:00",
       "grad": 9,
       "code": 3,
       "regen": 28
      },
      {
-      "zeit": "17:00",
+      "zeit": "22:00",
       "grad": 9,
       "code": 3,
-      "regen": 20
+      "regen": 45
+     },
+     {
+      "zeit": "23:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 65
+     },
+     {
+      "zeit": "00:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 85
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "03:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "04:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "05:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 55
+     },
+     {
+      "zeit": "06:00",
+      "grad": 9,
+      "code": 61,
+      "regen": 43
+     },
+     {
+      "zeit": "07:00",
+      "grad": 10,
+      "code": 61,
+      "regen": 18
+     },
+     {
+      "zeit": "08:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "09:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 10,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "11:00",
+      "grad": 11,
+      "code": 3,
+      "regen": 8
      }
     ]
    },
@@ -1797,104 +1794,91 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 5,
+     "grad": 7,
      "code": 61,
-     "gefuehlt": 1,
-     "wind": 14,
-     "windAus": 258,
-     "feuchte": 85,
-     "druck": 963,
+     "gefuehlt": 2,
+     "wind": 22,
+     "windAus": 268,
+     "feuchte": 77,
+     "druck": 960,
      "niederschlag": 0.1,
-     "tag": 0
+     "tag": 1
     },
     "heute": {
-     "datum": "2026-12-23",
-     "code": 61,
-     "max": 6,
-     "min": 0,
-     "regen": 98,
-     "menge": 0.7,
-     "wind": 15,
-     "windAus": 248,
-     "uv": 0.2,
-     "auf": "08:02",
-     "unter": "16:23"
-    },
-    "morgen": {
      "datum": "2026-12-24",
      "code": 61,
      "max": 8,
-     "min": 3,
+     "min": 4,
      "regen": 100,
-     "menge": 11.2,
-     "wind": 25,
-     "windAus": 259,
+     "menge": 9.5,
+     "wind": 22,
+     "windAus": 262,
      "uv": 0.4,
+     "auf": "08:02",
+     "unter": "16:24"
+    },
+    "morgen": {
+     "datum": "2026-12-25",
+     "code": 61,
+     "max": 8,
+     "min": 6,
+     "regen": 100,
+     "menge": 24.9,
+     "wind": 23,
+     "windAus": 272,
+     "uv": 0.1,
      "auf": "08:02",
      "unter": "16:24"
     },
     "tage": [
      {
-      "datum": "2026-12-23",
-      "code": 61,
-      "max": 6,
-      "min": 0,
-      "regen": 98,
-      "menge": 0.7,
-      "wind": 15,
-      "windAus": 248,
-      "uv": 0.2,
-      "auf": "08:02",
-      "unter": "16:23"
-     },
-     {
       "datum": "2026-12-24",
       "code": 61,
       "max": 8,
-      "min": 3,
+      "min": 4,
       "regen": 100,
-      "menge": 11.2,
-      "wind": 25,
-      "windAus": 259,
+      "menge": 9.5,
+      "wind": 22,
+      "windAus": 262,
       "uv": 0.4,
       "auf": "08:02",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-25",
-      "code": 63,
-      "max": 7,
+      "code": 61,
+      "max": 8,
       "min": 6,
       "regen": 100,
-      "menge": 33.7,
-      "wind": 24,
-      "windAus": 265,
+      "menge": 24.9,
+      "wind": 23,
+      "windAus": 272,
       "uv": 0.1,
       "auf": "08:02",
       "unter": "16:24"
      },
      {
       "datum": "2026-12-26",
-      "code": 45,
-      "max": 10,
-      "min": 5,
-      "regen": 57,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 203,
-      "uv": 1.2,
+      "code": 80,
+      "max": 9,
+      "min": 6,
+      "regen": 40,
+      "menge": 1.7,
+      "wind": 11,
+      "windAus": 261,
+      "uv": 1,
       "auf": "08:03",
       "unter": "16:25"
      },
      {
       "datum": "2026-12-27",
       "code": 61,
-      "max": 6,
-      "min": 0,
-      "regen": 43,
-      "menge": 1.2,
-      "wind": 13,
-      "windAus": 273,
+      "max": 8,
+      "min": 4,
+      "regen": 45,
+      "menge": 0.1,
+      "wind": 12,
+      "windAus": 250,
       "uv": 0.5,
       "auf": "08:03",
       "unter": "16:26"
@@ -1903,186 +1887,199 @@
       "datum": "2026-12-28",
       "code": 61,
       "max": 5,
-      "min": 0,
-      "regen": 29,
-      "menge": 1.4,
-      "wind": 24,
-      "windAus": 246,
-      "uv": 1.3,
+      "min": 2,
+      "regen": 16,
+      "menge": 0.2,
+      "wind": 8,
+      "windAus": 262,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:26"
      },
      {
       "datum": "2026-12-29",
       "code": 3,
-      "max": 8,
-      "min": 3,
-      "regen": 21,
+      "max": 7,
+      "min": 2,
+      "regen": 11,
       "menge": 0,
-      "wind": 22,
-      "windAus": 245,
-      "uv": 0.8,
+      "wind": 12,
+      "windAus": 228,
+      "uv": 1.3,
       "auf": "08:03",
       "unter": "16:27"
+     },
+     {
+      "datum": "2026-12-30",
+      "code": 61,
+      "max": 7,
+      "min": 1,
+      "regen": 33,
+      "menge": 1.9,
+      "wind": 15,
+      "windAus": 203,
+      "uv": 1,
+      "auf": "08:03",
+      "unter": "16:28"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 5,
+      "zeit": "12:00",
+      "grad": 7,
       "code": 61,
-      "regen": 8
+      "regen": 70
      },
      {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 40
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 78
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
+      "zeit": "13:00",
+      "grad": 7,
       "code": 61,
       "regen": 98
      },
      {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "06:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "07:00",
-      "grad": 5,
+      "zeit": "14:00",
+      "grad": 7,
       "code": 61,
       "regen": 95
-     },
-     {
-      "zeit": "08:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "09:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 43
-     },
-     {
-      "zeit": "10:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 23
-     },
-     {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 28
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 55
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 80
      },
      {
       "zeit": "15:00",
       "grad": 7,
       "code": 61,
-      "regen": 83
+      "regen": 100
      },
      {
       "zeit": "16:00",
       "grad": 7,
       "code": 61,
-      "regen": 93
+      "regen": 100
      },
      {
       "zeit": "17:00",
       "grad": 7,
       "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "18:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "19:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "20:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 65
+     },
+     {
+      "zeit": "23:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 60
+     },
+     {
+      "zeit": "00:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 73
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
+      "code": 61,
       "regen": 93
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "03:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "04:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "06:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 98
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 6 und 9 Grad.",
-   "Die Vorhersage für morgen, Donnerstag: im Norden und Osten Regenschauer, im Süden und Westen leichter Regen.",
-   "Die Temperaturen erreichen dann 8 bis 11 Grad.",
-   "Am wärmsten wird es in Leipzig mit 11 Grad.",
+   "Heute liegen die Höchstwerte zwischen 8 und 12 Grad.",
+   "Die Vorhersage für morgen, Freitag: im Norden und Osten Regenschauer, im Süden und Westen leichter Regen.",
+   "Die Temperaturen erreichen dann 8 bis 13 Grad.",
+   "Am wärmsten wird es in Köln mit 13 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Donnerstag",
+   "tag": "Freitag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2090,20 +2087,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 2.6
+       "grad": 11,
+       "regen": 1.8
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 10,
-       "regen": 8.9
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 10.2
+       "grad": 11,
+       "regen": 1.6
       }
      ]
     },
@@ -2113,20 +2110,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 7.2
+       "grad": 8,
+       "regen": 1.4
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 15.1
+       "grad": 7,
+       "regen": 0.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 8,
-       "regen": 11
+       "regen": 0.2
       }
      ]
     },
@@ -2136,20 +2133,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 11,
-       "regen": 7.9
+       "grad": 10,
+       "regen": 8.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 8.6
+       "regen": 2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 9.5
+       "grad": 9,
+       "regen": 7
       }
      ]
     },
@@ -2159,20 +2156,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 12,
-       "regen": 5.6
+       "grad": 13,
+       "regen": 1.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 11,
-       "regen": 1.4
+       "grad": 12,
+       "regen": 0.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 11,
-       "regen": 2.2
+       "grad": 12,
+       "regen": 4.8
       }
      ]
     },
@@ -2182,20 +2179,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 7
+       "grad": 12,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 10,
-       "regen": 1.1
+       "regen": 1.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 3.5
+       "grad": 12,
+       "regen": 1.5
       }
      ]
     },
@@ -2205,20 +2202,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 4.4
+       "grad": 11,
+       "regen": 5.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 0.1
+       "regen": 5.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 2.4
+       "grad": 11,
+       "regen": 3.2
       }
      ]
     },
@@ -2229,26 +2226,26 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 11.2
+       "regen": 24.9
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 8,
-       "regen": 8.7
+       "grad": 7,
+       "regen": 21.7
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 6,
-       "regen": 7
+       "grad": 7,
+       "regen": 14.9
       }
      ]
     }
    ],
    "spanneGrad": 2,
    "uneinigRegen": {
-    "ort": "Stuttgart",
+    "ort": "Hamburg",
     "nass": [
      "ICON",
      "ECMWF"
@@ -2258,8 +2255,8 @@
     ]
    },
    "saetze": [
-    "Für Leipzig gehen die Modelle am weitesten auseinander: zwischen 9 und 11 Grad.",
-    "Und in Stuttgart erwartet ICON und ECMWF Regen, GFS dagegen nicht."
+    "Für Frankfurt gehen die Modelle am weitesten auseinander: zwischen 10 und 12 Grad.",
+    "Und in Hamburg erwartet ICON und ECMWF Regen, GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2267,21 +2264,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 6 und 9 Grad. Die Vorhersage für morgen, D",
-   "d": "955ba766e2.mp3",
-   "l": 19.85,
-   "s": [
-    0.25,
-    3.78,
-    10.45,
-    13.82,
-    16.97
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2374,7 +2357,7 @@
     "s": [
      0.25,
      3.74,
-     8.0
+     8
     ],
     "g": "m",
     "w": "Thorsten"
@@ -5778,1578 +5761,6 @@
      ],
      "g": "m",
      "w": "Thorsten"
-    }
-   ]
-  },
-  {
-   "id": "handball-em-finale-deutschland",
-   "rubrik": "Sport",
-   "zeit": "2026-12-21T08:18:39.000Z",
-   "aktualisiert": "aktualisiert um 09:47 Uhr",
-   "titel": "Handball-Europameisterschaft: Deutsche Frauen verlieren das Finale gegen Frankreich",
-   "vorspann": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Frankreich mit 18:28 verloren. Nach einer schwachen ersten Halbzeit gewann die französische Auswahl den Titel.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Frankreich mit 18:28 verloren.",
-    "Nach einer schwachen ersten Halbzeit lag das Team zur Pause mit 6:14 im Rückstand und konnte diesen nicht mehr aufholen.",
-    "Frankreich sicherte sich damit zum zweiten Mal den Europameistertitel.",
-    "Deutschland gewann nach acht Siegen im Turnierverlauf am Ende die Silbermedaille.",
-    "Ungarn sicherte sich im Spiel um Platz drei die Bronzemedaille gegen den Titelverteidiger Norwegen."
-   ],
-   "einig": [
-    [
-     "Deutschland verliert das EM-Finale gegen Frankreich mit 18:28.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Süddeutsche Zeitung"
-     ]
-    ],
-    [
-     "Zur Halbzeit stand es 6:14 für Frankreich.",
-     [
-      "Tagesschau/ARD",
-      "Süddeutsche Zeitung"
-     ]
-    ],
-    [
-     "Es war die erste Niederlage für Deutschland bei dieser EM nach zuvor acht Siegen.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Süddeutsche Zeitung"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob die Qualifikation für alle kommenden Turniere ohne größere Probleme gelingt, ist laut Süddeutscher Zeitung eine Annahme, aber noch nicht garantiert."
-   ],
-   "positionen": [
-    [
-     "Markus Gaugisch (Bundestrainer)",
-     "Die Mannschaft war in allen Belangen unterlegen, muss daraus lernen, hat das Team aber insgesamt gut präsentiert.",
-     "Tagesschau/ARD, Süddeutsche Zeitung"
-    ],
-    [
-     "Ingo Meckes (Sportvorstand)",
-     "Es war eine harte Landung im Finale, aber man muss sehen, wo die Mannschaft herkommt und welche Zukunftspotenziale bestehen.",
-     "Süddeutsche Zeitung"
-    ]
-   ],
-   "fehlend": "Stimmen von Spielerinnen der französischen Mannschaft oder des Verbandes.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 22:14",
-     "fokus": "Spielverlauf und Zitate",
-     "text": "Der Bericht schildert den Spielverlauf detailliert und zitiert Bundestrainer Markus Gaugisch zu den Fehlern im Finale.",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 7,
-      "minuten": 3,
-      "woerter": 567,
-      "satzlaenge": 12,
-      "langeWoerter": 31
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "21.12.26, 09:18",
-     "fokus": "Kompakte Ergebnisübersicht",
-     "text": "Die Meldung fasst das Spielergebnis sowie die vorherige Siegesserie der deutschen Mannschaft kurz und sachlich zusammen.",
-     "url": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-106.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Süddeutsche Zeitung",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "20.12.26, 19:45",
-     "fokus": "Hintergründe und Statistiken",
-     "text": "Der Artikel beleuchtet neben dem Spiel auch Prämien, Auszeichnungen für Spielerinnen sowie die Folgen für kommende Turniere.",
-     "url": "https://www.sueddeutsche.de/sport/handball-em-2026-frauen-finale-deutschland-frankreich-li.3599256",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 8,
-      "minuten": 4,
-      "woerter": 703,
-      "satzlaenge": 13,
-      "langeWoerter": 33
-     },
-     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Ausführlichkeit",
-     "Die Süddeutsche Zeitung und die Tagesschau/ARD liefern viele Details zu Prämien, Statistiken und Reaktionen, während der Deutschlandfunk das Ereignis sehr kurz zusammenfasst."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Die deutschen und französischen Handballerinnen",
-    "was": "Das Finale der Handball-Europameisterschaft wurde ausgetragen",
-    "wann": "20. Dezember 2026",
-    "wo": "Kattowitz, Polen",
-    "wie": "Mit einer 18:28-Niederlage der deutschen Mannschaft laut Berichten",
-    "warum": "Wegen einer schwachen ersten Halbzeit laut Bundestrainer Markus Gaugisch",
-    "quellenlage": "Öffentlich-rechtliche Sender und Tageszeitungen"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das Endspiel in Kattowitz",
-     "absaetze": [
-      "Die deutschen Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen Geschichte der Europameisterschaft den Titel zu gewinnen. Im Finale in Kattowitz unterlag das Team von Bundestrainer Markus Gaugisch der französischen Auswahl mit 18:28. Zur Halbzeit stand es bereits 6:14 für die französische Mannschaft. Für das deutsche Team war es die erste Niederlage bei diesem Turnier nach zuvor acht gewonnenen Spielen. Laut Süddeutscher Zeitung und Tagesschau/ARD sicherte sich Frankreich damit zum zweiten Mal die Europameisterschaft.",
-      "Das Spiel begann aus deutscher Sicht mit Fehlern im Angriff und einer schwachen Schuss-Effizienz in der ersten Halbzeit. Laut Tagesschau/ARD und Süddeutscher Zeitung gingen viele der ersten Würfe nicht in das gegnerische Tor. Die französische Torhüterin Laura Glauser zeigte zahlreiche Paraden und wurde von der Süddeutschen Zeitung als Spielerin des Spiels genannt. Die deutsche Abwehr stand zu Beginn zeitweise ordentlich, konnte den Rückstand jedoch nicht verhindern. Zur Pause lag die deutsche Auswahl bereits mit acht Toren zurück.",
-      "Nach dem Seitenwechsel versuchte das deutsche Team, den Rückstand zu verringern. Zeitweise keimte durch Tore und Paraden von Torhüterin Sarah Wachter neue Hoffnung auf. Die Mannschaft verkürzte den Abstand phasenweise, scheiterte jedoch erneut an der starken gegnerischen Torhüterin. Frankreich baute den Vorsprung in der Schlussphase wieder aus. Ein abschließender Lauf von drei Toren entschied das Endspiel endgültig zugunsten der französischen Mannschaft.",
-      "Die deutsche Mannschaft erhielt nach dem Spiel die Silbermedaillen. Laut Süddeutscher Zeitung zahlt der Deutsche Handballbund eine Prämie von 430.000 Euro für den zweiten Platz. Zudem wurden Spielerinnen in das All-Star-Team der Europameisterschaft gewählt. Katharina Filter erhielt die Auszeichnung als beste Torhüterin. Farrelle Alicia Njinkeu wurde als beste junge Spielerin des Turniers geehrt.",
-      "Das Turnier endete für den Topfavoriten Norwegen ohne Medaille. Im Spiel um den dritten Platz setzte sich Ungarn nach Verlängerung mit 41:38 gegen Norwegen durch. Laut Tagesschau/ARD gewann Ungarn damit die Bronzemedaille nach einem Spiel mit insgesamt 79 Toren. Norwegen hatte zuvor im Halbfinale ebenfalls nach Verlängerung gegen Frankreich verloren."
-     ]
-    },
-    {
-     "ueberschrift": "Der Turnierverlauf und die Vorgeschichte",
-     "absaetze": [
-      "Der Weg ins Finale führte für die deutsche Auswahl über mehrere erfolgreiche Begegnungen. In der Hauptrunde der Europameisterschaft trafen Deutschland und Frankreich bereits aufeinander. Dieses vorherige Duell hatte die deutsche Mannschaft knapp mit 23:22 für sich entschieden. Auch bei der Weltmeisterschaft im Jahr zuvor hatte das deutsche Team im Halbfinale mit 29:23 gegen Frankreich gewonnen. Vor dem Endspiel gab es im deutschen Team daher großen Optimismus.",
-      "Das Halbfinale der Europameisterschaft bestritt Deutschland gegen Ungarn. Dieses Spiel endete mit einem 29:25-Erfolg für die Auswahl, womit die erste Finalteilnahme seit dem Jahr 1994 feststand. Damals hatte Deutschland das Endspiel gegen Dänemark verloren und ebenfalls die Silbermedaille gewonnen. In den darauffolgenden Jahren 1996, 2006 und 2008 belegten deutsche Mannschaften jeweils den vierten Platz und blieben ohne Medaille.",
-      "Die Europameisterschaft brachte für den deutschen Handballverband nach langer Zeit wieder eine Medaille im Frauenbereich. Sportvorstand Ingo Meckes sprach laut Süddeutscher Zeitung von einer harten Landung im Finale, betonte aber gleichzeitig die positive Entwicklung im Vergleich zu vergangenen Jahren. Die Mannschaft hatte sich in den acht Turnierspielen zuvor stabil präsentiert und den deutschen Frauenhandball erfolgreich vertreten."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Bundestrainer Markus Gaugisch äußerte sich nach der Begegnung enttäuscht über den Verlauf des Endspiels. Laut Tagesschau/ARD und Süddeutscher Zeitung erklärte er, dass seine Mannschaft in allen Belangen unterlegen gewesen sei und aus dem Spiel lernen müsse. Gleichzeitig betonte er, dass er mit der Gesamtleistung des Teams im Turnierverlauf sehr zufrieden sei. Vor dem Finale hatte er noch das Ziel ausgegeben, die Goldmedaille gewinnen zu wollen.",
-      "Sportvorstand Ingo Meckes zog ebenfalls ein Fazit des Turniers. Laut Süddeutscher Zeitung erklärte er, dass man angesichts der vergangenen Jahre ohne Medaillen zufrieden sein könne. Er sehe weiteres Potenzial für die Zukunft der Mannschaft und betonte, dass der deutschen Auswahl ein aussichtsreicher Weg bevorstehe. Auch die Erfolge der Nachwuchsteams im selben Jahr unterstrichen diese Entwicklung."
-     ]
-    },
-    {
-     "ueberschrift": "Ausblick",
-     "absaetze": [
-      "Durch das Verpassen des Europameistertitels entfiel die direkte Qualifikation für mehrere kommende internationale Großturniere. Laut Süddeutscher Zeitung wäre Deutschland als Europameister direkt für die Weltmeisterschaft 2027 in Ungarn, die Olympischen Spiele 2028 in Los Angeles sowie die Europameisterschaft Ende 2028 in Skandinavien qualifiziert gewesen. Nun muss die Mannschaft in diesen Wettbewerben den Umweg über die Qualifikation nehmen.",
-      "Das nächste anstehende Ziel ist die Qualifikation für die Weltmeisterschaft 2027. Laut Süddeutscher Zeitung bestreitet die deutsche Auswahl im April die entsprechenden Spiele gegen die Ukraine. Der Verband und die Verantwortlichen blicken trotz der Niederlage im Endspiel optimistisch auf die kommenden Aufgaben im internationalen Frauenhandball."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Ende November",
-     "Testspiele zwischen Deutschland und Frankreich in Stuttgart und Neu-Ulm"
-    ],
-    [
-     "Dezember 2025",
-     "Deutschland gewinnt Silber bei der Weltmeisterschaft"
-    ],
-    [
-     "Vor dem Finale",
-     "Deutschland gewinnt das Hauptrundenspiel gegen Frankreich mit 23:22"
-    ],
-    [
-     "Sonntag",
-     "EM-Finale zwischen Deutschland und Frankreich"
-    ],
-    [
-     "1994",
-     "Deutschland verliert das erste EM-Finale gegen Dänemark."
-    ],
-    [
-     "14. Dezember 2025",
-     "Deutschland verliert das WM-Finale gegen Norwegen und gewinnt Silber."
-    ],
-    [
-     "Hauptrunde",
-     "Deutschland gewinnt das Hauptrundenspiel der EM gegen Frankreich mit 23:22."
-    ],
-    [
-     "Halbfinale",
-     "Deutschland gewinnt das Halbfinale gegen Ungarn mit 29:25."
-    ],
-    [
-     "20. Dezember 2026",
-     "Deutschland verliert das EM-Finale gegen Frankreich mit 18:28."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Markus Gaugisch handball coach",
-     "bildunterschrift": "Bundestrainer Markus Gaugisch betreute die deutsche Frauen-Handballnationalmannschaft bei der Europameisterschaft."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Spodek Katowice",
-     "bildunterschrift": "Die Arena in Kattowitz war der Austragungsort des diesjährigen Europameisterschaftsfinales."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Handball match",
-     "bildunterschrift": "Eine Spielszene beim Handball, bei der zwei Mannschaften gegeneinander antreten."
-    }
-   ],
-   "ort": {
-    "name": "Kattowitz, Polen"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Schreibfehler im Wort Halbfinale im zweiten Artikelabschnitt korrigiert."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Europameisterschaft",
-      "Ein sportliches Turnier, bei dem die besten Nationalmannschaften Europas gegeneinander antreten."
-     ],
-     [
-      "Silbermedaille",
-      "Eine Auszeichnung für den zweiten Platz in einem Sportwettbewerb."
-     ],
-     [
-      "Bundestrainer",
-      "Die leitende Person, die eine nationale Sportmannschaft trainiert und aufstellt."
-     ]
-    ],
-    "fragen": [
-     "Welche Gründe nannten der Trainer und die Zeitung für die Niederlage im Finale?",
-     "Welche Bedeutung hat der Gewinn der Silbermedaille für den deutschen Frauenhandball laut den Berichten?"
-    ],
-    "quiz": [
-     {
-      "frage": "Mit welchem Ergebnis endete das EM-Finale zwischen Deutschland und Frankreich?",
-      "optionen": [
-       "28:18 für Frankreich",
-       "23:22 für Deutschland",
-       "41:38 für Ungarn"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut Tagesschau, Deutschlandfunk und Süddeutscher Zeitung unterlag Deutschland im Finale mit 18:28 gegen Frankreich."
-     },
-     {
-      "frage": "Wie viele Spiele hatte Deutschland vor dem Finale bei dieser Europameisterschaft gewonnen?",
-      "optionen": [
-       "Sechs Spiele",
-       "Acht Spiele",
-       "Neun Spiele"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Berichte stimmen überein, dass es für Deutschland nach zuvor acht Siegen die erste Niederlage war."
-     },
-     {
-      "frage": "Welche Mannschaft gewann das Spiel um den dritten Platz bei der Europameisterschaft?",
-      "optionen": [
-       "Deutschland",
-       "Frankreich",
-       "Ungarn"
-      ],
-      "richtig": 2,
-      "erklaerung": "Laut Tagesschau sicherte sich Ungarn dank eines Sieges gegen Norwegen die Bronzemedaille."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft verloren.",
-    "absaetze": [
-     "Das Endspiel gegen Frankreich endete mit achtzehn zu achtundzwanzig Toren.",
-     "In der ersten Halbzeit spielte die deutsche Mannschaft sehr schwach.",
-     "Zur Pause stand es bereits sechs zu vierzehn für Frankreich.",
-     "Frankreich ist damit zum zweiten Mal Europameister geworden.",
-     "Die deutsche Mannschaft freut sich am Ende über die Silbermedaille."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Frankreich mit 18:28 verloren.",
-     "Nach einem schwachen Start lag das Team zur Pause mit 6:14 im Rückstand.",
-     "Frankreich gewann damit zum zweiten Mal den Titel."
-    ],
-    "lang": [
-     "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Frankreich mit 18:28 verloren.",
-     "Das Endspiel fand am zwanzigsten Dezember in der polnischen Stadt Kattowitz statt.",
-     "Nach einer schwachen ersten Halbzeit lag die deutsche Mannschaft zur Pause mit 6:14 zurück.",
-     "Bundestrainer Markus Gaugisch erklärte nach dem Spiel, die Mannschaft sei in allen Belangen unterlegen gewesen.",
-     "Laut Berichten der Süddeutschen Zeitung und der Tagesschau sicherte sich Frankreich damit den zweiten Europameistertitel der Geschichte.",
-     "Die deutsche Torhüterin Katharina Filter wurde als beste Torhüterin in das All-Star-Team gewählt.",
-     "Sportvorstand Ingo Meckes erklärte nach dem Turnier, man müsse trotz der Enttäuschung auf die positive Entwicklung blicken.",
-     "Für das deutsche Team ist es nach acht siegreichen Spielen die erste Niederlage bei diesem Turnier gewesen.",
-     "Als nächstes stehen für die Mannschaft im April Qualifikationsspiele an.",
-     "Deutschland muss sich nun über diese Spiele für die Weltmeisterschaft im kommenden Jahr qualifizieren."
-    ],
-    "einfach": [
-     "Die deutschen Handballerinnen haben das Endspiel der Europameisterschaft verloren.",
-     "Sie spielten am zwanzigsten Dezember gegen die Mannschaft aus Frankreich.",
-     "Das Spiel endete mit achtzehn zu achtundzwanzig Toren.",
-     "Zur Pause lag das deutsche Team bereits weit zurück.",
-     "Frankreich gewann damit zum zweiten Mal den Titel.",
-     "Die deutsche Mannschaft holte am Ende die Silbermedaille."
-    ]
-   },
-   "kurz": [
-    "Die deutschen Handballerinnen haben das EM-Finale gegen Frankreich mit 18:28 verloren.",
-    "Nach einer schwachen ersten Halbzeit lag das Team zur Pause mit 6:14 zurück.",
-    "Frankreich sicherte sich zum zweiten Mal den Titel der Europameisterin.",
-    "Deutschland gewinnt nach acht Turniersiegen am Ende die Silbermedaille."
-   ],
-   "fakten": [
-    [
-     "Finalergebnis",
-     "18 zu 28"
-    ],
-    [
-     "Halbzeitstand",
-     "6 zu 14"
-    ],
-    [
-     "Datum des Finales",
-     "20. Dezember 2026"
-    ],
-    [
-     "Prämie des Verbandes für Silber",
-     "430.000 Euro"
-    ],
-    [
-     "Ergebnis Spiel um Platz drei",
-     "41 zu 38"
-    ]
-   ],
-   "dossier": {
-    "slug": "handball-em-frauen-2026",
-    "titel": "Handball-Europameisterschaft der Frauen"
-   },
-   "bildInfo": {
-    "titel": "2023-10-12 Handball, European Championship Women 2024 Qualifiers, Deutschland - Ukraine 1DX 2977 by Stepro.jpg",
-    "beschreibung": "Handball, European Championship Women 2024 Qualifiers, Deutschland - Ukraine: Markus Gaugisch (Bundestrainer GER, head coach)",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg/1280px-2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:2023-10-12_Handball,_European_Championship_Women_2024_Qualifiers,_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg",
-    "urheber": "Steffen Prößdorf",
-    "lizenz": "CC BY-SA 4.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "art": "person",
-    "suchbegriff": "Markus Gaugisch handball coach",
-    "bildunterschrift": "Bundestrainer Markus Gaugisch betreut die deutsche Handball-Nationalmannschaft.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "2023-10-12 Handball, European Championship Women 2024 Qualifiers, Deutschland - Ukraine 1DX 2977 by Stepro.jpg",
-     "beschreibung": "Handball, European Championship Women 2024 Qualifiers, Deutschland - Ukraine: Markus Gaugisch (Bundestrainer GER, head coach)",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg/1280px-2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2023-10-12_Handball%2C_European_Championship_Women_2024_Qualifiers%2C_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:2023-10-12_Handball,_European_Championship_Women_2024_Qualifiers,_Deutschland_-_Ukraine_1DX_2977_by_Stepro.jpg",
-     "urheber": "Steffen Prößdorf",
-     "lizenz": "CC BY-SA 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "art": "person",
-     "suchbegriff": "Markus Gaugisch handball coach",
-     "bildunterschrift": "Bundestrainer Markus Gaugisch betreut die deutsche Handball-Nationalmannschaft.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Willi-Daume Haus.jpg",
-     "beschreibung": "Das Willi-Daume Haus in Dortmund ist der Sitz des Deutschen Handball Bundes.",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Willi-Daume_Haus.jpg/1280px-Willi-Daume_Haus.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Willi-Daume_Haus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Willi-Daume_Haus.jpg",
-     "urheber": "MK90 at de.wikipedia",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "art": "institution",
-     "suchbegriff": "German Handball Association",
-     "bildunterschrift": "Das Willi-Daume-Haus in Dortmund als Sitz des Deutschen Handballbundes.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Kattowitz, Polen",
-    "lat": 50.214,
-    "lon": 19.006
-   },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Die deutschen Handballerinnen haben das Finale der Europameisterschaft gegen Fra",
-     "d": "1bf8731583.mp3",
-     "l": 15.88,
-     "s": [
-      0.25,
-      7.69,
-      12.55
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die deutschen Handballerinnen haben das Endspiel der Europameisterschaft verlore",
-     "d": "e929de70ce.mp3",
-     "l": 24.94,
-     "s": [
-      0.25,
-      5.38,
-      9.75,
-      13.98,
-      17.61,
-      21.02
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ob die Qualifikation für alle kommenden Turniere ohne größere Probleme gelingt, ",
-     "d": "0446e50b81.mp3",
-     "l": 9.89,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Europameisterschaft? Ein sportliches Turnier, bei dem di",
-     "d": "c6cfd256d0.mp3",
-     "l": 9.14,
-     "s": [
-      0.25,
-      3.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die deutschen Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährig",
-     "d": "cff009d234.mp3",
-     "l": 57.71,
-     "s": [
-      0.25,
-      9.13,
-      17.46,
-      22.04,
-      28.06,
-      35.21,
-      41.89,
-      48.84
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der Weg ins Finale führte für die deutsche Auswahl über mehrere erfolgreiche Beg",
-     "d": "e58ca21255.mp3",
-     "l": 55.72,
-     "s": [
-      0.25,
-      6.06,
-      11.55,
-      18.89,
-      28.01,
-      33.02,
-      37.78,
-      49.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Bundestrainer Markus Gaugisch äußerte sich nach der Begegnung enttäuscht über de",
-     "d": "3a54372af7.mp3",
-     "l": 51.56,
-     "s": [
-      0.25,
-      6.67,
-      15.73,
-      22.15,
-      27.27,
-      31.85,
-      38.56,
-      46.49
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Durch das Verpassen des Europameistertitels entfiel die direkte Qualifikation fü",
-     "d": "d7da158767.mp3",
-     "l": 57.84,
-     "s": [
-      0.25,
-      9.01,
-      29.75,
-      35.09,
-      41.74,
-      48.62
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "ice-unfall-brandenburg",
-   "rubrik": "Deutschland",
-   "zeit": "2026-12-20T18:09:28.000Z",
-   "aktualisiert": "aktualisiert um 19:16 Uhr",
-   "titel": "Zugkollision in Brandenburg und Schwelbrand bei Bielefeld beeinträchtigen Bahnverkehr",
-   "vorspann": "Bei einem Zusammenstoß eines ICE mit einem Auto nahe Potsdam sind zwei Menschen ums Leben gekommen. Zudem sorgte ein Schwelbrand an Bord eines ICE in Bielefeld für einen Einsatz und Verspätungen.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Nahe Potsdam ist ein ICE an einem Bahnübergang mit einem Auto zusammengestoßen, wobei die beiden Insassen des Pkw starben.",
-    "Infolge des Unfalls kam es zu Streckensperrungen und Reparaturarbeiten an Schwellen und Signaltechnik.",
-    "Ein weiterer Vorfall ereignete sich bei Bielefeld, wo ein Schwelbrand in einem ICE zu einem Einsatz der Feuerwehr führte.",
-    "Politische Vertreter äußerten Bestürzung über das Unglück in Brandenburg und dankten den Einsatzkräften für ihre Arbeit."
-   ],
-   "einig": [
-    [
-     "Zwei Menschen starben beim Zusammenstoß eines Autos mit einem ICE in Brandenburg.",
-     [
-      "ZDFheute",
-      "FAZ"
-     ]
-    ],
-    [
-     "Ein ICE hielt wegen eines Schwelbrands im Bordbistro vor Bielefeld.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Die Deutsche Bahn kündigte Reparaturen an der Unfallstrecke bei Potsdam an.",
-     [
-      "Zeit",
-      "FAZ",
-      "Deutschlandfunk"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Ob die Schranke des Bahnübergangs bei Potsdam zum Zeitpunkt des Unfalls geschlossen war, muss nach Angaben von ZDFheute von den Ermittlern geklärt werden."
-   ],
-   "positionen": [
-    [
-     "Dietmar Woidke (Ministerpräsident Brandenburg)",
-     "Drückte Beileid für die Familien der Opfer aus und dankte den Rettungskräften.",
-     "FAZ"
-    ],
-    [
-     "Noosha Aubel (Oberbürgermeisterin Potsdam)",
-     "Äußerte Bestürzung über das Unglück und sprach den Einsatzkräften Dank aus.",
-     "FAZ"
-    ]
-   ],
-   "fehlend": "Angehörige der Unfallopfer sowie Augenzeugen des Zusammenstoßes in Brandenburg.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "19.12.26, 18:27",
-     "fokus": "Einsatz in Bielefeld",
-     "text": "Berichtet ausführlich über den Schwelbrand im ICE bei Bielefeld und die Evakuierung der Passagiere.",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "leicht",
-      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
-      "klasse": 8,
-      "minuten": 1,
-      "woerter": 211,
-      "satzlaenge": 11,
-      "langeWoerter": 35
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 01:49",
-     "fokus": "Unfall in Brandenburg",
-     "text": "Fokussiert sich auf die Kollision des ICE mit einem Auto bei Potsdam und die Freigabe eines Gleises.",
-     "url": "https://www.zdfheute.de/panorama/ice-unfall-brandenburg-tote-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 2,
-      "woerter": 441,
-      "satzlaenge": 15,
-      "langeWoerter": 33
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 19:07",
-     "fokus": "Reparaturarbeiten",
-     "text": "Meldet kurz die notwendigen Reparaturen der Deutschen Bahn nach dem Unfall.",
-     "url": "https://www.deutschlandfunk.de/deutsche-bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-an-der-strecke-100.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "20.12.26, 19:09",
-     "fokus": "Schadensumfang",
-     "text": "Erwähnt die genaue Anzahl der betroffenen Schwellen und die Dauer der Reparaturen.",
-     "url": "https://www.zeit.de/mobilitaet/2026-12/ice-unfall-potsdam-bahnuebergang-sperrung-fernverkehr-gxe",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "FAZ",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "20.12.26, 17:22",
-     "fokus": "Details und Reaktionen",
-     "text": "Liefert zusätzliche Zitate von Politikern und Details zum Hergang des Unfalls an dem Bahnübergang.",
-     "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-201793967.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 2,
-      "woerter": 375,
-      "satzlaenge": 15,
-      "langeWoerter": 31
-     },
-     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Fokus der Berichterstattung",
-     "Einige Medien konzentrieren sich stark auf den Unfall bei Potsdam, während andere den Vorfall in Bielefeld in den Mittelpunkt stellen."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Deutsche Bahn, Bundespolizei, Feuerwehr und betroffene Fahrgäste",
-    "was": "Tödlicher Unfall an Bahnübergang und Schwelbrand im ICE",
-    "wann": "19. und 20. Dezember 2026",
-    "wo": "Brandenburg und Bielefeld",
-    "wie": "Durch Kollision eines Zuges mit einem Pkw und einen Kabelbrand",
-    "warum": "Unfallursache laut Berichten noch unklar",
-    "quellenlage": "Polizei, Deutsche Bahn, Feuerwehr, Berichte von fünf Medienhäusern"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Ein Intercity-Express, kurz ICE, ist nahe Potsdam an einem Bahnübergang mit einem Auto zusammengestoßen. Bei dem Unfall kamen die beiden Insassen des Pkw ums Leben. Die rund 120 Fahrgäste im Zug blieben nach Angaben der Bundespolizei unverletzt. Der erste Wagen des Zuges wurde beschädigt und entgleiste teilweise. Eine Verbindung des innerdeutschen Schienenverkehrs wurde durch den Vorfall blockiert.",
-      "Der betroffene ICE mit der Nummer 655 war aus Bonn kommend in Richtung Berlin-Ostbahnhof unterwegs, als es zwischen Potsdam und Werder zu dem Zusammenprall kurz vor Mitternacht kam. Das Auto wurde bei dem Aufprall komplett zerstört. Die Polizei konnte nach Angaben von ZDFheute zunächst keine Angaben zum Alter und Geschlecht der beiden Getöteten machen. Nach ersten Erkenntnissen der Polizei in der FAZ sollen die Personen versucht haben, den Bahnübergang zu passieren.",
-      "Zusätzlich kam es in Nordrhein-Westfalen zu einem größeren Zwischenfall im Bahnverkehr. Wegen eines Schwelbrands an Bord musste ein ICE kurz vor Bielefeld auf offener Strecke halten. Ein Kabelbrand hatte nach Angaben von Tagesschau/ARD für Rauch im Bordbistro gesorgt. Der Zug hielt im Süden der Stadt bei Bielefeld-Brackwede. Rund 170 Einsatzkräfte der Feuerwehr waren vor Ort im Einsatz."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Beim Vorfall in Bielefeld wurden sieben Fahrgäste durch Rauch leicht verletzt und an der Unfallstelle untersucht. Nach Angaben von Tagesschau/ARD wurden zwei Personen mit dem Verdacht auf eine Rauchgasvergiftung in ein Krankenhaus gebracht. Da der Schwelbrand schnell gelöscht werden konnte, bestand keine weitere Gefahr für die Menschen im Zug. Die rund 380 Passagiere konnten später an dem Bahnhof in Bielefeld-Brackwede in einen Ersatzzug umsteigen, der ihre Fahrt nach Berlin fortsetzte. Der Einsatz der Feuerwehr dauerte bis etwa 17:30 Uhr an.",
-      "In Brandenburg gestalteten sich die Bergungs- und Reparaturarbeiten nach dem Zusammenstoß mit dem Auto aufwendiger. Die knapp 120 Fahrgäste des beschädigten ICE wurden in der Nacht nach Angaben eines Bahnsprechers mit Hilfe eines zweiten Zuges nach Potsdam gebracht. Der beschädigte ICE wurde laut der Deutschen Bahn mit einem Kran auf die Gleise gesetzt und verließ den Streckenabschnitt. Ein Gleis des gesperrten Abschnitts konnte nach Untersuchungen von Sachverständigen wieder freigegeben werden.",
-      "Für die Behebung der Schäden an der Strecke bei Potsdam sind laut Berichten von FAZ, Zeit und weiteren Medien Arbeiten notwendig. Auf einer Länge von circa 600 Metern müssen rund 1000 Schwellen erneuert sowie Arbeiten an der Leit- und Sicherungstechnik ausgeführt werden. Die Deutsche Bahn teilte mit, dass die Arbeiten nach jetzigem Stand mehrere Tage andauern werden."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Die Strecke zwischen Potsdam und Werder gehört zu einer Ost-West-Achse des innerdeutschen Gleisverkehrs. Durch den Unfall und die notwendigen Instandsetzungsarbeiten kam es zu Einschränkungen im Fernverkehr. Die Schieneninfrastruktur-Tochter DB InfraGO teilte mit, dass Reisende bis zum 23. Dezember mit Einschränkungen rechnen müssen.",
-      "Auch in Bielefeld führte der Feuerwehreinsatz zu Verzögerungen und Ausfällen im Bahnverkehr. Die Strecke war für längere Zeit gesperrt, was insbesondere Verbindungen nach Münster und Hamm betraf. Nachfolgende Züge hielten nach Angaben von Tagesschau/ARD an anderen Bahnhöfen oder wurden umgeleitet. Betroffen waren unter anderem Linien des RE 6 sowie der RB 67 und RB 69.",
-      "Die Umleitungen im Zuge des Unfalls bei Potsdam führten zu veränderten Fahrzeiten im Fernverkehr. Züge aus Richtung Hannover, Kassel und Magdeburg nach Berlin werden umgeleitet, wodurch sich die Fahrtzeiten um wenige Minuten verlängerten. Die Halte Potsdam Hauptbahnhof, Berlin Wannsee und Berlin Zoo können laut der Deutschen Bahn nicht mit dem ICE angeboten werden."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Ein ICE ist ein Zug der Deutschen Bahn. Bahnübergänge sind Kreuzungen von Straßen und Schienen auf derselben Ebene. Die DB InfraGO ist innerhalb des Bahnkonzerns für die Schieneninfrastruktur zuständig."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Nach dem Zusammenstoß in Brandenburg äußerten sich politische Vertreter zu dem Vorfall. Brandenburgs Ministerpräsident Dietmar Woidke erklärte laut einer Mitteilung der Staatskanzlei, er sei in Gedanken bei den Familien und den Freunden der Menschen, die ihr Leben verloren haben. Gleichzeitig sprach er den Rettungskräften, der Polizei und den Einsatzteams der Bahn seinen Dank aus.",
-      "Die Oberbürgermeisterin der Stadt Potsdam, Noosha Aubel, erklärte auf Instagram, sie habe mit Bestürzung von dem Zugunglück erfahren. Ihre Gedanken seien auch beim Lokführer, dem Zugpersonal und den Fahrgästen. Sie dankte den Rettungskräften für ihren Einsatz unter den belastenden Umständen."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Die Ermittlungen zur Unfallursache an dem Bahnübergang dauern an. Ob die Schranke geschlossen war, müssen die Ermittler laut ZDFheute noch klären.",
-      "Die Reparaturarbeiten an der beschädigten Strecke in Brandenburg erfordern ab dem Montagmorgen beide Streckengleise. Züge von Berlin in Richtung Magdeburg, Hannover und Kassel fahren auf dem freigegebenen Gleis. Für das zweite Gleis bewerten Experten laut Deutscher Bahn den Umfang und die Dauer der Reparaturarbeiten."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Samstag, gegen Mitternacht",
-     "Zusammenstoß eines ICE mit einem Pkw bei Potsdam."
-    ],
-    [
-     "Samstagnachmittag",
-     "Schwelbrand im Bordrestaurant eines ICE bei Bielefeld."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "keins",
-     "bildunterschrift": "Zu diesem Thema wird aufgrund von Personenschäden kein Bild vorgeschlagen."
-    }
-   ],
-   "ort": {
-    "name": "Potsdam und Bielefeld, Deutschland"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Entfernt spekulative oder unbelegte Einordnungen im Abschnitt 'Zum Verständnis' und passte Formulierungen an die strengen Vorgaben der Quellen an."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Schwelbrand",
-      "Ein Schwelbrand ist ein Brand ohne offene Flammen, der viel Rauch erzeugt."
-     ],
-     [
-      "DB InfraGO",
-      "Das ist eine Tochtergesellschaft der Deutschen Bahn, die für die Schieneninfrastruktur zuständig ist."
-     ],
-     [
-      "Entgleisung",
-      "Von einer Entgleisung spricht man, wenn ein Zug aus den Schienen springt."
-     ]
-    ],
-    "fragen": [
-     "Welche Herausforderungen bringt es mit sich, wenn wichtige Bahnstrecken beschädigt werden?",
-     "Wie wichtig ist die schnelle Arbeit von Rettungskräften bei Unfällen im Zugverkehr?"
-    ],
-    "quiz": [
-     {
-      "frage": "Was passierte bei Potsdam?",
-      "optionen": [
-       "Ein ICE stieß mit einem Auto zusammen.",
-       "Ein ICE fing Feuer im Bordrestaurant.",
-       "Ein Zug fuhr gegen einen Prellbock."
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut ZDFheute und FAZ stieß ein ICE nahe Potsdam mit einem Auto an einem Bahnübergang zusammen."
-     },
-     {
-      "frage": "Wie viele Menschen starben bei dem Unfall in Brandenburg?",
-      "optionen": [
-       "Keine",
-       "Zwei",
-       "Sieben"
-      ],
-      "richtig": 1,
-      "erklaerung": "ZDFheute und FAZ berichten übereinstimmend, dass die beiden Insassen des Autos starben."
-     },
-     {
-      "frage": "Wo ereignete sich der Schwelbrand im Bordrestaurant?",
-      "optionen": [
-       "In Potsdam",
-       "In Berlin",
-       "Vor Bielefeld"
-      ],
-      "richtig": 2,
-      "erklaerung": "Tagesschau/ARD und ZDFheute bestätigen, dass ein ICE wegen eines Schwelbrands vor Bielefeld hielt."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "In Deutschland gab es zwei schwere Vorfälle im Bahnverkehr mit einem Unfall und einem Brand.",
-    "absaetze": [
-     "Nahe Potsdam stieß ein Intercity-Express mit einem Auto an einem Bahnübergang zusammen.",
-     "Die beiden Menschen im Auto starben bei diesem Unfall.",
-     "Im Zug wurde niemand verletzt, aber die Bahnstrecke wurde beschädigt.",
-     "Bei Bielefeld gab es einen Schwelbrand in einem Intercity-Express.",
-     "Sieben Fahrgäste wurden durch den Rauch leicht verletzt.",
-     "Die Bahn kündigte an, dass die Reparaturen an der Unfallstrecke mehrere Tage dauern werden."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Ein ICE stieß bei Potsdam mit einem Auto zusammen und zwei Menschen starben.",
-     "Ein weiterer ICE stoppte wegen eines Schwelbrands bei Bielefeld.",
-     "Die Deutsche Bahn kündigte mehrstägige Reparaturen an den Gleisen an."
-    ],
-    "lang": [
-     "Zwei schwere Zwischenfälle haben den Bahnverkehr in Deutschland beeinträchtigt.",
-     "Nahe Potsdam stieß ein Intercity-Express mit einem Auto zusammen.",
-     "Dabei starben nach Angaben von Medien die beiden Insassen des Wagens.",
-     "Die rund 120 Fahrgäste im Zug blieben nach Angaben der Bundespolizei unverletzt.",
-     "Zusätzlich stoppte ein Schwelbrand im Bordrestaurant einen weiteren Intercity-Express bei Bielefeld.",
-     "Dort wurden nach Angaben der Feuerwehr sieben Fahrgäste durch Rauch leicht verletzt.",
-     "Über die genaue Unfallursache am Bahnübergang machten die Ermittler zunächst noch keine Angaben.",
-     "Die Schieneninfrastruktur-Tochter DB InfraGO kündigte an, dass die Reparaturen an der Strecke mehrere Tage dauern.",
-     "Wegen der Arbeiten müssen sich Reisende auf Umleitungen und Verspätungen einstellen.",
-     "Die Ermittlungen zu den Vorfällen dauern an."
-    ],
-    "einfach": [
-     "Ein ICE stieß bei Potsdam mit einem Auto zusammen.",
-     "Zwei Menschen starben bei diesem schweren Unfall.",
-     "Bei Bielefeld gab es einen Brand in einem anderen Zug.",
-     "Sieben Menschen wurden durch Rauch leicht verletzt.",
-     "Die Bahnstrecken müssen nun repariert werden."
-    ]
-   },
-   "kurz": [
-    "Ein ICE ist nahe Potsdam mit einem Auto zusammengestoßen, wobei zwei Menschen starben.",
-    "Bei Bielefeld stoppte ein Schwelbrand in einem ICE den Zug und führte zu Verletzten.",
-    "Die Deutsche Bahn kündigte mehrstägige Reparaturen an der beschädigten Strecke an."
-   ],
-   "fakten": [
-    [
-     "Getötete Personen in Brandenburg",
-     "2"
-    ],
-    [
-     "Fahrgäste im ICE bei Potsdam",
-     "rund 120"
-    ],
-    [
-     "Leicht verletzte Fahrgäste bei Bielefeld",
-     "7"
-    ],
-    [
-     "Passagiere im ICE bei Bielefeld",
-     "rund 380"
-    ],
-    [
-     "Einsatzkräfte in Bielefeld",
-     "rund 170"
-    ],
-    [
-     "Zu erneuernde Schwellen bei Potsdam",
-     "rund 1000"
-    ],
-    [
-     "Streckenlänge für Reparaturen",
-     "circa 600 Meter"
-    ]
-   ],
-   "dossier": {
-    "slug": "bahnunfaelle-und-stoerungen-dezember-2026",
-    "titel": "Störungen und Unfälle im Bahnverkehr"
-   },
-   "bildInfos": [],
-   "version": 5,
-   "ton": [
-    {
-     "k": "Zwei schwere Zwischenfälle haben den Bahnverkehr in Deutschland beeinträchtigt. ",
-     "d": "11929d4041.mp3",
-     "l": 48.66,
-     "s": [
-      0.25,
-      4.62,
-      8.53,
-      12.38,
-      18.08,
-      23.73,
-      28.24,
-      33.69,
-      40.8,
-      45.83
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein ICE stieß bei Potsdam mit einem Auto zusammen und zwei Menschen starben. Ein",
-     "d": "6cb0914046.mp3",
-     "l": 13.78,
-     "s": [
-      0.25,
-      5.28,
-      9.51
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein ICE stieß bei Potsdam mit einem Auto zusammen. Zwei Menschen starben bei die",
-     "d": "b22e30789c.mp3",
-     "l": 17.15,
-     "s": [
-      0.25,
-      4.17,
-      7.51,
-      11.17,
-      14.15
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ob die Schranke des Bahnübergangs bei Potsdam zum Zeitpunkt des Unfalls geschlos",
-     "d": "c3119928d6.mp3",
-     "l": 8.82,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Schwelbrand? Ein Schwelbrand ist ein Brand ohne offene F",
-     "d": "bcb2a5d979.mp3",
-     "l": 7.23,
-     "s": [
-      0.25,
-      2.7
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein Intercity-Express, kurz ICE, ist nahe Potsdam an einem Bahnübergang mit eine",
-     "d": "7c7e902239.mp3",
-     "l": 47.98,
-     "s": [
-      0.25,
-      6.8,
-      10.86,
-      16.61,
-      21.09,
-      25.84,
-      37.31,
-      40.34
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Beim Vorfall in Bielefeld wurden sieben Fahrgäste durch Rauch leicht verletzt un",
-     "d": "ce3d7c4748.mp3",
-     "l": 57.29,
-     "s": [
-      0.25,
-      6.46,
-      14.13,
-      19.5,
-      28.67,
-      33.27,
-      40.1,
-      49.96
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Strecke zwischen Potsdam und Werder gehört zu einer Ost-West-Achse des inner",
-     "d": "e78d3b38f1.mp3",
-     "l": 46.58,
-     "s": [
-      0.25,
-      6.09,
-      11.73,
-      18.29,
-      21.22,
-      26.81,
-      32.71,
-      39.57
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein ICE ist ein Zug der Deutschen Bahn. Bahnübergänge sind Kreuzungen von Straße",
-     "d": "4bb84b8cd7.mp3",
-     "l": 14.36,
-     "s": [
-      0.25,
-      3.49,
-      8.07
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Nach dem Zusammenstoß in Brandenburg äußerten sich politische Vertreter zu dem V",
-     "d": "f744a512ae.mp3",
-     "l": 38.84,
-     "s": [
-      0.25,
-      5.21,
-      15.49,
-      21.31,
-      29.29,
-      33.97
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Ermittlungen zur Unfallursache an dem Bahnübergang dauern an. Ob die Schrank",
-     "d": "78cc293a1c.mp3",
-     "l": 27.66,
-     "s": [
-      0.25,
-      4.13,
-      8.79,
-      15.54,
-      21.1
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    }
-   ]
-  },
-  {
-   "id": "breitscheidplatz-zehnter-jahrestag-gedenken",
-   "rubrik": "Deutschland",
-   "zeit": "2026-12-20T18:07:08.000Z",
-   "aktualisiert": "aktualisiert um 19:16 Uhr",
-   "titel": "Gedenken an Opfer des Anschlags auf den Berliner Weihnachtsmarkt vor zehn Jahren",
-   "vorspann": "Bundespräsident Frank-Walter Steinmeier hat bei einer Gedenkveranstaltung am Breitscheidplatz in Berlin an die Opfer des islamistischen Terroranschlags vor zehn Jahren erinnert. Dabei beklagte er ein Versagen des Staates und erklärte, das Sicherheitsversprechen habe nicht eingehalten werden können.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Zum zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt gedachten Politiker und Angehörige der Opfer.",
-    "Bundespräsident Steinmeier kritisierte ein Versagen des Staates und mangelnde Vorbereitung auf den Terror vor zehn Jahren.",
-    "Die Polizei nahm kurz vor dem Jahrestag einen islamistischen Gefährder in Gewahrsam, um einen potenziellen Anschlag zu verhindern.",
-    "Politische Vertreter betonten die Bedeutung sicherer Weihnachtsmärkte und den Schutz der offenen Gesellschaft."
-   ],
-   "einig": [
-    [
-     "Am 19. Dezember 2016 ereignete sich der Anschlag auf den Weihnachtsmarkt in Berlin.",
-     [
-      "ZDFheute",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "Bundespräsident Steinmeier sprach bei der Gedenkveranstaltung von einem Versagen des Staates in den ersten Tagen und Wochen.",
-     [
-      "ZDFheute",
-      "Deutschlandfunk",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "Bundeskanzler Friedrich Merz erinnerte in den sozialen Medien an den Jahrestag und betonte den Schutz von Weihnachtsmärkten.",
-     [
-      "ZDFheute",
-      "Deutsche Welle"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Es gibt keine inhaltlichen Widersprüche zwischen den genutzten Berichten."
-   ],
-   "positionen": [
-    [
-     "Frank-Walter Steinmeier (Bundespräsident)",
-     "Der Staat war nicht ausreichend vorbereitet, konnte sein Sicherheitsversprechen nicht einlösen und hat den Opfern einen schweren Kampf um Hilfe abverlangt.",
-     "ZDFheute,Deutschlandfunk,Deutsche Welle"
-    ],
-    [
-     "Friedrich Merz (Bundeskanzler)",
-     "Der Anschlag hat tiefe Wunden gerissen, aber man tut alles für sichere Weihnachtsmärkte und stellt sich Angriffen auf die offene Gesellschaft entgegen.",
-     "ZDFheute,Deutsche Welle"
-    ],
-    [
-     "Zentralrat der Juden",
-     "Der Anschlag galt der offenen Gesellschaft, und man darf Hass und Terror nicht das letzte Wort lassen.",
-     "ZDFheute"
-    ],
-    [
-     "Eren Güvercin (Alhambra-Gesellschaft)",
-     "Es braucht eine ehrliche Aufarbeitung staatlicher Versäumnisse und täglichen Widerstand gegen den Islamismus.",
-     "Deutsche Welle"
-    ]
-   ],
-   "fehlend": "Stimmen von Vertretern der Berliner Landesregierung oder den beteiligten Sicherheitsbehörden vor Ort selbst (außerhalb von Agenturmeldungen zu Festnahmen).",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "19.12.26, 23:33",
-     "fokus": "–",
-     "text": "Gedenken am Breitscheidplatz: 10 Jahre nach Anschlag auf den Weihnachtsmarkt",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704286.html",
-     "video": true,
-     "lesbar": null,
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "19.12.26, 19:00",
-     "fokus": "Gedenken und Steinmeier-Rede",
-     "text": "Der Bericht schildert detailliert die Gedenkveranstaltung und zitiert ausführlich aus der Rede des Bundespräsidenten.",
-     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 8,
-      "minuten": 3,
-      "woerter": 563,
-      "satzlaenge": 15,
-      "langeWoerter": 30
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "20.12.26, 19:07",
-     "fokus": "–",
-     "text": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörigen sei zu ihrem Verlust und ihren Traumata auch noch der Kampf um Hilfe und Anerkennung abverlangt worden. Der Staat habe sein Versprechen von Sicherheit nicht einlösen können.",
-     "url": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-106.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "FAZ",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "20.12.26, 15:46",
-     "fokus": "–",
-     "text": "Wir trauern als Land, dass wir dieses Leid nicht verhindern konnten, sagte Bundespräsident Frank-Walter Steinmeier am zehnten Jahrestag des islamistischen Anschlags in Berlin.",
-     "url": "https://www.faz.net/video/gedenken-an-die-opfer-vom-breitscheidplatz-201793651.html",
-     "video": true,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 1,
-      "woerter": 61,
-      "satzlaenge": 15,
-      "langeWoerter": 38
-     },
-     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Deutsche Welle",
-     "typ": "Auslandssender (öffentlich finanziert)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "19.12.26, 19:05",
-     "fokus": "Hintergründe und Gefährder-Festnahme",
-     "text": "Die Deutsche Welle ergänzt die Meldung um Informationen zu einer Festnahme in Berlin und Statistiken des Bundeskriminalamtes.",
-     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 4,
-      "woerter": 717,
-      "satzlaenge": 18,
-      "langeWoerter": 36
-     },
-     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
-     "finanzierung": "Steuermittel des Bundes",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Zusätzliche Hintergrundinformationen",
-     "Die Deutsche Welle nennt Details zur Festnahme eines Gefährders in Berlin durch die Wochenzeitung Die Zeit, während andere Quellen sich auf das Gedenken konzentrieren."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Bundespräsident Steinmeier, Bundeskanzler Merz, Angehörige und Opfer",
-    "was": "Gedenken zum zehnten Jahrestag des Anschlags",
-    "wann": "19. Dezember 2026",
-    "wo": "Berlin, Deutschland",
-    "wie": "Durch eine Gedenkveranstaltung und öffentliche Erklärungen",
-    "warum": "Zum zehnten Jahrestag des Anschlags auf den Weihnachtsmarkt",
-    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, FAZ, Deutsche Welle"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt fand auf dem Breitscheidplatz eine Gedenkveranstaltung statt. Bundespräsident Frank-Walter Steinmeier erinnerte dabei an die Opfer des Attentats. An der Veranstaltung nahmen Angehörige und Politiker teil. Laut ZDFheute wurde bei einer Schweigeminute der Getöteten gedacht.",
-      "Am 19. Dezember 2016 hatte der Islamist Anis Amri einen gekaperten Lastwagen in eine Menschenmenge auf dem Weihnachtsmarkt gesteuert. Dabei starben zwölf Menschen, ein weiteres Opfer erlag Jahre später seinen Verletzungen. Die Tat gilt laut ZDFheute als der bislang schwerste islamistische Terroranschlag in Deutschland.",
-      "Nach den Berichten von ZDFheute und Deutscher Welle kam der Attentäter nach etwa 75 Fahrtmetern zum Stehen. Nach einer mehrtägigen Flucht wurde Amri in der Nacht zum 23. Dezember 2016 bei einer Polizeikontrolle in einem Vorort der italienischen Stadt Mailand erschossen."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Bundespräsident Frank-Walter Steinmeier sprach bei der Gedenkveranstaltung in der Kaiser-Wilhelm-Gedächtniskirche. Er erklärte laut den Berichten, dass die Welt für viele Angehörige seit zehn Jahren eine andere und dunklere sei. Die Tat habe sich tief in das Leben der Betroffenen und in die Gesellschaft eingeprägt.",
-      "Steinmeier erklärte nach übereinstimmenden Angaben von ZDFheute, Deutschlandfunk und Deutscher Welle, dass der Staat nicht ausreichend auf den Terror vorbereitet war. Die Angehörigen hätten in den ersten Tagen und Wochen um Kontakt, Hilfe und Informationen kämpfen müssen. Zudem habe es Gesetzeslücken sowie Defizite bei der Versorgung und Entschädigung gegeben.",
-      "Laut Deutscher Welle berichtete die Wochenzeitung Die Zeit, dass die Polizei im Norden Berlins in der Nacht vor dem Gedenktag einen islamistischen Gefährder in Gewahrsam genommen hat. Mit diesem Zugriff wollten die Behörden einen möglicherweise geplanten Anschlag auf einen Weihnachtsmarkt verhindern. Gegen den aus Syrien stammenden Mann hatte demnach im Sommer ein Betretungsverbot für Weihnachtsmärkte gegolten."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Der Täter des Anschlags von 2016, Anis Amri, war den Behörden als islamistischer Gefährder bekannt. Laut Deutscher Welle hatten zwei Untersuchungsausschüsse eine Kette von Fehlern und Versäumnissen der Behörden offengelegt, die den Anschlag ermöglicht hatten.",
-      "Die Deutsche Welle berichtete unter Berufung auf das Bundeskriminalamt, dass derzeit 411 Islamisten als Gefährder in Deutschland geführt werden. Hinzu kommen laut den Angaben 67 Rechtsextremisten und 18 Linksextremisten. Als Gefährder gelten Extremisten, denen Gewalttaten zugetraut werden.",
-      "Das Berliner Polizeigesetz erlaubt laut Deutscher Welle bei dem Verdacht auf terroristische Straftaten einen Unterbindungsgewahrsam von bis zu sieben Tagen. Auf dieser Grundlage handelten die Behörden im aktuellen Fall vor den Festtagen."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Ein Bundesopferbeauftragter ist ein staatlicher Ansprechpartner für Menschen, die von schweren Verbrechen oder terroristischen Taten betroffen sind. Das Amt soll die Interessen von Opfern und deren Angehörigen vertreten und Defizite in der staatlichen Unterstützung aufzeigen.",
-      "Als Gefährder bezeichnet die Polizei Personen aus dem extremistischen Spektrum, bei denen tatsächliche Anhaltspunkte vorliegen, dass sie schwerste Straftaten begehen könnten. Diese Personen werden von den Sicherheitsbehörden beobachtet, sofern sie sich nicht in Haft befinden oder im Ausland aufhalten."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Bundespräsident Frank-Walter Steinmeier forderte, dass der Staat gemachte Fehler korrigieren und Lücken schließen müsse. Er begrüßte die nachträgliche Schaffung des Amtes eines Bundesopferbeauftragten als Reaktion auf das Attentat, wie ZDFheute und Deutsche Welle berichteten.",
-      "Bundeskanzler Friedrich Merz erklärte auf der Plattform X, der Anschlag habe tiefe Wunden gerissen. Laut ZDFheute und Deutscher Welle versicherte Merz, dass alles dafür getan werde, Weihnachtsmärkte zu sicheren Orte zu machen, und man sich jedem Angriff auf die offene Gesellschaft entgegenstelle.",
-      "Der Zentralrat der Juden erklärte laut ZDFheute, der Anschlag habe einem Ort der Begegnung und der offenen Gesellschaft gegolten. Man dürfe Hass und Terror nicht das letzte Wort lassen.",
-      "Eren Güvercin, Vize-Vorsitzender der Alhambra-Gesellschaft, erklärte laut Deutscher Welle, dass Betroffenheit allein nicht ausreche. Man schulde den Opfern eine ehrliche Aufarbeitung staatlicher Versäumnisse und müsse dem Islamismus entschlossen entgegentreten."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Die Sicherheitsbehörden behalten die Gefährdungslage durch den Islamismus laut den Berichten im Blick. Präventive Maßnahmen wie der Unterbindungsgewahrsam sollen bei konkreten Verdachtsfällen vor den Festtagen angewendet werden.",
-      "Politische Vertreter kündigten an, die Sicherheit auf Weihnachtsmärkten durch anhaltende Vorkehrungen wie Absperrungen zu gewährleisten und das friedliche Zusammenleben zu verteidigen."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "19. Dezember 2016",
-     "Der Attentäter Anis Amri steuert einen Lastwagen auf den Weihnachtsmarkt in Berlin."
-    ],
-    [
-     "23. Dezember 2016",
-     "Amri wird bei einer Polizeikontrolle in Italien erschossen."
-    ],
-    [
-     "Dezember 2026",
-     "Bundespräsident Steinmeier gedenkt bei einer Veranstaltung der Opfer des Anschlags vor zehn Jahren."
-    ],
-    [
-     "19. Dezember 2016",
-     "Der Islamist Anis Amri steuert einen Lastwagen auf den Weihnachtsmarkt am Breitscheidplatz und tötet zwölf Menschen."
-    ],
-    [
-     "23. Dezember 2016",
-     "Der Attentäter Anis Amri wird bei einer Polizeikontrolle in Mailand von der Polizei erschossen."
-    ],
-    [
-     "19. Dezember 2026",
-     "Bundespräsident Steinmeier gedenkt bei einer Veranstaltung in Berlin der Opfer des Anschlags von vor zehn Jahren."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "keins",
-     "bildunterschrift": "Da es sich um einen Bericht über Anschlagsopfer handelt, wird vereinbarungsgemäß auf Bildvorschläge verzichtet."
-    }
-   ],
-   "ort": {
-    "name": "Berlin, Deutschland"
-   },
-   "geprueft": true,
-   "korrekturen": [],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Gedenkveranstaltung",
-      "Eine offizielle Versammlung von Menschen, bei der an verstorbene Personen oder historische Ereignisse erinnert wird."
-     ],
-     [
-      "Gefährder",
-      "Eine Person aus dem extremistischen Bereich, der die Polizei zutraut, schwere Straftaten oder Anschläge zu begehen."
-     ]
-    ],
-    "fragen": [
-     "Welche Kritik äußerte Bundespräsident Steinmeier am Verhalten des Staates nach dem Anschlag?",
-     "Warum nehmen Sicherheitsbehörden Personen in einen sogenannten Unterbindungsgewahrsam?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wann ereignete sich der Anschlag auf den Weihnachtsmarkt am Breitscheidplatz?",
-      "optionen": [
-       "19. Dezember 2016",
-       "23. Dezember 2016",
-       "19. Dezember 2026"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Anschlag fand am 19. Dezember 2016 statt."
-     },
-     {
-      "frage": "Welches Amt wurde nach Angaben der Berichte als Reaktion auf das Attentat geschaffen?",
-      "optionen": [
-       "Ein Bundesopferbeauftragter",
-       "Ein Bundesdatenschutzbeauftragter",
-       "Ein Bundesbeauftragter für Sicherheit"
-      ],
-      "richtig": 0,
-      "erklaerung": "Als Reaktion auf das Attentat wurde das Amt eines Bundesopferbeauftragten geschaffen."
-     },
-     {
-      "frage": "Wie viele islamistische Gefährder werden laut Bundeskriminalamt derzeit in Deutschland geführt?",
-      "optionen": [
-       "67",
-       "18",
-       "411"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das Bundeskriminalamt führt laut den Berichten derzeit 411 islamistische Gefährder."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Vor zehn Jahren gab es einen schweren Anschlag auf einen Weihnachtsmarkt in Berlin. Nun gab es eine große Gedenkfeier für die Opfer.",
-    "absaetze": [
-     "Am neunzehnten Dezember zweitausendsechzehn fuhr ein Attentäter mit einem Lastwagen in die Menschenmenge auf dem Breitscheidplatz. Zwölf Menschen starben bei dieser Tat, viele weitere wurden verletzt. Bundespräsident Frank-Walter Steinmeier erinnerte nun an diesen Tag. Er sagte, der Staat sei damals nicht gut vorbereitet gewesen. Nach dem Anschlag mussten die Angehörigen viel um Hilfe kämpfen. Der Bundespräsident betonte, dass der Staat solche Fehler korrigieren muss. Auch Bundeskanzler Friedrich Merz erinnerte an den Jahrestag und versprach sichere Weihnachtsmärkte. Die Polizei nahm zudem kurz vor dem Jahrestag einen Gefährder in Gewahrsam."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt haben Menschen der Opfer gedacht. Bundespräsident Steinmeier beklagte dabei ein Versagen des Staates und fehlende Sicherheit. Die Polizei nahm zudem kurz vor dem Jahrestag einen Gefährder in Gewahrsam."
-    ],
-    "lang": [
-     "Vor zehn Jahren ereignete sich der schwere Terroranschlag auf dem Berliner Weihnachtsmarkt am Breitscheidplatz. Am Samstag fand dazu eine offizielle Gedenkveranstaltung in Berlin statt. Nach Angaben der Berichte erinnerten Bundespräsident Steinmeier und Bundeskanzler Friedrich Merz an die Opfer. Steinmeier erklärte bei der Feier, dass der Staat damals nicht ausreichend vorbereitet war. Nach Angaben des Bundespräsidenten mussten die Angehörigen zusätzlich zu ihrem Schmerz um Hilfe kämpfen. Der Bundespräsident sagte auch, dass der Staat sein Sicherheitsversprechen nicht einlösen konnte. Bundeskanzler Merz erklärte in den sozialen Medien, dass man sich jedem Angriff auf die offene Gesellschaft entgegenstelle. Nach Berichten der Deutschen Welle nahm die Polizei zudem einen islamistischen Gefährder in Gewahrsam, um eine mögliche Gefahr abzuwenden. Die Sicherheitsbehörden führen aktuell vierhundertelf islamistische Gefährder in Deutschland."
-    ],
-    "einfach": [
-     "Vor zehn Jahren passierte ein schrecklicher Anschlag auf einen Weihnachtsmarkt in Berlin. Nun gab es eine Gedenkfeier für die Opfer. Bundespräsident Steinmeier sprach dort über Fehler des Staates. Er sagte, dass die Opfer damals zu wenig Hilfe bekamen. Die Polizei passte kurz vor dem Jahrestag besonders auf und nahm einen Gefährder fest."
-    ]
-   },
-   "kurz": [
-    "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt fand eine Gedenkveranstaltung statt.",
-    "Bundespräsident Steinmeier kritisierte ein Versagen des Staates und mangelnde Vorbereitung.",
-    "Die Polizei nahm kurz vor dem Jahrestag einen islamistischen Gefährder in Gewahrsam."
-   ],
-   "fakten": [
-    [
-     "Getötete Menschen beim Anschlag",
-     "12"
-    ],
-    [
-     "Jahre seit dem Anschlag",
-     "10"
-    ],
-    [
-     "Anzahl islamistischer Gefährder in Deutschland",
-     "411"
-    ]
-   ],
-   "dossier": {
-    "slug": "gedenken-breitscheidplatz-zehn-jahre",
-    "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz"
-   },
-   "bildInfos": [],
-   "ortInfo": {
-    "name": "Berlin, Deutschland",
-    "lat": 52.517,
-    "lon": 13.395
-   },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Vor zehn Jahren ereignete sich der schwere Terroranschlag auf dem Berliner Weihn",
-     "d": "6aa79d02cd.mp3",
-     "l": 57.74,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt haben Menschen der",
-     "d": "7ce6f6da2a.mp3",
-     "l": 16.64,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Vor zehn Jahren passierte ein schrecklicher Anschlag auf einen Weihnachtsmarkt i",
-     "d": "e56db3bfe4.mp3",
-     "l": 20.15,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Es gibt keine inhaltlichen Widersprüche zwischen den genutzten Berichten.",
-     "d": "9dbea327b5.mp3",
-     "l": 4.78,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Gedenkveranstaltung? Eine offizielle Versammlung von Men",
-     "d": "430a88807d.mp3",
-     "l": 10.61,
-     "s": [
-      0.25,
-      3.33
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt fand auf dem Breit",
-     "d": "953686618c.mp3",
-     "l": 44.76,
-     "s": [
-      0.25,
-      7.36,
-      13.47,
-      17.73,
-      22.67,
-      24.08,
-      32.35,
-      37.86
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Bundespräsident Frank-Walter Steinmeier sprach bei der Gedenkveranstaltung in de",
-     "d": "f035dfb67b.mp3",
-     "l": 59.63,
-     "s": [
-      0.25,
-      7.55,
-      14.47,
-      19.62,
-      29.85,
-      36.93,
-      42.93,
-      53.19
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der Täter des Anschlags von 2016, Anis Amri, war den Behörden als islamistischer",
-     "d": "7f4130fb06.mp3",
-     "l": 54.01,
-     "s": [
-      0.25,
-      8.11,
-      17.19,
-      26.9,
-      33.48,
-      38.61,
-      48.77
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Ein Bundesopferbeauftragter ist ein staatlicher Ansprechpartner für Menschen, di",
-     "d": "c6062df91b.mp3",
-     "l": 36.65,
-     "s": [
-      0.25,
-      9.55,
-      17.44,
-      28.36
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Bundespräsident Frank-Walter Steinmeier forderte, dass der Staat gemachte Fehler",
-     "d": "d83ea242ab.mp3",
-     "l": 63.92,
-     "s": [
-      0.25,
-      7.39,
-      17.01,
-      23.69,
-      35.45,
-      44.03,
-      47.6,
-      56.17
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Sicherheitsbehörden behalten die Gefährdungslage durch den Islamismus laut d",
-     "d": "57f4e8fe13.mp3",
-     "l": 24.84,
-     "s": [
-      0.25,
-      6.22,
-      14.43
-     ],
-     "g": "w",
-     "w": "Lena"
     }
    ]
   }
