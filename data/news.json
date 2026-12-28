@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T20:37:42.566Z",
+ "stand": "2026-12-28T18:56:20.606Z",
  "gepusht": [
   "nato-beitritt-ukraine-gebietsverzicht",
   "flugstopp-usa-technische-panne",
@@ -85,7 +85,6 @@
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
  "notified": [
-  "us-exportkontrollen-ki-chips",
   "ueberschwemmungen-kinshasa-kongo",
   "flugkoerper-abschuss-finnland-russland",
   "ukraine-waffenruhe-gegenseitige-vorwuerfe",
@@ -95,8 +94,8 @@
   "israel-proteste-regierung-eisenkot"
  ],
  "wetter": {
-  "stand": "2026-12-27T20:37:42.566Z",
-  "morgenTag": "Montag",
+  "stand": "2026-12-28T18:56:20.606Z",
+  "morgenTag": "Dienstag",
   "orte": [
    {
     "name": "Hamburg",
@@ -104,92 +103,79 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 6,
+     "grad": 7,
      "code": 3,
-     "gefuehlt": 2,
-     "wind": 18,
-     "windAus": 226,
-     "feuchte": 76,
+     "gefuehlt": 3,
+     "wind": 19,
+     "windAus": 268,
+     "feuchte": 79,
      "druck": 1009,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 80,
-     "max": 9,
-     "min": 6,
-     "regen": 93,
-     "menge": 1.9,
-     "wind": 24,
-     "windAus": 239,
-     "uv": 0.7,
-     "auf": "08:36",
-     "unter": "16:05"
-    },
-    "morgen": {
      "datum": "2026-12-28",
      "code": 80,
      "max": 9,
      "min": 6,
      "regen": 100,
-     "menge": 4,
-     "wind": 22,
-     "windAus": 266,
-     "uv": 0.8,
+     "menge": 7.6,
+     "wind": 21,
+     "windAus": 263,
+     "uv": 1,
      "auf": "08:36",
      "unter": "16:06"
     },
+    "morgen": {
+     "datum": "2026-12-29",
+     "code": 80,
+     "max": 7,
+     "min": 6,
+     "regen": 48,
+     "menge": 0.1,
+     "wind": 21,
+     "windAus": 245,
+     "uv": 0.2,
+     "auf": "08:36",
+     "unter": "16:07"
+    },
     "tage": [
-     {
-      "datum": "2026-12-27",
-      "code": 80,
-      "max": 9,
-      "min": 6,
-      "regen": 93,
-      "menge": 1.9,
-      "wind": 24,
-      "windAus": 239,
-      "uv": 0.7,
-      "auf": "08:36",
-      "unter": "16:05"
-     },
      {
       "datum": "2026-12-28",
       "code": 80,
       "max": 9,
       "min": 6,
       "regen": 100,
-      "menge": 4,
-      "wind": 22,
-      "windAus": 266,
-      "uv": 0.8,
+      "menge": 7.6,
+      "wind": 21,
+      "windAus": 263,
+      "uv": 1,
       "auf": "08:36",
       "unter": "16:06"
      },
      {
       "datum": "2026-12-29",
-      "code": 61,
+      "code": 80,
       "max": 7,
       "min": 6,
-      "regen": 23,
-      "menge": 0.6,
+      "regen": 48,
+      "menge": 0.1,
       "wind": 21,
-      "windAus": 244,
-      "uv": 0.3,
+      "windAus": 245,
+      "uv": 0.2,
       "auf": "08:36",
       "unter": "16:07"
      },
      {
       "datum": "2026-12-30",
-      "code": 61,
+      "code": 80,
       "max": 9,
       "min": 7,
-      "regen": 94,
-      "menge": 10.1,
-      "wind": 19,
-      "windAus": 222,
-      "uv": 0.1,
+      "regen": 90,
+      "menge": 15.9,
+      "wind": 20,
+      "windAus": 227,
+      "uv": 0.4,
       "auf": "08:36",
       "unter": "16:08"
      },
@@ -198,11 +184,11 @@
       "code": 80,
       "max": 7,
       "min": 4,
-      "regen": 66,
-      "menge": 1.9,
-      "wind": 13,
-      "windAus": 209,
-      "uv": 0.9,
+      "regen": 65,
+      "menge": 2.4,
+      "wind": 19,
+      "windAus": 215,
+      "uv": 0.8,
       "auf": "08:36",
       "unter": "16:09"
      },
@@ -210,12 +196,12 @@
       "datum": "2027-01-01",
       "code": 3,
       "max": 5,
-      "min": 3,
-      "regen": 13,
-      "menge": 0,
-      "wind": 15,
-      "windAus": 221,
-      "uv": 0.5,
+      "min": 2,
+      "regen": 41,
+      "menge": 0.2,
+      "wind": 20,
+      "windAus": 222,
+      "uv": 0.2,
       "auf": "08:36",
       "unter": "16:10"
      },
@@ -223,160 +209,173 @@
       "datum": "2027-01-02",
       "code": 61,
       "max": 3,
-      "min": 1,
-      "regen": 49,
+      "min": 0,
+      "regen": 58,
       "menge": 5.1,
       "wind": 18,
-      "windAus": 139,
-      "uv": 0.4,
+      "windAus": 140,
+      "uv": 0.3,
       "auf": "08:36",
       "unter": "16:11"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 61,
+      "max": 6,
+      "min": 2,
+      "regen": 56,
+      "menge": 5.1,
+      "wind": 13,
+      "windAus": 183,
+      "uv": 0.8,
+      "auf": "08:35",
+      "unter": "16:12"
      }
     ],
     "stunden": [
      {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 1,
+      "regen": 10
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
       "zeit": "21:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 8
+     },
+     {
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 5
+     },
+     {
+      "zeit": "02:00",
       "grad": 6,
       "code": 3,
       "regen": 0
      },
      {
-      "zeit": "22:00",
+      "zeit": "03:00",
       "grad": 6,
       "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 25
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "01:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "03:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 100
+      "regen": 20
      },
      {
       "zeit": "04:00",
-      "grad": 7,
-      "code": 53,
-      "regen": 95
+      "grad": 6,
+      "code": 3,
+      "regen": 13
      },
      {
       "zeit": "05:00",
-      "grad": 8,
-      "code": 51,
-      "regen": 95
+      "grad": 6,
+      "code": 80,
+      "regen": 13
      },
      {
       "zeit": "06:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 60
-     },
-     {
-      "zeit": "07:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 50
-     },
-     {
-      "zeit": "08:00",
-      "grad": 9,
-      "code": 80,
-      "regen": 65
-     },
-     {
-      "zeit": "09:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 70
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 78
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 83
-     },
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 95
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 73
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 65
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 40
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
+      "grad": 7,
       "code": 3,
       "regen": 23
      },
      {
-      "zeit": "19:00",
+      "zeit": "07:00",
       "grad": 7,
-      "code": 2,
-      "regen": 15
+      "code": 3,
+      "regen": 48
      },
      {
-      "zeit": "20:00",
+      "zeit": "08:00",
       "grad": 7,
-      "code": 2,
-      "regen": 8
+      "code": 3,
+      "regen": 48
+     },
+     {
+      "zeit": "09:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "10:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 25
+     },
+     {
+      "zeit": "12:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "13:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 40
+     },
+     {
+      "zeit": "14:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "15:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 35
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 38
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 25
      }
     ]
    },
@@ -386,66 +385,53 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
+     "grad": 8,
      "code": 3,
-     "gefuehlt": 1,
-     "wind": 12,
-     "windAus": 219,
+     "gefuehlt": 4,
+     "wind": 17,
+     "windAus": 278,
      "feuchte": 78,
-     "druck": 1012,
+     "druck": 1007,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 61,
-     "max": 9,
-     "min": 4,
-     "regen": 10,
-     "menge": 0,
-     "wind": 20,
-     "windAus": 241,
-     "uv": 0.9,
-     "auf": "08:17",
-     "unter": "15:57"
-    },
-    "morgen": {
      "datum": "2026-12-28",
      "code": 61,
      "max": 9,
      "min": 4,
      "regen": 100,
-     "menge": 7.2,
+     "menge": 3,
      "wind": 22,
-     "windAus": 258,
-     "uv": 0.8,
+     "windAus": 254,
+     "uv": 0.7,
      "auf": "08:17",
      "unter": "15:58"
     },
+    "morgen": {
+     "datum": "2026-12-29",
+     "code": 61,
+     "max": 8,
+     "min": 6,
+     "regen": 60,
+     "menge": 0.2,
+     "wind": 21,
+     "windAus": 253,
+     "uv": 0.5,
+     "auf": "08:17",
+     "unter": "15:59"
+    },
     "tage": [
-     {
-      "datum": "2026-12-27",
-      "code": 61,
-      "max": 9,
-      "min": 4,
-      "regen": 10,
-      "menge": 0,
-      "wind": 20,
-      "windAus": 241,
-      "uv": 0.9,
-      "auf": "08:17",
-      "unter": "15:57"
-     },
      {
       "datum": "2026-12-28",
       "code": 61,
       "max": 9,
       "min": 4,
       "regen": 100,
-      "menge": 7.2,
+      "menge": 3,
       "wind": 22,
-      "windAus": 258,
-      "uv": 0.8,
+      "windAus": 254,
+      "uv": 0.7,
       "auf": "08:17",
       "unter": "15:58"
      },
@@ -454,10 +440,10 @@
       "code": 61,
       "max": 8,
       "min": 6,
-      "regen": 43,
-      "menge": 1,
+      "regen": 60,
+      "menge": 0.2,
       "wind": 21,
-      "windAus": 252,
+      "windAus": 253,
       "uv": 0.5,
       "auf": "08:17",
       "unter": "15:59"
@@ -465,13 +451,13 @@
      {
       "datum": "2026-12-30",
       "code": 61,
-      "max": 8,
-      "min": 6,
+      "max": 9,
+      "min": 7,
       "regen": 82,
-      "menge": 3.6,
-      "wind": 18,
-      "windAus": 212,
-      "uv": 0.6,
+      "menge": 7.3,
+      "wind": 20,
+      "windAus": 217,
+      "uv": 0.8,
       "auf": "08:17",
       "unter": "16:00"
      },
@@ -479,114 +465,139 @@
       "datum": "2026-12-31",
       "code": 61,
       "max": 8,
-      "min": 5,
-      "regen": 80,
-      "menge": 0.7,
+      "min": 4,
+      "regen": 88,
+      "menge": 2.6,
       "wind": 13,
-      "windAus": 209,
-      "uv": 1,
+      "windAus": 211,
+      "uv": 0.9,
       "auf": "08:17",
       "unter": "16:01"
      },
      {
       "datum": "2027-01-01",
-      "code": 3,
+      "code": 73,
       "max": 5,
       "min": 1,
-      "regen": 7,
-      "menge": 0.3,
-      "wind": 12,
-      "windAus": 217,
-      "uv": 0.9,
+      "regen": 34,
+      "menge": 1.6,
+      "wind": 16,
+      "windAus": 208,
+      "uv": 1,
       "auf": "08:17",
       "unter": "16:02"
      },
      {
       "datum": "2027-01-02",
-      "code": 61,
+      "code": 73,
       "max": 3,
       "min": 0,
-      "regen": 43,
-      "menge": 3.5,
+      "regen": 62,
+      "menge": 8.8,
       "wind": 18,
-      "windAus": 143,
-      "uv": 0.8,
+      "windAus": 132,
+      "uv": 0.1,
       "auf": "08:16",
       "unter": "16:03"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 61,
+      "max": 8,
+      "min": 3,
+      "regen": 61,
+      "menge": 3.8,
+      "wind": 17,
+      "windAus": 191,
+      "uv": 0.8,
+      "auf": "08:16",
+      "unter": "16:04"
      }
     ],
     "stunden": [
      {
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
       "zeit": "21:00",
-      "grad": 5,
+      "grad": 7,
       "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "22:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 61,
       "regen": 8
      },
      {
-      "zeit": "03:00",
-      "grad": 5,
+      "zeit": "22:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "23:00",
+      "grad": 7,
       "code": 61,
-      "regen": 78
+      "regen": 15
+     },
+     {
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "01:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 3
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 8
      },
      {
       "zeit": "04:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
+      "grad": 7,
+      "code": 3,
+      "regen": 10
      },
      {
       "zeit": "05:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
+      "grad": 6,
+      "code": 3,
+      "regen": 25
      },
      {
       "zeit": "06:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
+      "grad": 6,
+      "code": 3,
+      "regen": 50
      },
      {
       "zeit": "07:00",
       "grad": 6,
-      "code": 61,
-      "regen": 90
+      "code": 3,
+      "regen": 40
      },
      {
       "zeit": "08:00",
       "grad": 7,
-      "code": 61,
-      "regen": 43
+      "code": 3,
+      "regen": 30
      },
      {
       "zeit": "09:00",
@@ -596,69 +607,57 @@
      },
      {
       "zeit": "10:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 33
+      "grad": 7,
+      "code": 3,
+      "regen": 60
      },
      {
       "zeit": "11:00",
-      "grad": 9,
+      "grad": 7,
       "code": 61,
-      "regen": 55
+      "regen": 38
      },
      {
       "zeit": "12:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 63
+      "grad": 7,
+      "code": 3,
+      "regen": 28
      },
      {
       "zeit": "13:00",
-      "grad": 9,
+      "grad": 8,
       "code": 3,
-      "regen": 70
+      "regen": 23
      },
      {
       "zeit": "14:00",
       "grad": 8,
-      "code": 61,
-      "regen": 63
+      "code": 3,
+      "regen": 38
      },
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 61,
-      "regen": 55
+      "code": 3,
+      "regen": 30
      },
      {
       "zeit": "16:00",
       "grad": 8,
-      "code": 2,
-      "regen": 35
+      "code": 3,
+      "regen": 30
      },
      {
       "zeit": "17:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 33
+      "grad": 7,
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "18:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 45
-     },
-     {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 35
-     },
-     {
-      "zeit": "20:00",
       "grad": 7,
-      "code": 61,
-      "regen": 23
+      "code": 3,
+      "regen": 18
      }
     ]
    },
@@ -668,92 +667,79 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
+     "grad": 8,
      "code": 3,
-     "gefuehlt": 1,
-     "wind": 10,
-     "windAus": 216,
-     "feuchte": 76,
-     "druck": 1004,
+     "gefuehlt": 4,
+     "wind": 14,
+     "windAus": 266,
+     "feuchte": 79,
+     "druck": 1000,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 3,
-     "max": 9,
-     "min": 4,
-     "regen": 15,
-     "menge": 0,
-     "wind": 16,
-     "windAus": 238,
+     "datum": "2026-12-28",
+     "code": 61,
+     "max": 10,
+     "min": 5,
+     "regen": 100,
+     "menge": 2.9,
+     "wind": 18,
+     "windAus": 250,
      "uv": 1,
      "auf": "08:15",
      "unter": "16:08"
     },
     "morgen": {
-     "datum": "2026-12-28",
+     "datum": "2026-12-29",
      "code": 61,
-     "max": 9,
-     "min": 4,
-     "regen": 100,
-     "menge": 3.1,
-     "wind": 17,
-     "windAus": 250,
-     "uv": 0.5,
+     "max": 8,
+     "min": 6,
+     "regen": 18,
+     "menge": 0.2,
+     "wind": 19,
+     "windAus": 245,
+     "uv": 0.6,
      "auf": "08:15",
-     "unter": "16:08"
+     "unter": "16:09"
     },
     "tage": [
      {
-      "datum": "2026-12-27",
-      "code": 3,
-      "max": 9,
-      "min": 4,
-      "regen": 15,
-      "menge": 0,
-      "wind": 16,
-      "windAus": 238,
+      "datum": "2026-12-28",
+      "code": 61,
+      "max": 10,
+      "min": 5,
+      "regen": 100,
+      "menge": 2.9,
+      "wind": 18,
+      "windAus": 250,
       "uv": 1,
       "auf": "08:15",
       "unter": "16:08"
      },
      {
-      "datum": "2026-12-28",
-      "code": 61,
-      "max": 9,
-      "min": 4,
-      "regen": 100,
-      "menge": 3.1,
-      "wind": 17,
-      "windAus": 250,
-      "uv": 0.5,
-      "auf": "08:15",
-      "unter": "16:08"
-     },
-     {
       "datum": "2026-12-29",
-      "code": 3,
+      "code": 61,
       "max": 8,
-      "min": 5,
-      "regen": 8,
-      "menge": 0,
-      "wind": 18,
-      "windAus": 246,
-      "uv": 0.7,
+      "min": 6,
+      "regen": 18,
+      "menge": 0.2,
+      "wind": 19,
+      "windAus": 245,
+      "uv": 0.6,
       "auf": "08:15",
       "unter": "16:09"
      },
      {
       "datum": "2026-12-30",
       "code": 61,
-      "max": 8,
+      "max": 9,
       "min": 6,
-      "regen": 20,
-      "menge": 0.8,
+      "regen": 68,
+      "menge": 1.4,
       "wind": 15,
-      "windAus": 210,
-      "uv": 0.8,
+      "windAus": 212,
+      "uv": 0.9,
       "auf": "08:15",
       "unter": "16:10"
      },
@@ -762,23 +748,23 @@
       "code": 61,
       "max": 8,
       "min": 4,
-      "regen": 35,
-      "menge": 0.5,
-      "wind": 12,
-      "windAus": 197,
-      "uv": 1.1,
+      "regen": 64,
+      "menge": 1.1,
+      "wind": 14,
+      "windAus": 215,
+      "uv": 0.8,
       "auf": "08:15",
       "unter": "16:11"
      },
      {
       "datum": "2027-01-01",
-      "code": 3,
+      "code": 61,
       "max": 5,
-      "min": 1,
-      "regen": 6,
-      "menge": 0,
-      "wind": 13,
-      "windAus": 215,
+      "min": 2,
+      "regen": 39,
+      "menge": 4.9,
+      "wind": 12,
+      "windAus": 195,
       "uv": 1.1,
       "auf": "08:15",
       "unter": "16:12"
@@ -787,160 +773,173 @@
       "datum": "2027-01-02",
       "code": 61,
       "max": 5,
-      "min": 0,
-      "regen": 39,
-      "menge": 7.2,
+      "min": 2,
+      "regen": 62,
+      "menge": 9.5,
       "wind": 16,
-      "windAus": 163,
-      "uv": 0.7,
+      "windAus": 197,
+      "uv": 0.2,
       "auf": "08:15",
       "unter": "16:13"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 3,
+      "max": 8,
+      "min": 5,
+      "regen": 56,
+      "menge": 0,
+      "wind": 19,
+      "windAus": 208,
+      "uv": 0.8,
+      "auf": "08:14",
+      "unter": "16:14"
      }
     ],
     "stunden": [
      {
-      "zeit": "21:00",
-      "grad": 5,
+      "zeit": "19:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 33
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 25
+     },
+     {
+      "zeit": "21:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 23
      },
      {
       "zeit": "22:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "04:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "05:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "06:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "07:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "08:00",
       "grad": 7,
-      "code": 61,
-      "regen": 73
-     },
-     {
-      "zeit": "09:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 43
-     },
-     {
-      "zeit": "10:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 35
-     },
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 40
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 70
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 48
-     },
-     {
-      "zeit": "16:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 28
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 18
-     },
-     {
-      "zeit": "18:00",
-      "grad": 8,
       "code": 61,
       "regen": 13
      },
      {
-      "zeit": "19:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 28
+      "zeit": "23:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 15
      },
      {
-      "zeit": "20:00",
+      "zeit": "00:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "01:00",
       "grad": 7,
       "code": 61,
-      "regen": 23
+      "regen": 18
+     },
+     {
+      "zeit": "02:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 15
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 18
+     },
+     {
+      "zeit": "04:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "05:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "06:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "07:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "08:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "09:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "10:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      }
     ]
    },
@@ -950,79 +949,66 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
+     "grad": 9,
      "code": 3,
-     "gefuehlt": 4,
-     "wind": 10,
-     "windAus": 216,
-     "feuchte": 78,
-     "druck": 1010,
+     "gefuehlt": 6,
+     "wind": 14,
+     "windAus": 277,
+     "feuchte": 85,
+     "druck": 1013,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 53,
-     "max": 10,
-     "min": 6,
-     "regen": 44,
-     "menge": 1,
-     "wind": 21,
-     "windAus": 239,
-     "uv": 1.2,
-     "auf": "08:34",
-     "unter": "16:31"
-    },
-    "morgen": {
      "datum": "2026-12-28",
      "code": 55,
      "max": 11,
      "min": 8,
-     "regen": 99,
-     "menge": 4.4,
+     "regen": 100,
+     "menge": 5.3,
      "wind": 24,
      "windAus": 271,
-     "uv": 1,
+     "uv": 0.8,
      "auf": "08:34",
      "unter": "16:32"
     },
+    "morgen": {
+     "datum": "2026-12-29",
+     "code": 51,
+     "max": 8,
+     "min": 7,
+     "regen": 30,
+     "menge": 0.5,
+     "wind": 21,
+     "windAus": 243,
+     "uv": 1.1,
+     "auf": "08:35",
+     "unter": "16:33"
+    },
     "tage": [
-     {
-      "datum": "2026-12-27",
-      "code": 53,
-      "max": 10,
-      "min": 6,
-      "regen": 44,
-      "menge": 1,
-      "wind": 21,
-      "windAus": 239,
-      "uv": 1.2,
-      "auf": "08:34",
-      "unter": "16:31"
-     },
      {
       "datum": "2026-12-28",
       "code": 55,
       "max": 11,
       "min": 8,
-      "regen": 99,
-      "menge": 4.4,
+      "regen": 100,
+      "menge": 5.3,
       "wind": 24,
       "windAus": 271,
-      "uv": 1,
+      "uv": 0.8,
       "auf": "08:34",
       "unter": "16:32"
      },
      {
       "datum": "2026-12-29",
       "code": 51,
-      "max": 9,
+      "max": 8,
       "min": 7,
-      "regen": 51,
-      "menge": 1.2,
-      "wind": 18,
-      "windAus": 235,
-      "uv": 1,
+      "regen": 30,
+      "menge": 0.5,
+      "wind": 21,
+      "windAus": 243,
+      "uv": 1.1,
       "auf": "08:35",
       "unter": "16:33"
      },
@@ -1030,199 +1016,212 @@
       "datum": "2026-12-30",
       "code": 53,
       "max": 10,
-      "min": 7,
-      "regen": 94,
-      "menge": 8.5,
-      "wind": 22,
-      "windAus": 208,
+      "min": 8,
+      "regen": 98,
+      "menge": 2.4,
+      "wind": 17,
+      "windAus": 190,
       "uv": 0.2,
       "auf": "08:35",
       "unter": "16:34"
      },
      {
       "datum": "2026-12-31",
-      "code": 53,
-      "max": 7,
-      "min": 4,
-      "regen": 70,
+      "code": 55,
+      "max": 8,
+      "min": 3,
+      "regen": 97,
       "menge": 3.3,
-      "wind": 20,
-      "windAus": 225,
-      "uv": 1.2,
+      "wind": 19,
+      "windAus": 224,
+      "uv": 1.1,
       "auf": "08:35",
       "unter": "16:35"
      },
      {
       "datum": "2027-01-01",
       "code": 85,
-      "max": 5,
-      "min": 2,
-      "regen": 39,
-      "menge": 5.4,
-      "wind": 13,
-      "windAus": 208,
-      "uv": 1,
+      "max": 6,
+      "min": 1,
+      "regen": 72,
+      "menge": 10,
+      "wind": 25,
+      "windAus": 191,
+      "uv": 1.2,
       "auf": "08:34",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-02",
-      "code": 85,
-      "max": 4,
-      "min": 0,
-      "regen": 58,
-      "menge": 1.3,
-      "wind": 14,
-      "windAus": 257,
-      "uv": 0.2,
+      "code": 71,
+      "max": 5,
+      "min": 1,
+      "regen": 78,
+      "menge": 2.3,
+      "wind": 25,
+      "windAus": 261,
+      "uv": 0.3,
       "auf": "08:34",
       "unter": "16:37"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 51,
+      "max": 4,
+      "min": -1,
+      "regen": 33,
+      "menge": 0.6,
+      "wind": 8,
+      "windAus": 248,
+      "uv": 1,
+      "auf": "08:34",
+      "unter": "16:38"
      }
     ],
     "stunden": [
      {
-      "zeit": "21:00",
-      "grad": 7,
+      "zeit": "19:00",
+      "grad": 9,
+      "code": 0,
+      "regen": 6
+     },
+     {
+      "zeit": "20:00",
+      "grad": 9,
       "code": 3,
-      "regen": 0
+      "regen": 13
+     },
+     {
+      "zeit": "21:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 28
      },
      {
       "zeit": "22:00",
-      "grad": 7,
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 35
      },
      {
       "zeit": "23:00",
       "grad": 8,
-      "code": 3,
-      "regen": 22
+      "code": 2,
+      "regen": 27
      },
      {
       "zeit": "00:00",
       "grad": 8,
-      "code": 3,
-      "regen": 52
+      "code": 0,
+      "regen": 11
      },
      {
       "zeit": "01:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 76
+      "grad": 7,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 88
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 9,
-      "code": 51,
-      "regen": 95
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 98
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 9,
-      "code": 53,
-      "regen": 99
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 10,
-      "code": 55,
-      "regen": 96
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 92
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 11,
-      "code": 51,
-      "regen": 85
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 76
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 10,
-      "code": 53,
-      "regen": 71
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 10,
+      "grad": 8,
       "code": 51,
-      "regen": 75
+      "regen": 4
      },
      {
       "zeit": "12:00",
-      "grad": 10,
-      "code": 0,
-      "regen": 83
+      "grad": 8,
+      "code": 51,
+      "regen": 9
      },
      {
       "zeit": "13:00",
-      "grad": 11,
+      "grad": 8,
       "code": 3,
-      "regen": 82
+      "regen": 14
      },
      {
       "zeit": "14:00",
-      "grad": 10,
-      "code": 51,
-      "regen": 65
+      "grad": 8,
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "15:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 39
+      "regen": 26
      },
      {
       "zeit": "16:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 18
+      "regen": 29
      },
      {
       "zeit": "17:00",
-      "grad": 9,
-      "code": 0,
-      "regen": 8
+      "grad": 8,
+      "code": 3,
+      "regen": 28
      },
      {
       "zeit": "18:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "19:00",
       "grad": 8,
       "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 0
+      "regen": 25
      }
     ]
    },
@@ -1232,65 +1231,52 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 4,
+     "grad": 9,
      "code": 3,
-     "gefuehlt": 1,
+     "gefuehlt": 6,
      "wind": 9,
-     "windAus": 207,
-     "feuchte": 90,
+     "windAus": 238,
+     "feuchte": 85,
      "druck": 1007,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 80,
-     "max": 8,
-     "min": 4,
-     "regen": 65,
-     "menge": 0.2,
-     "wind": 15,
-     "windAus": 228,
-     "uv": 1.1,
-     "auf": "08:23",
-     "unter": "16:28"
-    },
-    "morgen": {
      "datum": "2026-12-28",
      "code": 61,
-     "max": 10,
+     "max": 11,
      "min": 5,
-     "regen": 78,
-     "menge": 0.7,
-     "wind": 15,
-     "windAus": 237,
+     "regen": 95,
+     "menge": 1.2,
+     "wind": 16,
+     "windAus": 238,
      "uv": 1.3,
      "auf": "08:23",
      "unter": "16:29"
     },
+    "morgen": {
+     "datum": "2026-12-29",
+     "code": 3,
+     "max": 8,
+     "min": 6,
+     "regen": 18,
+     "menge": 0,
+     "wind": 16,
+     "windAus": 230,
+     "uv": 0.5,
+     "auf": "08:24",
+     "unter": "16:30"
+    },
     "tage": [
-     {
-      "datum": "2026-12-27",
-      "code": 80,
-      "max": 8,
-      "min": 4,
-      "regen": 65,
-      "menge": 0.2,
-      "wind": 15,
-      "windAus": 228,
-      "uv": 1.1,
-      "auf": "08:23",
-      "unter": "16:28"
-     },
      {
       "datum": "2026-12-28",
       "code": 61,
-      "max": 10,
+      "max": 11,
       "min": 5,
-      "regen": 78,
-      "menge": 0.7,
-      "wind": 15,
-      "windAus": 237,
+      "regen": 95,
+      "menge": 1.2,
+      "wind": 16,
+      "windAus": 238,
       "uv": 1.3,
       "auf": "08:23",
       "unter": "16:29"
@@ -1299,51 +1285,51 @@
       "datum": "2026-12-29",
       "code": 3,
       "max": 8,
-      "min": 5,
-      "regen": 5,
+      "min": 6,
+      "regen": 18,
       "menge": 0,
-      "wind": 14,
+      "wind": 16,
       "windAus": 230,
-      "uv": 0.9,
+      "uv": 0.5,
       "auf": "08:24",
       "unter": "16:30"
      },
      {
       "datum": "2026-12-30",
       "code": 61,
-      "max": 7,
+      "max": 8,
       "min": 6,
-      "regen": 66,
-      "menge": 0.9,
-      "wind": 14,
-      "windAus": 208,
+      "regen": 84,
+      "menge": 1.8,
+      "wind": 15,
+      "windAus": 203,
       "uv": 0.8,
       "auf": "08:24",
       "unter": "16:31"
      },
      {
       "datum": "2026-12-31",
-      "code": 61,
-      "max": 7,
-      "min": 3,
-      "regen": 82,
-      "menge": 2.1,
-      "wind": 10,
-      "windAus": 211,
-      "uv": 1,
+      "code": 80,
+      "max": 6,
+      "min": 4,
+      "regen": 92,
+      "menge": 6.7,
+      "wind": 14,
+      "windAus": 215,
+      "uv": 0.7,
       "auf": "08:24",
       "unter": "16:32"
      },
      {
       "datum": "2027-01-01",
-      "code": 61,
-      "max": 4,
+      "code": 63,
+      "max": 6,
       "min": 2,
-      "regen": 26,
-      "menge": 1.2,
-      "wind": 10,
-      "windAus": 208,
-      "uv": 0.8,
+      "regen": 73,
+      "menge": 11.6,
+      "wind": 15,
+      "windAus": 201,
+      "uv": 1,
       "auf": "08:24",
       "unter": "16:33"
      },
@@ -1352,157 +1338,170 @@
       "code": 80,
       "max": 8,
       "min": 2,
-      "regen": 52,
-      "menge": 14.5,
+      "regen": 75,
+      "menge": 10.6,
       "wind": 13,
-      "windAus": 164,
-      "uv": 0.1,
+      "windAus": 202,
+      "uv": 0.7,
       "auf": "08:24",
       "unter": "16:34"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 80,
+      "max": 8,
+      "min": 3,
+      "regen": 66,
+      "menge": 0.7,
+      "wind": 18,
+      "windAus": 222,
+      "uv": 0.8,
+      "auf": "08:23",
+      "unter": "16:35"
      }
     ],
     "stunden": [
      {
-      "zeit": "21:00",
-      "grad": 4,
+      "zeit": "19:00",
+      "grad": 9,
       "code": 3,
-      "regen": 0
+      "regen": 13
+     },
+     {
+      "zeit": "20:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "21:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 23
      },
      {
       "zeit": "22:00",
-      "grad": 4,
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 15
      },
      {
       "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
+      "grad": 8,
+      "code": 61,
+      "regen": 5
      },
      {
       "zeit": "00:00",
-      "grad": 5,
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "01:00",
-      "grad": 5,
+      "grad": 8,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "02:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 18
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 55
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "04:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 78
+      "grad": 7,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "05:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 68
+      "grad": 6,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "06:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 50
+      "grad": 6,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "07:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 43
+      "grad": 6,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 8,
+      "grad": 6,
       "code": 3,
-      "regen": 50
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 73
+      "grad": 6,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "10:00",
-      "grad": 9,
+      "grad": 6,
       "code": 3,
-      "regen": 63
+      "regen": 0
      },
      {
       "zeit": "11:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 38
+      "grad": 7,
+      "code": 2,
+      "regen": 3
      },
      {
       "zeit": "12:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 13
+      "grad": 8,
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "13:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 18
+      "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 18
+      "regen": 5
      },
      {
       "zeit": "15:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 13
+      "regen": 10
      },
      {
       "zeit": "16:00",
-      "grad": 10,
+      "grad": 8,
       "code": 3,
-      "regen": 8
+      "regen": 3
      },
      {
       "zeit": "17:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 13
+      "grad": 7,
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "18:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "19:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 20
-     },
-     {
-      "zeit": "20:00",
-      "grad": 9,
+      "grad": 7,
       "code": 3,
       "regen": 0
      }
@@ -1514,66 +1513,53 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 5,
+     "grad": 8,
      "code": 3,
-     "gefuehlt": 2,
-     "wind": 8,
-     "windAus": 203,
-     "feuchte": 84,
+     "gefuehlt": 5,
+     "wind": 11,
+     "windAus": 248,
+     "feuchte": 79,
      "druck": 991,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 61,
-     "max": 8,
-     "min": 5,
-     "regen": 55,
-     "menge": 0.6,
-     "wind": 12,
-     "windAus": 230,
-     "uv": 1.1,
-     "auf": "08:15",
-     "unter": "16:32"
-    },
-    "morgen": {
      "datum": "2026-12-28",
      "code": 61,
      "max": 10,
      "min": 5,
-     "regen": 85,
-     "menge": 0.7,
-     "wind": 23,
-     "windAus": 238,
-     "uv": 0.2,
+     "regen": 63,
+     "menge": 0.1,
+     "wind": 20,
+     "windAus": 236,
+     "uv": 0.4,
      "auf": "08:16",
      "unter": "16:33"
     },
+    "morgen": {
+     "datum": "2026-12-29",
+     "code": 61,
+     "max": 9,
+     "min": 6,
+     "regen": 15,
+     "menge": 0,
+     "wind": 16,
+     "windAus": 228,
+     "uv": 1.2,
+     "auf": "08:16",
+     "unter": "16:34"
+    },
     "tage": [
-     {
-      "datum": "2026-12-27",
-      "code": 61,
-      "max": 8,
-      "min": 5,
-      "regen": 55,
-      "menge": 0.6,
-      "wind": 12,
-      "windAus": 230,
-      "uv": 1.1,
-      "auf": "08:15",
-      "unter": "16:32"
-     },
      {
       "datum": "2026-12-28",
       "code": 61,
       "max": 10,
       "min": 5,
-      "regen": 85,
-      "menge": 0.7,
-      "wind": 23,
-      "windAus": 238,
-      "uv": 0.2,
+      "regen": 63,
+      "menge": 0.1,
+      "wind": 20,
+      "windAus": 236,
+      "uv": 0.4,
       "auf": "08:16",
       "unter": "16:33"
      },
@@ -1581,212 +1567,225 @@
       "datum": "2026-12-29",
       "code": 61,
       "max": 9,
-      "min": 5,
-      "regen": 18,
-      "menge": 0.2,
-      "wind": 11,
-      "windAus": 226,
-      "uv": 1.3,
+      "min": 6,
+      "regen": 15,
+      "menge": 0,
+      "wind": 16,
+      "windAus": 228,
+      "uv": 1.2,
       "auf": "08:16",
       "unter": "16:34"
      },
      {
       "datum": "2026-12-30",
       "code": 3,
-      "max": 8,
+      "max": 9,
       "min": 5,
-      "regen": 12,
+      "regen": 7,
       "menge": 0,
-      "wind": 11,
-      "windAus": 197,
-      "uv": 1,
+      "wind": 14,
+      "windAus": 203,
+      "uv": 0.9,
       "auf": "08:16",
       "unter": "16:35"
      },
      {
       "datum": "2026-12-31",
-      "code": 80,
+      "code": 61,
       "max": 8,
       "min": 4,
-      "regen": 94,
-      "menge": 9,
-      "wind": 11,
-      "windAus": 215,
-      "uv": 0.7,
+      "regen": 79,
+      "menge": 2.2,
+      "wind": 18,
+      "windAus": 224,
+      "uv": 1.3,
       "auf": "08:16",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-01",
-      "code": 85,
-      "max": 5,
-      "min": 1,
-      "regen": 37,
-      "menge": 1.6,
-      "wind": 11,
-      "windAus": 214,
-      "uv": 1.3,
+      "code": 80,
+      "max": 7,
+      "min": 2,
+      "regen": 57,
+      "menge": 7.7,
+      "wind": 24,
+      "windAus": 207,
+      "uv": 1.2,
       "auf": "08:16",
       "unter": "16:37"
      },
      {
       "datum": "2027-01-02",
-      "code": 85,
+      "code": 61,
       "max": 8,
-      "min": 1,
-      "regen": 45,
-      "menge": 4.4,
+      "min": 5,
+      "regen": 78,
+      "menge": 11.8,
       "wind": 22,
-      "windAus": 192,
-      "uv": 0.2,
+      "windAus": 211,
+      "uv": 0.7,
       "auf": "08:16",
       "unter": "16:38"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 61,
+      "max": 8,
+      "min": 3,
+      "regen": 69,
+      "menge": 1.8,
+      "wind": 16,
+      "windAus": 234,
+      "uv": 1.3,
+      "auf": "08:16",
+      "unter": "16:39"
      }
     ],
     "stunden": [
      {
-      "zeit": "21:00",
-      "grad": 5,
+      "zeit": "19:00",
+      "grad": 9,
+      "code": 2,
+      "regen": 13
+     },
+     {
+      "zeit": "20:00",
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 13
+     },
+     {
+      "zeit": "21:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "22:00",
-      "grad": 5,
+      "grad": 8,
       "code": 3,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "23:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "01:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "02:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 3,
+      "grad": 8,
+      "code": 61,
       "regen": 3
      },
      {
-      "zeit": "04:00",
-      "grad": 6,
+      "zeit": "00:00",
+      "grad": 8,
       "code": 61,
-      "regen": 43
+      "regen": 5
+     },
+     {
+      "zeit": "01:00",
+      "grad": 8,
+      "code": 61,
+      "regen": 8
+     },
+     {
+      "zeit": "02:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "04:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 15
      },
      {
       "zeit": "05:00",
       "grad": 7,
       "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "06:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "07:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "08:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "09:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "10:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "12:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 38
-     },
-     {
-      "zeit": "13:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 35
-     },
-     {
-      "zeit": "14:00",
-      "grad": 10,
-      "code": 3,
-      "regen": 20
-     },
-     {
-      "zeit": "15:00",
-      "grad": 10,
-      "code": 3,
       "regen": 13
      },
      {
-      "zeit": "16:00",
-      "grad": 10,
-      "code": 61,
-      "regen": 5
-     },
-     {
-      "zeit": "17:00",
-      "grad": 9,
+      "zeit": "06:00",
+      "grad": 7,
       "code": 3,
-      "regen": 5
+      "regen": 10
      },
      {
-      "zeit": "18:00",
-      "grad": 9,
+      "zeit": "07:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "08:00",
+      "grad": 7,
       "code": 3,
       "regen": 8
      },
      {
-      "zeit": "19:00",
+      "zeit": "09:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "10:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "11:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 8,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "13:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "14:00",
+      "grad": 9,
+      "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "15:00",
       "grad": 9,
       "code": 3,
       "regen": 5
      },
      {
-      "zeit": "20:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 13
+      "zeit": "16:00",
+      "grad": 8,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "17:00",
+      "grad": 7,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "18:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 3
      }
     ]
    },
@@ -1796,66 +1795,53 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 3,
-     "code": 3,
-     "gefuehlt": 0,
-     "wind": 8,
-     "windAus": 229,
-     "feuchte": 88,
-     "druck": 960,
-     "niederschlag": 0,
+     "grad": 7,
+     "code": 61,
+     "gefuehlt": 4,
+     "wind": 13,
+     "windAus": 272,
+     "feuchte": 86,
+     "druck": 958,
+     "niederschlag": 0.1,
      "tag": 0
     },
     "heute": {
-     "datum": "2026-12-27",
-     "code": 61,
-     "max": 6,
-     "min": 3,
-     "regen": 100,
-     "menge": 6,
-     "wind": 15,
-     "windAus": 255,
+     "datum": "2026-12-28",
+     "code": 80,
+     "max": 9,
+     "min": 4,
+     "regen": 88,
+     "menge": 2.1,
+     "wind": 23,
+     "windAus": 256,
      "uv": 0.2,
      "auf": "08:03",
      "unter": "16:26"
     },
     "morgen": {
-     "datum": "2026-12-28",
-     "code": 80,
+     "datum": "2026-12-29",
+     "code": 61,
      "max": 8,
-     "min": 4,
-     "regen": 93,
-     "menge": 1.9,
-     "wind": 24,
-     "windAus": 257,
-     "uv": 0.9,
+     "min": 5,
+     "regen": 15,
+     "menge": 0,
+     "wind": 16,
+     "windAus": 259,
+     "uv": 1.5,
      "auf": "08:03",
-     "unter": "16:26"
+     "unter": "16:27"
     },
     "tage": [
      {
-      "datum": "2026-12-27",
-      "code": 61,
-      "max": 6,
-      "min": 3,
-      "regen": 100,
-      "menge": 6,
-      "wind": 15,
-      "windAus": 255,
-      "uv": 0.2,
-      "auf": "08:03",
-      "unter": "16:26"
-     },
-     {
       "datum": "2026-12-28",
       "code": 80,
-      "max": 8,
+      "max": 9,
       "min": 4,
-      "regen": 93,
-      "menge": 1.9,
-      "wind": 24,
-      "windAus": 257,
-      "uv": 0.9,
+      "regen": 88,
+      "menge": 2.1,
+      "wind": 23,
+      "windAus": 256,
+      "uv": 0.2,
       "auf": "08:03",
       "unter": "16:26"
      },
@@ -1863,11 +1849,11 @@
       "datum": "2026-12-29",
       "code": 61,
       "max": 8,
-      "min": 3,
-      "regen": 18,
-      "menge": 0.2,
+      "min": 5,
+      "regen": 15,
+      "menge": 0,
       "wind": 16,
-      "windAus": 255,
+      "windAus": 259,
       "uv": 1.5,
       "auf": "08:03",
       "unter": "16:27"
@@ -1875,213 +1861,226 @@
      {
       "datum": "2026-12-30",
       "code": 3,
-      "max": 8,
-      "min": 2,
+      "max": 9,
+      "min": 3,
       "regen": 0,
       "menge": 0,
-      "wind": 9,
-      "windAus": 205,
-      "uv": 1.2,
+      "wind": 11,
+      "windAus": 210,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:28"
      },
      {
       "datum": "2026-12-31",
-      "code": 61,
+      "code": 80,
       "max": 6,
       "min": 2,
-      "regen": 89,
-      "menge": 7.6,
-      "wind": 13,
-      "windAus": 235,
-      "uv": 0.8,
+      "regen": 90,
+      "menge": 5.2,
+      "wind": 17,
+      "windAus": 239,
+      "uv": 0.7,
       "auf": "08:03",
       "unter": "16:29"
      },
      {
       "datum": "2027-01-01",
       "code": 85,
-      "max": 3,
-      "min": -1,
-      "regen": 82,
-      "menge": 2.3,
-      "wind": 14,
-      "windAus": 244,
-      "uv": 1.3,
+      "max": 6,
+      "min": 1,
+      "regen": 37,
+      "menge": 2.7,
+      "wind": 16,
+      "windAus": 227,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:30"
      },
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 4,
-      "min": -1,
-      "regen": 28,
-      "menge": 4.6,
-      "wind": 11,
-      "windAus": 155,
-      "uv": 0.3,
+      "max": 5,
+      "min": 2,
+      "regen": 68,
+      "menge": 28.2,
+      "wind": 14,
+      "windAus": 206,
+      "uv": 0.6,
       "auf": "08:03",
       "unter": "16:31"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 80,
+      "max": 6,
+      "min": 2,
+      "regen": 63,
+      "menge": 4.1,
+      "wind": 21,
+      "windAus": 247,
+      "uv": 1.1,
+      "auf": "08:03",
+      "unter": "16:32"
      }
     ],
     "stunden": [
      {
+      "zeit": "19:00",
+      "grad": 7,
+      "code": 80,
+      "regen": 35
+     },
+     {
+      "zeit": "20:00",
+      "grad": 7,
+      "code": 61,
+      "regen": 23
+     },
+     {
       "zeit": "21:00",
-      "grad": 3,
-      "code": 2,
+      "grad": 7,
+      "code": 61,
       "regen": 13
      },
      {
       "zeit": "22:00",
-      "grad": 3,
+      "grad": 7,
       "code": 3,
-      "regen": 23
+      "regen": 13
      },
      {
       "zeit": "23:00",
-      "grad": 4,
-      "code": 3,
+      "grad": 7,
+      "code": 61,
       "regen": 8
      },
      {
       "zeit": "00:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
+      "grad": 7,
+      "code": 61,
+      "regen": 8
      },
      {
       "zeit": "01:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
+      "grad": 7,
+      "code": 61,
+      "regen": 8
      },
      {
       "zeit": "02:00",
-      "grad": 4,
+      "grad": 7,
       "code": 3,
-      "regen": 0
+      "regen": 15
      },
      {
       "zeit": "03:00",
-      "grad": 5,
+      "grad": 6,
       "code": 3,
-      "regen": 0
+      "regen": 10
      },
      {
       "zeit": "04:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
-      "regen": 0
+      "regen": 10
      },
      {
       "zeit": "05:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
       "regen": 8
      },
      {
       "zeit": "06:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 50
+      "grad": 6,
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "07:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 75
+      "grad": 6,
+      "code": 3,
+      "regen": 8
      },
      {
       "zeit": "08:00",
       "grad": 6,
-      "code": 61,
-      "regen": 93
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "09:00",
       "grad": 6,
-      "code": 61,
-      "regen": 88
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "10:00",
-      "grad": 7,
+      "grad": 6,
       "code": 3,
-      "regen": 68
+      "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 7,
-      "code": 61,
-      "regen": 38
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "12:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 43
+      "grad": 8,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "13:00",
       "grad": 8,
-      "code": 61,
-      "regen": 53
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "14:00",
       "grad": 8,
-      "code": 61,
-      "regen": 63
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "15:00",
       "grad": 8,
-      "code": 61,
-      "regen": 78
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "16:00",
-      "grad": 8,
-      "code": 80,
-      "regen": 80
+      "grad": 7,
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 7,
-      "code": 61,
-      "regen": 58
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "18:00",
       "grad": 7,
       "code": 3,
-      "regen": 23
-     },
-     {
-      "zeit": "19:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 20
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 25
+      "regen": 15
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 6 und 10 Grad.",
-   "Die Vorhersage für morgen, Montag, im ganzen Land: leichter Regen.",
-   "Die Temperaturen erreichen dann 8 bis 11 Grad.",
-   "Am wärmsten wird es in Köln mit 11 Grad.",
+   "Heute liegen die Höchstwerte zwischen 9 und 11 Grad.",
+   "Die Vorhersage für morgen, Dienstag, im ganzen Land: leichter Regen.",
+   "Die Temperaturen erreichen dann 7 bis 9 Grad.",
+   "Am wärmsten wird es in Stuttgart mit 9 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Montag",
+   "tag": "Dienstag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2089,20 +2088,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 4
+       "grad": 7,
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 6.4
+       "grad": 7,
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 8.4
+       "grad": 8,
+       "regen": 3.4
       }
      ]
     },
@@ -2112,20 +2111,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 7.2
+       "grad": 8,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 2.8
+       "grad": 7,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 8,
-       "regen": 5.6
+       "grad": 7,
+       "regen": 1
       }
      ]
     },
@@ -2135,20 +2134,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 9,
-       "regen": 3.1
+       "grad": 8,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 9,
-       "regen": 6
+       "grad": 8,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 9,
-       "regen": 3.4
+       "grad": 8,
+       "regen": 0.1
       }
      ]
     },
@@ -2158,20 +2157,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 2
+       "grad": 9,
+       "regen": 1
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 10,
-       "regen": 2.3
+       "grad": 9,
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 10,
-       "regen": 3.7
+       "grad": 8,
+       "regen": 1.4
       }
      ]
     },
@@ -2181,20 +2180,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 0.7
+       "grad": 8,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 11,
-       "regen": 2.5
+       "grad": 8,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 11,
-       "regen": 3
+       "grad": 9,
+       "regen": 0.7
       }
      ]
     },
@@ -2204,20 +2203,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 10,
-       "regen": 0.7
+       "grad": 9,
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 9,
-       "regen": 2
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 9,
-       "regen": 2.6
+       "regen": 1.3
       }
      ]
     },
@@ -2228,37 +2227,37 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 8,
-       "regen": 1.9
+       "regen": 0
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 7,
-       "regen": 3.5
+       "grad": 8,
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 7,
-       "regen": 3.8
+       "grad": 8,
+       "regen": 1.3
       }
      ]
     }
    ],
    "spanneGrad": 1,
    "uneinigRegen": {
-    "ort": "Frankfurt",
+    "ort": "Hamburg",
     "nass": [
-     "GFS",
      "ECMWF"
     ],
     "trocken": [
-     "ICON"
+     "ICON",
+     "GFS"
     ]
    },
    "saetze": [
     "Die Wettermodelle sind sich für morgen weitgehend einig: hoechstens ein Grad Unterschied.",
-    "Und in Frankfurt erwartet GFS und ECMWF Regen, ICON dagegen nicht."
+    "Und in Hamburg erwartet ECMWF Regen, ICON und GFS dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2266,21 +2265,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 6 und 10 Grad. Die Vorhersage für morgen, ",
-   "d": "82e81c4db7.mp3",
-   "l": 16.82,
-   "s": [
-    0.25,
-    3.67,
-    8.23,
-    11.49,
-    14.09
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2520,6 +2505,397 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "us-militaer-schiff-vor-kuba",
+   "rubrik": "Welt",
+   "zeit": "2026-12-28T15:39:46.000Z",
+   "aktualisiert": "aktualisiert um 19:56 Uhr",
+   "titel": "US-Militär greift Ziele in Kuba an",
+   "vorspann": "Die Streitkräfte der USA haben Ziele in der kubanischen Hauptstadt Havanna aus der Luft angegriffen. Während die US-Regierung den Schritt mit einem Drohnenprogramm Kubas begründet, bezeichnet die kubanische Führung die Attacke als völkerrechtswidrig und bricht die diplomatischen Beziehungen ab.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die US-Streitkräfte haben in der Nacht zum Montag mit Kampfflugzeugen militärische Ziele im Hafen von Havanna angegriffen.",
+    "Die US-Regierung begründete die Luftschläge mit einem kubanischen Drohnenprogramm, während Kuba von einem völkerrechtswidrigen Angriff sprach und einen Verletzten meldete.",
+    "Als Folge der Schläge brach die Regierung in Havanna die diplomatischen Beziehungen zu den USA vollständig ab.",
+    "Internationale Akteure wie China und Russland verurteilten das Vorgehen der USA, während Behörden den zivilen Luftverkehr über Kuba einschränkten."
+   ],
+   "einig": [
+    [
+     "Die USA führten mit Tarnkappenjets vom Typ F-35 einen Luftangriff auf Ziele in Kuba durch.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "Bei dem US-Angriff auf Kuba wurde nach kubanischen Angaben mindestens ein Mensch verletzt.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "US-Verteidigungsminister Pete Hegseth begründete die Operation mit einem geheimen Drohnenprogramm Kubas.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "Kubas Präsident Miguel Díaz-Canel bestritt den Besitz offensiver Waffen und verurteilte den Angriff als Bruch des Völkerrechts.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "US-Präsident Donald Trump drohte Kuba im Falle militärischer Gegenreaktionen mit weiteren Angriffen.",
+     [
+      "Tagesschau/ARD",
+      "ORF"
+     ]
+    ],
+    [
+     "Die USA setzten Kuba bereits vor dem Angriff mit Sanktionen und einem faktischen Ölembargo wirtschaftlich unter Druck.",
+     [
+      "Tagesschau/ARD",
+      "SWR Baden-Württemberg"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Es ist unklar, ob Kuba vorab über den Angriff gewarnt wurde: US-Präsident Trump erklärte, Havanna sei am Vorabend gewarnt worden, während Kubas Außenminister Rodríguez jeglichen Kontakt vor oder nach dem Angriff dementierte.",
+    "Es ist offen, ob kurzfristig Verhandlungen stattfinden: Trump kündigte Gespräche unter Leitung von Marco Rubio an, während Kuba dies bisher nicht bestätigte."
+   ],
+   "positionen": [
+    [
+     "Donald Trump (Präsident der USA)",
+     "Bezeichnete die Schläge als notwendige Ausschaltung einer direkten Bedrohung durch kubanische Angriffsdrohnen und warnte Kuba vor Gegenangriffen.",
+     "Tagesschau/ARD, ORF"
+    ],
+    [
+     "Marco Rubio (Außenminister der USA)",
+     "Erklärte, Waffen in Kuba seien untragbar, und forderte einen politischen Wandel im Nachbarland.",
+     "Tagesschau/ARD, ORF"
+    ],
+    [
+     "Pete Hegseth (Verteidigungsminister der USA)",
+     "Gab an, Kuba habe Kampfdrohnen heimlich gebaut, getestet und gelagert, was den Militäreinsatz erforderlich gemacht habe.",
+     "Tagesschau/ARD, ORF"
+    ],
+    [
+     "Miguel Díaz-Canel (Präsident Kubas)",
+     "Verurteilte die Angriffe als völkerrechtswidrigen Akt, bestritt den Besitz von Offensivwaffen und betonte das Recht auf Selbstverteidigung.",
+     "Tagesschau/ARD, ORF"
+    ],
+    [
+     "Bruno Rodríguez (Außenminister Kubas)",
+     "Verkündete den Abbruch der diplomatischen Beziehungen zu den USA und bestritt vorherige Warnungen aus Washington.",
+     "ORF"
+    ],
+    [
+     "US-Kongressabgeordnete (Demokraten und Republikaner)",
+     "Kritisierten den Militäreinsatz als illegal, weil er ohne formelle Zustimmung des US-Kongresses angeordnet worden sei.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Regierungen von China, Russland und Iran",
+     "Verurteilten den Angriff als militärische Aggression und Verletzung der staatlichen Souveränität Kubas.",
+     "ORF"
+    ],
+    [
+     "Günther Maihold (Politikwissenschaftler FU Berlin)",
+     "Schätzte die US-Erwartung, das Regime in Kuba werde durch Luftschläge von selbst zusammenbrechen, als sehr fraglich ein.",
+     "SWR Baden-Württemberg"
+    ]
+   ],
+   "fehlend": "Stimmen unabhängiger internationaler Ermittler vor Ort zur Überprüfung der getroffenen Anlagen sowie Stellungnahmen kubanischer Bürgerinnen und Bürger.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "28.12.26, 12:22",
+     "fokus": "Militäroperation und US-Innenpolitik",
+     "text": "Der Bericht stellt die Zerstörung der Militäreinrichtungen im Hafen von Havanna dar. Zudem beleuchtet er ausführlich die rechtliche Kritik von US-Abgeordneten an Trumps Vorgehen ohne Kongressmandat.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 717,
+      "satzlaenge": 16,
+      "langeWoerter": 36
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ORF",
+     "typ": "öffentlich-rechtlich (Österreich)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "28.12.26, 16:39",
+     "fokus": "Diplomatischer Abbruch und Reaktionen",
+     "text": "Der Sender hebt den vollständigen Abbruch der diplomatischen Beziehungen durch Kuba hervor. Zudem werden internationale Stellungnahmen aus Russland und China sowie Einschränkungen im Flugverkehr detailliert aufgeführt.",
+     "url": "https://orf.at/stories/3452229/",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 860,
+      "satzlaenge": 17,
+      "langeWoerter": 36
+     },
+     "traeger": "Österreichischer Rundfunk, Stiftung öffentlichen Rechts",
+     "finanzierung": "Haushaltsabgabe",
+     "publikumWert": null
+    },
+    {
+     "name": "SWR Baden-Württemberg",
+     "typ": "öffentlich-rechtlich (Region)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "28.12.26, 14:05",
+     "fokus": "Politische Analyse der Regimestabilität",
+     "text": "Dieser Beitrag konzentriert sich auf die Einschätzung eines Politikwissenschaftlers zur Lage in Kuba. Es wird analysiert, wie sich Sanktionen, Ölmangel und Luftangriffe auf die Führung in Havanna auswirken könnten.",
+     "url": "https://www.swr.de/swraktuell-radio/us-militaer-greift-ziele-in-kuba-an-wie-maechtig-ist-das-kommunistische-regime-noch-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 358,
+      "satzlaenge": 26,
+      "langeWoerter": 31
+     },
+     "traeger": "Südwestrundfunk, ARD-Anstalt für Baden-Württemberg und Rheinland-Pfalz",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Kontroverse über Vorwarnung",
+     "Die Tagesschau zitiert Trump mit der Aussage, Kuba sei gewarnt worden; der ORF berichtet über das Dementi des kubanischen Außenministers, wonach es keinen Kontakt gab."
+    ],
+    [
+     "Diplomatische Konsequenzen",
+     "Der ORF berichtet über den vollständigen Abbruch der diplomatischen Beziehungen und das Aussetzen von Rückführungsflügen, was in den anderen Berichten nicht erwähnt wird."
+    ],
+    [
+     "Fokus auf Innenpolitik und Experten",
+     "Die Tagesschau thematisiert die Kritik im US-Kongress, während der SWR ausschließlich die Einschätzung eines wissenschaftlichen Experten zur Stabilität Kubas aufgreift."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Das Militär der USA unter Führung von Präsident Donald Trump.",
+    "was": "Luftangriffe auf militärische Einrichtungen und eine Werft im Hafen von Havanna.",
+    "wann": "Nacht zum 28. Dezember 2026 um 2.57 Uhr Ortszeit.",
+    "wo": "Havanna, Kuba.",
+    "wie": "Vier Tarnkappenflugzeuge vom Typ F-35 warfen Bomben auf militärische Ziele ab.",
+    "warum": "Laut US-Regierung zur Zerstörung von kubanischen Drohnen und Abwehr einer Bedrohung.",
+    "quellenlage": "Mitteilungen und Pressekonferenzen der Regierungen der USA und Kubas sowie Expertenaussagen."
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Das US-Militär hat in der Nacht zum Montag Ziele in der kubanischen Hauptstadt Havanna angegriffen. US-Präsident Donald Trump gab bekannt, dass es sich um gezielte Schläge gegen militärische Anlagen gehandelt habe. Nach Angaben der US-Regierung wurden eine Militäreinrichtung und eine Marinewerft im Hafen von Havanna zerstört. Die kubanische Führung bestätigte die Angriffe auf ihr Staatsgebiet kurz darauf. Nach Angaben von Kubas Präsident Miguel Díaz-Canel wurde bei den Einschlägen mindestens ein Mensch verletzt.",
+      "Der Angriff erfolgte nach Angaben von US-Generalstabschef Dan Caine um 2.57 Uhr kubanischer Ortszeit. Vier US-Kampfflugzeuge vom Typ F-35A warfen dabei Präzisionsbomben ab. Nach Angaben von Donald Trump wurden insgesamt 32 Bomben auf die ausgewählten Ziele abgeworfen. Die kubanische Regierung erklärte, dass es zu Schäden an der Infrastruktur im Hafengebiet gekommen sei. Beide Staaten bestätigten damit die militärische Operation vor der Küste der kubanischen Hauptstadt.",
+      "Als unmittelbare politische Folge brach die kubanische Regierung die diplomatischen Beziehungen zu den USA ab. Dies teilte der kubanische Außenminister Bruno Rodríguez auf einer Pressekonferenz in Havanna mit. Das diplomatische Personal der Vereinigten Staaten müsse das Land verlassen. Zudem setzte Kuba die bisher durchgeführten Rückführungsflüge für kubanische Migrantinnen und Migranten aus den USA vorerst aus. Die Führung in Havanna bezeichnete das Vorgehen der USA als eine nicht hinnehmbare Verletzung der staatlichen Eigenständigkeit."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Die Leitung des Militäreinsatzes lag nach Angaben von US-Verteidigungsminister Pete Hegseth beim Regionalkommando Southcom. Diese US-Kommandostelle ist für militärische Operationen in Mittel- und Südamerika sowie der Karibik zuständig. Generalstabschef Caine erklärte in Mar-a-Lago, dass der Angriff in der Nacht stattfand, um Gefahren für die Zivilbevölkerung möglichst gering zu halten. Die Flugzeuge hätten ihre Munition außerhalb der Reichweite kubanischer Abwehrsysteme ausgeklinkt. Nach US-Militärangaben sei während des Einsatzes kein einziges Geschoss auf US-Flugzeuge oder US-Schiffe abgefeuert worden.",
+      "US-Präsident Trump begründete den Einsatz damit, dass Kuba eine direkte Bedrohung für die nationale Sicherheit darstelle. Das Land habe heimlich Kampfdrohnen und hoch entwickelte Waffensysteme beschafft, gebaut, gelagert und getestet. Auch Außenminister Marco Rubio betonte, das kubanische Drohnenprogramm habe gestoppt werden müssen. Es sei für die USA unannehmbar, dass sich solche Waffen etwa 145 Kilometer vor der Küste von Florida befänden. Trump behauptete zudem, Kuba habe fremden Mächten Standorte für Kommunikationssysteme zur Verfügung gestellt.",
+      "Kubas Staatschef Miguel Díaz-Canel wies diese Darstellung der US-Regierung ausdrücklich zurück. Kuba habe keine Offensivwaffen gebaut oder erworben, um damit das Territorium der USA anzugreifen. Man habe der US-Regierung keinen Vorwand für militärische Gewalt liefern wollen. Díaz-Canel erklärte jedoch, sein Land werde jede weitere Handlung unter Berufung auf das völkerrechtliche Selbstverteidigungsrecht beantworten. Der kubanische Nationale Verteidigungsrat trat zusammen, um über das weitere Vorgehen zu beraten."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Dem Angriff waren wochenlange politische und militärische Spannungen zwischen beiden Staaten vorausgegangen. Seit Januar 2026 setzten die USA ein faktisches Embargo auf Öllieferungen nach Kuba durch und verschärften bestehende Sanktionen. Kuba war in den vergangenen Jahren in hohem Maße von Ölimporten aus Venezuela abhängig gewesen. Durch die Gefangennahme des venezolanischen Staatschefs Nicolás Maduro verlor Havanna seinen wichtigsten wirtschaftlichen Unterstützer. Dies führte in Kuba zu erheblichen Problemen bei der Energieversorgung.",
+      "In den Tagen vor dem Militäreinsatz verstärkten die US-Streitkräfte ihre sichtbare Präsenz in der Karibik. An Heiligabend sichteten Passagiere eines Kreuzfahrtschiffs das US-Kriegsschiff Hershel Woody Williams vor der kubanischen Küste. Zudem verlegte die US-Luftwaffe mehrere Betankungsflugzeuge auf zwei Stützpunkte im Bundesstaat Florida. US-Präsident Trump hatte bereits vor den Schlägen öffentlich erklärt, dass er eine Entscheidung über ein Eingreifen vorbereite. Die kubanische Seite hatte daraufhin erklärt, man bereite sich auf eine Verteidigung vor.",
+      "Der Berliner Politikwissenschaftler Günther Maihold erläuterte im Gespräch mit dem Sender SWR, welche Erwartungen hinter dem US-Vorgehen stehen könnten. Die US-Regierung gehe womöglich davon aus, dass solche Angriffe Unruhen auslösen und die Führung in Kuba destabilisieren. Wie bereits im Iran setze Washington auf Luftschläge statt auf Bodentruppen. Maihold bezeichnete diese Erwartung der US-Regierung jedoch als fachlich sehr fragwürdig. Ob das politische System in Kuba tatsächlich zusammenbreche, bleibe aus seiner Sicht offen."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Das Völkerrecht regelt die Beziehungen und rechtlichen Pflichten zwischen unabhängigen Staaten. Zentraler Bestandteil ist das in der Charta der Vereinten Nationen verankerte allgemeine Gewaltverbot. Dieses Verbot besagt, dass Staaten in ihren internationalen Beziehungen keine militärische Gewalt gegen andere Staaten anwenden dürfen. Ausnahmen gelten nur dann, wenn der Sicherheitsrat der Vereinten Nationen einen Einsatz beschließt oder ein Staat sich gegen einen bewaffneten Angriff verteidigt. Beruft sich ein Land auf Selbstverteidigung, müssen dafür strenge rechtliche Vorgaben erfüllt sein.",
+      "Tarnkappenflugzeuge sind speziell konstruierte Militärjets, die von gegnerischen Radaranlagen nur schwer geortet werden können. Ihre Bauweise und besondere Oberflächenbeschichtungen streuen oder absorbieren elektromagnetische Radarwellen. Dadurch können sie tiefer in überwachte Gebiete vordringen, ohne frühzeitig von Luftabwehrraketen erfasst zu werden. Der Einsatz solcher Flugzeuge soll das Risiko für die eigene Besatzung minimieren. Oft feuern diese Maschinen ihre Munition aus großer Entfernung auf die ausgewählten Bodenziele ab."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Internationale Partner Kubas verurteilten den US-Militärschlag umgehend und scharf. Das Außenministerium in Peking bezeichnete die Schläge als unrechtmäßige Gewaltanwendung gegen ein souveränes Land und forderte ein sofortiges Ende der Angriffe. Für die russische Regierung erklärte der Kreml-Berater Juri Uschakow, der Angriff sei ein unprovozierter Akt der Aggression. Die Führung im Iran kritisierte das Vorgehen Washingtons ebenfalls deutlich. Das Wall Street Journal berichtete, dass Geheimdienste aus Russland und China zuletzt elektronische Anlagen auf Kuba ausgebaut hatten.",
+      "In den Vereinigten Staaten äußerten sich Parlamentarier aus beiden großen Parteien kritisch zu dem Militäreinsatz. Mehrere Abgeordnete der Demokraten sowie einige Republikaner erklärten, ein Angriff ohne vorherige Zustimmung des US-Kongresses sei nicht rechtmäßig. Zudem verwiesen Parlamentsmitglieder auf Erfahrungen aus früheren Konflikten und steigende Energiekosten. Sie hielten Präsident Trump vor, sein politisches Versprechen zur Beendigung von Auslandseinsätzen nicht eingehalten zu haben. Die US-Luftfahrtbehörde FAA verhängte nach dem Einsatz ein Flugverbot für US-Airlines im kubanischen Luftraum.",
+      "Auch in Europa führten die Schläge zu unmittelbaren Sicherheitsentscheidungen für den Luftverkehr und den Reiseverkehr. Die Europäische Union untersagte europäischen Fluggesellschaften Flüge nach oder über Kuba bis zum vierten Januar. Die Lufthansa-Gruppe strich ihre Überflüge im kubanischen Luftraum zunächst für mindestens 24 Stunden. Das Außenministerium in Wien passte seine Hinweise an und stufte das Sicherheitsrisiko für Kuba auf die Stufe drei hoch. Es riet österreichischen Staatsbürgerinnen und Staatsbürgern von nicht zwingend notwendigen Reisen in das Land ab."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "US-Präsident Trump drohte der kubanischen Führung mit härteren Militärschlägen, falls Havanna Gegenmaßnahmen ergreifen sollte. Gleichzeitig kündigte er Verhandlungen an, die von US-Außenminister Marco Rubio geführt werden sollen. Diese Gespräche sollten nach US-Angaben zeitnah aufgenommen werden. Trump betonte in der Washington Post, dass derzeit keine weiteren direkten Angriffe geplant seien, solange keine Reaktionen Kubas erfolgten. Allerdings warnte er davor, dass die Streitkräfte sehr methodisch vorgehen würden, falls Havanna keine Zugeständnisse mache.",
+      "Die kubanische Seite stellte den Beginn von Gesprächen hingegen anders dar als das Weiße Haus. Außenminister Rodríguez betonte, es habe weder vor noch nach dem Angriff einen diplomatischen Austausch mit Washington gegeben. Präsident Díaz-Canel bekräftigte, eine weitere Eskalation der militärischen Lage vermeiden zu wollen. Die Botschafterin Kubas in Frankreich, Yurielkys Sarduy Martínez, unterstrich jedoch das Recht ihres Landes auf Selbstverteidigung. Ob es in den kommenden Tagen tatsächlich zu Verhandlungen zwischen beiden Regierungen kommt, bleibt abzuwarten."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "25. Dezember",
+     "Das US-Militär begann laut Medienberichten mit der Verlegung mehrerer Tankflugzeuge nach Florida."
+    ],
+    [
+     "26. Dezember",
+     "US-Militärstellen verwiesen auf Routineübungen in der Karibik, während Berichte über Flugbewegungen und Militärplanungen zunahmen."
+    ],
+    [
+     "3. Januar",
+     "Die US-Demokraten übernehmen die Kontrolle im Kongress und planen ein Gesetz gegen die Einsatzfinanzierung."
+    ],
+    [
+     "Januar 2026",
+     "Die USA verschärften die Wirtschaftssanktionen gegen Kuba und verhängten eine Ölblockade."
+    ],
+    [
+     "21. Dezember 2026",
+     "Hunderte US-Soldaten wurden laut FAZ auf den US-Marinestützpunkt Guantánamo Bay verlegt."
+    ],
+    [
+     "24. Dezember 2026",
+     "Kreuzfahrtpassagiere filmten ein US-Kriegsschiff vor der kubanischen Küste, und Donald Trump äußerte sich zu anstehenden Entscheidungen."
+    ],
+    [
+     "25. bis 26. Dezember 2026",
+     "Das US-Militär verlegte nach Medienberichten Tankflugzeuge nach Florida."
+    ],
+    [
+     "Januar 2026",
+     "Die USA verschärfen ihre Wirtschaftssanktionen gegen Kuba und setzen ein faktisches Ölembargo durch."
+    ],
+    [
+     "24. Dezember 2026",
+     "Passagiere eines Kreuzfahrtschiffs sichten das US-Kriegsschiff Hershel Woody Williams vor der kubanischen Küste."
+    ],
+    [
+     "25. bis 26. Dezember 2026",
+     "Das US-Militär verlegt nach Medienberichten mehrere Betankungsflugzeuge an Stützpunkte im Bundesstaat Florida."
+    ],
+    [
+     "28. Dezember 2026 (Nacht)",
+     "US-Kampfjets vom Typ F-35 greifen um 2.57 Uhr Ortszeit militärische Anlagen im Hafen von Havanna an."
+    ],
+    [
+     "28. Dezember 2026 (Tagsüber)",
+     "Kuba bricht die diplomatischen Beziehungen zu den USA ab, während internationale Staaten den Angriff verurteilen."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "None",
+     "bildunterschrift": "Kein Bild bei Berichten über Angriffe mit Verletzten oder Gewalttaten."
+    }
+   ],
+   "ort": {
+    "name": "Havanna, Kuba"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [],
+   "dossier": {
+    "slug": "usa-kuba-konflikt",
+    "titel": "Konflikt zwischen den USA und Kuba"
+   },
+   "bildInfo": {
+    "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+    "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "urheber": "Daniel Torok",
+    "lizenz": "Public domain",
+    "lizenzUrl": "",
+    "artikel": "Donald Trump",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Donald Trump",
+    "bildunterschrift": "Donald Trump ist auf dem offiziellen Porträt zu sehen.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+     "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+     "urheber": "Daniel Torok",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Donald Trump",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Donald Trump",
+     "bildunterschrift": "Donald Trump ist auf dem offiziellen Porträt zu sehen.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+     "beschreibung": "Miguel Diaz-Canel, the First Secretary of the Communist Party of Cuba since 2021",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+     "urheber": "El divo de placetas",
+     "lizenz": "CC BY-SA 4.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "artikel": "Miguel Díaz-Canel",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Miguel Díaz-Canel",
+     "bildunterschrift": "Miguel Díaz-Canel ist auf dem Bild zu sehen.",
+     "hinweis": "Archivfoto"
+    },
+    {
+     "titel": "Camp x-ray detainees.jpg",
+     "beschreibung": "Detainees at Camp X-Ray Original caption: “Detainees in orange jumpsuits sit in a holding area under the watchful eyes of Military Police at Camp X-Ray at Naval Base Guantanamo Bay, Cuba, during in-pr",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Camp_x-ray_detainees.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Camp_x-ray_detainees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Camp_x-ray_detainees.jpg",
+     "urheber": "Shane T. McCoy , U.S. Navy",
+     "lizenz": "Public domain",
+     "lizenzUrl": "",
+     "artikel": "Gefangenenlager der Guantanamo Bay Naval Base",
+     "sprache": "de",
+     "art": "ort",
+     "suchbegriff": "Guantanamo Bay Naval Base",
+     "bildunterschrift": "Ein Haftbereich auf dem Gelände des US-Stützpunkts ist auf dem Bild zu sehen.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Havanna, Kuba",
+    "lat": 23.135,
+    "lon": -82.359
+   },
+   "version": 5
+  },
   {
    "id": "flugkoerper-abschuss-finnland-russland",
    "rubrik": "Welt",
@@ -2955,7 +3331,7 @@
       0.25,
       6.06,
       11.66,
-      15.0,
+      15,
       21.8,
       25.05,
       35.4,
@@ -3453,7 +3829,7 @@
     {
      "k": "Nach dem Ende einer zweitägigen Weihnachtswaffenruhe hat Russland die Ukraine wi",
      "d": "2a470d5eb2.mp3",
-     "l": 51.0,
+     "l": 51,
      "s": [
       0.25
      ],
@@ -3961,7 +4337,7 @@
     {
      "k": "Bei gewaltsamen Protesten in Tel Aviv kam es zu schweren Ausschreitungen. Nach B",
      "d": "d0a44aeaf1.mp3",
-     "l": 15.0,
+     "l": 15,
      "s": [
       0.25,
       5.25,
@@ -4064,7 +4440,7 @@
      "s": [
       0.25,
       6.94,
-      16.0,
+      16,
       21.06,
       29.34
      ],
@@ -4095,696 +4471,6 @@
       0.25,
       9.1,
       15.62
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "us-militaer-schiff-vor-kuba",
-   "rubrik": "Welt",
-   "zeit": "2026-12-27T19:28:27.000Z",
-   "aktualisiert": "aktualisiert um 21:37 Uhr",
-   "titel": "US-Militärpräsenz nahe Kuba verstärkt und politische Reaktionen",
-   "vorspann": "Angesichts verstärkter US-Militärbewegungen in der Karibik und wachsender Spannungen äußern sich Politiker besorgt. Kubanische Regierungsvertreter betonen ihre Vorbereitungen auf einen möglichen Angriff.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
-   },
-   "zusammenfassung": [
-    "Das US-Militär hat zahlreiche Tankflugzeuge nach Florida verlegt und Manöver in der Karibik abgehalten, während ein Kriegsschiff vor der Küste Kubas gesichtet wurde.",
-    "US-Präsident Trump kündigte an, in den kommenden Wochen über mögliche Maßnahmen oder einen Militäreinsatz gegen Kuba zu entscheiden.",
-    "Kubas Präsident Díaz-Canel erklärte, das Land sei auf einen möglichen Angriff vorbereitet und werde sich nicht ergeben.",
-    "Zahlreiche US-Politiker aus Demokratischer und Republikanischer Partei warnten vor einem rechtswidrigen Militäreinsatz ohne Zustimmung des Kongresses."
-   ],
-   "einig": [
-    [
-     "US-Präsident Trump erklärte, in den nächsten Wochen über einen möglichen Militäreinsatz gegen Kuba zu entscheiden.",
-     [
-      "Tagesschau/ARD",
-      "FAZ",
-      "Deutsche Welle",
-      "BBC"
-     ]
-    ],
-    [
-     "Kubas Präsident Miguel Díaz-Canel erklärte, sein Land sei auf einen Angriff vorbereitet und werde nicht kapitulieren.",
-     [
-      "Tagesschau/ARD",
-      "Spiegel",
-      "FAZ",
-      "Deutsche Welle",
-      "BBC"
-     ]
-    ],
-    [
-     "Das US-Militär verlegte Tankflugzeuge nach Florida.",
-     [
-      "Tagesschau/ARD",
-      "FAZ",
-      "Deutsche Welle",
-      "BBC"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Mit welchem genauen Zweck die Tankflugzeuge und Militäreinheiten verlegt wurden, ist laut Tagesschau/ARD und Deutscher Welle unklar, da das US-Militär Details nicht kommentiert."
-   ],
-   "positionen": [
-    [
-     "Donald Trump (US-Präsident)",
-     "Kuba darf keine Bedrohung sein; Entscheidung über Einsatz fällt in den nächsten Wochen",
-     "Tagesschau/ARD,Spiegel,FAZ,Deutsche Welle,BBC"
-    ],
-    [
-     "Miguel Díaz-Canel (Kubanischer Präsident)",
-     "Kuba ist auf Angriffe vorbereitet, ergibt sich nicht und reagiert mit Gelassenheit",
-     "Tagesschau/ARD,Spiegel,FAZ,Deutsche Welle,BBC"
-    ],
-    [
-     "US-Demokraten (Hakeem Jeffries, Robert Garcia, Jim Himes, Abdul El-Sayed)",
-     "Ein Militäreinsatz wäre illegal, verfassungswidrig und ungerechtfertigt",
-     "Tagesschau/ARD,Spiegel,BBC"
-    ],
-    [
-     "US-Republikaner (Jerry Moran, Bill Cassidy)",
-     "Es liegt keine erkennbare Bedrohung für die USA vor; jeder Präventivschlag erfordert die Zustimmung des Kongresses",
-     "Spiegel,BBC"
-    ]
-   ],
-   "fehlend": "Stellungnahmen der Regierung von Trinidad und Tobago zu den Berichten über Beziehungsabbrüche.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "27.12.26, 10:38",
-     "fokus": "Flugdaten und Parteienreaktionen",
-     "text": "Berichtet detailliert über Flugtracking-Daten aus Florida und zitiert ausführlich US-Demokraten sowie das Militär.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 4,
-      "woerter": 799,
-      "satzlaenge": 16,
-      "langeWoerter": 36
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "27.12.26, 19:07",
-     "fokus": "Politische Debatte und Caricom",
-     "text": "Beleuchtet vor allem die Kritik von US-Senatoren beider Parteien und das Vermittlungsangebot des Staatenbundes Caricom.",
-     "url": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 12,
-      "minuten": 3,
-      "woerter": 659,
-      "satzlaenge": 20,
-      "langeWoerter": 38
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "FAZ",
-     "typ": "Tageszeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "27.12.26, 20:28",
-     "fokus": "Militärische Details und Statistiken",
-     "text": "Führt genaue Truppenbewegungen, Hubschraubertypen und Tourismuszahlen des kubanischen Statistikamtes an.",
-     "url": "https://www.faz.net/aktuell/politik/ausland/us-schlag-gegen-kuba-havanna-zeigt-sich-auf-angriff-vorbereitet-accg-201808171.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 13,
-      "minuten": 3,
-      "woerter": 580,
-      "satzlaenge": 19,
-      "langeWoerter": 40
-     },
-     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Deutsche Welle",
-     "typ": "Auslandssender (öffentlich finanziert)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "27.12.26, 16:55",
-     "fokus": "AFP-Flugdatenanalyse",
-     "text": "Stützt sich auf eine AFP-Analyse zur Verlegung von mindestens 22 Tankflugzeugen.",
-     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 2,
-      "woerter": 349,
-      "satzlaenge": 17,
-      "langeWoerter": 38
-     },
-     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
-     "finanzierung": "Steuermittel des Bundes",
-     "publikumWert": null
-    },
-    {
-     "name": "BBC",
-     "typ": "öffentlich-rechtlich (Großbritannien)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "27.12.26, 09:33",
-     "fokus": "Internationale Reaktionen und Satellitendaten",
-     "text": "Bestätigt Schiffsdaten über Kpler-Satelliten und beleuchtet UN-Äußerungen sowie Vorfälle in der Dominikanischen Republik.",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 4,
-      "woerter": 795,
-      "satzlaenge": 27,
-      "langeWoerter": 28
-     },
-     "traeger": "British Broadcasting Corporation, Großbritannien",
-     "finanzierung": "Rundfunkgebühr (Licence Fee)",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Anzahl der verlegten Tankflugzeuge",
-     "Tagesschau/ARD, FAZ und BBC berichten von mehr als einem Dutzend beziehungsweise 16 Maschinen, während die Deutsche Welle unter Berufung auf AFP von mindestens 22 Flugzeugen spricht."
-    ]
-   ],
-   "wfragen": {
-    "wer": "US-Regierung und kubanische Führung",
-    "was": "Militärverlegungen und Debatte über einen möglichen Einsatz",
-    "wann": "Ende Dezember 2026",
-    "wo": "Florida, Kuba und Karibik",
-    "wie": "Durch Truppenverlegungen, Tankflugzeuge und politische Erklärungen",
-    "warum": "Wegen politischer und wirtschaftlicher Spannungen, laut US-Regierung zur Abwehr von Sicherheitsbedrohungen",
-    "quellenlage": "Berichte von Tagesschau/ARD, Spiegel, FAZ, Deutsche Welle und BBC"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Truppenverlegungen in Florida",
-     "absaetze": [
-      "Das US-Militär hat nach Medienangaben Tankflugzeuge und Einheiten in den US-Bundesstaat Florida verlegt. Laut übereinstimmenden Berichten von Tagesschau/ARD, FAZ und Deutscher Welle landeten mindestens ein Dutzend Tankflugzeuge auf Stützpunkten in Florida. Die Deutsche Welle bezifferte die Zahl der verlegten Tankflugzeuge auf Basis einer AFP-Analyse auf mindestens 22 Maschinen. Laut Tagesschau/ARD und FAZ handelte es sich unter anderem um mindestens acht Tankflugzeuge des Typs KC-135 Stratotanker und acht Maschinen des Typs KC-46A Pegasus.",
-      "Die Maschinen landeten laut den Berichten auf Flugplätzen in Tampa und Jacksonville in Florida. Die Deutsche Welle nannte zusätzlich Stützpunkte in Bundesstaaten wie Washington, Ohio, Kansas, Kalifornien und New Jersey als Herkunftsorte der verlegten Flugzeuge. Ein Sprecher des für die Region zuständigen US-Südkommandos Southcom erklärte laut Tagesschau/ARD und Deutscher Welle, man kommentiere den Standort oder die Verlegung militärischer Einheiten grundsätzlich nicht. Die FAZ berichtete unter Berufung auf den 'Miami Herald', dass zudem ein luftgestütztes Radar- und Kommandoflugzeug vom Typ E-3 Sentry über Südflorida registriert wurde."
-     ]
-    },
-    {
-     "ueberschrift": "Marinepräsenz und Übungen",
-     "absaetze": [
-      "Neben den Flugbewegungen wurde auch die Präsenz von Marineschiffen in der Karibik registriert. Laut Berichten von Tagesschau/ARD, FAZ und BBC wurde das US-Kriegsschiff 'USS Hershel 'Woody' Williams' vor der Küste Kubas gesichtet. Die FAZ und Tagesschau/ARD beschrieben das Schiff als eine Expeditionary Sea Base, die als schwimmende Operationsbasis für Hubschrauber, Spezialeinheiten und Minenabwehr dienen kann. Die BBC bestätigte die Position des Schiffes unter Berufung auf Satellitendaten. Kreuzfahrt-Touristen hatten laut Tagesschau/ARD und BBC ein entsprechendes Video aufgenommen.",
-      "Die FAZ berichtete unter Berufung auf Militärbeobachter, dass sich an Bord des Schiffes mehrere Militärhubschrauber, darunter möglicherweise vier Black-Hawk-Hubschrauber der Spezialversion MH-60M, befanden. Eine offizielle Bestätigung des Pentagons dazu stand laut FAZ noch aus. Das US-Militär erklärte laut Tagesschau/ARD und BBC, dass die Aktivitäten Teil laufender maritimer und amphibischer Übungen seien. Dazu zählten laut BBC Übungen zum Abfangen von Schiffen, zur Bergung von Personen sowie zur Evakuierung von Verletzten in der Nähe von Guantánamo Bay."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen der kubanischen Regierung",
-     "absaetze": [
-      "Der kubanische Präsident Miguel Díaz-Canel erklärte laut Berichten von Tagesschau/ARD, Spiegel, FAZ und Deutscher Welle, dass sich sein Land auf einen möglichen Angriff der USA vorbereitet habe. Der Staatschef betonte bei einem Auftritt in Santa Clara beziehungsweise in der Provinz Villa Clara, dass es in einem solchen Fall weder ein Aufgeben noch Überraschungen geben werde. Dies berichteten übereinstimmend staatliche Medien wie die Zeitung 'Granma'. Díaz-Canel sprach laut Tagesschau/ARD und Deutscher Welle von einer latenten Gefahr einer US-Aggression.",
-      "Der kubanische Präsident erklärte ferner, das Land sei starkem wirtschaftlichem Druck sowie einem psychologischen Krieg ausgesetzt. Darauf werde die Regierung mit Intelligenz und Gelassenheit reagieren, so Díaz-Canel laut den Berichten. Kubas UN-Botschafter Ernesto Soberón Guzmán betonte laut BBC gegenüber CBS News, dass Kuba ein unabhängiger und souveräner Staat sei."
-     ]
-    },
-    {
-     "ueberschrift": "Wirtschaftliche Lage und Sanktionen",
-     "absaetze": [
-      "Kuba befindet sich nach übereinstimmenden Berichten in einer schweren Wirtschaftskrise. Tagesschau/ARD, FAZ und Deutsche Welle verwiesen darauf, dass die US-Regierung im Januar ihre Wirtschaftssanktionen verschärft und eine Ölblockade verhängt hatte. Dies habe die Wirtschaft des Landes an den Rand des Zusammenbruchs gebracht. Die FAZ berichtete unter Berufung auf das kubanische Statistikamt ONEI, dass die Zahl internationaler Touristen im Jahr 2026 auf rund eine halbe Million gesunken sei.",
-      "Laut BBC und Tagesschau/ARD leidet das Land unter landesweiten Stromausfällen, Treibstoffmangel sowie steigenden Preisen. Die BBC meldete zudem, dass die Dominikanische Republik mit Hilfe von US-Inspektoren Dieselöl beschlagnahmt habe, das für Kuba bestimmt gewesen sei. Die Regierung in Havanna wirft den USA vor, mit dem Wirtschaftsembargo gegen das Völkerrecht zu verstoßen, wie Tagesschau/ARD und Spiegel berichteten."
-     ]
-    },
-    {
-     "ueberschrift": "Äußerungen aus der US-Regierung",
-     "absaetze": [
-      "US-Präsident Donald Trump erklärte laut Tagesschau/ARD, Spiegel, FAZ und Deutscher Welle, dass Kuba keine militärische Bedrohung darstellen dürfe, und stellte baldige Entscheidungen über das weitere Vorgehen in Aussicht. In einem Interview mit dem 'Wall Street Journal' verglich Trump laut FAZ eine langfristige Druckkampagne gegen Kuba mit dem langsamen Erwürgen durch eine Boa-Schlange.",
-      "Der designierte Weiße-Haus-Sprecher Mike Waltz bezeichnete das kubanische Regime laut Tagesschau/ARD und BBC als wackelig und diplomatisch isoliert. US-Außenminister Marco Rubio nannte Havanna laut BBC einen gescheiterten Staat. Brian Fonseca, ein Militärexperte an der Florida International University, erklärte laut Tagesschau/ARD, das US-Militär spiele eine zentrale Rolle in der Druckkampagne."
-     ]
-    },
-    {
-     "ueberschrift": "Politische Kritik in den USA",
-     "absaetze": [
-      "Mehrere US-Politiker äußerten deutliche Kritik und Warnungen vor einem möglichen Militäreinsatz. Der Demokrat Hakeem Jeffries schrieb laut Tagesschau/ARD auf der Plattform X, ein Angriffskrieg sei nicht die Antwort auf die humanitäre Krise. Der demokratische Abgeordnete Robert Garcia warnte laut Tagesschau/ARD vor einer militärischen Eskalation und betonte, Kuba stelle keine unmittelbare Bedrohung dar. Der Abgeordnete Jim Himes erklärte laut Tagesschau/ARD und Spiegel, der Kongress habe keine militärischen Maßnahmen genehmigt, weshalb ein Vorgehen rechtswidrig und unklug wäre.",
-      "Der gewählte Senator Abdul El-Sayed kritisierte einen möglichen Einsatz laut Spiegel und BBC als rechtswidrig und unbegründet. Auch aus der Republikanischen Partei kam Skepsis. Senator Jerry Moran erklärte laut Spiegel, es gebe keinen Hinweis auf eine unmittelbare Bedrohung der USA durch Kuba. Senator Bill Cassidy argumentierte laut Spiegel und BBC ebenfalls, dass kein Risiko für die nationale Sicherheit dargelegt worden sei und ein Präventivschlag der Zustimmung des Kongresses bedürfe."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "25. Dezember",
-     "Das US-Militär beginnt laut Medienberichten mit der Verlegung mehrerer Tankflugzeuge nach Florida."
-    ],
-    [
-     "26. Dezember",
-     "US-Militärstellen verweisen auf Routineübungen in der Karibik, während Berichte über Flugbewegungen und Militärplanungen zunehmen."
-    ],
-    [
-     "26. Dezember",
-     "Das US-Militär hielt sich zu Berichten über das Kriegsschiff bedeckt, während Kuba seine Verteidigungspläne anpasste."
-    ],
-    [
-     "18. Dezember",
-     "US-Präsident Trump erklärte, dass in Kuba innerhalb von zwei Jahren etwas Dramatisches geschehen werde."
-    ],
-    [
-     "24. Dezember",
-     "Passagiere filmten die USS Hershel Woody Williams vor der kubanischen Küste, und Trump äußerte sich zu einer Entscheidung in den kommenden Wochen."
-    ],
-    [
-     "25. Dezember",
-     "Das US-Militär begann laut Medienberichten mit der Verlegung mehrerer Tankflugzeuge nach Florida."
-    ],
-    [
-     "26. Dezember",
-     "US-Militärstellen verwiesen auf Routineübungen in der Karibik, während Berichte über Flugbewegungen und Militärplanungen zunahmen."
-    ],
-    [
-     "3. Januar",
-     "Die US-Demokraten übernehmen die Kontrolle im Kongress und planen ein Gesetz gegen die Einsatzfinanzierung."
-    ],
-    [
-     "Januar 2026",
-     "Die USA verschärften die Wirtschaftssanktionen gegen Kuba und verhängten eine Ölblockade."
-    ],
-    [
-     "21. Dezember 2026",
-     "Hunderte US-Soldaten wurden laut FAZ auf den US-Marinestützpunkt Guantánamo Bay verlegt."
-    ],
-    [
-     "24. Dezember 2026",
-     "Kreuzfahrtpassagiere filmten ein US-Kriegsschiff vor der kubanischen Küste, und Donald Trump äußerte sich zu anstehenden Entscheidungen."
-    ],
-    [
-     "25. bis 26. Dezember 2026",
-     "Das US-Militär verlegte nach Medienberichten Tankflugzeuge nach Florida."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Miguel Diaz-Canel politician",
-     "bildunterschrift": "Der kubanische Präsident Miguel Díaz-Canel erklärte, dass sich sein Land auf Angriffe vorbereitet."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "US-Präsident Donald Trump kündigte Entscheidungen über mögliche Maßnahmen gegen Kuba an."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Havana skyline",
-     "bildunterschrift": "Die kubanische Hauptstadt Havanna ist von einer schweren Wirtschaftskrise und US-Sanktionen betroffen."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Im US-Kongress debattieren Politiker über die Rechtmäßigkeit eines möglichen Militäreinsatzes."
-    }
-   ],
-   "ort": {
-    "name": "Havanna, Kuba"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Im ersten Punkt von 'einig' wurde 'Spiegel' als Quelle gestrichen, da der Spiegel die konkrete Frist von Trumps Entscheidung nicht wörtlich nannte.",
-    "In der Zeitleiste wurde die Datumsangabe für die Verlegung der Tankflugzeuge auf den Zeitraum 25. bis 26. Dezember 2026 präzisiert."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Tankflugzeug",
-      "Ein großes Flugzeug, das andere Militärflugzeuge in der Luft mit Treibstoff betankt. Dadurch können Kampfflugzeuge weitere Strecken ohne Zwischenlandung fliegen."
-     ],
-     [
-      "Sanktionen",
-      "Wirtschaftliche Strafmaßnahmen von Staaten gegen ein anderes Land. Dazu gehören etwa Handelsverbote, um politischen Druck aufzubauen."
-     ],
-     [
-      "Kongress",
-      "Das Parlament der Vereinigten Staaten von Amerika. Es besteht aus zwei Kammern: dem Senat und dem Repräsentantenhaus."
-     ]
-    ],
-    "fragen": [
-     "Warum ist die Zustimmung des US-Kongresses vor einem militärischen Eingreifen für viele Politiker so wichtig?",
-     "Wie unterscheiden sich die Angaben der Medien bezüglich der Anzahl der verlegten Tankflugzeuge, und warum ist das relevant?",
-     "Welche wirtschaftlichen Folgen haben internationale Sanktionen für die Bevölkerung eines Landes?"
-    ],
-    "quiz": [
-     {
-      "frage": "Welcher Schritt des US-Militärs wird in Florida von mehreren Medien bestätigt?",
-      "optionen": [
-       "Die Verlegung von Tankflugzeugen",
-       "Der Bau eines neuen Militärflughafens",
-       "Die vollständige Besetzung der kubanischen Küste"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut Berichten von Tagesschau/ARD, FAZ, Deutscher Welle und BBC wurden Tankflugzeuge nach Florida verlegt."
-     },
-     {
-      "frage": "Was kündigte US-Präsident Trump bezüglich eines Einsatzes an?",
-      "optionen": [
-       "Einen sofortigen Rückzug aller Truppen",
-       "Eine Entscheidung in den nächsten Wochen",
-       "Verhandlungen über ein neues Handelsabkommen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Trump erklärte laut mehreren Berichten, in den nächsten Wochen über ein Eingreifen zu entscheiden."
-     },
-     {
-      "frage": "Wie reagierte Kubas Präsident Miguel Díaz-Canel auf die Drohungen?",
-      "optionen": [
-       "Er kündigte den sofortigen Rücktritt seiner Regierung an",
-       "Er erklärte, das Land sei vorbereitet und werde nicht aufgeben",
-       "Er forderte die Stationierung ausländischer Truppen in Havanna"
-      ],
-      "richtig": 1,
-      "erklaerung": "Díaz-Canel betonte übereinstimmend in allen Berichten, dass Kuba vorbereitet sei und es kein Aufgeben gebe."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Zwischen den USA und Kuba wachsen die Spannungen. Die USA verlegen Militärflugzeuge, während Kubas Regierung betont, sich im Ernstfall zu verteidigen.",
-    "absaetze": [
-     "Die Streitkräfte der USA haben viele Tankflugzeuge in den Bundesstaat Florida gebracht. Florida liegt ganz nah an der Insel Kuba. Außerdem fährt ein Kriegsschiff der US-Marine in der Nähe der kubanischen Küste. Die Armee führt dort Übungen durch.",
-     "Der US-Präsident Donald Trump sagte, er wolle bald entscheiden, ob das US-Militär eingreift. Er möchte in Kuba einen politischen Wechsel erreichen. Kuba leidet schon länger unter harten Verboten für den Handel, die von den USA verhängt wurden. Deshalb fehlen Benzin und Strom.",
-     "Kubas Präsident Miguel Díaz-Canel sagte im Fernsehen, dass sich das Land nicht ergeben werde. Seine Regierung bereite sich auf Angriffe vor. Gleichzeitig wollen die Politiker in Havanna mit Ruhe reagieren.",
-     "In den USA gibt es Kritik an den Plänen. Viele Abgeordnete sagen, dass Kuba die USA gar nicht bedrohe. Deshalb dürfe der Präsident keinen Krieg ohne die Zustimmung des Parlaments beginnen."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Das US-Militär hat Tankflugzeuge und ein Kriegsschiff in die Nähe von Kuba verlegt.",
-     "US-Präsident Donald Trump kündigte an, bald über einen Einsatz zu entscheiden.",
-     "Kubas Führung erklärte, das Land werde sich im Fall eines Angriffs nicht ergeben.",
-     "Mehrere amerikanische Abgeordnete warnen die US-Regierung vor einem Einsatz ohne Parlamentsbeschluss."
-    ],
-    "lang": [
-     "Die Spannungen zwischen den Vereinigten Staaten und Kuba haben sich am Wochenende deutlich verschärft.",
-     "Nach übereinstimmenden Medienberichten verlegte die US-Luftwaffe zahlreiche Tankflugzeuge in den Bundesstaat Florida.",
-     "Zudem filmten Reisende ein US-Kriegsschiff nur etwa zwölf Kilometer vor der kubanischen Küste.",
-     "US-Präsident Donald Trump erklärte, er wolle in den nächsten Wochen über ein militärisches Vorgehen entscheiden.",
-     "Nach Angaben der kubanischen Regierung ist das Land auf einen Angriff vorbereitet und wird nicht kapitulieren.",
-     "Das sagte der kubanische Präsident Miguel Díaz-Canel vor Medien in der Stadt Santa Clara.",
-     "Das US-Militär begründete die Manöver mit laufenden Übungen zur Personenrettung und zur Kontrolle von Schiffen.",
-     "Hintergrund der Spannungen ist eine schwere Wirtschaftskrise in Kuba nach verschärften US-Sanktionen.",
-     "In Washington kritisieren Mitglieder beider Parteien die Pläne des Weißen Hauses deutlich.",
-     "Mehrere Senatoren betonten, jeder Militäreinsatz brauche zwingend die Zustimmung des Kongresses."
-    ],
-    "einfach": [
-     "Die USA haben viele Militärflugzeuge nah an Kuba herangebracht.",
-     "Ein US-Kriegsschiff fährt dicht an der Küste der Insel.",
-     "Präsident Donald Trump will bald über einen Militäreinsatz entscheiden.",
-     "Kubas Präsident sagt, sein Land werde niemals aufgeben.",
-     "In den USA warnen Politiker vor einem verbotenen Krieg.",
-     "Das Parlament in Washington hat keinen Einsatz beschlossen."
-    ]
-   },
-   "kurz": [
-    "Das US-Militär verlegt Tankflugzeuge und Schiffe in die Nähe von Kuba.",
-    "Präsident Trump kündigte Entscheidungen über ein mögliches militärisches Vorgehen an.",
-    "Kubas Staatschef Díaz-Canel erklärte, sein Land werde bei einem Angriff nicht kapitulieren.",
-    "US-Politiker beider Parteien fordern eine Genehmigung durch das Parlament."
-   ],
-   "fakten": [
-    [
-     "Entfernung Florida nach Kuba",
-     "rund 140 bis 145 Kilometer"
-    ],
-    [
-     "Verlegte Tankflugzeuge laut DW",
-     "mindestens 22"
-    ],
-    [
-     "Abstand des US-Kriegsschiffs zur Küste",
-     "etwa 12 Kilometer"
-    ],
-    [
-     "Touristen in Kuba im Jahr 2026 laut FAZ",
-     "rund 500.000"
-    ]
-   ],
-   "dossier": {
-    "slug": "usa-kuba-konflikt",
-    "titel": "Konflikt zwischen den USA und Kuba"
-   },
-   "bildInfo": {
-    "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
-    "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-    "urheber": "Daniel Torok",
-    "lizenz": "Public domain",
-    "lizenzUrl": "",
-    "artikel": "Donald Trump",
-    "sprache": "de",
-    "art": "person",
-    "suchbegriff": "Donald Trump",
-    "bildunterschrift": "Donald Trump ist auf dem offiziellen Porträt zu sehen.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
-     "beschreibung": "Official Presidential Portrait of President Donald J. Trump in his second term",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-     "urheber": "Daniel Torok",
-     "lizenz": "Public domain",
-     "lizenzUrl": "",
-     "artikel": "Donald Trump",
-     "sprache": "de",
-     "art": "person",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "Donald Trump ist auf dem offiziellen Porträt zu sehen.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
-     "beschreibung": "Miguel Diaz-Canel, the First Secretary of the Communist Party of Cuba since 2021",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
-     "urheber": "El divo de placetas",
-     "lizenz": "CC BY-SA 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "artikel": "Miguel Díaz-Canel",
-     "sprache": "de",
-     "art": "person",
-     "suchbegriff": "Miguel Díaz-Canel",
-     "bildunterschrift": "Miguel Díaz-Canel ist auf dem Bild zu sehen.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Camp x-ray detainees.jpg",
-     "beschreibung": "Detainees at Camp X-Ray Original caption: “Detainees in orange jumpsuits sit in a holding area under the watchful eyes of Military Police at Camp X-Ray at Naval Base Guantanamo Bay, Cuba, during in-pr",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Camp_x-ray_detainees.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Camp_x-ray_detainees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Camp_x-ray_detainees.jpg",
-     "urheber": "Shane T. McCoy , U.S. Navy",
-     "lizenz": "Public domain",
-     "lizenzUrl": "",
-     "artikel": "Gefangenenlager der Guantanamo Bay Naval Base",
-     "sprache": "de",
-     "art": "ort",
-     "suchbegriff": "Guantanamo Bay Naval Base",
-     "bildunterschrift": "Ein Haftbereich auf dem Gelände des US-Stützpunkts ist auf dem Bild zu sehen.",
-     "hinweis": "Archivfoto"
-    }
-   ],
-   "ortInfo": {
-    "name": "Havanna, Kuba",
-    "lat": 23.135,
-    "lon": -82.359
-   },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Die Spannungen zwischen den Vereinigten Staaten und Kuba haben sich am Wochenend",
-     "d": "49b953a836.mp3",
-     "l": 66.31,
-     "s": [
-      0.25,
-      5.92,
-      13.54,
-      20.2,
-      27.5,
-      34.35,
-      40.8,
-      48.1,
-      54.22,
-      60.08
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Das US-Militär hat Tankflugzeuge und ein Kriegsschiff in die Nähe von Kuba verle",
-     "d": "98babf66ba.mp3",
-     "l": 22.45,
-     "s": [
-      0.25,
-      5.33,
-      10.4,
-      15.52
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die USA haben viele Militärflugzeuge nah an Kuba herangebracht. Ein US-Kriegssch",
-     "d": "e413bd1d3e.mp3",
-     "l": 25.53,
-     "s": [
-      0.25,
-      5.16,
-      8.59,
-      13.16,
-      17.23,
-      21.49
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Mit welchem genauen Zweck die Tankflugzeuge und Militäreinheiten verlegt wurden,",
-     "d": "6a37b9e308.mp3",
-     "l": 11.98,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Tankflugzeug? Ein großes Flugzeug, das andere Militärflu",
-     "d": "1f7fff7a26.mp3",
-     "l": 12.83,
-     "s": [
-      0.25,
-      2.85,
-      8.1
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das US-Militär hat nach Medienangaben Tankflugzeuge und Einheiten in den US-Bund",
-     "d": "cb78a413e8.mp3",
-     "l": 83.72,
-     "s": [
-      0.25,
-      7.12,
-      17.07,
-      26.73,
-      41.53,
-      47.49,
-      59.19,
-      72.01
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Neben den Flugbewegungen wurde auch die Präsenz von Marineschiffen in der Karibi",
-     "d": "0a94e5f05f.mp3",
-     "l": 69.79,
-     "s": [
-      0.25,
-      6.48,
-      17.14,
-      28.61,
-      34.3,
-      40.21,
-      54.45,
-      59.94
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der kubanische Präsident Miguel Díaz-Canel erklärte laut Berichten von Tagesscha",
-     "d": "27f3c0e1f5.mp3",
-     "l": 60.36,
-     "s": [
-      0.25,
-      13.44,
-      23.23,
-      27.69,
-      34.75,
-      43.04,
-      49.71
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Kuba befindet sich nach übereinstimmenden Berichten in einer schweren Wirtschaft",
-     "d": "b0a9592161.mp3",
-     "l": 63.16,
-     "s": [
-      0.25,
-      5.26,
-      16.58,
-      21.09,
-      33.45,
-      41.77,
-      52.66
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "US-Präsident Donald Trump erklärte laut Tagesschau/ARD, Spiegel, FAZ und Deutsch",
-     "d": "8fb9b8d3cd.mp3",
-     "l": 54.48,
-     "s": [
-      0.25,
-      14.17,
-      23.6,
-      34.82,
-      40.75
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Mehrere US-Politiker äußerten deutliche Kritik und Warnungen vor einem möglichen",
-     "d": "68aef04c05.mp3",
-     "l": 72.51,
-     "s": [
-      0.25,
-      6.99,
-      16.1,
-      28.33,
-      39.69,
-      47.98,
-      51.31,
-      59.72
      ],
      "g": "w",
      "w": "Lena"
@@ -6367,575 +6053,6 @@
       33.55,
       40.95,
       42.49
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "us-exportkontrollen-ki-chips",
-   "rubrik": "Wirtschaft",
-   "zeit": "2026-12-25T14:01:20.000Z",
-   "aktualisiert": "aktualisiert um 06:43 Uhr",
-   "titel": "US-Präsident kündigt Unterzeichnung von Gesetz zu KI-Chip-Exporten an",
-   "vorspann": "US-Präsident Donald Trump will ein Gesetzespaket mit strengeren Kontrollen für KI-Chip-Exporte trotz eigener Bedenken unterzeichnen. China hat nach Angaben der Berichte mit Gegenmaßnahmen gedroht und vor weltweiten Störungen der Lieferketten gewarnt.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
-   },
-   "zusammenfassung": [
-    "US-Präsident Donald Trump will ein neu beschlossenes Gesetz zu strengeren Exportkontrollen für KI-Chips unterzeichnen.",
-    "China hat daraufhin mit Gegenmaßnahmen gedroht und vor schweren Störungen der globalen Halbleiter-Lieferketten gewarnt.",
-    "Das Gesetz sieht strengere Nachverfolgungspflichten vor und betrifft auch US-Verbündete wie die Niederlande und Japan.",
-    "Die Maßnahmen wurden vom Kongress verabschiedet, nachdem es im Zusammenhang mit dem Chipkonzern Nvidia Unregelmäßigkeiten gegeben hatte."
-   ],
-   "einig": [
-    [
-     "US-Präsident Donald Trump kündigte an, das Gesetz zur Einschränkung von KI-Chipexporten zu unterzeichnen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel",
-      "BBC"
-     ]
-    ],
-    [
-     "China drohte mit Gegenmaßnahmen und forderte einen Stopp des Gesetzgebungsverfahrens.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel",
-      "BBC"
-     ]
-    ],
-    [
-     "Der Kongress stimmte dem Gesetzentwurf zuvor ohne Gegenstimmen beziehungsweise einstimmig zu.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Welche konkreten Gegenmaßnahmen China ergreifen wird, blieb in den offiziellen Erklärungen offen; Medien berichten laut Spiegel über mögliche Beschränkungen für seltene Erden."
-   ],
-   "positionen": [
-    [
-     "Chinesische Botschaft / Handelsministerium",
-     "Das Gesetz stört internationale Lieferketten, verletzt die Souveränität und führt zu Gegenmaßnahmen.",
-     "Tagesschau/ARD, ZDFheute, BBC"
-    ],
-    [
-     "US-Präsident Donald Trump",
-     "Das Gesetz kann viele Probleme und einen Handelskrieg verursachen, wird aber dennoch unterzeichnet.",
-     "Tagesschau/ARD, ZDFheute, Spiegel, BBC"
-    ],
-    [
-     "EU-Kommission und EU-Handelskammer in China",
-     "Kritisieren die Neuregelungen, da europäische Unternehmen durch US-Strafen und chinesische Reaktionen Nachteile erleiden könnten.",
-     "ZDFheute, BBC"
-    ]
-   ],
-   "fehlend": "Stellungnahmen direkt aus Japan oder von betroffenen Unternehmen wie Nvidia und ASML zu der aktuellen Gesetzesunterzeichnung.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "25.12.26, 08:40",
-     "fokus": "Reaktionen und Zitate von Trump",
-     "text": "Die Tagesschau betont Trumps kritische Äußerungen gegenüber dem Gesetz und verweist auf die Reaktionen der chinesischen Botschaft.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 1,
-      "woerter": 288,
-      "satzlaenge": 14,
-      "langeWoerter": 36
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "25.12.26, 07:56",
-     "fokus": "Hintergrund zum Handelskrieg und ASML",
-     "text": "ZDFheute nennt Details zum Match Act und den möglichen Auswirkungen auf europäische Unternehmen wie den Maschinenbauer ASML.",
-     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 3,
-      "woerter": 569,
-      "satzlaenge": 15,
-      "langeWoerter": 36
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "25.12.26, 07:25",
-     "fokus": "Mögliche Maßnahmen bei seltenen Erden",
-     "text": "Der Spiegel ergänzt Berichte von Reuters, wonach China als Reaktion Exportbeschränkungen für seltene Erden erwägen könnte.",
-     "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 2,
-      "woerter": 316,
-      "satzlaenge": 16,
-      "langeWoerter": 34
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "BBC",
-     "typ": "öffentlich-rechtlich (Großbritannien)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "25.12.26, 15:01",
-     "fokus": "Globale Handelskrisen und Lieferketten",
-     "text": "Die BBC beleuchtet die globale Dimension des Konflikts und zitiert das chinesische Handelsministerium sowie Analysten zu den wirtschaftlichen Folgen.",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 9,
-      "minuten": 4,
-      "woerter": 791,
-      "satzlaenge": 27,
-      "langeWoerter": 27
-     },
-     "traeger": "British Broadcasting Corporation, Großbritannien",
-     "finanzierung": "Rundfunkgebühr (Licence Fee)",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Details zu Gegenmaßnahmen",
-     "Der Spiegel nennt unter Berufung auf Reuters mögliche Exportbeschränkungen für seltene Erden, während die anderen Quellen berichten, konkrete Maßnahmen seien zunächst offen geblieben."
-    ]
-   ],
-   "wfragen": {
-    "wer": "US-Präsident Donald Trump, Kongress und China",
-    "was": "Unterzeichnung eines Gesetzes zu strengeren KI-Chip-Exporten und chinesische Gegenreaktionen",
-    "wann": "24. und 25. Dezember 2026",
-    "wo": "Washington, USA, und Peking, China",
-    "wie": "Durch Kongressabstimmung und angekündigte Präsidentschaftsunterschrift",
-    "warum": "Wegen des technologischen Wettlaufs und eines Nvidia-Skandals, laut Berichten",
-    "quellenlage": "Tagesschau/ARD, ZDFheute, Spiegel, BBC"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Ankündigung der Gesetzunterzeichnung durch Trump",
-     "absaetze": [
-      "US-Präsident Donald Trump hat angekündigt, ein vom Kongress verabschiedetes Gesetz zu strengeren Exportkontrollen für moderne Halbleiter zu unterzeichnen. Das Gesetzespaket zielt vor allem auf hochentwickelte Chips für Künstliche Intelligenz ab und wurde zuvor im US-Kongress beschlossen. Trump erklärte in einem Interview mit dem Sender NBC News, dass das Gesetz zwar viele Probleme verursachen könne, er es aber dennoch absegnen werde.",
-      "Bereits im Vorfeld hatte der US-Präsident Bedenken geäußert und gewarnt, dass die Maßnahme der heimischen Chipindustrie sowie den internationalen Beziehungen schaden könne. Laut dem 'Wall Street Journal', auf das sich ZDFheute beruft, hatte Trump zudem erklärt, das Gesetz könne einen großangelegten Handelskrieg auslösen. Dennoch setzte sich die Initiative im Repräsentantenhaus und im Senat durch.",
-      "Das Gesetz räumt dem US-Kongress laut den Berichten mehr Kontrolle über den Export moderner Halbleiter ein. Unternehmen werden verpflichtet, ihre Lieferungen strenger nachzuverfolgen, um illegale Weiterleitungen zu verhindern. Damit soll unter anderem unterbunden werden, dass Konzerne wie Nvidia besonders leistungsfähige Technologie nach China und in andere betroffene Länder liefern."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen und Drohungen aus China",
-     "absaetze": [
-      "Die chinesische Regierung reagierte mit Kritik auf die Pläne der Vereinigten Staaten. Die chinesische Botschaft in Washington verbreitete über den Kurznachrichtendienst X eine Erklärung des Außenministeriums in Peking. Darin wurden die USA aufgefordert, das Gesetzgebungsverfahren zu stoppen. Andernfalls werde die Volksrepublik mit Gegenmaßnahmen reagieren.",
-      "Nach Angaben des chinesischen Handelsministeriums, über das die BBC berichtet, gefährdet das Vorhaben die internationale Handelsordnung und greift in die Souveränität anderer Staaten ein. Sollte das Gesetz in Kraft treten, werde dies massive Störungen in den globalen Lieferketten für Halbleiter auslösen. Die US-Regierung müsse dafür die Verantwortung tragen.",
-      "Konkrete Schritte nannte die Regierung in Peking in ihren offiziellen Erklärungen zunächst nicht. Das Nachrichtenmagazin Spiegel berichtet jedoch unter Berufung auf die Nachrichtenagentur Reuters, dass China im Falle einer Umsetzung weitreichende Exportbeschränkungen für seltene Erden erwäge. Diese Rohstoffe sind für die weltweite Technologie- und Chipherstellung von Bedeutung."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund und politische Vorgeschichte",
-     "absaetze": [
-      "Der Entwurf hat seinen Ursprung in einer Initiative in Washington. Auslöser war laut übereinstimmenden Medienberichten ein Skandal um den Marktführer Nvidia, nachdem chinesische Firmen trotz bestehender Exportverbote Zugang zu Hochleistungschips erhalten hatten. Zudem sorgte eine Affäre von Nvidia-Chef Jensen Huang für politische Diskussionen im US-Kongress, wobei China entsprechende Vorwürfe des US-Geheimdienstes zurückwies.",
-      "Zuvor hatten die USA und China vereinbart, ihre bestehende Zollpause um weitere sechs Monate bis zum 10. Juli 2027 zu verlängern. Diese Verlängerung soll die gegenseitigen Zölle begrenzen und den Fluss wichtiger Rohstoffe sichern. Laut ZDFheute erstreckt sich diese Vereinbarung jedoch nicht auf den Bereich der Exportkontrollen.",
-      "Die neuen Vorschriften betreffen neben den USA und China auch internationale Handelspartner. So sollen Länder wie Japan und die Niederlande zu strengeren Ausfuhrregeln verpflichtet werden. Davon ist unter anderem das niederländische Unternehmen ASML betroffen, welches Maschinen zur Chipherstellung produziert und zu den wertvollsten Konzernen Europas zählt."
-     ]
-    },
-    {
-     "ueberschrift": "Wirtschaftliche Auswirkungen und Verbündete",
-     "absaetze": [
-      "Die Gesetzgebung hat auch in Europa Kritik ausgelöst. Nach Angaben von ZDFheute hat sich die EU-Kommission zu den Neuregelungen geäußert und sich Gegenmaßnahmen vorbehalten. Die EU-Handelskammer in China erklärte laut BBC, dass europäische Firmen einerseits US-Strafen bei Nichtbefolgung und andererseits chinesische Vergeltung bei Befolgung befürchten müssen.",
-      "Auch US-Unternehmen wie AMD und Broadcom müssen laut den Berichten mit Einschränkungen bei ihren Exporten und Umsätzen rechnen. Analysten wie Dan Ives schätzen laut BBC, dass im schlimmsten Fall bis zu zwanzig Prozent des Chip-Umsatzes von Nvidia von den neuen Beschränkungen betroffen sein könnten.",
-      "Handelsminister Howard Lutnick verteidigte in einer Kongressanhörung die bisherige Umsetzung der Regeln. Er wies Vorwürfe zurück, nicht streng genug gehandelt zu haben, räumte jedoch ein, dass es in der Vergangenheit Schmuggel von Chips gegeben habe."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "November 2026",
-     "Nvidia-Chef Jensen Huang trat nach einer Affäre zunächst zurück, wurde aber wieder eingesetzt."
-    ],
-    [
-     "21.12.2026 / 22.12.2026",
-     "Der US-Senat und das Repräsentantenhaus billigten die Gesetze zur Chip-Exportkontrolle."
-    ],
-    [
-     "Montag vor dem 25.12.2026",
-     "Der US-Kongress verabschiedete den Gesetzentwurf ohne Gegenstimmen."
-    ],
-    [
-     "Donnerstag vor dem 25.12.2026",
-     "Trump kündigte im Sender NBC News die Unterzeichnung des Gesetzes an; Bestätigung der Verlängerung der Zollpause."
-    ],
-    [
-     "25.12.2026",
-     "Chinas Außenministerium und Botschaft drohen mit Gegenmaßnahmen und fordern Gesetzesstopp; Medien berichten über mögliche Beschränkungen Seltener Erden."
-    ],
-    [
-     "17.12.2026",
-     "US-Handelsminister Howard Lutnick verteidigte die US-Exportregeln in einer Anhörung vor dem Kongress."
-    ],
-    [
-     "21.12.2026 / 22.12.2026",
-     "Der US-Senat und das Repräsentantenhaus verabschiedeten das Gesetzespaket zur Chip-Exportkontrolle."
-    ],
-    [
-     "24.12.2026",
-     "Die Verlängerung der Zollpause zwischen den USA und China wurde bestätigt und Trump kündigte die Gesetzesunterzeichnung an."
-    ],
-    [
-     "25.12.2026",
-     "Das chinesische Außenministerium und die Botschaft in Washington forderten den Stopp des Gesetzes und drohten mit Gegenmaßnahmen."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "US-Präsident Donald Trump kündigte die Unterzeichnung des umstrittenen Gesetzes an."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Nvidia headquarters",
-     "bildunterschrift": "Das Unternehmen Nvidia gehört zu den Hauptbetroffenen der neuen Exportbeschränkungen für KI-Chips."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Der US-Kongress verabschiedete das Gesetzespaket zur Exportkontrolle."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Microprocessor",
-     "bildunterschrift": "Moderne Halbleiter und KI-Chips stehen im Mittelpunkt des technologischen Wettlaufs zwischen den USA und China."
-    }
-   ],
-   "ort": {
-    "name": "Washington, USA"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Wertende oder dramatisierende Wörter wie 'krachend', 'dramatisch', 'harsche' oder 'skandalös' wurden entfernt oder durch neutrale Begriffe ersetzt."
-   ],
-   "wortwarnung": [
-    "Skandal",
-    "massive"
-   ],
-   "lernen": {
-    "begriffe": [
-     [
-      "Halbleiter",
-      "Das sind wichtige Bauteile für Elektronik und Computer-Chips, die Strom leiten können."
-     ],
-     [
-      "Exportkontrolle",
-      "Staatliche Regeln und Verbote dafür, welche Waren in andere Länder verkauft werden dürfen."
-     ]
-    ],
-    "fragen": [
-     "Welche Folgen können Handelskonflikte zwischen den USA und China für Unternehmen in Europa haben?",
-     "Warum spielen Chips für Künstliche Intelligenz eine so große Rolle im Verhältnis zwischen den USA und China?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wer hat nach den Berichten angekündigt, das Gesetz zu unterzeichnen?",
-      "optionen": [
-       "US-Präsident Donald Trump",
-       "Chinas Staatschef Xi Jinping",
-       "Der Chef von Nvidia"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut Tagesschau, ZDFheute, Spiegel und BBC hat US-Präsident Donald Trump angekündigt, das Gesetz zu unterzeichnen."
-     },
-     {
-      "frage": "Wie hat China nach den Berichten auf das geplante Gesetz reagiert?",
-      "optionen": [
-       "Mit der sofortigen Unterzeichnung eines eigenen Vertrages",
-       "Mit der Drohung von Gegenmaßnahmen",
-       "Mit lobenden Worten für die US-Regierung"
-      ],
-      "richtig": 1,
-      "erklaerung": "In allen vier Berichten wird erwähnt, dass China mit Gegenmaßnahmen gedroht hat."
-     },
-     {
-      "frage": "Welches Land beziehungsweise welche Region neben den USA und China ist von den neuen Regeln ebenfalls betroffen?",
-      "optionen": [
-       "Brasilien",
-       "Die Niederlande",
-       "Australien"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Berichte nennen unter anderem die Niederlande und Japan als betroffene Partner."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Die Vereinigten Staaten wollen den Verkauf von bestimmten Computer-Chips strenger kontrollieren. US-Präsident Donald Trump möchte ein entsprechendes Gesetz unterzeichnen.",
-    "absaetze": [
-     "Es geht vor allem um Chips für Künstliche Intelligenz. Das sind sehr schnelle Rechen-Chips.",
-     "Der US-Kongress hatte das Gesetz zuvor beschlossen. Hintergrund ist ein Vorfall, bei dem chinesische Firmen trotz Verboten an solche Chips gelangt waren.",
-     "China kritisiert das Gesetz scharf. Nach Angaben der Berichte hat die Regierung in Peking mit Gegenmaßnahmen gedroht.",
-     "Auch Unternehmen in Europa und Japan sind von den neuen Regeln betroffen. Sie befürchten Nachteile für ihre Geschäfte."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "US-Präsident Trump kündigte die Unterzeichnung eines Gesetzes zu strengeren KI-Chip-Exporten an.",
-     "Der US-Kongress hatte dem Paket zuvor zugestimmt.",
-     "China drohte nach Angaben der Berichte mit Gegenmaßnahmen.",
-     "Das Gesetz soll den Zugang zu moderner Technologie für andere Länder einschränken."
-    ],
-    "lang": [
-     "Der amerikanische Präsident Donald Trump will ein Gesetz mit strengeren Exportkontrollen für bestimmte Computer-Chips unterzeichnen.",
-     "Das teilte er dem Sender NBC News am Donnerstag mit.",
-     "Zuvor hatte der amerikanische Kongress dem Gesetzentwurf zugestimmt.",
-     "Mit den neuen Regeln soll verhindert werden, dass hochentwickelte Chips für Künstliche Intelligenz nach China geliefert werden.",
-     "Das Gesetz sieht zudem strengere Nachverfolgungspflichten und Vorgaben für Verbündete wie Japan und die Niederlande vor.",
-     "Nach Angaben der Berichte hat China scharf auf die Pläne reagiert und mit Gegenmaßnahmen gedroht.",
-     "Die chinesische Regierung fordert einen Stopp des Gesetzes und warnt vor Störungen der Lieferketten.",
-     "Die Verlängerung der Zollpause zwischen den beiden Ländern erstreckt sich nach Regierungsangaben nicht auf diese Exportkontrollen."
-    ],
-    "einfach": [
-     "Die Vereinigten Staaten verschärfen die Regeln für den Verkauf von Computer-Chips.",
-     "Präsident Trump will ein neues Gesetz dazu unterzeichnen.",
-     "Das Gesetz betrifft Chips für Künstliche Intelligenz.",
-     "China kritisiert die Pläne und droht mit Gegenmaßnahmen.",
-     "Auch in Europa machen sich Unternehmen Sorgen wegen der neuen Vorschriften."
-    ]
-   },
-   "kurz": [
-    "US-Präsident Trump will trotz eigener Bedenken ein Gesetz zu strengeren KI-Chip-Exporten unterzeichnen.",
-    "Der US-Kongress hatte dem Gesetzentwurf zuvor zugestimmt.",
-    "China hat nach Angaben der Berichte mit Gegenmaßnahmen gedroht und vor Störungen der Lieferketten gewarnt.",
-    "Auch Unternehmen in Europa und Verbündete wie Japan sind von den Regeln betroffen."
-   ],
-   "fakten": [
-    [
-     "Verlängerung der Zollpause bis",
-     "10. Juli 2027"
-    ]
-   ],
-   "dossier": {
-    "slug": "usa-china-chip-exportkontrollen",
-    "titel": "USA und China im Streit um Chip-Exporte"
-   },
-   "bildInfo": {
-    "titel": "US Capitol east side.JPG",
-    "beschreibung": "\"Capitol Hill\"",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-    "urheber": "Martin Falbisoner",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artikel": "Kapitol der Vereinigten Staaten",
-    "sprache": "de",
-    "art": "ort",
-    "suchbegriff": "United States Capitol",
-    "bildunterschrift": "Das US-Kapitol in Washington.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "US Capitol east side.JPG",
-     "beschreibung": "\"Capitol Hill\"",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-     "urheber": "Martin Falbisoner",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "artikel": "Kapitol der Vereinigten Staaten",
-     "sprache": "de",
-     "art": "ort",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Das US-Kapitol in Washington.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Intel SB80486DX2-50.jpg",
-     "beschreibung": "Intel - SB80486DX2-50, a fourth-generation x86 microprocessor introduced by Intel in 1992. This chip, which is based on the 80486 microarchitecture, had a clock doubler operating at 50 MHz. This chip ",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/1280px-Intel_SB80486DX2-50.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Intel_SB80486DX2-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Intel_SB80486DX2-50.jpg",
-     "urheber": "Mister rf",
-     "lizenz": "CC BY-SA 4.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "art": "symbol",
-     "suchbegriff": "Microprocessor",
-     "bildunterschrift": "Ein Mikroprozessor als Symbol für die betroffenen KI-Chips.",
-     "hinweis": "Symbolbild"
-    }
-   ],
-   "ortInfo": {
-    "name": "Washington, USA",
-    "lat": 38.895,
-    "lon": -77.036
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Der amerikanische Präsident Donald Trump will ein Gesetz mit strengeren Exportko",
-     "d": "0be0654495.mp3",
-     "l": 52.6,
-     "s": [
-      0.25,
-      8.56,
-      12.8,
-      17.38,
-      24.87,
-      32.37,
-      38.88,
-      45.03
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "US-Präsident Trump kündigte die Unterzeichnung eines Gesetzes zu strengeren KI-C",
-     "d": "eee252fbf8.mp3",
-     "l": 19.38,
-     "s": [
-      0.25,
-      6.84,
-      10.31,
-      13.92
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Vereinigten Staaten verschärfen die Regeln für den Verkauf von Computer-Chip",
-     "d": "2e87fd8720.mp3",
-     "l": 22.13,
-     "s": [
-      0.25,
-      5.21,
-      9.47,
-      13.09,
-      17.01
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Welche konkreten Gegenmaßnahmen China ergreifen wird, blieb in den offiziellen E",
-     "d": "34cf21455d.mp3",
-     "l": 10.82,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Halbleiter? Das sind wichtige Bauteile für Elektronik un",
-     "d": "6ee3ebf679.mp3",
-     "l": 8.33,
-     "s": [
-      0.25,
-      2.63
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "US-Präsident Donald Trump hat angekündigt, ein vom Kongress verabschiedetes Gese",
-     "d": "8991a19966.mp3",
-     "l": 68.35,
-     "s": [
-      0.25,
-      10.35,
-      18.55,
-      28.05,
-      38.89,
-      48.83,
-      54.51,
-      60.89
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die chinesische Regierung reagierte mit Kritik auf die Pläne der Vereinigten Sta",
-     "d": "b33ce92e2f.mp3",
-     "l": 53.6,
-     "s": [
-      0.25,
-      6.05,
-      14.18,
-      19.62,
-      24.33,
-      36.19,
-      43.59,
-      47.54
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der Entwurf hat seinen Ursprung in einer Initiative in Washington. Auslöser war ",
-     "d": "a1d1f0a578.mp3",
-     "l": 57.77,
-     "s": [
-      0.25,
-      4.57,
-      16.77,
-      28.44,
-      35.93,
-      39.71,
-      45.67,
-      51.17
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Gesetzgebung hat auch in Europa Kritik ausgelöst. Nach Angaben von ZDFheute ",
-     "d": "0dc2437891.mp3",
-     "l": 61.03,
-     "s": [
-      0.25,
-      4.37,
-      12.88,
-      25.86,
-      33.9,
-      44.99,
-      51.71
      ],
      "g": "w",
      "w": "Lena"
