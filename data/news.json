@@ -2262,7 +2262,21 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst"
+  "quelle": "Open-Meteo / Deutscher Wetterdienst",
+  "ton": {
+   "k": "Heute liegen die Höchstwerte zwischen 8 und 11 Grad. Die Vorhersage für morgen, ",
+   "d": "f8d8c4bac9.mp3",
+   "l": 18.92,
+   "s": [
+    0.25,
+    3.68,
+    10.3,
+    13.32,
+    16.23
+   ],
+   "g": "m",
+   "w": "Thorsten"
+  }
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2277,205 +2291,205 @@
   },
   "ansagen": [
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von",
-    "d": "3c5c154ee4.mp3",
-    "l": 11.85,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von Mi",
+    "d": "c29dbcdc8c.mp3",
+    "l": 11.94,
     "s": [
      0.25,
-     3.51,
+     3.48,
+     6.81
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Sekunde",
+    "d": "d53b86f1ad.mp3",
+    "l": 12.31,
+    "s": [
+     0.25,
+     3.66,
+     7.48
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von Mit",
+    "d": "37b4bea8da.mp3",
+    "l": 12.34,
+    "s": [
+     0.25,
+     3.76,
+     7.35
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Mittw",
+    "d": "4368be9e16.mp3",
+    "l": 11.94,
+    "s": [
+     0.25,
+     3.57,
      6.96
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Seku",
-    "d": "449f77a524.mp3",
-    "l": 12.16,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick von",
+    "d": "3704a88b50.mp3",
+    "l": 11.73,
     "s": [
      0.25,
-     3.46,
+     3.37,
+     6.84
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs Uh",
+    "d": "3d609d930c.mp3",
+    "l": 11.95,
+    "s": [
+     0.25,
+     3.44,
+     7.22
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun Uhr",
+    "d": "ec7152867d.mp3",
+    "l": 12.39,
+    "s": [
+     0.25,
+     3.51,
      7.2
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von ",
-    "d": "9baf2566d6.mp3",
-    "l": 12.96,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf Uh",
+    "d": "89c222a886.mp3",
+    "l": 12.77,
     "s": [
      0.25,
-     3.76,
-     7.36
+     3.36,
+     7.39
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Mi",
-    "d": "b06d494e89.mp3",
-    "l": 11.99,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfzehn",
+    "d": "d159461314.mp3",
+    "l": 12.45,
     "s": [
      0.25,
-     3.62,
-     7.03
+     3.7,
+     7.68
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick ",
-    "d": "cf3eaf5899.mp3",
-    "l": 11.92,
-    "s": [
-     0.25,
-     3.35,
-     6.69
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs",
-    "d": "47e89c130d.mp3",
-    "l": 12.41,
-    "s": [
-     0.25,
-     3.56,
-     7.34
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun ",
-    "d": "b0dedde7ac.mp3",
-    "l": 12.5,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtzehn",
+    "d": "262170c34b.mp3",
+    "l": 12.67,
     "s": [
      0.25,
      3.77,
-     7.75
+     7.69
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf",
-    "d": "3bdd9b2102.mp3",
-    "l": 12.56,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einundzw",
+    "d": "3b378d6ab3.mp3",
+    "l": 12.79,
     "s": [
      0.25,
-     3.39,
-     7.46
+     3.57,
+     7.9
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfz",
-    "d": "adcb24a698.mp3",
-    "l": 12.32,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Deutschland von Mittwoc",
+    "d": "733de34bac.mp3",
+    "l": 11.26,
     "s": [
      0.25,
-     3.56,
-     7.53
+     3.55,
+     6.67
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtz",
-    "d": "000c213506.mp3",
-    "l": 12.26,
-    "s": [
-     0.25,
-     3.38,
-     7.25
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einun",
-    "d": "05f7155c98.mp3",
-    "l": 13.1,
-    "s": [
-     0.25,
-     3.37,
-     7.89
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Deutschland von Mitt",
-    "d": "b458acd3d8.mp3",
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Welt von Mittwoch, dem ",
+    "d": "6eca337e98.mp3",
     "l": 11.35,
     "s": [
      0.25,
-     3.39,
-     6.49
+     3.48,
+     6.28
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Welt von Mittwoch, d",
-    "d": "5d33ec4cf0.mp3",
-    "l": 11.11,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Mittwoch",
+    "d": "abc65db598.mp3",
+    "l": 11.98,
     "s": [
      0.25,
-     3.58,
-     6.3
+     3.81,
+     6.75
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Mittw",
-    "d": "96bb7c1473.mp3",
-    "l": 11.86,
-    "s": [
-     0.25,
-     3.73,
-     6.69
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von",
-    "d": "7aeedec435.mp3",
-    "l": 12.23,
-    "s": [
-     0.25,
-     3.64,
-     7.27
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Sport von Mittwoch, ",
-    "d": "2f8500f5a2.mp3",
-    "l": 11.79,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von Mi",
+    "d": "7cdc379f7a.mp3",
+    "l": 12.09,
     "s": [
      0.25,
      3.59,
-     6.68
+     6.98
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Region von Mittwoch,",
-    "d": "426f855250.mp3",
-    "l": 11.87,
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Sport von Mittwoch, dem",
+    "d": "3e2e1b51d8.mp3",
+    "l": 11.63,
     "s": [
      0.25,
-     3.68,
-     6.67
+     3.5,
+     6.46
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Region von Mittwoch, de",
+    "d": "1e8b4fab7d.mp3",
+    "l": 11.29,
+    "s": [
+     0.25,
+     3.42,
+     6.34
     ],
     "g": "m",
     "w": "Thorsten"
