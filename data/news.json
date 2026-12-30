@@ -2252,7 +2252,21 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst"
+  "quelle": "Open-Meteo / Deutscher Wetterdienst",
+  "ton": {
+   "k": "Heute liegen die Höchstwerte zwischen 8 und 10 Grad. Die Vorhersage für morgen, ",
+   "d": "334ee1c38f.mp3",
+   "l": 16.66,
+   "s": [
+    0.25,
+    3.53,
+    7.95,
+    11.29,
+    14.0
+   ],
+   "g": "m",
+   "w": "Thorsten"
+  }
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2267,205 +2281,205 @@
   },
   "ansagen": [
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von ",
-    "d": "a4dd557ee9.mp3",
-    "l": 12.06,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Hauptausgabe von",
+    "d": "3c5c154ee4.mp3",
+    "l": 11.85,
     "s": [
      0.25,
-     3.72,
-     7.39
+     3.51,
+     6.96
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Sekun",
-    "d": "5d0734efe7.mp3",
-    "l": 12.79,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Heft in hundert Seku",
+    "d": "449f77a524.mp3",
+    "l": 12.16,
     "s": [
      0.25,
-     3.7,
-     7.82
+     3.46,
+     7.2
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von D",
-    "d": "40ff610db5.mp3",
-    "l": 12.82,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Einfach erklärt von ",
+    "d": "9baf2566d6.mp3",
+    "l": 12.96,
     "s": [
      0.25,
-     4.01,
-     7.81
+     3.76,
+     7.36
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Die",
-    "d": "86facca306.mp3",
-    "l": 12.27,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Kurzmeldungen von Mi",
+    "d": "b06d494e89.mp3",
+    "l": 11.99,
+    "s": [
+     0.25,
+     3.62,
+     7.03
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick ",
+    "d": "cf3eaf5899.mp3",
+    "l": 11.92,
+    "s": [
+     0.25,
+     3.35,
+     6.69
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs",
+    "d": "47e89c130d.mp3",
+    "l": 12.41,
+    "s": [
+     0.25,
+     3.56,
+     7.34
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun ",
+    "d": "b0dedde7ac.mp3",
+    "l": 12.5,
     "s": [
      0.25,
      3.77,
+     7.75
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf",
+    "d": "3bdd9b2102.mp3",
+    "l": 12.56,
+    "s": [
+     0.25,
+     3.39,
      7.46
     ],
     "g": "m",
     "w": "Thorsten"
    },
    {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Der Wochenrückblick v",
-    "d": "ec01285e8e.mp3",
-    "l": 13,
-    "s": [
-     0.25,
-     3.81,
-     7.72
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um sechs ",
-    "d": "4eb0bd8d28.mp3",
-    "l": 12.92,
-    "s": [
-     0.25,
-     3.85,
-     8.15
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um neun U",
-    "d": "f69375f32b.mp3",
-    "l": 13.07,
-    "s": [
-     0.25,
-     3.51,
-     7.82
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um zwölf ",
-    "d": "7926c6e6ac.mp3",
-    "l": 13.04,
-    "s": [
-     0.25,
-     3.79,
-     8.02
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfze",
-    "d": "a8c5bb901c.mp3",
-    "l": 13.45,
-    "s": [
-     0.25,
-     3.72,
-     8.32
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtze",
-    "d": "a4258d92cc.mp3",
-    "l": 12.74,
-    "s": [
-     0.25,
-     3.67,
-     8
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einund",
-    "d": "0b7a5a20a2.mp3",
-    "l": 13.52,
-    "s": [
-     0.25,
-     3.86,
-     8.57
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Deutschland von Diens",
-    "d": "652a356218.mp3",
-    "l": 12.08,
-    "s": [
-     0.25,
-     3.85,
-     7.12
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Welt von Dienstag, de",
-    "d": "4fdece3cb2.mp3",
-    "l": 11.77,
-    "s": [
-     0.25,
-     3.63,
-     6.89
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Dienst",
-    "d": "df71898ee9.mp3",
-    "l": 11.86,
-    "s": [
-     0.25,
-     3.65,
-     6.91
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von ",
-    "d": "2a60e4324b.mp3",
-    "l": 12.3,
-    "s": [
-     0.25,
-     3.55,
-     7.42
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Sport von Dienstag, d",
-    "d": "8e5a8f78f8.mp3",
-    "l": 12.06,
-    "s": [
-     0.25,
-     3.68,
-     6.89
-    ],
-    "g": "m",
-    "w": "Thorsten"
-   },
-   {
-    "k": "Guten Abend und herzlich willkommen beim Nachrichten-Heft. Region von Dienstag, ",
-    "d": "d28b063627.mp3",
-    "l": 12.06,
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um fünfz",
+    "d": "adcb24a698.mp3",
+    "l": 12.32,
     "s": [
      0.25,
      3.56,
-     6.98
+     7.53
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um achtz",
+    "d": "000c213506.mp3",
+    "l": 12.26,
+    "s": [
+     0.25,
+     3.38,
+     7.25
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Die Ausgabe um einun",
+    "d": "05f7155c98.mp3",
+    "l": 13.1,
+    "s": [
+     0.25,
+     3.37,
+     7.89
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Deutschland von Mitt",
+    "d": "b458acd3d8.mp3",
+    "l": 11.35,
+    "s": [
+     0.25,
+     3.39,
+     6.49
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Welt von Mittwoch, d",
+    "d": "5d33ec4cf0.mp3",
+    "l": 11.11,
+    "s": [
+     0.25,
+     3.58,
+     6.3
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Mittw",
+    "d": "96bb7c1473.mp3",
+    "l": 11.86,
+    "s": [
+     0.25,
+     3.73,
+     6.69
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Wissen und Klima von",
+    "d": "7aeedec435.mp3",
+    "l": 12.23,
+    "s": [
+     0.25,
+     3.64,
+     7.27
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Sport von Mittwoch, ",
+    "d": "2f8500f5a2.mp3",
+    "l": 11.79,
+    "s": [
+     0.25,
+     3.59,
+     6.68
+    ],
+    "g": "m",
+    "w": "Thorsten"
+   },
+   {
+    "k": "Guten Morgen und herzlich willkommen beim Nachrichten-Heft. Region von Mittwoch,",
+    "d": "426f855250.mp3",
+    "l": 11.87,
+    "s": [
+     0.25,
+     3.68,
+     6.67
     ],
     "g": "m",
     "w": "Thorsten"
@@ -2970,7 +2984,165 @@
     "lat": 23.135,
     "lon": -82.359
    },
-   "version": 5
+   "version": 5,
+   "ton": [
+    {
+     "k": "Nach Angaben der US-Regierung haben die Vereinigten Staaten militärische Anlagen",
+     "d": "ab4bdeb3cd.mp3",
+     "l": 58.88,
+     "s": [
+      0.25,
+      7.55,
+      12.11,
+      18.47,
+      25.37,
+      31.85,
+      36.88,
+      42.26,
+      47.72,
+      53.47
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Vereinigten Staaten haben militärische Anlagen in Kubas Hauptstadt Havanna a",
+     "d": "d2a4a05bf1.mp3",
+     "l": 16.92,
+     "s": [
+      0.25,
+      5.8,
+      11.87
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Das US-Militär hat Anlagen in der Stadt Havanna angegriffen. Der amerikanische P",
+     "d": "aab585b3af.mp3",
+     "l": 22.79,
+     "s": [
+      0.25,
+      4.45,
+      9.84,
+      13.1,
+      17.68
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Ob die Verhandlungen zwischen den USA und Kuba nach dem Angriff offiziell wieder",
+     "d": "0904ff2b87.mp3",
+     "l": 12.14,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Was bedeutet eigentlich UN-Sicherheitsrat? Das ist ein wichtiges Organ der Verei",
+     "d": "13c70b7a41.mp3",
+     "l": 10.77,
+     "s": [
+      0.25,
+      3.22,
+      6.54
+     ],
+     "g": "m",
+     "w": "Thorsten"
+    },
+    {
+     "k": "Nach Angaben von US-Präsident Donald Trump hat das US-Militär militärische Anlag",
+     "d": "da34f53880.mp3",
+     "l": 57.53,
+     "s": [
+      0.25,
+      9.21,
+      14.48,
+      21.45,
+      26.71,
+      32.37,
+      40.79,
+      45.06
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Trotz des militärischen Vorgehens hat die US-Regierung nach eigenen Angaben Kont",
+     "d": "e536076a9c.mp3",
+     "l": 68.88,
+     "s": [
+      0.25,
+      8.17,
+      19.63,
+      26.77,
+      30.78,
+      42.43,
+      51.03,
+      62.52
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Auf Antrag von Russland und China trat der UN-Sicherheitsrat zu einer Sondersitz",
+     "d": "4fee51a4f8.mp3",
+     "l": 45.35,
+     "s": [
+      0.25,
+      6.11,
+      11.36,
+      17.19,
+      25.72,
+      30.59,
+      35.83
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "In Kuba wies Präsident Miguel Díaz-Canel die Vorwürfe einer Bedrohung der USA zu",
+     "d": "b910891ee5.mp3",
+     "l": 58.78,
+     "s": [
+      0.25,
+      6.45,
+      14.83,
+      20.95,
+      31.85,
+      44.19,
+      51.91
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Die Beziehungen zwischen den USA und Kuba sind seit Jahrzehnten von Spannungen g",
+     "d": "f1116f21e2.mp3",
+     "l": 24.51,
+     "s": [
+      0.25,
+      5.71,
+      12.64,
+      18.39
+     ],
+     "g": "w",
+     "w": "Lena"
+    },
+    {
+     "k": "Der UN-Sicherheitsrat ist ein Organ der Vereinten Nationen und hat die Hauptvera",
+     "d": "7044d002aa.mp3",
+     "l": 9.89,
+     "s": [
+      0.25
+     ],
+     "g": "w",
+     "w": "Lena"
+    }
+   ]
   },
   {
    "id": "flugkoerper-abschuss-finnland-russland",
