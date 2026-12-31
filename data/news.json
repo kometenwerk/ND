@@ -1,7 +1,6 @@
 {
- "stand": "2026-12-31T10:40:04.098Z",
+ "stand": "2026-12-31T18:39:31.197Z",
  "gepusht": [
-  "voelkermord-rohingya",
   "gipfel-in-shenzhen",
   "commerzbank-uebernahme",
   "anthropic-boersengang",
@@ -80,7 +79,8 @@
   "israel-proteste-regierung-eisenkot",
   "busunlueck-tuerkei-23-tote",
   "lawinenunglueck-kaschmir-indien",
-  "hauseinsturz-leverkusen-haftbefehl"
+  "hauseinsturz-leverkusen-haftbefehl",
+  "vierschanzentournee-scharfenberg-podest"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -88,10 +88,11 @@
   "us-militaer-schiff-vor-kuba",
   "busunlueck-tuerkei-23-tote",
   "lawinenunglueck-kaschmir-indien",
-  "hauseinsturz-leverkusen-haftbefehl"
+  "hauseinsturz-leverkusen-haftbefehl",
+  "vierschanzentournee-scharfenberg-podest"
  ],
  "wetter": {
-  "stand": "2026-12-31T10:40:04.098Z",
+  "stand": "2026-12-31T18:39:31.197Z",
   "morgenTag": "Freitag",
   "orte": [
    {
@@ -100,15 +101,15 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 6,
-     "code": 61,
-     "gefuehlt": 2,
-     "wind": 19,
-     "windAus": 227,
-     "feuchte": 83,
-     "druck": 991,
+     "grad": 5,
+     "code": 80,
+     "gefuehlt": 1,
+     "wind": 16,
+     "windAus": 220,
+     "feuchte": 80,
+     "druck": 990,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
@@ -116,23 +117,23 @@
      "max": 7,
      "min": 4,
      "regen": 93,
-     "menge": 2.9,
-     "wind": 19,
+     "menge": 1.9,
+     "wind": 18,
      "windAus": 213,
-     "uv": 0.5,
+     "uv": 0.6,
      "auf": "08:36",
      "unter": "16:09"
     },
     "morgen": {
      "datum": "2027-01-01",
-     "code": 61,
+     "code": 80,
      "max": 5,
      "min": 1,
-     "regen": 90,
-     "menge": 5.8,
+     "regen": 93,
+     "menge": 3.7,
      "wind": 22,
-     "windAus": 203,
-     "uv": 0.8,
+     "windAus": 205,
+     "uv": 0.7,
      "auf": "08:36",
      "unter": "16:10"
     },
@@ -143,75 +144,75 @@
       "max": 7,
       "min": 4,
       "regen": 93,
-      "menge": 2.9,
-      "wind": 19,
+      "menge": 1.9,
+      "wind": 18,
       "windAus": 213,
-      "uv": 0.5,
+      "uv": 0.6,
       "auf": "08:36",
       "unter": "16:09"
      },
      {
       "datum": "2027-01-01",
-      "code": 61,
+      "code": 80,
       "max": 5,
       "min": 1,
-      "regen": 90,
-      "menge": 5.8,
+      "regen": 93,
+      "menge": 3.7,
       "wind": 22,
-      "windAus": 203,
-      "uv": 0.8,
+      "windAus": 205,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:10"
      },
      {
       "datum": "2027-01-02",
-      "code": 71,
+      "code": 80,
       "max": 4,
       "min": 1,
-      "regen": 93,
-      "menge": 3.1,
-      "wind": 15,
-      "windAus": 288,
-      "uv": 0.8,
+      "regen": 95,
+      "menge": 4.2,
+      "wind": 14,
+      "windAus": 281,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:11"
      },
      {
       "datum": "2027-01-03",
-      "code": 3,
-      "max": 4,
-      "min": 2,
-      "regen": 13,
-      "menge": 0.1,
-      "wind": 10,
-      "windAus": 241,
-      "uv": 0.9,
+      "code": 80,
+      "max": 5,
+      "min": 3,
+      "regen": 11,
+      "menge": 1.3,
+      "wind": 14,
+      "windAus": 244,
+      "uv": 0.8,
       "auf": "08:35",
       "unter": "16:12"
      },
      {
       "datum": "2027-01-04",
-      "code": 45,
-      "max": 4,
-      "min": 1,
-      "regen": 4,
+      "code": 3,
+      "max": 5,
+      "min": 2,
+      "regen": 10,
       "menge": 0,
-      "wind": 5,
-      "windAus": 201,
-      "uv": 0.9,
+      "wind": 12,
+      "windAus": 257,
+      "uv": 0.8,
       "auf": "08:35",
       "unter": "16:14"
      },
      {
       "datum": "2027-01-05",
-      "code": 85,
+      "code": 61,
       "max": 7,
       "min": 1,
-      "regen": 30,
-      "menge": 6.1,
-      "wind": 19,
-      "windAus": 188,
-      "uv": 0.7,
+      "regen": 41,
+      "menge": 4.8,
+      "wind": 18,
+      "windAus": 198,
+      "uv": 1,
       "auf": "08:35",
       "unter": "16:15"
      },
@@ -220,147 +221,99 @@
       "code": 80,
       "max": 8,
       "min": 5,
-      "regen": 39,
+      "regen": 43,
       "menge": 0.8,
       "wind": 22,
       "windAus": 265,
-      "uv": 0.4,
+      "uv": 0.3,
       "auf": "08:34",
       "unter": "16:16"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 93
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 50
-     },
-     {
-      "zeit": "13:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 25
-     },
-     {
-      "zeit": "14:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 13
-     },
-     {
-      "zeit": "15:00",
-      "grad": 6,
+      "zeit": "19:00",
+      "grad": 5,
       "code": 3,
       "regen": 18
      },
      {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 13
-     },
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 80,
-      "regen": 28
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 80,
-      "regen": 15
-     },
-     {
       "zeit": "20:00",
       "grad": 5,
-      "code": 3,
-      "regen": 13
+      "code": 80,
+      "regen": 18
      },
      {
       "zeit": "21:00",
       "grad": 5,
       "code": 3,
-      "regen": 8
+      "regen": 5
      },
      {
       "zeit": "22:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 8
+      "grad": 5,
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "23:00",
       "grad": 4,
-      "code": 80,
-      "regen": 10
+      "code": 3,
+      "regen": 18
      },
      {
       "zeit": "00:00",
       "grad": 4,
-      "code": 3,
-      "regen": 10
+      "code": 80,
+      "regen": 18
      },
      {
       "zeit": "01:00",
       "grad": 4,
-      "code": 61,
-      "regen": 15
+      "code": 3,
+      "regen": 8
      },
      {
       "zeit": "02:00",
-      "grad": 4,
+      "grad": 3,
       "code": 61,
-      "regen": 28
+      "regen": 23
      },
      {
       "zeit": "03:00",
       "grad": 4,
       "code": 61,
-      "regen": 33
+      "regen": 28
      },
      {
       "zeit": "04:00",
       "grad": 4,
       "code": 61,
-      "regen": 15
+      "regen": 20
      },
      {
       "zeit": "05:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 5
+      "grad": 3,
+      "code": 80,
+      "regen": 8
      },
      {
       "zeit": "06:00",
       "grad": 4,
-      "code": 61,
-      "regen": 0
+      "code": 80,
+      "regen": 3
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 61,
+      "grad": 4,
+      "code": 80,
       "regen": 3
      },
      {
       "zeit": "08:00",
       "grad": 4,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "09:00",
@@ -373,6 +326,54 @@
       "grad": 4,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -382,39 +383,39 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 8,
-     "code": 80,
-     "gefuehlt": 5,
-     "wind": 14,
-     "windAus": 220,
-     "feuchte": 78,
-     "druck": 992,
+     "grad": 4,
+     "code": 2,
+     "gefuehlt": 1,
+     "wind": 11,
+     "windAus": 217,
+     "feuchte": 86,
+     "druck": 993,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
      "code": 80,
      "max": 9,
      "min": 4,
-     "regen": 98,
-     "menge": 6.9,
+     "regen": 100,
+     "menge": 5.3,
      "wind": 17,
-     "windAus": 212,
-     "uv": 0.8,
+     "windAus": 210,
+     "uv": 0.7,
      "auf": "08:17",
      "unter": "16:01"
     },
     "morgen": {
      "datum": "2027-01-01",
-     "code": 80,
+     "code": 61,
      "max": 6,
      "min": 1,
      "regen": 98,
-     "menge": 3.3,
+     "menge": 2.8,
      "wind": 20,
-     "windAus": 193,
-     "uv": 1,
+     "windAus": 190,
+     "uv": 0.9,
      "auf": "08:17",
      "unter": "16:02"
     },
@@ -424,63 +425,63 @@
       "code": 80,
       "max": 9,
       "min": 4,
-      "regen": 98,
-      "menge": 6.9,
+      "regen": 100,
+      "menge": 5.3,
       "wind": 17,
-      "windAus": 212,
-      "uv": 0.8,
+      "windAus": 210,
+      "uv": 0.7,
       "auf": "08:17",
       "unter": "16:01"
      },
      {
       "datum": "2027-01-01",
-      "code": 80,
+      "code": 61,
       "max": 6,
       "min": 1,
       "regen": 98,
-      "menge": 3.3,
+      "menge": 2.8,
       "wind": 20,
-      "windAus": 193,
-      "uv": 1,
+      "windAus": 190,
+      "uv": 0.9,
       "auf": "08:17",
       "unter": "16:02"
      },
      {
       "datum": "2027-01-02",
-      "code": 71,
+      "code": 80,
       "max": 4,
       "min": 1,
-      "regen": 100,
-      "menge": 5.8,
-      "wind": 19,
-      "windAus": 243,
-      "uv": 0.1,
+      "regen": 98,
+      "menge": 6.4,
+      "wind": 27,
+      "windAus": 253,
+      "uv": 0.4,
       "auf": "08:16",
       "unter": "16:03"
      },
      {
       "datum": "2027-01-03",
-      "code": 3,
-      "max": 3,
-      "min": 1,
-      "regen": 11,
-      "menge": 0,
-      "wind": 10,
-      "windAus": 224,
-      "uv": 0.6,
+      "code": 85,
+      "max": 4,
+      "min": 2,
+      "regen": 18,
+      "menge": 0.5,
+      "wind": 9,
+      "windAus": 227,
+      "uv": 1,
       "auf": "08:16",
       "unter": "16:04"
      },
      {
       "datum": "2027-01-04",
-      "code": 45,
-      "max": 2,
-      "min": 0,
-      "regen": 0,
-      "menge": 0,
-      "wind": 4,
-      "windAus": 302,
-      "uv": 0.5,
+      "code": 3,
+      "max": 4,
+      "min": 1,
+      "regen": 8,
+      "menge": 0.3,
+      "wind": 10,
+      "windAus": 271,
+      "uv": 1,
       "auf": "08:16",
       "unter": "16:06"
      },
@@ -489,11 +490,11 @@
       "code": 71,
       "max": 2,
       "min": 0,
-      "regen": 13,
+      "regen": 15,
       "menge": 4.6,
       "wind": 19,
-      "windAus": 183,
-      "uv": 0.9,
+      "windAus": 196,
+      "uv": 0.6,
       "auf": "08:16",
       "unter": "16:07"
      },
@@ -502,147 +503,99 @@
       "code": 80,
       "max": 8,
       "min": 2,
-      "regen": 27,
+      "regen": 39,
       "menge": 3.8,
       "wind": 21,
       "windAus": 251,
-      "uv": 0.3,
+      "uv": 0.7,
       "auf": "08:15",
       "unter": "16:08"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 33
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 80,
+      "zeit": "19:00",
+      "grad": 4,
+      "code": 3,
       "regen": 23
      },
      {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 2,
-      "regen": 8
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 38
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "17:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 80,
-      "regen": 15
-     },
-     {
       "zeit": "20:00",
-      "grad": 5,
-      "code": 1,
+      "grad": 4,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 4,
-      "code": 2,
+      "code": 1,
       "regen": 0
      },
      {
       "zeit": "22:00",
       "grad": 4,
-      "code": 0,
+      "code": 2,
       "regen": 0
      },
      {
       "zeit": "23:00",
       "grad": 4,
-      "code": 2,
+      "code": 1,
       "regen": 3
      },
      {
       "zeit": "00:00",
       "grad": 4,
       "code": 3,
-      "regen": 0
+      "regen": 8
      },
      {
       "zeit": "01:00",
       "grad": 4,
-      "code": 80,
-      "regen": 3
+      "code": 2,
+      "regen": 13
      },
      {
       "zeit": "02:00",
       "grad": 4,
       "code": 3,
-      "regen": 15
+      "regen": 28
      },
      {
       "zeit": "03:00",
       "grad": 4,
-      "code": 3,
-      "regen": 13
+      "code": 2,
+      "regen": 20
      },
      {
       "zeit": "04:00",
       "grad": 4,
-      "code": 2,
-      "regen": 8
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "05:00",
       "grad": 4,
-      "code": 2,
+      "code": 3,
       "regen": 3
      },
      {
       "zeit": "06:00",
       "grad": 4,
-      "code": 1,
+      "code": 3,
       "regen": 3
      },
      {
       "zeit": "07:00",
       "grad": 4,
-      "code": 2,
-      "regen": 3
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "08:00",
       "grad": 4,
       "code": 2,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "09:00",
@@ -653,7 +606,55 @@
      {
       "zeit": "10:00",
       "grad": 4,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "11:00",
+      "grad": 5,
       "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "13:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "14:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "15:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 4,
+      "code": 3,
       "regen": 0
      }
     ]
@@ -664,15 +665,15 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 9,
-     "code": 3,
-     "gefuehlt": 5,
-     "wind": 14,
-     "windAus": 214,
-     "feuchte": 66,
-     "druck": 984,
+     "grad": 5,
+     "code": 2,
+     "gefuehlt": 2,
+     "wind": 12,
+     "windAus": 207,
+     "feuchte": 72,
+     "druck": 986,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
@@ -680,23 +681,23 @@
      "max": 10,
      "min": 5,
      "regen": 80,
-     "menge": 0.7,
+     "menge": 0.1,
      "wind": 18,
      "windAus": 215,
-     "uv": 0.9,
+     "uv": 1.1,
      "auf": "08:15",
      "unter": "16:11"
     },
     "morgen": {
      "datum": "2027-01-01",
-     "code": 61,
+     "code": 80,
      "max": 6,
-     "min": 2,
-     "regen": 75,
-     "menge": 2,
+     "min": 3,
+     "regen": 95,
+     "menge": 2.3,
      "wind": 17,
-     "windAus": 190,
-     "uv": 0.9,
+     "windAus": 188,
+     "uv": 1,
      "auf": "08:15",
      "unter": "16:12"
     },
@@ -707,23 +708,23 @@
       "max": 10,
       "min": 5,
       "regen": 80,
-      "menge": 0.7,
+      "menge": 0.1,
       "wind": 18,
       "windAus": 215,
-      "uv": 0.9,
+      "uv": 1.1,
       "auf": "08:15",
       "unter": "16:11"
      },
      {
       "datum": "2027-01-01",
-      "code": 61,
+      "code": 80,
       "max": 6,
-      "min": 2,
-      "regen": 75,
-      "menge": 2,
+      "min": 3,
+      "regen": 95,
+      "menge": 2.3,
       "wind": 17,
-      "windAus": 190,
-      "uv": 0.9,
+      "windAus": 188,
+      "uv": 1,
       "auf": "08:15",
       "unter": "16:12"
      },
@@ -731,24 +732,24 @@
       "datum": "2027-01-02",
       "code": 80,
       "max": 5,
-      "min": 1,
+      "min": 2,
       "regen": 85,
-      "menge": 1.5,
+      "menge": 2.3,
       "wind": 21,
-      "windAus": 244,
-      "uv": 0.6,
+      "windAus": 248,
+      "uv": 0.8,
       "auf": "08:15",
       "unter": "16:13"
      },
      {
       "datum": "2027-01-03",
-      "code": 85,
-      "max": 3,
+      "code": 3,
+      "max": 4,
       "min": 1,
-      "regen": 8,
-      "menge": 0.1,
-      "wind": 8,
-      "windAus": 228,
+      "regen": 16,
+      "menge": 0.4,
+      "wind": 9,
+      "windAus": 241,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:14"
@@ -756,12 +757,12 @@
      {
       "datum": "2027-01-04",
       "code": 3,
-      "max": 3,
+      "max": 2,
       "min": 0,
-      "regen": 15,
-      "menge": 0.3,
-      "wind": 6,
-      "windAus": 291,
+      "regen": 20,
+      "menge": 0,
+      "wind": 8,
+      "windAus": 259,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:15"
@@ -770,12 +771,12 @@
       "datum": "2027-01-05",
       "code": 85,
       "max": 3,
-      "min": -1,
-      "regen": 22,
+      "min": 0,
+      "regen": 14,
       "menge": 1.3,
       "wind": 16,
-      "windAus": 194,
-      "uv": 1.1,
+      "windAus": 203,
+      "uv": 1.2,
       "auf": "08:14",
       "unter": "16:17"
      },
@@ -784,64 +785,16 @@
       "code": 80,
       "max": 7,
       "min": 3,
-      "regen": 32,
+      "regen": 50,
       "menge": 2.3,
       "wind": 20,
       "windAus": 250,
-      "uv": 0.4,
+      "uv": 0.7,
       "auf": "08:14",
       "unter": "16:18"
      }
     ],
     "stunden": [
-     {
-      "zeit": "11:00",
-      "grad": 9,
-      "code": 0,
-      "regen": 5
-     },
-     {
-      "zeit": "12:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "14:00",
-      "grad": 9,
-      "code": 3,
-      "regen": 43
-     },
-     {
-      "zeit": "15:00",
-      "grad": 9,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 25
-     },
-     {
-      "zeit": "18:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 3
-     },
      {
       "zeit": "19:00",
       "grad": 5,
@@ -857,86 +810,134 @@
      {
       "zeit": "21:00",
       "grad": 5,
-      "code": 2,
+      "code": 3,
       "regen": 3
      },
      {
       "zeit": "22:00",
       "grad": 5,
-      "code": 2,
-      "regen": 5
+      "code": 3,
+      "regen": 15
      },
      {
       "zeit": "23:00",
       "grad": 5,
       "code": 2,
-      "regen": 8
+      "regen": 20
      },
      {
       "zeit": "00:00",
       "grad": 5,
-      "code": 3,
-      "regen": 3
+      "code": 2,
+      "regen": 5
      },
      {
       "zeit": "01:00",
       "grad": 5,
       "code": 2,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "02:00",
       "grad": 5,
       "code": 2,
-      "regen": 8
+      "regen": 3
      },
      {
       "zeit": "03:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "07:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 5
-     },
-     {
-      "zeit": "08:00",
       "grad": 4,
       "code": 3,
       "regen": 3
      },
      {
-      "zeit": "09:00",
+      "zeit": "04:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "05:00",
       "grad": 4,
       "code": 2,
       "regen": 0
      },
      {
+      "zeit": "06:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "07:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "08:00",
+      "grad": 4,
+      "code": 80,
+      "regen": 5
+     },
+     {
+      "zeit": "09:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
+     },
+     {
       "zeit": "10:00",
       "grad": 4,
-      "code": 2,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "11:00",
+      "grad": 5,
+      "code": 3,
       "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "14:00",
+      "grad": 6,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 18
      }
     ]
    },
@@ -946,25 +947,25 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
-     "code": 3,
-     "gefuehlt": 3,
-     "wind": 14,
-     "windAus": 243,
+     "grad": 6,
+     "code": 2,
+     "gefuehlt": 2,
+     "wind": 17,
+     "windAus": 233,
      "feuchte": 73,
-     "druck": 989,
+     "druck": 990,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
      "code": 55,
      "max": 8,
      "min": 5,
-     "regen": 99,
-     "menge": 2.8,
+     "regen": 100,
+     "menge": 2.7,
      "wind": 21,
-     "windAus": 215,
+     "windAus": 218,
      "uv": 1.1,
      "auf": "08:35",
      "unter": "16:35"
@@ -975,10 +976,10 @@
      "max": 6,
      "min": 2,
      "regen": 100,
-     "menge": 10.3,
-     "wind": 26,
+     "menge": 9,
+     "wind": 28,
      "windAus": 177,
-     "uv": 0.5,
+     "uv": 0.6,
      "auf": "08:34",
      "unter": "16:36"
     },
@@ -988,10 +989,10 @@
       "code": 55,
       "max": 8,
       "min": 5,
-      "regen": 99,
-      "menge": 2.8,
+      "regen": 100,
+      "menge": 2.7,
       "wind": 21,
-      "windAus": 215,
+      "windAus": 218,
       "uv": 1.1,
       "auf": "08:35",
       "unter": "16:35"
@@ -1002,223 +1003,223 @@
       "max": 6,
       "min": 2,
       "regen": 100,
-      "menge": 10.3,
-      "wind": 26,
+      "menge": 9,
+      "wind": 28,
       "windAus": 177,
-      "uv": 0.5,
+      "uv": 0.6,
       "auf": "08:34",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-02",
-      "code": 61,
+      "code": 53,
       "max": 5,
       "min": 2,
-      "regen": 95,
-      "menge": 4.5,
-      "wind": 22,
-      "windAus": 253,
+      "regen": 100,
+      "menge": 2,
+      "wind": 21,
+      "windAus": 259,
       "uv": 1.2,
       "auf": "08:34",
       "unter": "16:37"
      },
      {
       "datum": "2027-01-03",
-      "code": 51,
+      "code": 85,
       "max": 4,
-      "min": -1,
-      "regen": 33,
-      "menge": 1.9,
-      "wind": 15,
-      "windAus": 258,
+      "min": 0,
+      "regen": 41,
+      "menge": 2.4,
+      "wind": 20,
+      "windAus": 254,
       "uv": 1.2,
       "auf": "08:34",
       "unter": "16:38"
      },
      {
       "datum": "2027-01-04",
-      "code": 3,
+      "code": 85,
       "max": 2,
-      "min": -2,
-      "regen": 20,
-      "menge": 0,
-      "wind": 9,
-      "windAus": 141,
-      "uv": 1.2,
+      "min": 0,
+      "regen": 16,
+      "menge": 0.3,
+      "wind": 10,
+      "windAus": 203,
+      "uv": 0.8,
       "auf": "08:34",
       "unter": "16:39"
      },
      {
       "datum": "2027-01-05",
-      "code": 3,
-      "max": 2,
-      "min": -2,
-      "regen": 52,
-      "menge": 0,
-      "wind": 18,
-      "windAus": 141,
-      "uv": 1.1,
+      "code": 51,
+      "max": 5,
+      "min": 0,
+      "regen": 45,
+      "menge": 1.3,
+      "wind": 19,
+      "windAus": 176,
+      "uv": 0.4,
       "auf": "08:34",
       "unter": "16:40"
      },
      {
       "datum": "2027-01-06",
-      "code": 51,
-      "max": 4,
+      "code": 53,
+      "max": 6,
       "min": -2,
-      "regen": 62,
-      "menge": 1.6,
-      "wind": 15,
-      "windAus": 138,
-      "uv": 1,
+      "regen": 56,
+      "menge": 4.5,
+      "wind": 19,
+      "windAus": 177,
+      "uv": 0.7,
       "auf": "08:33",
       "unter": "16:42"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 84
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 68
-     },
-     {
-      "zeit": "13:00",
-      "grad": 8,
-      "code": 2,
-      "regen": 55
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 0,
-      "regen": 49
-     },
-     {
-      "zeit": "15:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 47
-     },
-     {
-      "zeit": "16:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 45
-     },
-     {
-      "zeit": "17:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 42
-     },
-     {
-      "zeit": "18:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 39
-     },
-     {
       "zeit": "19:00",
       "grad": 6,
-      "code": 51,
-      "regen": 39
+      "code": 3,
+      "regen": 61
      },
      {
       "zeit": "20:00",
       "grad": 6,
-      "code": 3,
-      "regen": 44
+      "code": 0,
+      "regen": 61
      },
      {
       "zeit": "21:00",
-      "grad": 6,
+      "grad": 5,
       "code": 3,
-      "regen": 52
+      "regen": 56
      },
      {
       "zeit": "22:00",
       "grad": 6,
-      "code": 0,
-      "regen": 55
+      "code": 3,
+      "regen": 51
      },
      {
       "zeit": "23:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 50
+      "grad": 6,
+      "code": 3,
+      "regen": 46
      },
      {
       "zeit": "00:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 41
+      "grad": 6,
+      "code": 51,
+      "regen": 40
      },
      {
       "zeit": "01:00",
-      "grad": 5,
+      "grad": 6,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "02:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 33
+     },
+     {
+      "zeit": "03:00",
+      "grad": 4,
       "code": 3,
       "regen": 33
      },
      {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 30
-     },
-     {
-      "zeit": "03:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 29
-     },
-     {
       "zeit": "04:00",
-      "grad": 5,
-      "code": 51,
-      "regen": 27
+      "grad": 4,
+      "code": 3,
+      "regen": 31
      },
      {
       "zeit": "05:00",
       "grad": 5,
       "code": 3,
-      "regen": 21
+      "regen": 26
      },
      {
       "zeit": "06:00",
       "grad": 5,
-      "code": 3,
-      "regen": 15
+      "code": 2,
+      "regen": 19
      },
      {
       "zeit": "07:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 10
+      "grad": 4,
+      "code": 0,
+      "regen": 14
      },
      {
       "zeit": "08:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 7
+      "grad": 4,
+      "code": 3,
+      "regen": 11
      },
      {
       "zeit": "09:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 6
+      "regen": 9
      },
      {
       "zeit": "10:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 16
+     },
+     {
+      "zeit": "11:00",
       "grad": 5,
       "code": 3,
-      "regen": 12
+      "regen": 37
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 66
+     },
+     {
+      "zeit": "13:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 88
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 55,
+      "regen": 97
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 99
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 100
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 100
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 100
      }
     ]
    },
@@ -1228,15 +1229,15 @@
     "lon": 8.68,
     "teil": "Westen",
     "jetzt": {
-     "grad": 7,
-     "code": 61,
-     "gefuehlt": 3,
-     "wind": 19,
-     "windAus": 237,
-     "feuchte": 76,
-     "druck": 985,
+     "grad": 6,
+     "code": 80,
+     "gefuehlt": 1,
+     "wind": 16,
+     "windAus": 221,
+     "feuchte": 79,
+     "druck": 988,
      "niederschlag": 0.1,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
@@ -1244,9 +1245,9 @@
      "max": 8,
      "min": 5,
      "regen": 100,
-     "menge": 5.9,
-     "wind": 21,
-     "windAus": 220,
+     "menge": 4.9,
+     "wind": 20,
+     "windAus": 221,
      "uv": 0.7,
      "auf": "08:24",
      "unter": "16:32"
@@ -1254,13 +1255,13 @@
     "morgen": {
      "datum": "2027-01-01",
      "code": 80,
-     "max": 7,
-     "min": 3,
+     "max": 6,
+     "min": 1,
      "regen": 100,
-     "menge": 15.2,
-     "wind": 22,
-     "windAus": 200,
-     "uv": 0.6,
+     "menge": 14.9,
+     "wind": 19,
+     "windAus": 202,
+     "uv": 0.7,
      "auf": "08:24",
      "unter": "16:33"
     },
@@ -1271,9 +1272,9 @@
       "max": 8,
       "min": 5,
       "regen": 100,
-      "menge": 5.9,
-      "wind": 21,
-      "windAus": 220,
+      "menge": 4.9,
+      "wind": 20,
+      "windAus": 221,
       "uv": 0.7,
       "auf": "08:24",
       "unter": "16:32"
@@ -1281,13 +1282,13 @@
      {
       "datum": "2027-01-01",
       "code": 80,
-      "max": 7,
-      "min": 3,
+      "max": 6,
+      "min": 1,
       "regen": 100,
-      "menge": 15.2,
-      "wind": 22,
-      "windAus": 200,
-      "uv": 0.6,
+      "menge": 14.9,
+      "wind": 19,
+      "windAus": 202,
+      "uv": 0.7,
       "auf": "08:24",
       "unter": "16:33"
      },
@@ -1295,25 +1296,25 @@
       "datum": "2027-01-02",
       "code": 80,
       "max": 5,
-      "min": 0,
-      "regen": 75,
-      "menge": 0.6,
-      "wind": 23,
-      "windAus": 243,
-      "uv": 1,
+      "min": 1,
+      "regen": 98,
+      "menge": 1.1,
+      "wind": 21,
+      "windAus": 242,
+      "uv": 1.1,
       "auf": "08:24",
       "unter": "16:34"
      },
      {
       "datum": "2027-01-03",
-      "code": 85,
-      "max": 4,
+      "code": 71,
+      "max": 5,
       "min": 0,
-      "regen": 13,
-      "menge": 0.7,
-      "wind": 8,
-      "windAus": 235,
-      "uv": 0.7,
+      "regen": 30,
+      "menge": 0.4,
+      "wind": 9,
+      "windAus": 237,
+      "uv": 1.2,
       "auf": "08:23",
       "unter": "16:35"
      },
@@ -1321,12 +1322,12 @@
       "datum": "2027-01-04",
       "code": 3,
       "max": 2,
-      "min": 0,
-      "regen": 9,
+      "min": -1,
+      "regen": 13,
       "menge": 0,
-      "wind": 6,
-      "windAus": 183,
-      "uv": 0.8,
+      "wind": 7,
+      "windAus": 218,
+      "uv": 0.9,
       "auf": "08:23",
       "unter": "16:36"
      },
@@ -1335,11 +1336,11 @@
       "code": 3,
       "max": 4,
       "min": 0,
-      "regen": 42,
+      "regen": 47,
       "menge": 0,
       "wind": 14,
-      "windAus": 205,
-      "uv": 0.9,
+      "windAus": 208,
+      "uv": 1,
       "auf": "08:23",
       "unter": "16:37"
      },
@@ -1348,159 +1349,159 @@
       "code": 61,
       "max": 8,
       "min": 4,
-      "regen": 43,
+      "regen": 51,
       "menge": 1.2,
       "wind": 13,
       "windAus": 220,
-      "uv": 0.8,
+      "uv": 0.5,
       "auf": "08:23",
       "unter": "16:38"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "12:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 73
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 58
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 2,
-      "regen": 15
-     },
-     {
-      "zeit": "16:00",
+      "zeit": "19:00",
       "grad": 6,
       "code": 80,
-      "regen": 3
-     },
-     {
-      "zeit": "17:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 0
+      "regen": 8
      },
      {
       "zeit": "20:00",
       "grad": 5,
       "code": 80,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "21:00",
-      "grad": 5,
-      "code": 80,
-      "regen": 5
-     },
-     {
-      "zeit": "22:00",
       "grad": 5,
       "code": 3,
       "regen": 0
      },
      {
+      "zeit": "22:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 3
+     },
+     {
       "zeit": "23:00",
       "grad": 5,
-      "code": 80,
-      "regen": 3
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "00:00",
       "grad": 5,
-      "code": 80,
-      "regen": 5
+      "code": 61,
+      "regen": 10
      },
      {
       "zeit": "01:00",
       "grad": 5,
-      "code": 3,
-      "regen": 13
+      "code": 80,
+      "regen": 8
      },
      {
       "zeit": "02:00",
       "grad": 5,
-      "code": 3,
-      "regen": 23
+      "code": 61,
+      "regen": 25
      },
      {
       "zeit": "03:00",
       "grad": 5,
       "code": 80,
-      "regen": 35
+      "regen": 40
      },
      {
       "zeit": "04:00",
       "grad": 4,
-      "code": 80,
-      "regen": 55
+      "code": 3,
+      "regen": 70
      },
      {
       "zeit": "05:00",
       "grad": 4,
       "code": 3,
-      "regen": 63
+      "regen": 75
      },
      {
       "zeit": "06:00",
       "grad": 4,
-      "code": 80,
-      "regen": 65
+      "code": 61,
+      "regen": 50
      },
      {
       "zeit": "07:00",
       "grad": 4,
-      "code": 80,
-      "regen": 58
+      "code": 61,
+      "regen": 55
      },
      {
       "zeit": "08:00",
       "grad": 4,
-      "code": 3,
-      "regen": 48
+      "code": 80,
+      "regen": 40
      },
      {
       "zeit": "09:00",
       "grad": 4,
       "code": 80,
-      "regen": 35
+      "regen": 30
      },
      {
       "zeit": "10:00",
       "grad": 4,
-      "code": 80,
-      "regen": 35
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 33
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 55
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 88
+     },
+     {
+      "zeit": "16:00",
+      "grad": 1,
+      "code": 63,
+      "regen": 100
+     },
+     {
+      "zeit": "17:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "18:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 95
      }
     ]
    },
@@ -1510,15 +1511,15 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 8,
-     "code": 61,
-     "gefuehlt": 4,
-     "wind": 18,
-     "windAus": 242,
-     "feuchte": 73,
-     "druck": 971,
-     "niederschlag": 0.1,
-     "tag": 1
+     "grad": 4,
+     "code": 2,
+     "gefuehlt": 1,
+     "wind": 11,
+     "windAus": 204,
+     "feuchte": 72,
+     "druck": 974,
+     "niederschlag": 0,
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
@@ -1526,22 +1527,22 @@
      "max": 9,
      "min": 4,
      "regen": 93,
-     "menge": 1.8,
+     "menge": 3.2,
      "wind": 20,
      "windAus": 218,
-     "uv": 1.2,
+     "uv": 0.9,
      "auf": "08:16",
      "unter": "16:36"
     },
     "morgen": {
      "datum": "2027-01-01",
-     "code": 81,
+     "code": 80,
      "max": 7,
      "min": 3,
      "regen": 100,
-     "menge": 12.7,
-     "wind": 28,
-     "windAus": 206,
+     "menge": 14.1,
+     "wind": 27,
+     "windAus": 207,
      "uv": 1,
      "auf": "08:16",
      "unter": "16:37"
@@ -1553,61 +1554,61 @@
       "max": 9,
       "min": 4,
       "regen": 93,
-      "menge": 1.8,
+      "menge": 3.2,
       "wind": 20,
       "windAus": 218,
-      "uv": 1.2,
+      "uv": 0.9,
       "auf": "08:16",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-01",
-      "code": 81,
+      "code": 80,
       "max": 7,
       "min": 3,
       "regen": 100,
-      "menge": 12.7,
-      "wind": 28,
-      "windAus": 206,
+      "menge": 14.1,
+      "wind": 27,
+      "windAus": 207,
       "uv": 1,
       "auf": "08:16",
       "unter": "16:37"
      },
      {
       "datum": "2027-01-02",
-      "code": 80,
-      "max": 5,
+      "code": 85,
+      "max": 4,
       "min": 1,
-      "regen": 73,
-      "menge": 4.3,
-      "wind": 29,
-      "windAus": 244,
-      "uv": 1.3,
+      "regen": 88,
+      "menge": 4,
+      "wind": 26,
+      "windAus": 242,
+      "uv": 1.1,
       "auf": "08:16",
       "unter": "16:38"
      },
      {
       "datum": "2027-01-03",
-      "code": 71,
+      "code": 85,
       "max": 2,
-      "min": 1,
-      "regen": 32,
-      "menge": 1.2,
-      "wind": 13,
-      "windAus": 270,
-      "uv": 0.9,
+      "min": 0,
+      "regen": 28,
+      "menge": 1,
+      "wind": 11,
+      "windAus": 273,
+      "uv": 1.3,
       "auf": "08:16",
       "unter": "16:39"
      },
      {
       "datum": "2027-01-04",
       "code": 2,
-      "max": 2,
-      "min": 0,
-      "regen": 36,
+      "max": 1,
+      "min": -1,
+      "regen": 26,
       "menge": 0,
-      "wind": 10,
-      "windAus": 179,
+      "wind": 7,
+      "windAus": 241,
       "uv": 1.2,
       "auf": "08:15",
       "unter": "16:40"
@@ -1617,11 +1618,11 @@
       "code": 3,
       "max": 4,
       "min": -1,
-      "regen": 41,
+      "regen": 32,
       "menge": 0,
       "wind": 12,
-      "windAus": 201,
-      "uv": 1.1,
+      "windAus": 208,
+      "uv": 1.3,
       "auf": "08:15",
       "unter": "16:41"
      },
@@ -1630,152 +1631,104 @@
       "code": 61,
       "max": 9,
       "min": 4,
-      "regen": 53,
+      "regen": 36,
       "menge": 1.7,
       "wind": 12,
       "windAus": 225,
-      "uv": 0.4,
+      "uv": 0.7,
       "auf": "08:15",
       "unter": "16:42"
      }
     ],
     "stunden": [
      {
-      "zeit": "11:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 50
-     },
-     {
-      "zeit": "12:00",
-      "grad": 8,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 30
-     },
-     {
-      "zeit": "14:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 3
-     },
-     {
-      "zeit": "15:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 1,
-      "regen": 0
-     },
-     {
       "zeit": "19:00",
-      "grad": 4,
+      "grad": 5,
       "code": 2,
       "regen": 0
      },
      {
       "zeit": "20:00",
       "grad": 4,
-      "code": 1,
-      "regen": 3
+      "code": 2,
+      "regen": 0
      },
      {
       "zeit": "21:00",
       "grad": 4,
-      "code": 2,
-      "regen": 20
+      "code": 3,
+      "regen": 13
      },
      {
       "zeit": "22:00",
       "grad": 4,
       "code": 2,
-      "regen": 20
+      "regen": 10
      },
      {
       "zeit": "23:00",
       "grad": 4,
-      "code": 3,
-      "regen": 18
+      "code": 2,
+      "regen": 15
      },
      {
       "zeit": "00:00",
       "grad": 4,
       "code": 3,
-      "regen": 28
+      "regen": 15
      },
      {
       "zeit": "01:00",
       "grad": 4,
-      "code": 2,
-      "regen": 18
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "02:00",
       "grad": 4,
-      "code": 2,
+      "code": 80,
       "regen": 15
      },
      {
       "zeit": "03:00",
       "grad": 4,
       "code": 3,
-      "regen": 10
+      "regen": 15
      },
      {
       "zeit": "04:00",
       "grad": 4,
       "code": 3,
-      "regen": 13
+      "regen": 18
      },
      {
       "zeit": "05:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
-      "regen": 10
+      "regen": 23
      },
      {
       "zeit": "06:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 20
+      "grad": 4,
+      "code": 3,
+      "regen": 25
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 10
+      "grad": 4,
+      "code": 1,
+      "regen": 18
      },
      {
       "zeit": "08:00",
       "grad": 3,
-      "code": 2,
-      "regen": 5
+      "code": 1,
+      "regen": 3
      },
      {
       "zeit": "09:00",
       "grad": 3,
-      "code": 3,
+      "code": 2,
       "regen": 3
      },
      {
@@ -1783,6 +1736,54 @@
       "grad": 4,
       "code": 3,
       "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 6,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 7,
+      "code": 3,
+      "regen": 20
+     },
+     {
+      "zeit": "15:00",
+      "grad": 6,
+      "code": 61,
+      "regen": 68
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 61,
+      "regen": 93
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 63,
+      "regen": 100
+     },
+     {
+      "zeit": "18:00",
+      "grad": 4,
+      "code": 63,
+      "regen": 100
      }
     ]
    },
@@ -1792,26 +1793,26 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 6,
-     "code": 61,
-     "gefuehlt": 3,
-     "wind": 11,
-     "windAus": 232,
-     "feuchte": 88,
-     "druck": 941,
-     "niederschlag": 0.4,
-     "tag": 1
+     "grad": 4,
+     "code": 3,
+     "gefuehlt": 0,
+     "wind": 10,
+     "windAus": 231,
+     "feuchte": 66,
+     "druck": 944,
+     "niederschlag": 0,
+     "tag": 0
     },
     "heute": {
      "datum": "2026-12-31",
      "code": 61,
      "max": 7,
-     "min": 1,
+     "min": 2,
      "regen": 100,
-     "menge": 9,
-     "wind": 21,
-     "windAus": 233,
-     "uv": 0.5,
+     "menge": 5.4,
+     "wind": 24,
+     "windAus": 234,
+     "uv": 0.3,
      "auf": "08:03",
      "unter": "16:29"
     },
@@ -1819,11 +1820,11 @@
      "datum": "2027-01-01",
      "code": 80,
      "max": 6,
-     "min": 1,
-     "regen": 53,
-     "menge": 1.2,
-     "wind": 24,
-     "windAus": 214,
+     "min": 2,
+     "regen": 78,
+     "menge": 1.5,
+     "wind": 35,
+     "windAus": 216,
      "uv": 1.4,
      "auf": "08:03",
      "unter": "16:30"
@@ -1833,12 +1834,12 @@
       "datum": "2026-12-31",
       "code": 61,
       "max": 7,
-      "min": 1,
+      "min": 2,
       "regen": 100,
-      "menge": 9,
-      "wind": 21,
-      "windAus": 233,
-      "uv": 0.5,
+      "menge": 5.4,
+      "wind": 24,
+      "windAus": 234,
+      "uv": 0.3,
       "auf": "08:03",
       "unter": "16:29"
      },
@@ -1846,11 +1847,11 @@
       "datum": "2027-01-01",
       "code": 80,
       "max": 6,
-      "min": 1,
-      "regen": 53,
-      "menge": 1.2,
-      "wind": 24,
-      "windAus": 214,
+      "min": 2,
+      "regen": 78,
+      "menge": 1.5,
+      "wind": 35,
+      "windAus": 216,
       "uv": 1.4,
       "auf": "08:03",
       "unter": "16:30"
@@ -1858,13 +1859,13 @@
      {
       "datum": "2027-01-02",
       "code": 3,
-      "max": 6,
+      "max": 5,
       "min": 0,
-      "regen": 58,
+      "regen": 50,
       "menge": 0,
-      "wind": 32,
-      "windAus": 257,
-      "uv": 1.2,
+      "wind": 35,
+      "windAus": 255,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:31"
      },
@@ -1872,12 +1873,12 @@
       "datum": "2027-01-03",
       "code": 85,
       "max": 1,
-      "min": -1,
-      "regen": 49,
-      "menge": 1.4,
-      "wind": 11,
-      "windAus": 275,
-      "uv": 1,
+      "min": 0,
+      "regen": 57,
+      "menge": 1.9,
+      "wind": 14,
+      "windAus": 278,
+      "uv": 1.3,
       "auf": "08:03",
       "unter": "16:32"
      },
@@ -1885,12 +1886,12 @@
       "datum": "2027-01-04",
       "code": 85,
       "max": 0,
-      "min": -2,
-      "regen": 64,
-      "menge": 1,
-      "wind": 11,
-      "windAus": 298,
-      "uv": 0.9,
+      "min": -1,
+      "regen": 58,
+      "menge": 1.1,
+      "wind": 12,
+      "windAus": 292,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:33"
      },
@@ -1898,12 +1899,12 @@
       "datum": "2027-01-05",
       "code": 61,
       "max": 2,
-      "min": -3,
-      "regen": 47,
+      "min": -2,
+      "regen": 41,
       "menge": 0.1,
       "wind": 17,
-      "windAus": 212,
-      "uv": 1.4,
+      "windAus": 225,
+      "uv": 1.5,
       "auf": "08:03",
       "unter": "16:34"
      },
@@ -1912,64 +1913,16 @@
       "code": 61,
       "max": 6,
       "min": 2,
-      "regen": 72,
+      "regen": 55,
       "menge": 2.6,
       "wind": 19,
       "windAus": 254,
-      "uv": 0.4,
+      "uv": 0.8,
       "auf": "08:03",
       "unter": "16:35"
      }
     ],
     "stunden": [
-     {
-      "zeit": "11:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "12:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "14:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 65
-     },
-     {
-      "zeit": "16:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "17:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 8
-     },
      {
       "zeit": "19:00",
       "grad": 4,
@@ -1984,7 +1937,7 @@
      },
      {
       "zeit": "21:00",
-      "grad": 2,
+      "grad": 3,
       "code": 0,
       "regen": 0
      },
@@ -1992,25 +1945,25 @@
       "zeit": "22:00",
       "grad": 2,
       "code": 0,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "23:00",
-      "grad": 1,
+      "grad": 2,
       "code": 0,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "00:00",
       "grad": 2,
       "code": 3,
-      "regen": 18
+      "regen": 25
      },
      {
       "zeit": "01:00",
-      "grad": 2,
+      "grad": 3,
       "code": 3,
-      "regen": 45
+      "regen": 40
      },
      {
       "zeit": "02:00",
@@ -2021,49 +1974,97 @@
      {
       "zeit": "03:00",
       "grad": 2,
-      "code": 3,
-      "regen": 20
+      "code": 80,
+      "regen": 25
      },
      {
       "zeit": "04:00",
       "grad": 2,
       "code": 3,
-      "regen": 13
+      "regen": 10
      },
      {
       "zeit": "05:00",
       "grad": 2,
       "code": 3,
-      "regen": 18
+      "regen": 15
      },
      {
       "zeit": "06:00",
       "grad": 2,
-      "code": 2,
-      "regen": 5
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "07:00",
       "grad": 2,
-      "code": 2,
-      "regen": 10
+      "code": 3,
+      "regen": 8
      },
      {
       "zeit": "08:00",
       "grad": 2,
-      "code": 2,
-      "regen": 0
+      "code": 3,
+      "regen": 3
      },
      {
       "zeit": "09:00",
-      "grad": 1,
+      "grad": 2,
       "code": 3,
-      "regen": 0
+      "regen": 3
      },
      {
       "zeit": "10:00",
       "grad": 2,
       "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 6,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 61,
       "regen": 0
      }
     ]
@@ -2071,9 +2072,9 @@
   ],
   "text": [
    "Heute liegen die Höchstwerte zwischen 7 und 10 Grad.",
-   "Die Vorhersage für morgen, Freitag: im Norden und Osten leichter Regen, im Süden und Westen Regenschauer.",
+   "Die Vorhersage für morgen, Freitag, im ganzen Land: Regenschauer.",
    "Die Temperaturen erreichen dann 5 bis 7 Grad.",
-   "Am wärmsten wird es in Frankfurt mit 7 Grad.",
+   "Am wärmsten wird es in Stuttgart mit 7 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
@@ -2086,19 +2087,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 5.8
+       "regen": 3.7
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 4,
-       "regen": 3.7
+       "grad": 5,
+       "regen": 8.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 0.2
+       "regen": 0.6
       }
      ]
     },
@@ -2109,19 +2110,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 3.3
+       "regen": 2.8
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 6,
-       "regen": 3.8
+       "regen": 4.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 1.1
+       "grad": 6,
+       "regen": 0.6
       }
      ]
     },
@@ -2132,19 +2133,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 2
+       "regen": 2.3
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 6,
-       "regen": 1.8
+       "regen": 0.7
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 6,
-       "regen": 1.7
+       "grad": 5,
+       "regen": 1.9
       }
      ]
     },
@@ -2155,19 +2156,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 9.7
+       "regen": 10.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 6,
-       "regen": 5.9
+       "regen": 6.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 12.1
+       "regen": 15.6
       }
      ]
     },
@@ -2177,20 +2178,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 7,
-       "regen": 15.2
+       "grad": 6,
+       "regen": 14.9
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 21.3
+       "grad": 7,
+       "regen": 10.8
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 10.3
+       "regen": 11.7
       }
      ]
     },
@@ -2201,19 +2202,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 7,
-       "regen": 12.7
+       "regen": 14.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 7,
-       "regen": 11.2
+       "regen": 10.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 6,
-       "regen": 7
+       "regen": 4.9
       }
      ]
     },
@@ -2224,19 +2225,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 1.2
+       "regen": 1.5
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 0.9
+       "regen": 3.7
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 6,
-       "regen": 0.2
+       "regen": 0
       }
      ]
     }
@@ -2262,21 +2263,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 7 und 10 Grad. Die Vorhersage für morgen, ",
-   "d": "6dc0053d0b.mp3",
-   "l": 19.88,
-   "s": [
-    0.25,
-    3.69,
-    10.8,
-    14.11,
-    17.11
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2449,7 +2436,7 @@
    {
     "k": "Guten Tag und herzlich willkommen beim Nachrichten-Heft. Wirtschaft von Donnerst",
     "d": "659229e760.mp3",
-    "l": 12.0,
+    "l": 12,
     "s": [
      0.25,
      3.66,
@@ -2517,62 +2504,1123 @@
  },
  "nachrichten": [
   {
-   "id": "us-militaer-schiff-vor-kuba",
+   "id": "busunlueck-tuerkei-23-tote",
    "rubrik": "Welt",
-   "zeit": "2026-12-31T10:35:35.000Z",
-   "aktualisiert": "aktualisiert um 11:40 Uhr",
-   "titel": "US-Präsident Trump setzt Importverbot für chinesische Autos in Kraft",
-   "vorspann": "Die USA haben ein Import- und Herstellungsverbot für Fahrzeuge mit China-Bezug in Kraft gesetzt. China kritisiert diese Maßnahme scharf und wirft den USA Protektionismus vor.",
+   "zeit": "2026-12-31T18:15:18.000Z",
+   "aktualisiert": "aktualisiert um 19:39 Uhr",
+   "titel": "Reisebusunfall in der Ost-Türkei",
+   "vorspann": "Bei einem Reisebusunfall im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Der Bus war auf dem Weg nach Georgien und geriet auf eisglatter Fahrbahn in eine Böschung.",
    "eil": false,
    "verstaendlich": {
     "stufe": "mittel",
     "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
    },
    "zusammenfassung": [
-    "US-Präsident Donald Trump hat ein Import- und Herstellungsverbot für chinesische Autos in Kraft gesetzt.",
-    "Das Gesetz soll laut US-Politikern die nationale Sicherheit und die heimische Automobilindustrie schützen.",
-    "China kritisiert die Maßnahme scharf als protektionistisch und kündigt an, eigene Interessen zu verteidigen.",
-    "Die USA und China verlängerten zudem ihre Pause im Handelsstreit bis zum zehnten Juli 2027."
+    "Ein Reisebus mit Urlaubern auf dem Weg nach Georgien ist im Osten des Landes verunglückt.",
+    "Das Fahrzeug stürzte auf einer eisglarten Straße in der Provinz Erzurum eine Böschung hinab.",
+    "Bei dem Unglück starben mindestens 23 Menschen, 25 weitere Personen wurden verletzt.",
+    "Behörden leiteten Untersuchungen zu dem Verkehrsunfall ein."
    ],
    "einig": [
     [
-     "US-Präsident Donald Trump hat das Importverbot für chinesische Autos unterzeichnet und in Kraft gesetzt.",
+     "Mindestens 23 Menschen starben bei dem Busunglück im Osten der Türkei.",
      [
       "Tagesschau/ARD",
-      "Spiegel"
+      "Deutschlandfunk",
+      "BBC"
      ]
     ],
     [
-     "Das chinesische Außenministerium und Sprecherin Mao Ning kritisieren das Verbot als Protektionismus und Missbrauch des Begriffs der nationalen Sicherheit.",
+     "Es gab 25 Verletzte bei dem Unfall.",
      [
       "Tagesschau/ARD",
-      "Spiegel"
+      "BBC"
      ]
     ],
     [
-     "Das Gesetz untersagt den Import, die Herstellung und den Verkauf von Autos mit China-Bezug.",
+     "Der Bus war auf dem Weg nach Georgien für eine Silvesterreise.",
      [
       "Tagesschau/ARD",
-      "Spiegel"
+      "BBC"
      ]
     ]
    ],
    "unklar": [
-    "Über konkrete Gegenmaßnahmen seitens Chinas gibt es laut dem Außenministerium noch keine Angaben (Tagesschau/ARD)."
+    "Die genaue Nationalität aller Passagiere ist von den Behörden noch nicht bestätigt worden."
    ],
    "positionen": [
     [
-     "US-Regierung und beteiligte Abgeordnete",
-     "Das Gesetz schützt amerikanische Verbraucher, die nationale Sicherheit und Arbeitsplätze in der heimischen Autoindustrie vor Einflüssen aus China.",
-     "Tagesschau/ARD, Spiegel"
+     "Mustafa Ciftci (Türkischer Innenminister)",
+     "Teilte die Opferzahlen mit und bestätigte administrative Untersuchungen.",
+     "Tagesschau/ARD,BBC"
     ],
     [
-     "Chinesisches Außenministerium",
-     "Die USA nutzen den Begriff der nationalen Sicherheit als Vorwand für Protektionismus, schaden Verbrauchern und gefährden globale Lieferketten; China wird seine Rechte verteidigen.",
-     "Tagesschau/ARD, Spiegel"
+     "Aydin Barus (Gouverneur der Provinz Erzurum)",
+     "Erklärte, der Reisebus sei nicht den Straßen- und Wetterverhältnissen entsprechend gefahren worden.",
+     "Tagesschau/ARD,BBC"
+    ],
+    [
+     "Recep Tayyip Erdogan (Türkischer Präsident)",
+     "Sprach den Familien sein Beileid aus und kündigte eine sorgfältige Untersuchung an.",
+     "Tagesschau/ARD,BBC"
     ]
    ],
-   "fehlend": "Stimmen von europäischen Autobauern oder Vertretern der Welthandelsorganisation kommen in den Berichten nicht vor.",
+   "fehlend": "Detaillierte Stellungnahmen des Reisebusunternehmens selbst.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 13:43",
+     "fokus": "Umfassende Berichterstattung mit Zeugenaussagen",
+     "text": "Die Tagesschau liefert Hintergründe zu den Passagieren, Zitate von Überlebenden sowie Reaktionen der Opposition und des Präsidenten.",
+     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 2,
+      "woerter": 450,
+      "satzlaenge": 16,
+      "langeWoerter": 34
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 19:15",
+     "fokus": "Kurze, sachliche Nachrichtenmeldung",
+     "text": "Der Deutschlandfunk fasst die gesicherten Kernfakten des Unfallgeschehens kompakt zusammen.",
+     "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "31.12.26, 12:08",
+     "fokus": "Einsatzdetails und Augenzeugenberichte",
+     "text": "Die BBC betont die Anzahl der Rettungskräfte und schildert den Ablauf des Absturzes anhand von Aussagen vor Ort.",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 2,
+      "woerter": 365,
+      "satzlaenge": 20,
+      "langeWoerter": 24
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Ausführlichkeit",
+     "Während der Deutschlandfunk nur die Hauptzahlen nennt, bieten Tagesschau und BBC viele Details von Augenzeugen und Behörden."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Reisende, Busunternehmen, Rettungskräfte und Behörden",
+    "was": "Ein Reisebus stürzte auf vereister Straße in eine Böschung",
+    "wann": "31. Dezember 2026",
+    "wo": "Bezirk Tortum in der Provinz Erzurum, Ost-Türkei",
+    "wie": "Der Bus kam auf glatter Fahrbahn ins Schleudern und stürzte ab",
+    "warum": "Nach Angaben des Gouverneurs nicht den Straßenverhältnissen entsprechend gefahren",
+    "quellenlage": "Tagesschau/ARD, Deutschlandfunk, BBC"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das Unglück im Osten der Türkei",
+     "absaetze": [
+      "Bei einem Verkehrsunfall im Osten der Türkei sind nach Angaben aus den Berichten mindestens 23 Menschen ums Leben gekommen. Das teilte das Innenministerium des Landes auf der Plattform X mit. Neben den Todesopfern wurden nach Angaben der Behörden weitere 25 Menschen verletzt. Nach Informationen des Staatssenders TRT, die von Tagesschau/ARD zitiert werden, befinden sich sechs der verletzten Personen in einem kritischen Zustand. Die Betroffenen befanden sich in einem Reisebus, der auf dem Weg ins benachbarte Georgien war.",
+      "Der Unfall ereignete sich im Bezirk Tortum, der zur Provinz Erzurum gehört. In dieser Region herrschten zum Zeitpunkt des Unglücks winterliche Bedingungen mit Schnee und Eisglätte auf den Straßen. Nach Angaben des Gouverneurs der Provinz Erzurum, Aydin Barus, geriet das Fahrzeug in den frühen Morgenstunden auf eisglatter Fahrbahn in den Bereich einer bergigen Straße. Der Bus kam ins Schleudern und stürzte eine etwa 50 Meter tiefe Böschung hinunter. Laut BBC überschlug sich das Fahrzeug dabei.",
+      "An Bord des verunglückten Busses befanden sich nach amtlichen Angaben insgesamt 48 Insassen. Darunter waren 45 Fahrgäste sowie drei Mitarbeiter der Reisebusfirma. Der Bus war Teil eines Konvois aus sieben Bussen. Diese waren von der südöstlichen Stadt Diyarbakir gestartet und hatten die georgische Hauptstadt Tiflis zum Ziel. Die Reisenden hatten geplant, dort den Jahreswechsel zu verbringen."
+     ]
+    },
+    {
+     "ueberschrift": "Rettungseinsatz und Zeugenberichte",
+     "absaetze": [
+      "An der Unfallstelle im unwegsamen Gelände lief ein Rettungseinsatz an. Laut Angaben der BBC wurden rund 250 Einsatzkräfte in das Gebiet entsandt. Zu diesen Einheiten gehörten Mitarbeiter der Polizei, des Rettungsdienstes sowie von Katastrophenschutzdiensten. Vor Ort wurden nach offiziellen Angaben zunächst 20 Personen tot aufgefunden. Drei weitere Verletzte starben später im Krankenhaus an den Folgen ihrer Verletzungen.",
+      "Überlebende und Augenzeugen schilderten den Hergang des Unglücks gegenüber Medienvertretern. Der einundzwanzigjährige Delil Celik, ein Mitarbeiter der Busfirma, der den Unfall verletzt überlebte, berichtete der staatlichen Nachrichtenagetur Anadolu laut Tagesschau/ARD von den letzten Momenten. Demnach konnte der Fahrer die Geschwindigkeit auf der vereisten Fahrbahn nicht rechtzeitig drosseln. Der Bus kam demnach ins Rutschen und stürzte ab.",
+      "Ein weiterer Augenzeuge namens Cihan Simsek erzählte der Nachrichtenagentur AFP, dass er zu den ersten Personen an der Unfallstelle gehörte. Er berichtete laut BBC, er habe gesehen, wie der Reisebus den Abhang hinunterstürzte. Am Boden habe er mehrere Menschen gesehen, die aus dem Bus geschleudert worden waren, da sie offenbar keinen Sicherheitsgurt angelegt hatten. Er half dabei, Verletzte aus dem Wrack zu ziehen und an die Straße zu bringen. Andere Busse des Konvois hielten ebenfalls an und leisteten bis zum Eintreffen der Retter Erste Hilfe."
+     ]
+    },
+    {
+     "ueberschrift": "Ermittlungen und Reaktionen",
+     "absaetze": [
+      "Die zuständigen Behörden haben Untersuchungen eingeleitet. Laut Berichten von Tagesschau/ARD und BBC bestätigten Regierungsvertreter, dass eine administrative Untersuchung zu dem Verkehrsunfall läuft. Die Staatsanwaltschaft nahm nach Angaben von Anadolu die Ermittlungen auf, während die Polizei den Hauptsitz des betroffenen Busunternehmens in Diyarbakir durchsuchte. In dem Reisebüro in Diyarbakir versuchten Angehörige nach Medienberichten, sich über den Verbleib ihrer Familienmitglieder zu informieren.",
+      "Zu den Opfern und deren Identität machten die türkischen Behörden zunächst keine genauen Angaben zur Nationalität. Das Auswärtige Amt in Deutschland teilte jedoch mit, dass sich unter den Opfern keine deutschen Staatsbürger befinden. Der türkische Präsident Recep Tayyip Erdogan sprach den Familien der Betroffenen sein Beileid aus. Er kündigte an, dass die Untersuchung des Vorfalls durchgeführt werde. Auch der türkische Innenminister Mustafa Ciftci und Gesundheitsminister Kemal Memisoglu äußerten sich über den Kuritätsdienst X zu den Verletzten und dem Rettungseinsatz.",
+      "Der türkische Oppositionsführer Özgür Özel schloss sich den Beileidsbekundungen an. Gouverneur Aydin Barus äußerte sich kritisch zur Fahrweise und erklärte, der Reisebus sei nicht den Straßen- und Wetterverhältnissen entsprechend gefahren worden. Die Region war laut Berichten lokaler Medien von dem Wetter betroffen. In der Türkei kommt es im Straßenverkehr immer wieder zu schweren Busunfällen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Morgen",
+     "Der türkische Innenminister Mustafa Çiftçi teilt auf der Plattform X mit, dass mindestens 23 Menschen bei dem Busunglück gestorben sind."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Es wird kein Bild angezeigt, da es sich um ein Unglück mit Todesopfern handelt."
+    }
+   ],
+   "ort": {
+    "name": "Erzurum, Türkei"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Grammatikalische Formen vereinheitlicht und wertende Ausdrücke im Fließtext neutralisiert."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Böschung",
+      "Eine Böschung ist die schräge Seite an einem Abhang oder an einer Straße."
+     ],
+     [
+      "Gouverneur",
+      "Ein Gouverneur ist der Leiter einer Provinz oder Region in bestimmten Ländern."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen Augenzeugenberichte bei der Aufklärung von Unfällen in den Medien?",
+     "Wie können Wetterbedingungen wie Eisglätte auf bergigen Straßen das Risiko von Verkehrsunfällen beeinflussen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie viele Menschen starben bei dem Busunglück nach übereinstimmenden Berichten mindestens?",
+      "optionen": [
+       "11 Menschen",
+       "23 Menschen",
+       "48 Menschen"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Tagesschau, Deutschlandfunk und BBC starben mindestens 23 Menschen bei dem Unfall."
+     },
+     {
+      "frage": "In welches Land war der Reisebus unterwegs?",
+      "optionen": [
+       "Georgien",
+       "Bulgarien",
+       "Iran"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Bus war laut übereinstimmenden Berichten auf dem Weg nach Georgien."
+     },
+     {
+      "frage": "Wer erklärte, dass der Bus nicht den Wetterverhältnissen entsprechend gefahren sei?",
+      "optionen": [
+       "Der Innenminister Mustafa Ciftci",
+       "Der Gouverneur Aydin Barus",
+       "Der Präsident Recep Tayyip Erdogan"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Gouverneur der Provinz Erzurum, Aydin Barus, äußerte sich entsprechend zur Fahrweise."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Im Osten der Türkei hat es einen schweren Unfall mit einem Reisebus gegeben. Dabei starben mindestens 23 Menschen.",
+    "absaetze": [
+     "Der Bus war auf dem Weg in das Nachbarland Georgien. Die Reisenden wollten dort Silvester feiern.",
+     "Auf einer Straße in der Provinz Erzurum war es sehr eisig. Der Bus geriet in eine Böschung und stürzte ab.",
+     "Bei dem Unfall wurden außerdem 25 Menschen verletzt. Sechs von ihnen sind in einem kritischen Zustand.",
+     "Rettungskräfte waren im Einsatz und brachten die Verletzten in Krankenhäuser.",
+     "Die Behörden haben Ermittlungen zu den genauen Gründen des Unglücks eingeleitet."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Mindestens 23 Menschen starben bei einem Reisebusunfall in der Osttürkei.",
+     "Der Bus befand sich auf dem Weg nach Georgien und stürzte auf vereister Fahrbahn ab.",
+     "Zudem wurden 25 Menschen verletzt, wie Behörden mitteilten."
+    ],
+    "lang": [
+     "Bei einem schweren Verkehrsunfall im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
+     "Das teilte der türkische Innenminister Mustafa Ciftci am Donnerstag mit.",
+     "Der Reisebus war von Diyarbakir aus auf dem Weg in die georgische Hauptstadt Tiflis.",
+     "Die Insassen wollten dort nach Angaben der Behörden den Jahreswechsel verbringen.",
+     "In der Provinz Erzurum geriet das Fahrzeug auf einer eisglatten Straße in eine Böschung.",
+     "Der Bus stürzte eine fünfzig Meter tiefe Böschung hinunter.",
+     "Bei dem Unglück wurden nach offiziellen Angaben fünfundzwanzig weitere Menschen verletzt.",
+     "Der Gouverneur der Provinz Erzurum, Aydin Barus, erklärte dazu, das Fahrzeug sei nicht den Wetterverhältnissen entsprechend gefahren worden.",
+     "Der türkische Präsident Recep Tayyip Erdogan kündigte eine gründliche Untersuchung des Vorfalls an.",
+     "Die Rettungskräfte waren mit rund zweihundertfünfzig Einsatzkräften vor Ort im Einsatz."
+    ],
+    "einfach": [
+     "In der Osttürkei hat ein Reisebus einen schweren Unfall gehabt.",
+     "Dabei sind mindestens 23 Menschen gestorben.",
+     "Der Bus war auf dem Weg nach Georgien.",
+     "Auf einer glatten Straße stürzte das Fahrzeug in einen Abgrund.",
+     "Zusätzlich wurden 25 Menschen verletzt.",
+     "Die Behörden untersuchen nun den Unfall."
+    ]
+   },
+   "kurz": [
+    "Bei einem Reisebusunfall im Osten der Türkei starben mindestens 23 Menschen.",
+    "Weitere 25 Personen wurden bei dem Unglück verletzt.",
+    "Der Bus befand sich auf dem Weg zu einer Silvesterreise nach Georgien.",
+    "Behörden und Staatsanwaltschaft haben Untersuchungen eingeleitet."
+   ],
+   "fakten": [
+    [
+     "Getötete Personen",
+     "mindestens 23"
+    ],
+    [
+     "Verletzte Personen",
+     "25"
+    ],
+    [
+     "Fahrgäste",
+     "45"
+    ],
+    [
+     "Mitarbeiter der Busfirma",
+     "3"
+    ],
+    [
+     "Tiefe der Böschung",
+     "50 Meter"
+    ]
+   ],
+   "dossier": {
+    "slug": "reisebusunfall-tuerkei",
+    "titel": "Reisebusunfall in der Türkei"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Erzurum, Türkei",
+    "lat": 39.906,
+    "lon": 41.273
+   },
+   "version": 5
+  },
+  {
+   "id": "vierschanzentournee-scharfenberg-podest",
+   "rubrik": "Sport",
+   "zeit": "2026-12-31T18:15:18.000Z",
+   "titel": "Vierschanzentournee der Frauen: Anna-Fay Scharfenberg erreicht Podestplatz in Garmisch-Partenkirchen",
+   "vorspann": "Beim zweiten Springen der Vierschanzentournee der Frauen hat die deutsche Athletin Anna-Fay Scharfenberg den dritten Platz belegt. Den Tagessieg sicherte sich die Norwegerin Anna Odine Ström.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Anna-Fay Scharfenberg hat beim Springen in Garmisch-Partenkirchen den dritten Platz erreicht.",
+    "Den Sieg holte sich die Norwegerin Anna Odine Ström vor Nika Prevc aus Slowenien.",
+    "Nika Prevc übernahm durch das Resultat die Führung in der Gesamtwertung der Tournee.",
+    "Die Vierschanzentournee wird am 2. Januar in Innsbruck am Bergisel fortgesetzt."
+   ],
+   "einig": [
+    [
+     "Anna-Fay Scharfenberg belegt den dritten Platz beim Springen in Garmisch-Partenkirchen.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Anna Odine Ström gewinnt den Wettbewerb.",
+     [
+      "Tagesschau/ARD",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Nika Prevc übernimmt die Führung in der Tournee-Gesamtwertung.",
+     [
+      "Tagesschau/ARD",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob die Juryentscheidungen zum Anlauf im Finaldurchgang objektiv fehlerhaft waren, ist unklar; Bundestrainer Heinz Kuttin kritisierte sie als unglücklich."
+   ],
+   "positionen": [
+    [
+     "Anna-Fay Scharfenberg (Skispringerin)",
+     "Freut sich über den unerwarteten Podestplatz und kann ihre Emotionen kaum kontrollieren.",
+     "Tagesschau/ARD,Süddeutsche Zeitung"
+    ],
+    [
+     "Heinz Kuttin (Bundestrainer)",
+     "Lobte Scharfenbergs Leistung, übte jedoch Kritik an den Anlaufentscheidungen der Jury.",
+     "Tagesschau/ARD,Süddeutsche Zeitung"
+    ],
+    [
+     "Selina Freitag (Skispringerin)",
+     "Ärgert sich über Rückenschmerzen infolge eines früheren Sturzes und ein durchmischtes sportliches Ergebnis.",
+     "Tagesschau/ARD,Süddeutsche Zeitung"
+    ]
+   ],
+   "fehlend": "Stimmen der Jury oder anderer Konkurrentinnen außer Ström und Prevc",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 16:10",
+     "fokus": "Ausführlicher Wettkampfbericht mit Zitaten",
+     "text": "Der öffentlich-rechtliche Sender schildert den Verlauf des Springens detailliert und zitiert ausführlich Athletinnen sowie den Bundestrainer.",
+     "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-garmisch-partenkirchen-frauen,vierschanzentournee-weltcup-garmisch-partenkirchen-bericht-frauen-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 3,
+      "woerter": 643,
+      "satzlaenge": 17,
+      "langeWoerter": 26
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 19:15",
+     "fokus": "Kurzmeldung zum Ergebnis",
+     "text": "Der Sender liefert eine kurze und sachliche Meldung über die Platzierung von Anna-Fay Scharfenberg.",
+     "url": "https://www.deutschlandfunk.de/anna-fay-scharfenberg-springt-in-garmisch-aufs-podest-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "31.12.26, 16:20",
+     "fokus": "Hintergrund und sportliche Einordnung",
+     "text": "Die Tageszeitung beleuchtet den sportlichen Kontext, nennt Zuschauerzahlen und vergleicht Nika Prevc mit ihren Brüdern.",
+     "url": "https://www.sueddeutsche.de/sport/wintersport-skispringen-frauen-garmisch-partenkirchen-scharfenberg-li.3603375",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 7,
+      "minuten": 1,
+      "woerter": 281,
+      "satzlaenge": 15,
+      "langeWoerter": 27
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Ausführlichkeit",
+     "Tagesschau/ARD und Süddeutsche Zeitung bieten ausführliche Berichte mit O-Tönen, während der Deutschlandfunk nur eine kurze Meldung absetzt."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Anna-Fay Scharfenberg",
+    "was": "Belegt dritten Platz beim Skispringen",
+    "wann": "31.12.2026",
+    "wo": "Garmisch-Partenkirchen, Deutschland",
+    "wie": "Mit zwei Sprüngen über jeweils 134,0 Meter",
+    "warum": "Erfolgreiche Sprünge trotz schwieriger Verhältnisse, laut Sportlerin",
+    "quellenlage": "Berichte von Tagesschau/ARD, Deutschlandfunk und Süddeutscher Zeitung"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Beim zweiten Wettbewerb der Vierschanzentournee der Frauen in Garmisch-Partenkirchen hat die deutsche Skispringerin Anna-Fay Scharfenberg den dritten Platz erreicht. Die 20-jährige Athletin zeigte am Gudiberg zwei Sprünge über jeweils 134,0 Meter. Laut Tagesschau/ARD und Süddeutscher Zeitung erzielte sie damit 262,7 Punkte und verbesserte sich nach dem zehnten Rang im ersten Durchgang noch auf das Podest. Es handelte sich um den ersten Podestplatz einer deutschen Athletin bei einer Tournee der Frauen, wie die Süddeutsche Zeitung berichtet. Der Wettbewerb fand am Silvestertag vor 10 000 Zuschauerinnen und Zuschauern statt, so die Angaben der Süddeutschen Zeitung.",
+      "Der Tagessieg ging an die Norwegerin Anna Odine Ström, die laut Tagesschau/ARD 268,7 Punkte erreichte. Den zweiten Platz belegte die slowenische Gesamtweltcupführende Nika Prevc mit 265,2 Punkten, womit sie laut Tagesschau/ARD die Führung in der Tournee-Gesamtwertung übernahm. Nika Prevc sprang nach Angaben der Süddeutschen Zeitung 133,5 und 129,5 Meter und überholte in der Wertung um den goldenen Adler Norwegens Eirin Maria Kvandal. Die Süddeutsche Zeitung merkt an, dass Prevc diesmal nicht wie in den Vorjahren den letzten Wettbewerb des Jahres gewann."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Weitere deutsche Teilnehmerinnen erreichten unterschiedliche Platzierungen bei dem Springen. Agnes Reisch belegte laut Tagesschau/ARD mit 260,4 Punkten den fünften Rang. Selina Freitag kam nach Angaben beider genannter Medien nach einem starken fünften Platz in Oberstdorf diesmal nicht über den 20. Platz mit 214,1 Punkten hinaus. Laut Tagesschau/ARD hatte sie im ersten Durchgang eine misslungene Landung und einen Sprung nach vorn im Finale verpasst. Luisa Görlich landete nach Angaben der Tagesschau/ARD nach 116,0 Metern auf dem 30. Platz mit 86,4 Punkten, da sie nach dem Absprung nicht in den gewohnten Rhythmus fand.",
+      "Die äußeren Bedingungen waren von schwierigen Windverhältnissen sowie Schnee und Regen geprägt. Laut Tagesschau/ARD traf die Jury im Finaldurchgang die Entscheidung, den Anlauf um zwei Luken nach unten zu verlegen. Diese Entscheidung stieß bei dem Trainerteam auf Kritik. Bundestrainer Heinz Kuttin äußerte sich verärgert über die Anlaufentscheidungen der Jury und bezeichnete diese als unglücklich, wie die Tagesschau/ARD berichtet."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Für Anna-Fay Scharfenberg stellt der Podestplatz den bisher größten Erfolg ihrer Karriere dar. Sie hatte erst Ende November ihr Debüt im Weltcup gegeben und in Oberstdorf mit Rang zwölf ihr bis dahin bestes Resultat erzielt. Das aktuelle Springen in Garmisch-Partenkirchen war die zweite Station der Vierschanzentournee der Frauen. Die Athletinnen treten dabei an verschiedenen traditionsreichen Wintersportorten an.",
+      "Nika Prevc steht laut der Süddeutschen Zeitung auf den Spuren ihrer Brüder Peter und Domen. Domen Prevc gewann im Vorjahr das Event bei den Männern, während Peter Prevc dies im Winter 2015/16 schaffte. Nika Prevc könnte laut der Süddeutschen Zeitung die historische erste Siegerin einer Tournee der Frauen werden. Die Tournee wird in den kommenden Tagen fortgesetzt."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Vierschanzentournee ist eine Wettkampfserie im Skispringen, die über den Jahreswechsel an verschiedenen Austragungsorten stattfindet. Bei Frauen und Männern wird die Wertung über mehrere Stationen ermittelt. Der Gesamtsieg ergibt sich aus den Punkten aller Wertungsdurchgänge der einzelnen Springen. Anlauf und Windfaktoren fließen über ein Punktesystem in die Bewertung ein.",
+      "Der Weltcup ist die internationale Rennserie im Skispringen, bei der Athletinnen und Athleten über die gesamte Wintersaison hinweg Punkte sammeln. Trainer steuern das Training und bewerten die Leistungen der Sportlerinnen bei den Wettkämpfen. Sprünge werden von Schanzen absolviert, deren Größe an jedem Austragungsort unterschiedlich sein kann."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Anna-Fay Scharfenberg äußerte sich nach dem Springen überwältigt über ihr Resultat. Laut Tagesschau/ARD und Süddeutscher Zeitung sagte sie am Mikrofon der ARD, dass sie ihre Emotionen nicht kontrollieren könne und weinen musste. Sie könne den Erfolg kaum realisieren und sei stolz auf sich, so die Tagesschau/ARD. Bundestrainer Heinz Kuttin lobte die Leistung Scharfenbergs laut der Süddeutschen Zeitung mit den Worten, dies sei unglaublich und sie habe noch einmal einen draufgesetzt. Gleichzeitig kritisierte Kuttin laut Tagesschau/ARD die Juryentscheidungen zum Anlauf im Finaldurchgang.",
+      "Selina Freitag begründete ihr absinkendes Resultat mit körperlichen Beschwerden. Laut Tagesschau/ARD und Süddeutscher Zeitung erklärte sie, dass es ihr beim ersten Sprung in den Rücken gefahren sei, nachdem sie zuvor bei einem Training in Engelberg schwer gestürzt war. Sie bezeichnete den Schmerz und den Ausgang des Wettkampfs als ärgerlich, hob aber hervor, dass die Entscheidung, den zweiten Durchgang wegen der physischen Beschwerden anzupassen, akzeptiert werden musste."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Vierschanzentournee der Frauen wird am 2. Januar fortgesetzt. Dann findet am Bergisel in Innsbruck das dritte Springen statt, wie die Tagesschau/ARD und die Süddeutsche Zeitung berichten. Das Finale der Tournee ist für den 5. Januar in Bischofshofen angesetzt, wo die Entscheidung über den Gesamtsieg fällt, so die Süddeutsche Zeitung."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2026-11",
+     "Anna-Fay Scharfenberg gibt ihr Weltcup-Debüt."
+    ],
+    [
+     "2026-12-31",
+     "Scharfenberg springt in Garmisch-Partenkirchen auf den dritten Platz."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Nika Prevc ski jumper",
+     "bildunterschrift": "Die slowenische Skispringerin Nika Prevc übernahm bei der Tournee in Garmisch-Partenkirchen die Gesamtführung."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Garmisch-Partenkirchen ski jump",
+     "bildunterschrift": "Die Schanze am Gudiberg in Garmisch-Partenkirchen war der Austragungsort des zweiten Springens."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bergisel Innsbruck ski jump",
+     "bildunterschrift": "Der Bergisel in Innsbruck ist die nächste Station der Vierschanzentournee der Frauen."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Bischofshofen ski jump",
+     "bildunterschrift": "In Bischofshofen findet das abschließende Springen der Tournee statt."
+    }
+   ],
+   "ort": {
+    "name": "Garmisch-Partenkirchen, Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Keine Korrekturen nötig, alle Fakten und Formulierungen entsprechen den Vorgaben."
+   ],
+   "wortwarnung": [
+    "unglaublich"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "Vierschanzentournee",
+      "Eine traditionelle Serie von vier Skispringen über den Jahreswechsel an verschiedenen Orten."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen äußere Bedingungen wie Wind und Schnee beim Skispringen?",
+     "Warum ist es für junge Sportlerinnen wichtig, mit dem Druck bei großen Wettbewerben umzugehen?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welchen Platz belegte Anna-Fay Scharfenberg in Garmisch-Partenkirchen?",
+      "optionen": [
+       "Ersten Platz",
+       "Dritten Platz",
+       "Zehnten Platz"
+      ],
+      "richtig": 1,
+      "erklaerung": "Scharfenberg sprang auf den dritten Rang und erreichte damit erstmals das Podest."
+     },
+     {
+      "frage": "Wer gewann das Springen in Garmisch-Partenkirchen?",
+      "optionen": [
+       "Anna Odine Ström",
+       "Nika Prevc",
+       "Selina Freitag"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Norwegerin Anna Odine Ström holte sich den Tagessieg."
+     },
+     {
+      "frage": "Wann findet das nächste Springen der Frauen in Innsbruck statt?",
+      "optionen": [
+       "Am 31. Dezember",
+       "Am 2. Januar",
+       "Am 5. Januar"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das dritte Springen am Bergisel in Innsbruck ist für den 2. Januar angesetzt."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Skispringerin Anna-Fay Scharfenberg hat bei der Vierschanzentournee in Garmisch-Partenkirchen den dritten Platz geholt.",
+    "absaetze": [
+     "Das Springen fand am Silvestertag am Gudiberg statt. Die zwanzigjährige Deutsche schaffte es zum ersten Mal in ihrer Karriere auf das Podest.",
+     "Den Sieg gewann die Norwegerin Anna Odine Ström. Zweite wurde die Slowenin Nika Prevc, die nun die Gesamtwertung anführt.",
+     "Die deutsche Sportlerin Selina Freitag landete wegen Rückenschmerzen nur auf dem zwanzigsten Platz.",
+     "Am zweiten Januar geht das Turnier in Innsbruck weiter."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die deutsche Skispringerin Anna-Fay Scharfenberg springt in Garmisch-Partenkirchen auf den dritten Platz.",
+     "Den Tagessieg gewinnt die Norwegerin Anna Odine Ström vor Nika Prevc aus Slowenien.",
+     "Prevc übernimmt nach Angaben von Medienberichten die Führung in der Gesamtwertung der Tournee.",
+     "Die Wettkampfserie wird am zweiten Januar in Innsbruck fortgesetzt."
+    ],
+    "lang": [
+     "Die deutsche Skispringerin Anna-Fay Scharfenberg hat beim Springen in Garmisch-Partenkirchen den dritten Platz belegt.",
+     "Der Wettbewerb fand am einunddreißigsten Dezember vor zehntausend Zuschauern am Gudiberg statt.",
+     "Die zwanzigjährige Athletin erreichte nach Angaben der Berichte zweihundergweiundsechzig Komma sieben Punkte.",
+     "Den Tagessieg sicherte sich die Norwegerin Anna Odine Ström mit zweihundertachtundsechzig Komma sieben Punkten.",
+     "Den zweiten Platz belegte die slowenische Athletin Nika Prevc mit zweihundertfünfundsechzig Komma zwei Punkten.",
+     "Prevc übernahm damit nach Berichten der Tagesschau und der Süddeutschen Zeitung die Führung in der Gesamtwertung.",
+     "Bundestrainer Heinz Kuttin lobte das Ergebnis, kritisierte aber nach Angaben der Tagesschau die Juryentscheidungen zum Anlauf.",
+     "Die Vierschanzentournee ist eine traditionsreiche Wettkampfserie im Skispringen über den Jahreswechsel.",
+     "Das nächste Springen der Frauen findet am zweiten Januar am Bergisel in Innsbruck statt."
+    ],
+    "einfach": [
+     "Die Skispringerin Anna-Fay Scharfenberg ist in Garmisch-Partenkirchen Dritte geworden.",
+     "Das ist ein großer Erfolg für die erst zwanzigjährige Deutsche.",
+     "Die Norwegerin Anna Odine Ström hat den Wettbewerb gewonnen.",
+     "Nika Prevc aus Slowenien ist nun Erste in der Gesamtwertung.",
+     "Bundestrainer Heinz Kuttin lobte die Leistung von Scharfenberg.",
+     "Am zweiten Januar geht das Springen in Innsbruck weiter."
+    ]
+   },
+   "kurz": [
+    "Anna-Fay Scharfenberg belegt beim Springen in Garmisch-Partenkirchen den dritten Platz.",
+    "Den Tagessieg sichert sich die Norwegerin Anna Odine Ström vor Nika Prevc.",
+    "Nika Prevc übernimmt die Führung in der Gesamtwertung der Tournee.",
+    "Das nächste Springen findet am zweiten Januar in Innsbruck statt."
+   ],
+   "fakten": [
+    [
+     "Punkte Scharfenberg",
+     "262,7"
+    ],
+    [
+     "Punkte Ström",
+     "268,7"
+    ],
+    [
+     "Punkte Prevc",
+     "265,2"
+    ],
+    [
+     "Zuschauerzahl",
+     "10000"
+    ],
+    [
+     "Platzierung Freitag",
+     "20"
+    ]
+   ],
+   "dossier": {
+    "slug": "vierschanzentournee-2026-2027",
+    "titel": "Vierschanzentournee der Frauen 2026/27"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Garmisch-Partenkirchen, Deutschland",
+    "lat": 47.492,
+    "lon": 11.096
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "lawinenunglueck-kaschmir-indien",
+   "rubrik": "Welt",
+   "zeit": "2026-12-31T17:53:40.000Z",
+   "aktualisiert": "aktualisiert um 19:39 Uhr",
+   "titel": "Lawinenunglück im indisch kontrollierten Teil von Kaschmir fordert zahlreiche Todesopfer",
+   "vorspann": "Im Gurez-Tal im indisch kontrollierten Teil Kaschmirs hat eine Lawine ein abgelegenes Dorf unter Schneemassen begraben. Behörden melden mindestens 31 geborgene Leichen und befürchten mehr als 60 bis 65 Todesopfer.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Im indisch kontrollierten Kaschmir hat eine Lawine das Dorf Gund Gul Sheikh im Gurez-Tal verschüttet.",
+    "Behörden bargen mindestens 31 Tote und befürchten nach offiziellen Schätzungen 60 bis mehr als 65 Opfer; mindestens 25 Menschen werden noch vermisst.",
+    "Schlechte Sicht, blockierte Pässe und zerstörte Kommunikationsleitungen erschweren die Rettungsarbeiten durch Polizei, Militär und Katastrophenschutz.",
+    "In Srinagar demonstrierten Bewohner gegen aus ihrer Sicht zu langsame Hilfseinsätze der Verwaltung in den abgelegenen Bergtälern."
+   ],
+   "einig": [
+    [
+     "Eine Lawine hat im Gurez-Tal im indisch kontrollierten Teil Kaschmirs ein ganzes Dorf verschüttet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "BBC"
+     ]
+    ],
+    [
+     "Es wurden mindestens 31 Leichen geborgen beziehungsweise zuvor 28 gemeldet, während Dutzende weitere Opfer befürchtet werden.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "BBC"
+     ]
+    ],
+    [
+     "Wissenschaftsminister Jitendra Singh geht von mindestens oder mehr als 65 Todesopfern aus.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Ein Kind konnte lebend aus den Schneemassen gerettet werden.",
+     [
+      "ZDFheute",
+      "BBC"
+     ]
+    ],
+    [
+     "Das betroffene Dorf liegt nahe der Kontrolllinie zwischen Indien und Pakistan auf rund 2.400 Metern Höhe.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Unterbrochene Kommunikationsverbindungen und blockierte Straßen behindern die Rettungsmaßnahmen und verzögerten die Nachrichtenübermittlung.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "BBC"
+     ]
+    ],
+    [
+     "Die indischen Streitkräfte sind an den Bergungs- und Hilfsmaßnahmen beteiligt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "BBC"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Genaue Zahl der Todesopfer: Geborgen sind mindestens 31 (laut ZDFheute und BBC) bzw. 28 (laut Tagesschau/ARD); Minister Singh nennt mehr als 65, Chefminister Abdullah spricht von rund 60 Opfern.,ZDFheute, Tagesschau/ARD, BBC",
+    "Genauer Zeitpunkt des Lawinenabgangs: Laut ZDFheute bereits Sonntagabend; laut Tagesschau/ARD und BBC (Aussage Anshul Garg) ist der genaue Zeitpunkt den Behörden noch nicht bekannt.,ZDFheute, Tagesschau/ARD, BBC",
+    "Entfernung nach Srinagar: Tagesschau/ARD nennt fast 200 Kilometer, BBC gibt etwa 125 Kilometer an.,Tagesschau/ARD, BBC"
+   ],
+   "positionen": [
+    [
+     "Jitendra Singh (indischer Wissenschaftsminister)",
+     "Erklärte, dass die Bergung wegen des Wetters schwierig sei und er von mehr als 65 Toten ausgehe.",
+     "Tagesschau/ARD, ZDFheute"
+    ],
+    [
+     "Omar Abdullah (Regierungschef Jammu und Kaschmir)",
+     "Sprach von schrecklichen Nachrichten und schätzte, dass die Zahl der Toten rund 60 erreichen könnte.",
+     "ZDFheute, BBC"
+    ],
+    [
+     "Nazir Ahmad Khan (Abgeordneter für Gurez)",
+     "Teilte mit, das gesamte Dorf liege unter Schnee und es gebe keine Information über Überlebende.",
+     "BBC"
+    ],
+    [
+     "Narendra Modi (indischer Premierminister)",
+     "Drückte den Angehörigen Beileid aus und kündigte finanzielle Hilfen an.",
+     "BBC"
+    ],
+    [
+     "Jameed Ahmed und Demonstranten (Bewohner des Gurez-Tals)",
+     "Kritisierten die Regierung in Srinagar wegen zu langsamer Rettungsmaßnahmen und Vernachlässigung entlegener Gebiete.",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Vertreter der pakistanischen Seite zu möglichen Auswirkungen an der Demarkationslinie sowie unabhängige Wetterexperten vor Ort.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 16:05",
+     "fokus": "Demonstrationen und Kritik der Bewohner",
+     "text": "Hebt die Proteste von Bewohnern in Srinagar hervor, die den Behörden Untätigkeit vorwerfen. Nennt frühe Zahlen von 28 geborgenen Toten und verweist auf die militärische Vorgeschichte der Grenzregion.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 2,
+      "woerter": 338,
+      "satzlaenge": 13,
+      "langeWoerter": 43
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "31.12.26, 16:48",
+     "fokus": "Opferzahlen und regionale Wetterlage",
+     "text": "Nennt detailliert 31 geborgene Leichen und 25 Vermisste der Polizei Bandipora. Ergänzt Informationen über die Rettung eines Kindes sowie allgemeine Hintergründe zur Schneelage in Kaschmir.",
+     "url": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 453,
+      "satzlaenge": 13,
+      "langeWoerter": 39
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "31.12.26, 18:53",
+     "fokus": "Operative Rettungsmaßnahmen vor Ort",
+     "text": "Berichtet ausführlich über logistische Schwierigkeiten der Rettungsteams zu Fuß und per Helikopter. Zitiert regionale Verwaltungsbeamte, den örtlichen Abgeordneten und Premierminister Modi.",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 679,
+      "satzlaenge": 25,
+      "langeWoerter": 30
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [],
+   "wfragen": {
+    "wer": "Behörden, Streitkräfte, Betroffene und Regierungsvertreter in Kaschmir und Indien",
+    "was": "Eine Lawine verschüttet ein Dorf; Dutzende sterben oder werden vermisst",
+    "wann": "Vermutlich Sonntagabend; Berichte vom 31. Dezember 2026",
+    "wo": "Dorf Gund Gul Sheikh im Gurez-Tal, Kaschmir",
+    "wie": "Schneemassen begruben Häuser nach tagelangen heftigen Schneefällen im Himalaja",
+    "warum": "Heftige Schneefälle lösten laut Behörden und Berichten Lawinen aus",
+    "quellenlage": "Behörden, Polizei, Minister, Abgeordnete und Rettungskräfte"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Im gebirgigen Gurez-Tal im indisch kontrollierten Teil von Kaschmir hat eine Lawine ein gesamtes Dorf getroffen. Die Schneemassen verschütteten die Ortschaft Gund Gul Sheikh, die auch als GG Sheikh bezeichnet wird. Nach Angaben der Behörden kamen dabei zahlreiche Menschen ums Leben. Bis zum Donnerstag wurden mindestens 31 Leichen geborgen, wie ein Polizeisprecher des Distrikts Bandipora mitteilte. Die Tagesschau berichtete unter Berufung auf einen lokalen Beamten zuvor von mindestens 28 geborgenen Toten.",
+      "Die Behörden gehen von einer deutlich höheren Gesamtzahl an Opfern aus. Der indische Wissenschaftsminister Jitendra Singh erklärte, er rechne mit mehr als 65 Toten durch den Lawinenabgang. Omar Abdullah, der Regierungschef des Unionsterritoriums Jammu und Kaschmir, gab an, dass die Zahl der Toten nach ersten Erkenntnissen etwa 60 erreichen könnte. Rettungskräfte konnten bei ihren Suchmaßnahmen mindestens ein Kind lebend aus den Schneemassen retten. Nach offiziellen Angaben werden mindestens 25 weitere Menschen vermisst.",
+      "Wann genau sich das Unglück ereignete, war zunächst nicht vollständig geklärt. Laut ZDFheute soll die Lawine das Dorf bereits am Sonntagabend getroffen haben. Die BBC zitierte den leitenden Verwaltungsbeamten Anshul Garg, wonach der genaue Zeitpunkt noch ermittelt werde. Aufgrund unterbrochener Telefon- und Kommunikationsleitungen gelangten die Informationen über die Verschüttung erst mit erheblicher Verzögerung an die Behörden. Das betroffene Dorf liegt auf einer Höhe von rund 2.400 Metern über dem Meeresspiegel."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Das Dorf Gund Gul Sheikh liegt nahe der sogenannten Kontrolllinie, der faktischen Grenze zwischen Indien und Pakistan. Die Entfernung zur Regionalhauptstadt Srinagar beträgt je nach Quelle rund 125 Kilometer nördlich laut BBC oder fast 200 Kilometer laut Tagesschau. Das Dorf zählt mehrere Hundert Einwohner und besteht zu großen Teilen aus traditionellen Holzhäusern. Der örtliche Parlamentsabgeordnete Nazir Ahmad Khan erklärte im Sender NDTV, das gesamte Dorf sei unter der Lawine begraben worden. Es gebe keine verlässlichen Informationen darüber, ob weitere Personen in den Trümmern noch am Leben seien.",
+      "Die Such- und Bergungsarbeiten gestalten sich wegen der Witterung schwierig. Anhaltender starker Schneefall und eine sehr schlechte Sicht behindern den Einsatz von Rettungskräften. Hubschrauber der Streitkräfte konnten wegen des Wetters zeitweise nicht in der Ortschaft landen. Zudem berichteten Medien laut BBC über die Sorge vor Folge-Lawinen, die durch die Luftverwirbelungen der Rotorblätter ausgelöst werden könnten. Polizeikräfte und Notfallteams versuchten daher, die betroffene Ortschaft zu Fuß zu erreichen.",
+      "An den Rettungsmaßnahmen beteiligen sich neben der örtlichen Polizei auch Einheiten der indischen Armee sowie Teams der National Disaster Response Force. Die geborgenen Leichen wurden nach Polizeiangaben an sicheren Orten innerhalb des Dorfes untergebracht. Verletzte sollten nach behördlichen Plänen zu einem Hubschrauberlandeplatz in Usangam gebracht werden, um von dort in Krankenhäuser des Distrikts Bandipora geflogen zu werden. Aus anderen gefährdeten Gebieten des Gurez-Tals wurden nach Behördenangaben vorsorglich 233 Personen evakuiert."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Das Unglück ereignete sich nach tagelangen, heftigen Schnee- und Regenfällen in der Himalaja-Region, die am Freitag der Vorwoche begonnen hatten. Der Wintereinbruch legte das öffentliche Leben in weiten Teilen Kaschmirs lahm. Straßenverbindungen wurden blockiert und die Stromversorgung sowie das Telefonnetz brachen an vielen Orten zusammen. Bereits vor dem Lawinenabgang in Gund Gul Sheikh waren im indischen Teil Kaschmirs sowie im benachbarten Ladakh mindestens 23 bis 28 Menschen durch das Unwetter ums Leben gekommen, darunter vier indische Soldaten. Auch im pakistanisch kontrollierten Teil Kaschmirs wurden Gebäude und Straßen von Schneemassen bedeckt.",
+      "Das Gurez-Tal wird im Winter regelmäßig über mehrere Monate von der Außenwelt abgeschnitten. Die einzige Straßenverbindung über den mehr als 3.000 Meter hoch gelegenen Razdan-Pass ist üblicherweise von November bis Mai geschlossen. Die Einwohner legen deshalb vor Beginn des Winters Vorräte an Lebensmitteln und Brennstoffen an. Die Witterung traf die Region während der touristischen Wintersaison, zu der tausende Reisende für die Neujahrsfeiern anreisen. Im Ferienort Sonamarg wurden laut BBC mehr als 1.000 festsitzende Touristen evakuiert, während in Orten wie Gulmarg die Temperaturen auf minus 13 Grad fielen."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Lawine ist eine Masse aus Schnee und Eis, die sich an Berghängen löst und mit hoher Geschwindigkeit ins Tal gleitet. Sie kann enorme Zerstörungskraft entwickeln und Gebäude unter sich begraben. Die sogenannte Kontrolllinie (Line of Control) ist eine militärische Demarkationslinie, die Kaschmir seit 1947 in einen von Indien und einen von Pakistan verwalteten Bereich teilt. Beide Staaten erheben Anspruch auf das gesamte Gebiet. Wegen der politischen Lage sind entlang dieser Linie zahlreiche Soldaten stationiert.",
+      "Die National Disaster Response Force (NDRF) ist eine spezialisierte indische Bundeseinheit für den Katastrophenschutz. Sie wird bei Naturkatastrophen wie Überschwemmungen, Erdbeben oder Lawinen eingesetzt, um Rettungs- und Bergungsarbeiten zu koordinieren und durchzuführen. In extrem unzugänglichen Gebieten arbeiten diese zivilen Kräfte eng mit den Teilstreitkräften der Armee zusammen, da oft nur Militärhubschrauber für Transporte in Frage kommen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der indische Premierminister Narendra Modi drückte den Hinterbliebenen der Opfer sein Beileid aus und kündigte finanzielle Hilfe für die betroffenen Familien an. Der Wissenschaftsminister Jitendra Singh informierte über die schwierigen Wetterbedingungen bei der Bergung und teilte seine Einschätzungen über die sozialen Medien mit. Jammu und Kaschmirs Chefminister Omar Abdullah erklärte auf der Plattform X, es handele sich um traurige Nachrichten, und wies die sofortige Mobilisierung aller verfügbaren Hilfskräfte an.",
+      "Unter Bewohnern des Tals gab es deutliche Kritik am Vorgehen der Behörden. In Srinagar, der größten Stadt der Region, demonstrierten Angehörige und Bewohner aus dem Gurez-Tal im Stadtzentrum. Ein Demonstrant namens Jameed Ahmed warf den Behörden vor, zu langsam zu handeln und abgelegene Bergdörfer die meiste Zeit des Jahres zu vernachlässigen. Zudem appellierten Bewohner vor Ort an die Verwaltung, Transportmöglichkeiten für freiwillige Helfer bereitzustellen, die bei der Schaufelarbeit helfen wollten."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Die Rettungs- und Sucharbeiten im Gurez-Tal sollen fortgesetzt werden, bis alle vermissten Dorfbewohner gefunden sind. Der regionale Spitzenbeamte Anshul Garg erklärte, dass sich die Einsatzbedingungen bessern könnten, sofern am 1. Januar eine Beruhigung des Wetters eintritt. Für die kommenden Tage sind vom Wetterdienst allerdings weitere Schneefälle über dem Himalaja vorhergesagt.",
+      "Die Armee und zivile Stellen bereiten weitere Hilfsgüterlieferungen für umliegende Ortschaften vor, die auf dem Landweg nicht erreichbar sind. Bereits zuvor waren neun Dörfer aus der Luft mit Lebensmitteln versorgt worden. Die Behörden prüfen fortlaufend die Lawinengefahr, um Einsatzkräfte nicht zusätzlichen Risiken auszusetzen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Freitag vergangener Woche",
+     "Beginn der heftigen Schnee- und Regenfälle in der Himalaja-Region."
+    ],
+    [
+     "Vergangene Tage",
+     "Starker Schneefall fordert mindestens 28 bis 30 Todesopfer durch Unfälle, Lawinen und Erdrutsche in Nordindien."
+    ],
+    [
+     "Aktuelle Berichte",
+     "Eine Lawine verschüttet das Dorf Gund Gul Sheikh; Behörden entsenden Rettungskräfte und befürchten etwa 60 Tote."
+    ],
+    [
+     "Freitag vergangener Woche",
+     "Heftige Schnee- und Regenfälle setzen in der Himalaja-Region ein und trennen Orte von der Außenwelt."
+    ],
+    [
+     "Sonntagabend",
+     "Die Lawine trifft laut Berichten das Dorf Gund Gul Sheikh im Gurez-Tal."
+    ],
+    [
+     "Vergangene Tage",
+     "Unwetter fordern vor dem Unglück mindestens 23 bis 28 Menschenleben; Armee bringt erste Zivilisten in Sicherheit."
+    ],
+    [
+     "31. Dezember 2026",
+     "Nachrichten über die Katastrophe erreichen die Behörden; mindestens 31 Tote werden gemeldet und Rettungsteams rücken vor."
+    ],
+    [
+     "1. Januar 2027",
+     "Behörden hoffen auf Wetterbesserung, um Rettungsmannschaften und Hubschrauber vollständig einsetzen zu können."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Kein Bild gemäß Richtlinien bei Unglücken mit Todesopfern."
+    }
+   ],
+   "ort": {
+    "name": "Gurez-Tal, Indien"
+   },
+   "geprueft": true,
+   "korrekturen": [],
+   "wortwarnung": [
+    "heftigen"
+   ],
+   "lernen": {
+    "begriffe": [
+     [
+      "Lawine",
+      "Eine große Menge Schnee und Eis, die schnell einen Berg hinunterstürzt."
+     ],
+     [
+      "Kontrolllinie",
+      "Eine militärische Grenze, die ein Gebiet zwischen zwei Staaten aufteilt."
+     ]
+    ],
+    "fragen": [
+     "Welche Probleme können entstehen, wenn in abgelegenen Bergregionen die Kommunikationsnetze ausfallen?",
+     "Wie gehen unterschiedliche Medien mit unklaren Opferzahlen bei Naturkatastrophen um?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wie viele Leichen wurden nach Behördenangaben mindestens geborgen?",
+      "optionen": [
+       "10 Leichen",
+       "31 Leichen",
+       "100 Leichen"
+      ],
+      "richtig": 1,
+      "erklaerung": "ZDFheute und BBC berichten übereinstimmend, dass mindestens 31 Menschen gestorben sind und ihre Leichen geborgen wurden."
+     },
+     {
+      "frage": "Auf welcher Höhe liegt das von der Lawine betroffene Dorf Gund Gul Sheikh?",
+      "optionen": [
+       "Etwa 2.400 Meter",
+       "Etwa 500 Meter",
+       "Etwa 5.000 Meter"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Tagesschau/ARD und ZDFheute liegt das Dorf auf einer Höhe von rund 2.400 Metern."
+     },
+     {
+      "frage": "Welche Organisation ist neben der lokalen Polizei vor Ort im Einsatz?",
+      "optionen": [
+       "Die Feuerwehr aus der Hauptstadt",
+       "Die indischen Streitkräfte und Katastrophenschützer",
+       "Ein internationales Hilfskomitee"
+      ],
+      "richtig": 1,
+      "erklaerung": "Tagesschau/ARD, ZDFheute und BBC berichten übereinstimmend, dass Einheiten der Armee und des Katastrophenschutzes bei den Bergungsarbeiten helfen."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In der Region Kaschmir hat eine riesige Lawine ein ganzes Dorf unter sich begraben.",
+    "absaetze": [
+     "Eine Lawine ist eine große Menge Schnee, die vom Berg ins Tal rutscht. Das betroffene Dorf liegt in einem Tal in dem Teil von Kaschmir, der von Indien kontrolliert wird. Nach Angaben von Behörden starben mindestens 31 Menschen bei dem Unglück. Mindestens 25 weitere Menschen werden noch vermisstes. Rettungskräfte und Soldaten versuchen, zu dem Dorf zu kommen. Das ist schwer, weil viele Straßen durch dicken Schnee versperrt sind. Auch das Wetter macht den Helfern große Sorgen."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Im indisch kontrollierten Kaschmir hat eine Lawine ein Dorf verschüttet.",
+     "Nach Angaben von Behörden starben mindestens 31 Menschen, weitere werden vermisst.",
+     "Schlechter Schnee und blockierte Straßen erschweren die Suche nach Überlebenden."
+    ],
+    "lang": [
+     "Im indisch kontrollierten Kaschmir hat eine Lawine ein abgelegenes Dorf unter Schneemassen begraben.",
+     "Das Unglück ereignete sich nach Angaben der Behörden im Gurez-Tal.",
+     "Nach Berichten von Polizei und Medien wurden bisher mindestens 31 Leichen geborgen.",
+     "Der indische Wissenschaftsminister Jitendra Singh erklärte, er rechne mit mehr als 65 Toten.",
+     "Mindestens 25 weitere Menschen werden nach Angaben der Polizei noch vermisst.",
+     "Rettungsteams und Einheiten der indischen Armee sind im Einsatz, um Überlebende zu suchen.",
+     "Schlechter Schnee, schlechte Sicht und blockierte Straßen behindern die Arbeiten der Helfer nach Angaben der Sender massiv.",
+     "Einheimische Demonstrierende warfen der Regierung in der Stadt Srinagar vor, zu langsam zu handeln.",
+     "Die Region im Himalaja ist im Winter wegen schwerer Schneefälle regelmäßig von der Außenwelt abgeschnitten.",
+     "Die Behörden wollen die Suche nach den Vermissten bei besserem Wetter fortsetzen."
+    ],
+    "einfach": [
+     "In der Region Kaschmir ist eine große Lawine auf ein Dorf gefallen.",
+     "Dort ist viel Schnee von den Bergen gerutscht.",
+     "Nach Angaben der Behörden sind mindestens 31 Menschen gestorben.",
+     "Viele weitere Menschen werden noch von den Helfern gesucht.",
+     "Die Straßen sind voller Schnee, deshalb kommen die Rettungskräfte nur sehr schwer voran."
+    ]
+   },
+   "kurz": [
+    "Im indisch kontrollierten Kaschmir hat eine Lawine ein ganzes Dorf verschüttet.",
+    "Behörden bestätigten mindestens 31 Tote, während Verantwortliche von mehr als 60 Opfern ausgehen.",
+    "Schlechte Wetterbedingungen und blockierte Straßen erschweren die Rettungsarbeiten der Sicherheitskräfte."
+   ],
+   "fakten": [
+    [
+     "Geborgene Leichen",
+     "mindestens 31"
+    ],
+    [
+     "Vermisste Personen",
+     "mindestens 25"
+    ],
+    [
+     "Höhe des betroffenen Dorfes",
+     "rund 2.400 Meter"
+    ],
+    [
+     "Evakuierte Personen aus dem Gurez-Tal",
+     "233"
+    ]
+   ],
+   "dossier": {
+    "slug": "lawinenunglueck-kaschmir",
+    "titel": "Lawinenunglück im indisch kontrollierten Kaschmir"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Gurez-Tal, Indien",
+    "lat": 34.645,
+    "lon": 74.708
+   },
+   "version": 5
+  },
+  {
+   "id": "us-militaer-schiff-vor-kuba",
+   "rubrik": "Welt",
+   "zeit": "2026-12-31T11:47:00.000Z",
+   "aktualisiert": "aktualisiert um 19:39 Uhr",
+   "titel": "US-Präsident setzt Importverbot für chinesische Autos in Kraft",
+   "vorspann": "US-Präsident Donald Trump hat ein vom Kongress beschlossenes Importverbot für chinesische Autos in Kraft gesetzt. Das Gesetz verbietet für mindestens 15 Jahre die Einfuhr, Herstellung und den Verkauf von Fahrzeugen mit China-Bezug.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "US-Präsident Donald Trump hat das Importverbot für chinesische Autos in Kraft gesetzt.",
+    "Das Gesetz verbietet die Einfuhr, Produktion und den Verkauf von Fahrzeugen mit China-Bezug für mindestens 15 Jahre.",
+    "China kritisiert die Maßnahme als Protektionismus und kündigt an, seine Interessen zu verteidigen.",
+    "Zudem verhängen die USA weitere Handelsbeschränkungen für Kupfer und Technologie-Exporte."
+   ],
+   "einig": [
+    [
+     "US-Präsident Donald Trump hat ein Importverbot für chinesische Autos unterzeichnet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Das Gesetz trägt den Namen Connected Vehicle Security Act of 2026 und gilt für mindestens 15 Jahre.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Die Sprecherin des chinesischen Außenministeriums, Mao Ning, kritisierte das Verbot scharf und bezeichnete es als protektionistisch.",
+     [
+      "Tagesschau/ARD",
+      "Deutsche Welle"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob und wie China konkrete Gegenmaßnahmen ergreifen wird, ist laut den Berichten noch unklar, da das Außenministerium keine Details nannte."
+   ],
+   "positionen": [
+    [
+     "Mao Ning (Sprecherin des chinesischen Außenministeriums)",
+     "Das Verbot ist eine protektionistische Maßnahme, die den Handelsregeln widerspricht, den Begriff der nationalen Sicherheit überdehnt und weltweite Lieferketten gefährdet.",
+     "Tagesschau/ARD,Deutsche Welle"
+    ],
+    [
+     "Elissa Slotkin (US-Senatorin)",
+     "Das Gesetz schützt die nationale und wirtschaftliche Sicherheit der Vereinigten Staaten.",
+     "Tagesschau/ARD,ZDFheute"
+    ],
+    [
+     "Bernie Moreno (US-Senator)",
+     "Die Zeit, in der die amerikanische Industrie für billige chinesische Waren verramscht wurde, ist vorbei.",
+     "Tagesschau/ARD,ZDFheute"
+    ]
+   ],
+   "fehlend": "Stimmen von chinesischen Autoherstellern direkt aus China fehlen in den Berichten.",
    "medien": [
     {
      "name": "Tagesschau/ARD",
@@ -2580,138 +3628,133 @@
      "art": "öffentlich-rechtlich",
      "stamm": true,
      "datum": "31.12.26, 10:39",
-     "fokus": "Politische Reaktionen und Handelsstreit",
-     "text": "Der Bericht konzentriert sich auf die Aussagen US-amerikanischer Abgeordneter und die Reaktionen des chinesischen Außenministeriums. Zudem wird die Verlängerung der Zollpause erwähnt.",
+     "fokus": "Politische Reaktionen und Zitate",
+     "text": "Der Bericht konzentriert sich auf die politischen Erklärungen von Kongressabgeordneten und dem chinesischen Außenministerium. Zudem werden die Verlängerung der Zollpause und Sicherheitsaspekte genannt.",
      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
      "video": false,
      "lesbar": {
       "stufe": "mittel",
       "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
       "klasse": 12,
-      "minuten": 1,
-      "woerter": 299,
+      "minuten": 2,
+      "woerter": 300,
       "satzlaenge": 16,
-      "langeWoerter": 38
+      "langeWoerter": 37
      },
      "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
      "finanzierung": "Rundfunkbeitrag",
      "publikumWert": 3.73
     },
     {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "31.12.26, 08:46",
-     "fokus": "Wirtschaftliche Folgen und Details zum Gesetz",
-     "text": "Der Artikel beleuchtet die Laufzeit des Gesetzes und die Einbestellung von US-Autobauern durch Peking. Auch die Debatte um den Autobauer Mercedes-Benz wird thematisiert.",
-     "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 13,
-      "minuten": 1,
-      "woerter": 292,
-      "satzlaenge": 16,
-      "langeWoerter": 42
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Deutschlandfunk",
+     "name": "ZDFheute",
      "typ": "öffentlich-rechtlich",
      "art": "öffentlich-rechtlich",
      "stamm": true,
-     "datum": "31.12.26, 11:35",
-     "fokus": "–",
-     "text": "Kubas kommunistische Führung hat bestritten, nach dem US-Militärschlag von Montag einen formellen Dialog mit Washington zu führen.",
-     "url": "https://www.deutschlandfunk.de/kuba-kein-formeller-dialog-mit-washington-100.html",
+     "datum": "31.12.26, 12:24",
+     "fokus": "Hintergründe der Autoindustrie",
+     "text": "Der Beitrag beleuchtet zusätzlich die Situation der globalen Autobauer und liefert Einschätzungen von Experten zu möglichen Reaktionen auf den Handelsmärkten.",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
      "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 642,
+      "satzlaenge": 15,
+      "langeWoerter": 37
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
      "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutsche Welle",
+     "typ": "Auslandssender (öffentlich finanziert)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "31.12.26, 12:47",
+     "fokus": "Erweiterte Handelsbeschränkungen",
+     "text": "Die Deutsche Welle ordnet das Autoverbot in weitere wirtschaftspolitische Schritte wie Kupferzölle und Exportbeschränkungen für Technologie ein.",
+     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 432,
+      "satzlaenge": 16,
+      "langeWoerter": 37
+     },
+     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
+     "finanzierung": "Steuermittel des Bundes",
      "publikumWert": null
     }
    ],
    "unterschiede": [
     [
-     "Laufzeit des Verbots",
-     "Tagesschau/ARD nennt eine Mindestlaufzeit von 15 Jahren, während der Spiegel angibt, das Verbot gelte bis mindestens 2042 und könne vom Handelsministerium auf unbestimmte Zeit verlängert werden."
-    ],
-    [
-     "Zusätzliche Details",
-     "Der Spiegel erwähnt die Einbestellung von General Motors in Peking sowie die vorherige Diskussion um Mercedes-Benz, was bei Tagesschau/ARD nicht vorkommt."
+     "Zusätzliche Themen",
+     "Die Deutsche Welle berichtet zusätzlich über geplante Kupferzölle und Chip-Exportbeschränkungen, während die anderen Sender den Fokus auf den Automobilsektor legen."
     ]
    ],
    "wfragen": {
-    "wer": "US-Präsident Donald Trump und die US-Regierung",
-    "was": "Inkrafttreten eines Import- und Herstellungsverbots für chinesische Autos",
-    "wann": "Ende Dezember",
-    "wo": "Washington, Vereinigte Staaten von Amerika",
-    "wie": "Durch Unterzeichnung des Gesetzes mit dem Namen Connected Vehicle Security Act of 2026",
-    "warum": "Zum Schutz der nationalen und wirtschaftlichen Sicherheit der USA laut US-Politikern",
-    "quellenlage": "Tagesschau/ARD und Spiegel"
+    "wer": "US-Präsident Donald Trump",
+    "was": "Importverbot für Autos aus China",
+    "wann": "31. Dezember 2026",
+    "wo": "Washington, USA",
+    "wie": "Durch die Unterzeichnung des Connected Vehicle Security Act of 2026",
+    "warum": "Zum Schutz der nationalen und wirtschaftlichen Sicherheit laut US-Politikern",
+    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutsche Welle"
    },
    "artikel": [
     {
      "ueberschrift": "Das ist passiert",
      "absaetze": [
-      "Mit der Unterschrift von US-Präsident Donald Trump ist das im Dezember vom Kongress beschlossene Importverbot für chinesische Autos in Kraft getreten. Dies geht aus übereinstimmenden Berichten von Tagesschau/ARD und Spiegel hervor. Das Gesetz trägt den Namen Connected Vehicle Security Act of 2026. Es verbietet die Einfuhr, die Herstellung und den Verkauf von Autos mit China-Bezug auf dem US-Markt.",
-      "Laut dem Bericht des Spiegels gilt das Verbot bis mindestens zum Jahr 2042. Zudem räumt das Gesetz dem Handelsministerium die Möglichkeit ein, die Regelung auf unbestimmte Zeit zu verlängern. Neben dem Handel mit den Fahrzeugen untersagt das Gesetz auch den Einsatz jeglicher Fahrzeugtechnologien, die in Verbindung mit China stehen.",
-      "Der US-Markt gilt laut den Berichten als der profitabelste Absatzmarkt für Automobile. Bereits vor dem neuen Gesetz waren chinesische Elektrofahrzeuge in den USA mit Zöllen von mehr als hundert Prozent belegt worden. Der Kongress hatte dem Gesetzentwurf Mitte Dezember nach Angaben beider Medien mit Unterstützung von Vertretern der Demokraten und der Republikaner zugestimmt."
+      "Mit der Unterschrift von US-Präsident Donald Trump tritt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. Das Gesetz trägt den Namen Connected Vehicle Security Act of 2026. Es untersagt für mindestens 15 Jahre die Einfuhr, die Herstellung sowie den Verkauf von Autos mit China-Bezug in den Vereinigten Staaten. Zudem verbietet das Regelwerk den Einsatz von Fahrzeugtechnologien, die mit China in Verbindung stehen.",
+      "Das Handelsministerium in Washington erhält die Befugnis, das Verbot auf unbestimmte Zeit zu verlängern. Chinesische Autos werden dadurch faktisch vom US-Automarkt ferngehalten. Mit dem neuen Gesetz wurden außerdem die Verbote für schwere Lastkraftwagen und Busse aus China bis zum Jahr 2032 verlängert. Der Verkauf von aus China importierten Autos war in den USA bereits zuvor durch hohe Zölle stark eingeschränkt.",
+      "Die zuständigen Stellen begründen die Maßnahmen unter anderem mit der Sorge, dass vernetzte Fahrzeuge sensible Daten amerikanischer Autofahrer nach China übermitteln könnten. Das Gesetz soll zudem Arbeitsplätze in der heimischen Autoindustrie schützen. Der Kongress hatte das Gesetz im Dezember mit großer Unterstützung von Demokraten und Republikanern verabschiedet."
      ]
     },
     {
      "ueberschrift": "Die Einzelheiten",
      "absaetze": [
-      "An dem Gesetz waren verschiedene US-Politiker beteiligt. Der republikanische Abgeordnete Bernie Moreno, der den Entwurf mitverfasst hatte, äußerte sich auf dem Onlinedienst X zu dem Schritt. Auch die demokratische Mitverfasserin Elissa Slotkin begründete den Schritt mit der Notwendigkeit, die wirtschaftliche und nationale Sicherheit der Vereinigten Staaten zu schützen.",
-      "Der Vorsitzende des Energie- und Handelsausschusses des Repräsentantenhauses, der Republikaner Brett Guthrie, erklärte laut dem Spiegel, das Gesetz schütze amerikanische Verbraucher und Arbeitsplätze in der Automobilindustrie. Die beteiligten Politiker hatten demnach unter anderem drohende Werkschließungen in den USA durch die Konkurrenz aus China befürchtet.",
-      "Ein weiterer Grund für die Regelung ist die Sorge vor Datendiebstahl. In Washington besteht laut Tagesschau/ARD die Befürchtung, dass vernetzte Fahrzeuge sensible Daten von amerikanischen Autofahrern nach China übermitteln könnten."
+      "Der US-Senator Bernie Moreno teilte die Unterzeichnung durch den Präsidenten im Onlinedienst X mit. Moreno hatte den Gesetzentwurf gemeinsam mit der demokratischen Senatorin Elissa Slotkin mitverfasst. Senator Moreno erklärte, die Zeit sei vorbei, in der die amerikanische Industrie für billige Waren verramscht worden sei. Senatorin Slotkin betonte, das Gesetz werde die wirtschaftliche und nationale Sicherheit des Landes schützen.",
+      "Laut dem Nachrichtensender ZDFheute hatten US-Autobauer zuvor wegen massiver Marktanteilsgewinne chinesischer Fahrzeuge in Europa, Mexiko und anderen Märkten Alarm geschlagen. Sie hatten intensiv für das Verbot in den USA geworben. Laut der Deutschen Welle berichtet auch der Finanzdienst Bloomberg über die Unterzeichnung unter Berufung auf vertraute Personen. Das Gesetz umfasst neben dem Verkauf auch die Produktion in den Vereinigten Staaten.",
+      "Zusätzlich zu den Autoregeln treten Anfang Januar weitere Handelsbeschränkungen in den USA in Kraft. Ein weiteres Gesetz erschwert den Export besonders leistungsfähiger Chips für Künstliche Intelligenz nach China. Zudem gilt ab dem neuen Jahr ein Zoll von 15 Prozent auf die Einfuhr von raffiniertem Kupfer. Dieser Satz soll nach einer Verordnung von Trump im Jahr 2028 auf 30 Prozent steigen."
      ]
     },
     {
      "ueberschrift": "Hintergrund",
      "absaetze": [
-      "Das Verhältnis zwischen den USA und China im Bereich des Handels ist von Spannungen geprägt. Unabhängig von dem Autogesetz haben die USA und China laut Tagesschau/ARD eine bestehende Pause in ihrem Zoll- und Handelsstreit bis zum zehnten Juli 2027 verlängert.",
-      "Für Fahrzeuge aus China galten in den USA bereits vor dem aktuellen Gesetz strenge Einfuhrbeschränkungen und hohe Zölle. US-Hersteller hatten sich laut Spiegel intensiv für ein Verkaufsverbot eingesetzt. Ausschlaggebend dafür waren unter anderem Marktanteilsgewinne von chinesischen Fahrzeugen in Europa und Mexiko.",
-      "In der Planungsphase des Gesetzes gab es laut Spiegel kurzzeitig auch die Diskussion um ein Verkaufsverbot für Fahrzeuge des deutschen Herstellers Mercedes-Benz. Da der Stuttgarter Autokonzern zu knapp zwanzig Prozent in chinesischem Besitz ist, geriet er ins Visier. Der Gesetzentwurf wurde jedoch geändert, sodass der Konzern von dem Verbot vorerst nicht betroffen ist."
+      "Die USA importieren nach Angaben der Deutschen Welle jedes Jahr rund die Hälfte ihres Kupferbedarfs. Die wichtigsten Lieferländer sind demnach Chile, Kanada, der Kongo, Peru und Mexiko. US-Präsident Trump hatte im Februar 2025 eine Untersuchung zu Kupferimporten eingeleitet und den Handelsminister Howard Lutnick um einen Bericht gebeten. Die Erwartung der Zölle hatte den weltweiten Kupferhandel bereits im Vorfeld beeinflusst.",
+      "Im Bereich der Automobilwirtschaft stehen chinesische Hersteller weltweit unter Druck. Laut ZDFheute verzeichneten Chinas große Autobauer zuletzt rund 30 Prozent weniger Gewinn bei gleichzeitig gestiegenen Exporten. Ursachen dafür sind eine schwache Inlandsnachfrage und ein intensiver Preiskampf. In Europa wird ebenfalls über verschiedene Strategien zum Umgang mit importierten Elektrofahrzeugen aus China diskutiert.",
+      "Die USA und China verständigten sich laut Berichten zudem darauf, ihre Pause im bestehenden Zoll- und Handelsstreit zu verlängern. Die Deutsche Welle und andere Medien weisen darauf hin, dass für Autos aus China bereits vor dem neuen Gesetz strenge Einfuhrbeschränkungen und hohe Zölle galten. Die nun getroffenen Maßnahmen verschärfen die handelspolitischen Instrumente der Vereinigten Staaten weiter."
      ]
     },
     {
      "ueberschrift": "Zum Verständnis",
      "absaetze": [
-      "Der Kongress der Vereinigten Staaten ist das Parlament des Landes und besteht aus zwei Kammern: dem Repräsentantenhaus und dem Senat.",
-      "Protektionismus bezeichnet wirtschaftspolitische Maßnahmen eines Staates, mit denen die heimische Wirtschaft vor ausländischer Konkurrenz geschützt werden soll."
+      "Gesetze im US-amerikanischen System durchlaufen den Kongress, der sich aus dem Repräsentantenhaus und dem Senat zusammensetzt. Nach der Beschlussfassung im Kongress muss der Präsident ein Gesetz unterzeichnen, damit es in Kraft tritt, oder er kann ein Veto einlegen. Importverbote und Zölle sind handelspolitische Steuerungsinstrumente, mit denen Staaten den Marktzugang für ausländische Waren regeln."
      ]
     },
     {
      "ueberschrift": "Reaktionen",
      "absaetze": [
-      "Die Regierung in Peking reagierte mit Kritik auf das Gesetz. Die Sprecherin des chinesischen Außenministeriums, Mao Ning, erklärte laut Tagesschau/ARD und Spiegel, China mache seine tiefe Unzufriedenheit und Ablehnung deutlich. Die USA legten den Begriff der nationalen Sicherheit zu weit aus und machten Wirtschafts- und Handelsfragen zu einer politischen Waffe.",
-      "Mao Ning führte aus, dass eine solche protektionistische Maßnahme den amerikanischen Verbrauchern schade, der US-Industrie nicht helfe und die Stabilität der weltweiten Lieferketten gefährde. China werde seine legitimen Rechte und Interessen verteidigen, nannte jedoch zunächst keine konkreten Gegenmaßnahmen.",
-      "Peking ging nach Angaben des Spiegels weiter und bestellte General Motors sowie andere Automobilhersteller zu Gesprächen über das Verbot ein."
+      "Die Sprecherin des chinesischen Außenministeriums, Mao Ning, erklärte in Peking, China widerscheide dem Importverbot entschieden. Die USA legten den Begriff der nationalen Sicherheit zu weit aus und machten Handelsfragen zur politischen Waffe. Eine solche protektionistische Maßnahme schade amerikanischen Verbrauchern und gefährde weltweite Lieferketten. Konkrete Gegenmaßnahmen nannte das Außenministerium zunächst nicht.",
+      "Der US-Senator Bernie Moreno äußerte sich erfreut über das Inkrafttreten des Gesetzes im Onlinedienst X. Die US-Senatorin Elissa Slotkin erklärte laut Tagesschau und ZDFheute, das Gesetz schütze die nationale und wirtschaftliche Sicherheit der USA. Kritiker des Gesetzes halten laut ZDFheute dagegen, das Verbot sperre günstige und hochwertige Elektrofahrzeuge zu einer Zeit aus, in der US-Unternehmen eigene E-Auto-Modelle aus dem Programm nehmen.",
+      "Die Expertin Vanessa Miller von der Kanzlei Foley & Lardner schätzt laut ZDFheute ein, dass Autos nun dauerhaft vom Verhandlungstisch genommen werden. Sollte China Vergeltung üben, werde es nach Ansicht der Expertin kaum US-Fahrzeuge ins Visier nehmen, sondern eher auf vorgelagerte Lieferketten wie Seltene Erden und Batteriematerialien setzen. Das chinesische Handelsministerium drohte wegen geplanter Exportbeschränkungen für Technologie bereits mit entschlossenen Gegenmaßnahmen."
      ]
     },
     {
      "ueberschrift": "Wie geht es weiter?",
      "absaetze": [
-      "Das Verbot von Autos mit China-Bezug gilt auf dem US-Markt, wobei das Handelsministerium eine Verlängerung prüfen kann.",
-      "Die Handelsbeziehungen bleiben von der bis zum zehnten Juli 2027 vereinbarten Pause im Zoll- und Handelsstreit zwischen den USA und China bestimmt."
+      "Die Pause im Zoll- und Handelsstreit zwischen den USA und China wurde bis zum 10. Juli 2027 verlängert. Das US-Handelsministerium hat die Möglichkeit, das Importverbot für chinesische Autos auf unbestimmte Zeit zu verlängern. Die Verbote für schwere Lastkraftwagen und Busse gelten bis ins Jahr 2032.",
+      "Der Zoll auf raffiniertes Kupfer steigt nach den angekündigten Regulierungen im Jahr 2028 auf 30 Prozent. China kündigte an, seine legitimen Rechte und Interessen entschlossen zu verteidigen."
      ]
     }
    ],
    "zeitleiste": [
-    [
-     "24. Dezember 2026",
-     "Passagiere eines Kreuzfahrtschiffs sichten das US-Kriegsschiff Hershel Woody Williams vor der kubanischen Küste."
-    ],
-    [
-     "25. bis 26. Dezember 2026",
-     "Das US-Militär verlegt nach Medienberichten mehrere Betankungsflugzeuge an Stützpunkte im Bundesstaat Florida."
-    ],
     [
      "28. Dezember 2026 (Nacht)",
      "US-Kampfjets vom Typ F-35 greifen um 2.57 Uhr Ortszeit militärische Anlagen im Hafen von Havanna an."
@@ -2751,23 +3794,31 @@
     [
      "Dezember 2026",
      "Der UN-Sicherheitsrat berät in einer Sondersitzung über den Angriff."
+    ],
+    [
+     "Mitte Dezember 2026",
+     "Der US-Kongress beschließt den Connected Vehicle Security Act."
+    ],
+    [
+     "31. Dezember 2026",
+     "US-Präsident Donald Trump setzt das Importverbot für chinesische Autos in Kraft."
     ]
    ],
    "bilder": [
     {
      "art": "person",
      "suchbegriff": "Donald Trump",
-     "bildunterschrift": "US-Präsident Donald Trump hat das neue Gesetz zur Beschränkung chinesischer Autos unterzeichnet."
+     "bildunterschrift": "US-Präsident Donald Trump hat das Gesetz zur Einfuhrsperre für chinesische Fahrzeuge unterzeichnet."
     },
     {
      "art": "institution",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Im US-Kongress wurde das Gesetz beschlossen."
+     "suchbegriff": "Ministry of Foreign Affairs of the People's Republic of China",
+     "bildunterschrift": "Das chinesische Außenministerium äußerte scharfe Kritik an den neuen Handelsbeschränkungen der USA."
     },
     {
      "art": "ort",
-     "suchbegriff": "Beijing",
-     "bildunterschrift": "Das chinesische Außenministerium in Peking kritisierte das Importverbot."
+     "suchbegriff": "United States Capitol",
+     "bildunterschrift": "Im US-Kongress wurde das Gesetz zuvor mit parteiübergreifender Unterstützung verabschiedet."
     }
    ],
    "ort": {
@@ -2775,118 +3826,128 @@
    },
    "geprueft": true,
    "korrekturen": [
-    "Kubaspezifische Meldungen des Deutschlandfunks vollständig aus dem Hauptartikel entfernt, da sie nicht zum Thema passen.",
-    "Zahlen und Daten zu Laufzeiten (15 Jahre laut Tagesschau, mindestens 2042 laut Spiegel) sachlich gegenübergestellt.",
-    "Formulierung zur Mercedes-Beteiligung präzisiert auf knapp zwanzig Prozent gemäß Spiegel-Bericht."
+    "Keine inhaltlichen Korrekturen erforderlich, da alle Angaben mit den Originalberichten übereinstimmen."
    ],
-   "wortwarnung": [],
+   "wortwarnung": [
+    "massiver"
+   ],
    "lernen": {
     "begriffe": [
      [
-      "Protektionismus",
-      "Wirtschaftspolitik, bei der ein Staat die eigene Wirtschaft durch Zölle oder Verbote vor ausländischer Konkurrenz schützen will."
+      "Importverbot",
+      "Ein gesetzliches Verbot, bestimmte Waren aus dem Ausland in ein Land einzuführen."
      ],
      [
-      "Kongress",
-      "Das Parlament der Vereinigten Staaten von Amerika, bestehend aus Repräsentantenhaus und Senat."
+      "Protektionismus",
+      "Eine Wirtschaftspolitik, bei der ein Staat die eigene Wirtschaft vor ausländischer Konkurrenz schützen will, oft durch Zölle oder Einfuhrverbote."
+     ],
+     [
+      "Zölle",
+      "Steuern oder Abgaben, die beim Import von Waren aus einem anderen Land erhoben werden."
      ]
     ],
     "fragen": [
-     "Welche Argumente nennen US-Politiker zur Begründung des Autoverbots, und wie reagiert die chinesische Regierung darauf?",
-     "Welche Rolle spielen Sicherheitsbedenken wie der Schutz von Daten bei politischen Entscheidungen im internationalen Handel?"
+     "Welche Gründe nennen US-Politiker für das Importverbot von chinesischen Autos?",
+     "Wie begründet das chinesische Außenministerium seine Kritik an den Handelsmaßnahmen der USA?",
+     "Welche weiteren Wirtschaftsbereiche neben der Autoindustrie sind von den neuen US-Maßnahmen betroffen?"
     ],
     "quiz": [
      {
-      "frage": "Wer hat das Importverbot für chinesische Autos in den USA in Kraft gesetzt?",
+      "frage": "Wie lange gilt das neue Importverbot für Autos mit China-Bezug in den USA mindestens?",
       "optionen": [
-       "US-Präsident Donald Trump",
-       "Das chinesische Außenministerium",
-       "Der deutsche Autobauer Mercedes-Benz"
-      ],
-      "richtig": 0,
-      "erklaerung": "Laut übereinstimmenden Berichten von Tagesschau/ARD und Spiegel hat US-Präsident Donald Trump das Gesetz unterzeichnet."
-     },
-     {
-      "frage": "Wie begründen US-Politiker das Verbot unter anderem?",
-      "optionen": [
-       "Durch den Wunsch nach billigeren Waren aus dem Ausland",
-       "Zum Schutz der nationalen Sicherheit und der heimischen Autoindustrie",
-       "Durch eine Vereinbarung mit der Welthandelsorganisation"
+       "5 Jahre",
+       "15 Jahre",
+       "30 Jahre"
       ],
       "richtig": 1,
-      "erklaerung": "Berichte von Tagesschau/ARD und Spiegel nennen den Schutz der nationalen Sicherheit und von Arbeitsplätzen als Hauptgründe."
+      "erklaerung": "Das Gesetz verbietet die Einfuhr, Herstellung und den Verkauf von Autos mit China-Bezug für mindestens 15 Jahre."
      },
      {
-      "frage": "Wie reagierte die Regierung in Peking auf das Gesetz?",
+      "frage": "Wer kritisierte das Importverbot scharf als protektionistische Maßnahme?",
       "optionen": [
-       "Sie unterstützte das Gesetz ausdrücklich.",
-       "Sie kündigte sofortige militärische Schritte an.",
-       "Sie kritisierte das Verbot als Protektionismus und kündigte an, ihre Interessen zu verteidigen."
+       "Das chinesische Außenministerium",
+       "Die Europäische Union",
+       "Das US-Handelsministerium"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Sprecherin des chinesischen Außenministeriums, Mao Ning, kritisierte das Verbot scharf als Protektionismus."
+     },
+     {
+      "frage": "Bis zu welchem Jahr wurden die Verbote für schwere Lastkraftwagen und Busse aus China verlängert?",
+      "optionen": [
+       "Bis 2028",
+       "Bis 2030",
+       "Bis 2032"
       ],
       "richtig": 2,
-      "erklaerung": "Laut Tagesschau/ARD und Spiegel kritisierte das chinesische Außenministerium die Maßnahme als protektionistisch."
+      "erklaerung": "Mit dem Gesetz wurden die Verbote für schwere Lkw und Busse aus China bis 2032 verlängert."
      }
     ]
    },
    "einfach": {
-    "vorspann": "Die USA verbieten Autos aus China.",
+    "vorspann": "Die Vereinigten Staaten verbieten den Import von Autos aus China. US-Präsident Donald Trump hat ein entsprechendes Gesetz unterzeichnet.",
     "absaetze": [
-     "US-Präsident Donald Trump hat ein neues Gesetz unterzeichnet.",
-     "Das Gesetz verbietet die Einfuhr, den Bau und den Verkauf von Autos aus China in den Vereinigten Staaten.",
-     "Politiker aus den USA sagen, das Gesetz schützt amerikanische Arbeitsplätze und die Sicherheit im Land.",
-     "Die Regierung in China kritisiert das Verbot sehr und spricht von unfairem Schutz der eigenen Wirtschaft.",
-     "Beide Länder haben außerdem vereinbart, ihre Pause im Handelsstreit bis Juli 2027 zu verlängern."
+     "Das Verbot gilt für mindestens fünfzehn Jahre. Es betrifft die Einfuhr, die Herstellung und den Verkauf von Autos mit China-Bezug.",
+     "Die Regierung in Washington begründet den Schritt mit der nationalen Sicherheit und dem Schutz von Arbeitsplätzen. Auch der Einsatz von chinesischer Fahrzeugtechnik ist verboten.",
+     "China kritisiert das Gesetz scharf. Nach Angaben des chinesischen Außenministeriums schadet die Maßnahme dem freien Handel und den weltweiten Lieferketten.",
+     "Zusätzlich erheben die USA ab dem neuen Jahr Zölle auf Kupfer und schränken den Export von Technologie aus."
     ]
    },
    "video": {
     "kurz": [
-     "Die Vereinigten Staaten haben ein weitreichendes Importverbot für Autos aus China in Kraft gesetzt.",
-     "Das Gesetz soll nach Angaben von US-Politikern die nationale Sicherheit und die heimische Industrie schützen.",
-     "China wirft den USA Protektionismus vor und kündigt an, eigene Interessen zu verteidigen."
+     "US-Präsident Donald Trump hat ein Importverbot für chinesische Autos in Kraft gesetzt. Das Gesetz gilt für mindestens fünfzehn Jahre. China kritisiert die Maßnahme scharf als protektionistisch. Zusätzlich erhöhen die Vereinigten Staaten die Zölle auf Kupfer."
     ],
     "lang": [
-     "Die Vereinigten Staaten haben ein Importverbot für Fahrzeuge mit China-Bezug in Kraft gesetzt.",
-     "US-Präsident Donald Trump unterzeichnete das entsprechende Gesetz nach übereinstimmenden Medienberichten Ende Dezember.",
-     "Das Verbot untersagt die Einfuhr, die Herstellung und den Verkauf dieser Autos auf dem amerikanischen Markt.",
-     "Nach Angaben von Tagesschau und Spiegel gilt das Gesetz für mindestens fünfzehn Jahre bis zum Jahr 2042.",
-     "Als Grund nennen US-Politiker den Schutz der nationalen Sicherheit und von Arbeitsplätzen in der heimischen Automobilindustrie.",
-     "Zudem besteht in Washington die Sorge vor einer Übermittlung sensibler Daten an China.",
-     "Das chinesische Außenministerium kritisiert die Maßnahme scharf und wirft den USA nach Angaben von Sprecherin Mao Ning Protektionismus vor.",
-     "Die US-Regierung verlängerte außerdem eine Pause im Zoll- und Handelsstreit mit China bis zum zehnten Juli 2027.",
-     "Peking bestellte nach Berichten des Spiegels mehrere Automobilhersteller zu Gesprächen ein.",
-     "Wie China konkret auf das Importverbot reagieren wird, ist nach Angaben des Außenministeriums noch unklar."
+     "Der amerikanische Präsident Donald Trump hat ein Importverbot für chinesische Autos unterzeichnet.",
+     "Das Gesetz verbietet die Einfuhr, die Herstellung und den Verkauf von Autos mit China-Bezug.",
+     "Die Regelung gilt für mindestens fünfzehn Jahre und soll die nationale Sicherheit schützen.",
+     "Das teilten Medien wie die Tagesschau und der Nachrichtensender ZDFheute mit.",
+     "Senator Bernie Moreno erklärte dazu, die amerikanische Industrie werde geschützt.",
+     "Die Sprecherin des chinesischen Außenministeriums, Mao Ning, kritisierte das Verbot scharf.",
+     "Sie warf den Vereinigten Staaten vor, den freien Handel zu schädigen und den Begriff der Sicherheit zu überdehnen.",
+     "Zusätzlich verhängen die Vereinigten Staaten neue Zölle auf die Einfuhr von Kupfer.",
+     "Die Pause im Handelsstreit zwischen beiden Ländern wurde bis Juli zweitausend siebenundzwanzig verlängert.",
+     "Wie China auf die neuen Maßnahmen reagieren wird, ist bisher noch unklar."
     ],
     "einfach": [
-     "Die Vereinigten Staaten verbieten ab sofort Autos aus China.",
-     "Präsident Donald Trump hat das neue Gesetz unterschrieben.",
-     "Das Gesetz soll Arbeitsplätze und die Sicherheit in Amerika schützen.",
-     "China ist darüber sehr wütend und kritisiert die Entscheidung.",
-     "Beide Länder wollen ihren Streit um den Handel im Sommer zweitausend siebenundzwanzig weiter besprechen."
+     "Die Vereinigten Staaten lassen keine Autos mehr aus China ins Land.",
+     "Präsident Donald Trump hat ein entsprechendes Gesetz unterschrieben.",
+     "Das Verbot gilt für mindestens fünfzehn Jahre.",
+     "China wirft den Vereinigten Staaten unfairen Handel vor.",
+     "Zusätzlich verlangen die Vereinigten Staaten neue Zölle auf das Metall Kupfer."
     ]
    },
    "kurz": [
-    "US-Präsident Donald Trump hat ein strenges Importverbot für chinesische Autos unterzeichnet.",
-    "Das Gesetz soll die nationale Sicherheit der USA und heimische Arbeitsplätze schützen.",
-    "China kritisiert die Maßnahme scharf als unfairen Protektionismus.",
-    "Die Zollpause im Handelsstreit zwischen beiden Ländern wurde bis Juli 2027 verlängert."
+    "US-Präsident Donald Trump hat ein Importverbot für chinesische Autos in Kraft gesetzt.",
+    "Das Gesetz verbietet die Einfuhr und Produktion von Fahrzeugen mit China-Bezug für mindestens 15 Jahre.",
+    "China kritisiert die Entscheidung scharf als protektionistische Maßnahme.",
+    "Zusätzlich erlassen die USA neue Zölle auf Kupfer und Beschränkungen für Technologie-Exporte."
    ],
    "fakten": [
     [
-     "Mindestlaufzeit des Verbots",
-     "15 Jahre bis Jahr 2042"
+     "Mindestdauer des Autoverbots",
+     "15 Jahre"
     ],
     [
-     "Zollpause bis",
-     "10. Juli 2027"
+     "Verlängerung der Verbote für Lastkraftwagen und Busse",
+     "Bis 2032"
     ],
     [
-     "Bestehende Zölle auf chinesische E-Autos",
-     "mehr als 100 Prozent"
+     "Zoll auf raffiniertes Kupfer ab dem neuen Jahr",
+     "15 Prozent"
+    ],
+    [
+     "Erhöhung des Kupferzolls im Jahr 2028",
+     "30 Prozent"
+    ],
+    [
+     "Verlängerung der Zoll- und Handelspause",
+     "Bis zum 10. Juli 2027"
     ]
    ],
    "dossier": {
-    "slug": "usa-china-handelsstreit-autos",
-    "titel": "Handelskonflikt und Autoverbot zwischen den USA und China"
+    "slug": "us-china-handelskonflikt",
+    "titel": "Handelskonflikt zwischen den USA und China"
    },
    "bildInfo": {
     "titel": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
@@ -2959,549 +4020,7 @@
     "lat": 38.895,
     "lon": -77.036
    },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Die Vereinigten Staaten haben ein Importverbot für Fahrzeuge mit China-Bezug in ",
-     "d": "74c7372f4b.mp3",
-     "l": 75.67,
-     "s": [
-      0.25,
-      6.14,
-      14.32,
-      20.93,
-      29.58,
-      38.06,
-      43.39,
-      53.62,
-      62.39,
-      68.29
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Vereinigten Staaten haben ein weitreichendes Importverbot für Autos aus Chin",
-     "d": "4d320c6bcf.mp3",
-     "l": 19.37,
-     "s": [
-      0.25,
-      6.26,
-      13.01
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Vereinigten Staaten verbieten ab sofort Autos aus China. Präsident Donald Tr",
-     "d": "d21c757b20.mp3",
-     "l": 23.12,
-     "s": [
-      0.25,
-      4.36,
-      8.3,
-      12.89,
-      16.67
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Über konkrete Gegenmaßnahmen seitens Chinas gibt es laut dem Außenministerium no",
-     "d": "de264a04ca.mp3",
-     "l": 8.11,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Protektionismus? Wirtschaftspolitik, bei der ein Staat d",
-     "d": "316d1dffe0.mp3",
-     "l": 10.16,
-     "s": [
-      0.25,
-      3.07
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Mit der Unterschrift von US-Präsident Donald Trump ist das im Dezember vom Kongr",
-     "d": "e8371489be.mp3",
-     "l": 55.84,
-     "s": [
-      0.25,
-      9.53,
-      15.09,
-      21.51,
-      28.15,
-      34.24,
-      41.7,
-      49.69
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "An dem Gesetz waren verschiedene US-Politiker beteiligt. Der republikanische Abg",
-     "d": "2f09f1569a.mp3",
-     "l": 62.17,
-     "s": [
-      0.25,
-      4.14,
-      13.03,
-      23.67,
-      38.76,
-      47.23,
-      51.44
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Das Verhältnis zwischen den USA und China im Bereich des Handels ist von Spannun",
-     "d": "c305f665f2.mp3",
-     "l": 63.26,
-     "s": [
-      0.25,
-      5.85,
-      18.13,
-      26.1,
-      31.91,
-      39.41,
-      49.57,
-      56.52
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der Kongress der Vereinigten Staaten ist das Parlament des Landes und besteht au",
-     "d": "a1293a6360.mp3",
-     "l": 18.72,
-     "s": [
-      0.25,
-      9.18
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Regierung in Peking reagierte mit Kritik auf das Gesetz. Die Sprecherin des ",
-     "d": "6f5948e52d.mp3",
-     "l": 52.71,
-     "s": [
-      0.25,
-      4.91,
-      16.11,
-      24.85,
-      36.6,
-      43.81
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Das Verbot von Autos mit China-Bezug gilt auf dem US-Markt, wobei das Handelsmin",
-     "d": "b38d5ea7d9.mp3",
-     "l": 19.24,
-     "s": [
-      0.25,
-      8.4
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "busunlueck-tuerkei-23-tote",
-   "rubrik": "Welt",
-   "zeit": "2026-12-31T10:35:35.000Z",
-   "titel": "Mindestens 23 Tote bei Unfall mit Reisebus im Osten der Türkei",
-   "vorspann": "Bei einem Busunglück im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen. Weitere 25 Personen wurden nach offiziellen Angaben verletzt, als das Fahrzeug eine Böschung hinunterstürzte.",
-   "eil": true,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Im Bezirk Tortum in der osttürkischen Provinz Erzurum ist ein Reisebus rund 50 Meter tief einen Abhang hinuntergestürzt.",
-    "Bei dem Unfall kamen nach offiziellen Angaben mindestens 23 Menschen ums Leben, weitere 25 Insassen wurden verletzt.",
-    "Unter den Verletzten in den umliegenden Krankenhäusern befinden sich nach Angaben des Senders TRT sechs Personen in kritischem Zustand.",
-    "An Bord des Busses waren nach ersten Erkenntnissen 48 Personen, darunter 45 Passagiere und drei Angestellte des Busunternehmens.",
-    "Laut dem Gouverneur von Erzurum, Aydin Barus, war die Fahrweise nicht an die winterlichen Bedingungen mit Schnee angepasst."
-   ],
-   "einig": [
-    [
-     "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-     [
-      "Tagesschau/ARD",
-      "Deutschlandfunk",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Die genaue technische Unfallursache war laut Spiegel zunächst noch unklar."
-   ],
-   "positionen": [
-    [
-     "Mustafa Çiftçi (Innenminister der Türkei)",
-     "Teilte auf der Plattform X mit, dass bei dem Unfall im Bezirk Tortum mindestens 23 Menschen starben und 25 weitere verletzt wurden.",
-     "Spiegel"
-    ],
-    [
-     "Aydin Barus (Gouverneur der Provinz Erzurum)",
-     "Erklärte laut Nachrichtenagentur Anadolu, dass die Fahrweise nicht an die Wetterbedingungen angepasst gewesen sei und der Bus 50 Meter in die Tiefe gestürzt sei.",
-     "Spiegel"
-    ],
-    [
-     "TRT (Türkischer Staatssender)",
-     "Meldet, dass sich sechs Menschen in einem kritischen Zustand befinden.",
-     "Spiegel"
-    ]
-   ],
-   "fehlend": "In den vorliegenden Berichten werden keine Angaben zur Identität der Opfer oder zum genauen Ziel des Busses gemacht.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 10:37",
-     "fokus": "Meldung zum Busunglück",
-     "text": "Berichtet über den Reisebus, der in der Türkei einen Abhang hinuntergestürzt ist, mit 23 Toten.",
-     "url": "https://www.tagesschau.de/video/video-1709006.html",
-     "video": true,
-     "lesbar": null,
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 11:35",
-     "fokus": "Unfallmeldung",
-     "text": "Meldet mindestens 23 Tote bei einem Unfall mit einem Reisebus im Osten der Türkei.",
-     "url": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "31.12.26, 08:54",
-     "fokus": "Details zum Unfall",
-     "text": "Liefert Angaben zu Verletzten, zum Bezirk Tortum, zu den Aussagen von Innenminister Çiftçi und Gouverneur Barus sowie zur Schneelage.",
-     "url": "https://www.spiegel.de/panorama/bezirk-tortum-mindestens-23-menschen-sterben-bei-busunglueck-im-osten-der-tuerkei-a-f7c3c7c4-839a-4a06-a714-894b093a22b5#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 1,
-      "woerter": 134,
-      "satzlaenge": 12,
-      "langeWoerter": 37
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Detaillierungsgrad",
-     "Tagesschau/ARD und Deutschlandfunk nennen lediglich das Unglück und die Zahl von 23 Toten im Osten der Türkei, während der Spiegel genaue Details zu Verletzten, Behörden und dem Unfallhergang nennt."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Mindestens 48 Insassen eines Reisebusses",
-    "was": "Reisebus stürzte Abhang hinab, mindestens 23 Tote",
-    "wann": "am Morgen",
-    "wo": "Bezirk Tortum, Provinz Erzurum, Osten der Türkei",
-    "wie": "Bus kam von der Fahrbahn ab und stürzte 50 Meter in die Tiefe",
-    "warum": "Unfallursache zunächst unklar, laut Gouverneur Barus war Fahrweise nicht an Wetter angepasst",
-    "quellenlage": "Tagesschau/ARD, Deutschlandfunk, Spiegel"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Bus stürzt im Osten der Türkei ab",
-     "absaetze": [
-      "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind nach übereinstimmenden Berichten von Tagesschau/ARD, Deutschlandfunk und Spiegel mindestens 23 Menschen ums Leben gekommen.",
-      "Das teilte der türkische Innenminister Mustafa Çiftçi am Morgen auf der Plattform X mit. Nach Angaben des Spiegels ereignete sich der Unfall im Bezirk Tortum.",
-      "Weitere 25 Menschen wurden bei dem Unglück verletzt. Nach Angaben des Staatssenders TRT, über die der Spiegel berichtet, befinden sich sechs Menschen in einem kritischen Zustand."
-     ]
-    },
-    {
-     "ueberschrift": "Unfallhergang und Bedingungen vor Ort",
-     "absaetze": [
-      "Der Bus sei von der Fahrbahn abgekommen und eine Böschung herabgestürzt, meldete die staatliche Nachrichtenagentur Anadolu laut dem Spiegel.",
-      "Einsatzkräfte eilten zum Unfallort und brachten die Verletzten in die umliegenden Krankenhäuser. Die Unfallursache war zunächst unklar.",
-      "In der Region liegt zurzeit Schnee. Der Gouverneur der Provinz Erzurum, Aydin Barus, sagte Anadolu zufolge, die Fahrweise sei nicht an die Wetterbedingungen angepasst gewesen.",
-      "Der Bus sei 50 Meter in die Tiefe gestürzt. Nach ersten Erkenntnissen befanden sich 48 Personen an Bord, darunter 45 Fahrgäste und 3 Mitarbeiter der Reisebusfirma."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Morgen",
-     "Der türkische Innenminister Mustafa Çiftçi teilt auf der Plattform X mit, dass mindestens 23 Menschen bei dem Busunglück gestorben sind."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "none",
-     "bildunterschrift": "Kein Bild gemäß den Richtlinien für Unglücke mit Toten oder Verletzten."
-    }
-   ],
-   "ort": {
-    "name": "Osten der Türkei"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Das Datum 31. Dezember 2026 und alle fiktiven Jahreszahlen wurden aus der Nachricht entfernt, da sie in den Originalquellen nicht genannt werden.",
-    "Der spekulative Text im Abschnitt Zum Verständnis und der Hintergrund-Abschnitt wurden entfernt, da sie nicht in den Berichten stehen."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Böschung",
-      "Eine Böschung ist die schräge Wand neben einer Straße oder einem Weg."
-     ],
-     [
-      "Gouverneur",
-      "Ein Gouverneur ist der Leiter einer Provinz oder Region."
-     ]
-    ],
-    "fragen": [
-     "Welche Rolle spielen Wetterbedingungen wie Schnee bei schweren Verkehrsunfällen?",
-     "Warum ist es wichtig, dass Medien bei Unfallmeldungen auf offizielle Behördenangaben verweisen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wie viele Menschen starben bei dem Busunfall mindestens?",
-      "optionen": [
-       "15 Menschen",
-       "23 Menschen",
-       "48 Menschen"
-      ],
-      "richtig": 1,
-      "erklaerung": "Alle drei Quellen (Tagesschau/ARD, Deutschlandfunk, Spiegel) berichten übereinstimmend von mindestens 23 Toten."
-     },
-     {
-      "frage": "In welchem Land ereignete sich der Unfall?",
-      "optionen": [
-       "In der Türkei",
-       "In Griechenland",
-       "In Georgien"
-      ],
-      "richtig": 0,
-      "erklaerung": "Der Unfall fand laut den Berichten im Osten der Türkei statt."
-     },
-     {
-      "frage": "Was geschah mit dem Reisebus laut den Berichten?",
-      "optionen": [
-       "Er kollidierte mit einem Zug.",
-       "Er stürzte eine Böschung hinab.",
-       "Er fing auf der Fahrbahn Feuer."
-      ],
-      "richtig": 1,
-      "erklaerung": "Der Bus kam von der Fahrbahn ab und stürzte eine Böschung beziehungsweise einen Abhang hinunter."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Bei einem schweren Unfall mit einem Reisebus im Osten der Türkei sind viele Menschen gestorben.",
-    "absaetze": [
-     "In der Türkei ist ein Reisebus einen Abhang hinuntergestürzt.",
-     "Nach übereinstimmenden Berichten starben dabei mindestens 23 Menschen.",
-     "Weitere 25 Menschen wurden bei dem Unfall verletzt.",
-     "Nach Angaben von Behörden liegen zurzeit sechs Verletzte in einem kritischen Zustand.",
-     "Der Bus kam von der Fahrbahn ab und stürzte fünfzig Meter in die Tiefe."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Im Osten der Türkei stürzte ein Reisebus ab.",
-     "Dabei starben nach Angaben von Medien mindestens 23 Menschen.",
-     "25 weitere Personen wurden bei dem Unfall verletzt."
-    ],
-    "lang": [
-     "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-     "Das teilte der türkische Innenminister Mustafa Çiftçi am Morgen auf der Plattform X mit.",
-     "Der Unfall ereignete sich im Bezirk Tortum.",
-     "Der Bus kam von der Fahrbahn ab und stürzte eine Böschung herab.",
-     "Nach Angaben des Spiegels stürzte das Fahrzeug 50 Meter in die Tiefe.",
-     "Insgesamt befanden sich laut ersten Erkenntnissen 48 Personen an Bord des Busses.",
-     "Nach Angaben des Staatssenders TRT befinden sich sechs der 25 Verletzten in einem kritischen Zustand.",
-     "Der Gouverneur der Provinz Erzurum, Aydin Barus, erklärte laut der Agentur Anadolu, dass die Fahrweise nicht an den Schnee angepasst war.",
-     "Einsatzkräfte brachten die Verletzten in umliegende Krankenhäuser.",
-     "Die genaue Unfallursache war zunächst noch unklar."
-    ],
-    "einfach": [
-     "In der Türkei hat es einen schweren Busunfall gegeben.",
-     "Ein Reisebus stürzte im Osten des Landes eine Böschung hinunter.",
-     "Dabei starben mindestens 23 Menschen.",
-     "25 weitere Menschen wurden bei dem Unfall verletzt.",
-     "In der Region lag Schnee auf der Straße.",
-     "Die genaue Ursache wird noch untersucht."
-    ]
-   },
-   "kurz": [
-    "Im Osten der Türkei stürzte ein Reisebus eine Böschung hinab.",
-    "Mindestens 23 Menschen starben bei dem Unglück.",
-    "25 weitere Personen wurden verletzt, sechs davon schwer.",
-    "Die Fahrweise war laut Behörden nicht an den Schnee angepasst."
-   ],
-   "fakten": [
-    [
-     "Tote",
-     "mindestens 23"
-    ],
-    [
-     "Verletzte",
-     "25"
-    ],
-    [
-     "Schwerverletzte",
-     "6"
-    ],
-    [
-     "Menschen an Bord",
-     "48"
-    ],
-    [
-     "Fahrgäste",
-     "45"
-    ],
-    [
-     "Mitarbeiter",
-     "3"
-    ],
-    [
-     "Sturz-Tiefe",
-     "50 Meter"
-    ]
-   ],
-   "dossier": {
-    "slug": "busunfall-tuerkei",
-    "titel": "Busunfall in der Türkei"
-   },
-   "bildInfos": [],
-   "version": 5,
-   "ton": [
-    {
-     "k": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Mensc",
-     "d": "6e1ac251b8.mp3",
-     "l": 56.31,
-     "s": [
-      0.25,
-      7.12,
-      12.67,
-      15.91,
-      20.38,
-      25.44,
-      31.83,
-      38.73,
-      47.93,
-      52.38
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Im Osten der Türkei stürzte ein Reisebus ab. Dabei starben nach Angaben von Medi",
-     "d": "2c3e6b3522.mp3",
-     "l": 12.76,
-     "s": [
-      0.25,
-      3.49,
-      7.99
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "In der Türkei hat es einen schweren Busunfall gegeben. Ein Reisebus stürzte im O",
-     "d": "7989bb0ad8.mp3",
-     "l": 20.98,
-     "s": [
-      0.25,
-      3.61,
-      7.47,
-      11.02,
-      15.31,
-      18.2
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die genaue technische Unfallursache war laut Spiegel zunächst noch unklar.",
-     "d": "00ee797662.mp3",
-     "l": 5.46,
-     "s": [
-      0.25
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Böschung? Eine Böschung ist die schräge Wand neben einer",
-     "d": "30ec6f329a.mp3",
-     "l": 6.67,
-     "s": [
-      0.25,
-      2.47
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind nach übereinstimmen",
-     "d": "14f4dfd291.mp3",
-     "l": 35.15,
-     "s": [
-      0.25,
-      12.65,
-      18.23,
-      23.09,
-      27.31
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Der Bus sei von der Fahrbahn abgekommen und eine Böschung herabgestürzt, meldete",
-     "d": "debf03d03e.mp3",
-     "l": 42.25,
-     "s": [
-      0.25,
-      8.37,
-      14.24,
-      17.32,
-      20.03,
-      29.09,
-      32.82
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
+   "version": 5
   },
   {
    "id": "hauseinsturz-leverkusen-haftbefehl",
@@ -3943,495 +4462,6 @@
       13.72,
       23.55,
       32.33
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    }
-   ]
-  },
-  {
-   "id": "lawinenunglueck-kaschmir-indien",
-   "rubrik": "Welt",
-   "zeit": "2026-12-31T10:35:35.000Z",
-   "titel": "Behörden befürchten Dutzende Tote nach Lawinenabgang in Kaschmir",
-   "vorspann": "Im Norden Indiens ist ein Dorf im Unionsterritorium Jammu und Kaschmir von einer Lawine verschüttet worden. Behörden befürchten den Tod von etwa 60 Menschen. Tagelange Schneefälle führten in der Region zudem zu Verkehrsblockaden und weiteren Todesopfern.",
-   "eil": true,
-   "verstaendlich": {
-    "stufe": "mittel",
-    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
-   },
-   "zusammenfassung": [
-    "Im nordindischen Unionsterritorium Jammu und Kaschmir ist das Dorf Gund Gul Sheikh im Distrikt Bandipora von einer Lawine verschüttet worden.",
-    "Behörden und Regionalpolitiker befürchten, dass etwa 60 Personen durch die Schneemassen ums Leben gekommen sind.",
-    "Bereits zuvor forderten heftige Schneefälle und Unwetter in Nordindien mindestens 28 bis 30 Menschenleben.",
-    "Rettungskräfte wurden entsandt, während viele Straßen blockiert und die Stromversorgung in Teilen der Region unterbrochen sind."
-   ],
-   "einig": [
-    [
-     "Es gab einen Lawinenabgang in Kaschmir, bei dem die Behörden von etwa 60 Toten beziehungsweise Verschütteten ausgehen.",
-     [
-      "Spiegel",
-      "Zeit"
-     ]
-    ],
-    [
-     "Starke Schneefälle hielten in Nordindien über mehrere Tage hinweg an.",
-     [
-      "Deutschlandfunk",
-      "Spiegel",
-      "Zeit"
-     ]
-    ],
-    [
-     "In Nordindien kamen durch die winterlichen Unwetter mindestens 28 bis 30 Menschen ums Leben.",
-     [
-      "Deutschlandfunk",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Die genaue Zahl der Todesopfer im Dorf Gund Gul Sheikh ist noch unbestätigt; verlässliche Informationen über Überlebende fehlen.",
-    "Die Gesamtzahl der bisherigen Unwetteropfer variiert zwischen den Quellen: Der Deutschlandfunk meldet mindestens 28 Tote durch Schneefälle, der Spiegel berichtet von mindestens 30 Toten durch Lawinen, Erdrutsche und Unfälle."
-   ],
-   "positionen": [
-    [
-     "Omar Abdullah (Regierungschef von Jammu und Kaschmir)",
-     "Schrieb in sozialen Medien, dass das gesamte Dorf verschüttet worden sei, möglicherweise etwa 60 Menschen begraben wurden und Rettungskräfte entsandt wurden.",
-     "Spiegel"
-    ],
-    [
-     "Nazir Ahmad Khan (Abgeordneter)",
-     "Erklärte dem Sender NDTV, das Dorf sei verschüttet worden, es gebe keine Information über Überlebende und es handle sich um eine große Tragödie.",
-     "Spiegel"
-    ]
-   ],
-   "fehlend": "Es fehlen direkte Berichte von Rettungskräften vor Ort, von Bewohnern aus dem betroffenen Dorf sowie Stellungnahmen der indischen Zentralregierung.",
-   "medien": [
-    {
-     "name": "Deutschlandfunk",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 11:35",
-     "fokus": "Opferzahl Nordindien",
-     "text": "Der Sender meldet kurz, dass mindestens 28 Menschen in Nordindien durch tagelangen starken Schneefall ums Leben gekommen sind.",
-     "url": "https://www.deutschlandfunk.de/28-tote-in-nordindien-durch-lawinen-und-erdrutsche-102.html",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": null
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "31.12.26, 10:53",
-     "fokus": "Verschüttetes Dorf und Folgeschäden",
-     "text": "Das Magazin berichtet ausführlich über das Dorf Gund Gul Sheikh im Distrikt Bandipora, nennt Politikerzitate und beschreibt Stromausfälle sowie Verkehrsblockaden in der Region.",
-     "url": "https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 1,
-      "woerter": 150,
-      "satzlaenge": 15,
-      "langeWoerter": 40
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    },
-    {
-     "name": "Zeit",
-     "typ": "Wochenzeitung",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "31.12.26, 11:04",
-     "fokus": "Befürchtete Opferzahl Kaschmir",
-     "text": "Die Zeitung meldet, dass Behörden in Kaschmir nach einem Lawinenabgang von etwa 60 Toten ausgehen und es auch in anderen Landesteilen stark geschneit hat.",
-     "url": "https://www.zeit.de/wissenschaft/umwelt/2026-12/lawine-jammu-kaschmir-indien-gund-gul-sheikh-gxe",
-     "video": false,
-     "lesbar": null,
-     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Informationstiefe",
-     "Der Spiegel nennt den Distrikt Bandipora, das Dorf Gund Gul Sheikh sowie Politiker namentlich. Zeit und Deutschlandfunk berichten ohne Orts- und Personendetails."
-    ],
-    [
-     "Ursachen der bisherigen Opfer",
-     "Der Deutschlandfunk nennt Schneefälle als Ursache für mindestens 28 Tote. Der Spiegel führt Lawinen, Erdrutsche und Unfälle für mindestens 30 Todesfälle an."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Behörden und Politiker im Unionsterritorium Jammu und Kaschmir",
-    "was": "Verschüttung eines gesamten Dorfes durch eine Lawine",
-    "wann": "nach Schneefällen seit Freitag vergangener Woche; genaues Datum des Abgangs im Bericht nicht datiert",
-    "wo": "Dorf Gund Gul Sheikh im Distrikt Bandipora, Jammu und Kaschmir, Nordindien",
-    "wie": "Schneemassen begruben die Siedlung nach tagelangem Unwetter",
-    "warum": "Starke Schnee- und Regenfälle",
-    "quellenlage": "Aussagen von Regionalpolitikern, Behördenangaben und Medienberichte"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "Im Norden Indiens hat sich im Unionsterritorium Jammu und Kaschmir ein Lawinenunglück ereignet. Die Behörden befürchten nach dem Abgang der Schneemassen den Tod von rund 60 Personen. Nach übereinstimmenden Berichten von Spiegel und Zeit gehen offizielle Stellen von dieser Opferzahl aus. Ein ganzes Dorf wurde von den herabgleitenden Schneemengen getroffen und verschüttet. Die zuständigen Stellen versuchen derzeit, sich ein genaues Bild von der Lage vor Ort zu verschaffen.",
-      "Der Vorfall ereignete sich nach einer Phase von anhaltendem Unwetter in mehreren Teilen Nordindiens. Nach Angaben des Deutschlandfunks kamen durch tagelange Schneefälle bereits mindestens 28 Personen ums Leben. Der Spiegel berichtet unter Berufung auf frühere Vorfälle seit dem vergangenen Freitag von mindestens 30 Toten infolge von Lawinen, Erdrutschen und Unfällen in der Region. Die Wetterbedingungen haben die Gebirgsregion in den vergangenen Tagen stark beeinträchtigt. Zahlreiche Gebiete sind von der Außenwelt abgeschnitten.",
-      "Das betroffene Gebiet liegt im Hochgebirge nahe der Kontrolllinie im geteilten Kaschmir. Neben dem Lawinenabgang auf die Ortschaft führten die Wetterbedingungen auch in weiteren Regionen zu Problemen. Laut Zeit hat es in den vergangenen Tagen ebenso in anderen Teilen des Landes stark geschneit. Die Behörden koordinieren nun Hilfsmaßnahmen. Die Lage in den Höhenlagen bleibt aufgrund der Wetterverhältnisse weiterhin unübersichtlich."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Der Unglücksort ist das Dorf Gund Gul Sheikh, das im Distrikt Bandipora liegt. Wie der Spiegel unter Berufung auf den regionalen Regierungschef Omar Abdullah berichtet, wurde diese Ortschaft vollständig von den Schneemassen erfasst. Es wird befürchtet, dass etwa 60 Bewohner unter den Schneemengen begraben wurden. Die Ortschaft befindet sich in der Nähe zur Kontrolllinie, die den indisch verwalteten Teil Kaschmirs vom pakistanischen Teil trennt. Diese Lage erschwert den Zugang für Rettungskräfte.",
-      "Über das Schicksal der Dorfbewohner liegen bislang keine gesicherten Angaben vor. Der Abgeordnete Nazir Ahmad Khan erklärte gegenüber dem Nachrichtensender NDTV, dass es derzeit keine Informationen über Überlebende gebe. Er sprach von einer großen Tragödie, bei der das gesamte Dorf verschüttet worden sei. Unmittelbar nach Bekanntwerden des Unglücks wurden Einsatzkräfte entsandt. Die Teams versuchen, die verschütteten Häuser zu erreichen und nach Überlebenden zu suchen.",
-      "Die Folgen des Wintereinbruchs zeigen sich auch an der regionalen Infrastruktur. Laut Angaben im Spiegel sind weite Teile der Gebirgsregion lahmgelegt. Zehntausende Menschen sitzen nach Medienberichten fest. Zudem ist die Stromversorgung in Teilen der Region unterbrochen. Zahlreiche wichtige Straßenverbindungen sind durch Schneemengen blockiert."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Das Unwetter im Norden Indiens hält seit mehreren Tagen an. Wie der Spiegel berichtet, wird die Himalaja-Region bereits seit dem vergangenen Freitag von heftigen Schnee- und Regenfällen heimgesucht. Die Region ist in der Wintersaison bei Touristen beliebt. Die Niederschläge führten in den vergangenen Tagen zu großen Schneemengen in den Bergen.",
-      "Infolge der anhaltenden Niederschläge traten in verschiedenen Gebieten mehrere Gefahren auf. Neben Lawinen führten die Unwetter zu Erdrutschen und Unfällen. Der Deutschlandfunk bezifferte die Zahl der Todesopfer durch starke Schneefälle in Nordindien auf mindestens 28. Der Spiegel nannte mindestens 30 Tote infolge von Lawinen, Erdrutschen und Unfällen."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Ein Unionsterritorium ist in Indien ein Teilgebiet, das unter besonderer Verwaltung der indischen Zentralregierung steht. Jammu und Kaschmir besitzt eine eigene Regionalregierung unter einem Regierungschef. Die Kontrolllinie, international als Line of Control bekannt, markiert die Waffenstillstandslinie zwischen den von Indien und Pakistan kontrollierten Gebieten Kaschmirs.",
-      "Eine Lawine ist das Abgehen größerer Schnee- oder Eismassen an Berghängen. Starke Neuschneefälle oder Regen können Schneeschichten destabilisieren, sodass sie talwärts rutschen und Gebäude oder Straßen verschütten."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Die Führung des Unionsterritoriums äußerte sich öffentlich zu dem Lawinenabgang. Regierungschef Omar Abdullah schrieb in sozialen Medien über das Unglück im Distrikt Bandipora. Er teilte mit, dass die Regierung umgehend Rettungskräfte in das betroffene Dorf Gund Gul Sheikh geschickt habe.",
-      "Aus der Politik gab es weitere Reaktionen. Der Abgeordnete Nazir Ahmad Khan sprach im Sender NDTV von einer großen Tragödie. Er hob hervor, dass es keine Informationen über Überlebende gebe, nachdem das gesamte Dorf verschüttet worden sei."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Die Hilfsmaßnahmen konzentrieren sich auf das Vordringen in den Distrikt Bandipora. Die Rettungsteams müssen blockierte Straßen freiräumen, um das betroffene Dorf zu erreichen. Parallel dazu muss die unterbrochene Stromversorgung in den Ortschaften repariert werden. Genaue Angaben zu möglichen Überlebenden oder bestätigten Toten hängen vom weiteren Verlauf der Rettungsarbeiten ab."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Freitag vergangener Woche",
-     "Beginn der heftigen Schnee- und Regenfälle in der Himalaja-Region."
-    ],
-    [
-     "Vergangene Tage",
-     "Starker Schneefall fordert mindestens 28 bis 30 Todesopfer durch Unfälle, Lawinen und Erdrutsche in Nordindien."
-    ],
-    [
-     "Aktuelle Berichte",
-     "Eine Lawine verschüttet das Dorf Gund Gul Sheikh; Behörden entsenden Rettungskräfte und befürchten etwa 60 Tote."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "Bandipora Jammu and Kashmir",
-     "bildunterschrift": "Bei dem Ereignis handelt es sich um ein Lawinenunglück mit zahlreichen befürchteten Todesopfern."
-    }
-   ],
-   "ort": {
-    "name": "Gund Gul Sheikh, Indien"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Erfundene Jahres- und Datumsangaben ('Ende Dezember 2026', '31. Dezember 2026') in wfragen und zeitleiste entfernt, da sie in den Quellen nicht vorkommen.",
-    "Die Behauptung korrigiert, der Deutschlandfunk habe über Lawinen und Erdrutsche berichtet; laut DLF-Meldung starben mindestens 28 Menschen ausschließlich an tagelangem starken Schneefall.",
-    "Punkt 3 unter 'einig' präzisiert, da nur das Unwetter und die Todesfallzahlen von DLF und Spiegel gestützt werden, nicht die Einordnung 'vor dem aktuellen Lawinenunglück' oder 'durch Erdrutsche' beim DLF.",
-    "Wertende Begriffe und Spekulationen im Artikel (wie 'bestürzte Stellungnahmen' oder allgemeine Spekulationen zur Sauerstoffversorgung) neutralisiert und gestrafft."
-   ],
-   "wortwarnung": [
-    "heftige"
-   ],
-   "lernen": {
-    "begriffe": [
-     [
-      "Lawine",
-      "Eine große Menge aus Schnee und Eis, die sich an einem Hang löst und ins Tal rutscht."
-     ],
-     [
-      "Unionsterritorium",
-      "Ein bestimmtes Verwaltungsgebiet in Indien, das unter besonderer Aufsicht der indischen Zentralregierung steht."
-     ],
-     [
-      "Kontrolllinie",
-      "Die offizielle Waffenstillstandslinie, die den indisch verwalteten Teil Kaschmirs vom pakistanischen Teil trennt."
-     ]
-    ],
-    "fragen": [
-     "Warum ist es für Medien schwierig, direkt nach einem Unglück genaue Opferzahlen zu nennen?",
-     "Welche Herausforderungen haben Hilfskräfte bei Rettungseinsätzen in abgelegenen Gebirgsregionen?",
-     "Wie unterscheiden sich kurze Eilmeldungen von ausführlichen Hintergrundberichten bei Katastrophen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Von wie vielen Toten oder Verschütteten gehen Behörden nach dem Lawinenabgang in Kaschmir aus?",
-      "optionen": [
-       "Von etwa 60 Personen.",
-       "Von genau 28 Personen.",
-       "Von über 300 Personen."
-      ],
-      "richtig": 0,
-      "erklaerung": "Sowohl der Spiegel als auch die Zeit berichten, dass die Behörden nach dem Unglück von etwa 60 Toten beziehungsweise Verschütteten ausgehen."
-     },
-     {
-      "frage": "Was meldeten mehrere Medien übereinstimmend über das Wetter in Nordindien?",
-      "optionen": [
-       "Es gab ein plötzliches Erdbeben ohne Niederschlag.",
-       "Starke Schneefälle hielten über mehrere Tage an.",
-       "Eine Hitzewelle führte zu Schlammlawinen."
-      ],
-      "richtig": 1,
-      "erklaerung": "Deutschlandfunk, Spiegel und Zeit berichten übereinstimmend von tagelangen starken Schneefällen im Norden des Landes."
-     },
-     {
-      "frage": "Wie viele Todesfälle forderten die Unwetter in Nordindien vor dem Lawinenabgang laut Berichten mindestens?",
-      "optionen": [
-       "Keine Todesfälle.",
-       "Mindestens 28 bis 30 Menschen.",
-       "Mindestens 150 Menschen."
-      ],
-      "richtig": 1,
-      "erklaerung": "Der Deutschlandfunk meldet mindestens 28 Tote, der Spiegel spricht von mindestens 30 Todesfällen infolge der winterlichen Unwetter."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Im Norden von Indien hat eine Lawine ein ganzes Dorf verschüttet. Behörden befürchten, dass etwa sechzig Menschen gestorben sind.",
-    "absaetze": [
-     "Eine Lawine ist eine große Masse aus Schnee. Sie rutscht schnell einen Berghang hinab. Im Gebiet Jammu und Kaschmir traf der Schnee das Dorf Gund Gul Sheikh.",
-     "Ein Politiker sagte, dass fast sechzig Menschen verschüttet sein könnten. Rettungskräfte wurden losgeschickt, um den Menschen zu helfen. Bisher gibt es noch keine gesicherten Nachrichten über Überlebende.",
-     "In der Region schneit und regnet es schon seit Tagen sehr stark. Wegen des Wetters sind viele Straßen blockiert. In vielen Orten gibt es keinen Strom mehr.",
-     "Schon vor diesem Unglück gab es viele Opfer. Mindestens achtundzwanzig bis dreißig Menschen kamen durch das schlechte Wetter im Norden von Indien ums Leben."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Im Norden Indiens hat eine Lawine ein ganzes Dorf verschüttet.",
-     "Die Behörden befürchten dabei nach eigenen Angaben etwa sechzig Tote.",
-     "Zuvor starben im Norden des Landes bereits rund dreißig Menschen durch schwere Unwetter.",
-     "Blockierte Straßen und Stromausfälle behindern derzeit die Rettungsarbeiten."
-    ],
-    "lang": [
-     "Im Norden Indiens hat eine Lawine ein ganzes Bergdorf unter Schneemassen begraben.",
-     "Das Unglück geschah im Distrikt Bandipora im Unionsterritorium Jammu und Kaschmir.",
-     "Nach Angaben der Behörden könnten rund sechzig Menschen ums Leben gekommen sein.",
-     "Der Regionalpolitiker Omar Abdullah erklärte, Rettungskräfte seien sofort in das betroffene Dorf entsandt worden.",
-     "Der Abgeordnete Nazir Ahmad Khan sagte, es gebe bisher keine Informationen über Überlebende.",
-     "Die Region leidet seit dem vergangenen Freitag unter heftigen Schnee- und Regenfällen.",
-     "Medienberichten zufolge starben zuvor bereits mindestens achtundzwanzig bis dreißig Menschen durch das Unwetter.",
-     "Zehntausende Menschen sitzen fest, weil Straßen blockiert sind und Stromleitungen ausfielen.",
-     "Die Helfer versuchen nun, über die verschneiten Straßen zu den Verschütteten vorzudringen."
-    ],
-    "einfach": [
-     "In Nordindien hat eine Lawine ein Dorf verschüttet.",
-     "Das Dorf liegt im Gebiet Jammu und Kaschmir.",
-     "Behörden befürchten, dass etwa sechzig Menschen starben.",
-     "Rettungskräfte sind unterwegs zu dem verschneiten Ort.",
-     "Seit Tagen gibt es dort heftigen Schneefall.",
-     "Viele Straßen sind gesperrt und der Strom ist ausgefallen."
-    ]
-   },
-   "kurz": [
-    "Lawine verschüttet gesamtes Dorf in Kaschmir.",
-    "Behörden befürchten etwa sechzig Todesopfer.",
-    "Bereits zuvor rund dreißig Unwettertote in Nordindien.",
-    "Rettungskräfte versuchen, in die Region vorzudringen."
-   ],
-   "fakten": [
-    [
-     "Befürchtete Tote im Dorf",
-     "etwa 60"
-    ],
-    [
-     "Bisherige Todesopfer laut Deutschlandfunk",
-     "mindestens 28"
-    ],
-    [
-     "Bisherige Todesopfer laut Spiegel",
-     "mindestens 30"
-    ]
-   ],
-   "dossier": {
-    "slug": "unwetter-nordindien",
-    "titel": "Unwetter und Lawinen in Kaschmir"
-   },
-   "bildInfos": [],
-   "version": 5,
-   "ton": [
-    {
-     "k": "Im Norden Indiens hat eine Lawine ein ganzes Bergdorf unter Schneemassen begrabe",
-     "d": "eae0c8e1f2.mp3",
-     "l": 49.17,
-     "s": [
-      0.25,
-      4.92,
-      10.08,
-      14.54,
-      21.4,
-      27.27,
-      32.16,
-      38.66,
-      44.17
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Im Norden Indiens hat eine Lawine ein ganzes Dorf verschüttet. Die Behörden befü",
-     "d": "e0aba9454a.mp3",
-     "l": 17.98,
-     "s": [
-      0.25,
-      3.88,
-      8.13,
-      13.24
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In Nordindien hat eine Lawine ein Dorf verschüttet. Das Dorf liegt im Gebiet Jam",
-     "d": "858a9e37e0.mp3",
-     "l": 21.48,
-     "s": [
-      0.25,
-      3.59,
-      6.89,
-      10.5,
-      14.23,
-      17.21
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die genaue Zahl der Todesopfer im Dorf Gund Gul Sheikh ist noch unbestätigt; ver",
-     "d": "49bd31b9a5.mp3",
-     "l": 8.18,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Lawine? Eine große Menge aus Schnee und Eis, die sich an",
-     "d": "774a36a38e.mp3",
-     "l": 7.8,
-     "s": [
-      0.25,
-      2.4
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Im Norden Indiens hat sich im Unionsterritorium Jammu und Kaschmir ein Lawinenun",
-     "d": "c9b76da91e.mp3",
-     "l": 49.4,
-     "s": [
-      0.25,
-      5.77,
-      10.55,
-      16.65,
-      21.2,
-      26.7,
-      32.6,
-      39.62
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Der Unglücksort ist das Dorf Gund Gul Sheikh, das im Distrikt Bandipora liegt. W",
-     "d": "34d647d261.mp3",
-     "l": 46.88,
-     "s": [
-      0.25,
-      5.25,
-      13.57,
-      18.29,
-      25.75,
-      28.68,
-      33.2,
-      41.95
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das Unwetter im Norden Indiens hält seit mehreren Tagen an. Wie der Spiegel beri",
-     "d": "c7f55605f2.mp3",
-     "l": 42.02,
-     "s": [
-      0.25,
-      3.88,
-      11.45,
-      14.91,
-      19.76,
-      25.23,
-      29.04,
-      36.22
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Ein Unionsterritorium ist in Indien ein Teilgebiet, das unter besonderer Verwalt",
-     "d": "7230fd21ea.mp3",
-     "l": 34.69,
-     "s": [
-      0.25,
-      7.36,
-      12.54,
-      21.87,
-      26.54
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Führung des Unionsterritoriums äußerte sich öffentlich zu dem Lawinenabgang.",
-     "d": "195559e04e.mp3",
-     "l": 32.8,
-     "s": [
-      0.25,
-      5.16,
-      11.17,
-      17.18,
-      20.12,
-      25.56
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Hilfsmaßnahmen konzentrieren sich auf das Vordringen in den Distrikt Bandipo",
-     "d": "0ad7aa487a.mp3",
-     "l": 22.65,
-     "s": [
-      0.25,
-      5.11,
-      10.61,
-      15.92
      ],
      "g": "m",
      "w": "Thorsten"
