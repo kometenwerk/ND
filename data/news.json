@@ -1,8 +1,6 @@
 {
- "stand": "2027-01-01T08:08:08.500Z",
+ "stand": "2027-01-01T17:18:07.487Z",
  "gepusht": [
-  "commerzbank-uebernahme",
-  "anthropic-boersengang",
   "ukraine-bruenke-angriff",
   "russland-atomwaffe-all",
   "ezb-chefin-nachfolge-hernandez-de-cos",
@@ -80,7 +78,9 @@
   "lawinenunglueck-kaschmir-indien",
   "hauseinsturz-leverkusen-haftbefehl",
   "vierschanzentournee-scharfenberg-podest",
-  "brandkatastrophe-crans-montana"
+  "brandkatastrophe-crans-montana",
+  "ende-des-tankrabatts-spritpreise",
+  "vierschanzentournee-deschwanden-neujahrsspringen"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -90,10 +90,12 @@
   "lawinenunglueck-kaschmir-indien",
   "hauseinsturz-leverkusen-haftbefehl",
   "vierschanzentournee-scharfenberg-podest",
-  "brandkatastrophe-crans-montana"
+  "brandkatastrophe-crans-montana",
+  "ende-des-tankrabatts-spritpreise",
+  "vierschanzentournee-deschwanden-neujahrsspringen"
  ],
  "wetter": {
-  "stand": "2027-01-01T08:08:08.500Z",
+  "stand": "2027-01-01T17:18:07.487Z",
   "morgenTag": "Samstag",
   "orte": [
    {
@@ -103,38 +105,38 @@
     "teil": "Norden",
     "jetzt": {
      "grad": 4,
-     "code": 3,
+     "code": 61,
      "gefuehlt": 0,
-     "wind": 16,
-     "windAus": 229,
-     "feuchte": 85,
-     "druck": 991,
+     "wind": 14,
+     "windAus": 117,
+     "feuchte": 77,
+     "druck": 982,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
      "code": 80,
      "max": 5,
-     "min": 2,
+     "min": 1,
      "regen": 100,
-     "menge": 5,
+     "menge": 4.3,
      "wind": 22,
-     "windAus": 200,
+     "windAus": 201,
      "uv": 0.5,
      "auf": "08:36",
      "unter": "16:10"
     },
     "morgen": {
      "datum": "2027-01-02",
-     "code": 85,
+     "code": 80,
      "max": 4,
      "min": 1,
      "regen": 100,
-     "menge": 6,
-     "wind": 15,
-     "windAus": 279,
-     "uv": 0.8,
+     "menge": 6.2,
+     "wind": 16,
+     "windAus": 281,
+     "uv": 0.7,
      "auf": "08:36",
      "unter": "16:11"
     },
@@ -143,49 +145,49 @@
       "datum": "2027-01-01",
       "code": 80,
       "max": 5,
-      "min": 2,
+      "min": 1,
       "regen": 100,
-      "menge": 5,
+      "menge": 4.3,
       "wind": 22,
-      "windAus": 200,
+      "windAus": 201,
       "uv": 0.5,
       "auf": "08:36",
       "unter": "16:10"
      },
      {
       "datum": "2027-01-02",
-      "code": 85,
+      "code": 80,
       "max": 4,
       "min": 1,
       "regen": 100,
-      "menge": 6,
-      "wind": 15,
-      "windAus": 279,
-      "uv": 0.8,
+      "menge": 6.2,
+      "wind": 16,
+      "windAus": 281,
+      "uv": 0.7,
       "auf": "08:36",
       "unter": "16:11"
      },
      {
       "datum": "2027-01-03",
       "code": 80,
-      "max": 6,
-      "min": 2,
-      "regen": 23,
-      "menge": 1.3,
-      "wind": 13,
-      "windAus": 248,
-      "uv": 0.8,
+      "max": 5,
+      "min": 1,
+      "regen": 15,
+      "menge": 2.4,
+      "wind": 15,
+      "windAus": 250,
+      "uv": 0.9,
       "auf": "08:35",
       "unter": "16:12"
      },
      {
       "datum": "2027-01-04",
-      "code": 85,
+      "code": 3,
       "max": 4,
-      "min": 1,
-      "regen": 9,
-      "menge": 0.1,
-      "wind": 12,
+      "min": 0,
+      "regen": 3,
+      "menge": 0,
+      "wind": 11,
       "windAus": 239,
       "uv": 0.9,
       "auf": "08:35",
@@ -194,12 +196,12 @@
      {
       "datum": "2027-01-05",
       "code": 61,
-      "max": 2,
-      "min": 0,
-      "regen": 37,
-      "menge": 0.8,
-      "wind": 14,
-      "windAus": 188,
+      "max": 3,
+      "min": 2,
+      "regen": 20,
+      "menge": 0,
+      "wind": 15,
+      "windAus": 198,
       "uv": 0.8,
       "auf": "08:35",
       "unter": "16:15"
@@ -208,11 +210,11 @@
       "datum": "2027-01-06",
       "code": 61,
       "max": 6,
-      "min": 1,
+      "min": 2,
       "regen": 51,
-      "menge": 0.7,
+      "menge": 0.2,
       "wind": 15,
-      "windAus": 201,
+      "windAus": 206,
       "uv": 0.2,
       "auf": "08:34",
       "unter": "16:16"
@@ -222,70 +224,16 @@
       "code": 80,
       "max": 6,
       "min": 3,
-      "regen": 68,
+      "regen": 75,
       "menge": 18.9,
       "wind": 24,
       "windAus": 276,
-      "uv": 0.2,
+      "uv": 0.5,
       "auf": "08:34",
       "unter": "16:18"
      }
     ],
     "stunden": [
-     {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "12:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 3
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 3
-     },
      {
       "zeit": "18:00",
       "grad": 4,
@@ -296,23 +244,23 @@
       "zeit": "19:00",
       "grad": 4,
       "code": 61,
-      "regen": 8
+      "regen": 5
      },
      {
       "zeit": "20:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
-      "regen": 50
+      "regen": 48
      },
      {
       "zeit": "21:00",
       "grad": 3,
       "code": 61,
-      "regen": 93
+      "regen": 100
      },
      {
       "zeit": "22:00",
-      "grad": 2,
+      "grad": 3,
       "code": 61,
       "regen": 100
      },
@@ -324,37 +272,37 @@
      },
      {
       "zeit": "00:00",
-      "grad": 2,
+      "grad": 1,
       "code": 61,
       "regen": 100
      },
      {
       "zeit": "01:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "02:00",
       "grad": 2,
       "code": 61,
       "regen": 95
      },
      {
-      "zeit": "02:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 98
-     },
-     {
       "zeit": "03:00",
-      "grad": 1,
+      "grad": 2,
       "code": 61,
       "regen": 98
      },
      {
       "zeit": "04:00",
-      "grad": 1,
+      "grad": 2,
       "code": 61,
       "regen": 100
      },
      {
       "zeit": "05:00",
-      "grad": 2,
+      "grad": 3,
       "code": 61,
       "regen": 98
      },
@@ -362,19 +310,73 @@
       "zeit": "06:00",
       "grad": 3,
       "code": 61,
-      "regen": 98
+      "regen": 85
      },
      {
       "zeit": "07:00",
       "grad": 3,
       "code": 61,
-      "regen": 83
+      "regen": 48
      },
      {
       "zeit": "08:00",
       "grad": 3,
+      "code": 3,
+      "regen": 33
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 5
+     },
+     {
+      "zeit": "13:00",
+      "grad": 3,
       "code": 61,
-      "regen": 50
+      "regen": 3
+     },
+     {
+      "zeit": "14:00",
+      "grad": 4,
+      "code": 80,
+      "regen": 3
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "17:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 5
      }
     ]
    },
@@ -384,15 +386,15 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
-     "code": 2,
+     "grad": 4,
+     "code": 3,
      "gefuehlt": 0,
-     "wind": 15,
-     "windAus": 217,
-     "feuchte": 78,
-     "druck": 994,
+     "wind": 17,
+     "windAus": 141,
+     "feuchte": 72,
+     "druck": 985,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
@@ -400,9 +402,9 @@
      "max": 6,
      "min": 2,
      "regen": 100,
-     "menge": 3.2,
-     "wind": 20,
-     "windAus": 189,
+     "menge": 3.8,
+     "wind": 22,
+     "windAus": 186,
      "uv": 0.8,
      "auf": "08:17",
      "unter": "16:02"
@@ -410,13 +412,13 @@
     "morgen": {
      "datum": "2027-01-02",
      "code": 80,
-     "max": 4,
-     "min": 1,
+     "max": 5,
+     "min": 2,
      "regen": 100,
-     "menge": 6.6,
-     "wind": 26,
-     "windAus": 258,
-     "uv": 0.4,
+     "menge": 4.8,
+     "wind": 27,
+     "windAus": 257,
+     "uv": 0.2,
      "auf": "08:16",
      "unter": "16:03"
     },
@@ -427,9 +429,9 @@
       "max": 6,
       "min": 2,
       "regen": 100,
-      "menge": 3.2,
-      "wind": 20,
-      "windAus": 189,
+      "menge": 3.8,
+      "wind": 22,
+      "windAus": 186,
       "uv": 0.8,
       "auf": "08:17",
       "unter": "16:02"
@@ -437,26 +439,26 @@
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 4,
-      "min": 1,
+      "max": 5,
+      "min": 2,
       "regen": 100,
-      "menge": 6.6,
-      "wind": 26,
-      "windAus": 258,
-      "uv": 0.4,
+      "menge": 4.8,
+      "wind": 27,
+      "windAus": 257,
+      "uv": 0.2,
       "auf": "08:16",
       "unter": "16:03"
      },
      {
       "datum": "2027-01-03",
-      "code": 80,
+      "code": 85,
       "max": 4,
       "min": 1,
-      "regen": 10,
-      "menge": 0.1,
-      "wind": 12,
-      "windAus": 243,
-      "uv": 1,
+      "regen": 25,
+      "menge": 0.3,
+      "wind": 14,
+      "windAus": 252,
+      "uv": 0.4,
       "auf": "08:16",
       "unter": "16:04"
      },
@@ -465,10 +467,10 @@
       "code": 3,
       "max": 2,
       "min": 0,
-      "regen": 3,
+      "regen": 8,
       "menge": 0,
-      "wind": 10,
-      "windAus": 265,
+      "wind": 11,
+      "windAus": 286,
       "uv": 1,
       "auf": "08:16",
       "unter": "16:06"
@@ -476,12 +478,12 @@
      {
       "datum": "2027-01-05",
       "code": 3,
-      "max": 2,
+      "max": 3,
       "min": 0,
-      "regen": 4,
+      "regen": 0,
       "menge": 0,
-      "wind": 10,
-      "windAus": 241,
+      "wind": 9,
+      "windAus": 251,
       "uv": 1.1,
       "auf": "08:16",
       "unter": "16:07"
@@ -491,11 +493,11 @@
       "code": 3,
       "max": 4,
       "min": 0,
-      "regen": 46,
+      "regen": 30,
       "menge": 0,
-      "wind": 11,
-      "windAus": 185,
-      "uv": 0.1,
+      "wind": 12,
+      "windAus": 186,
+      "uv": 0.7,
       "auf": "08:15",
       "unter": "16:08"
      },
@@ -504,70 +506,16 @@
       "code": 80,
       "max": 10,
       "min": 4,
-      "regen": 68,
+      "regen": 65,
       "menge": 15,
       "wind": 32,
       "windAus": 224,
-      "uv": 0.4,
+      "uv": 0.2,
       "auf": "08:15",
       "unter": "16:10"
      }
     ],
     "stunden": [
-     {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 8
-     },
-     {
-      "zeit": "13:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 18
-     },
-     {
-      "zeit": "14:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 5
-     },
-     {
-      "zeit": "15:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 5
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
      {
       "zeit": "18:00",
       "grad": 4,
@@ -582,21 +530,21 @@
      },
      {
       "zeit": "20:00",
-      "grad": 4,
-      "code": 3,
+      "grad": 5,
+      "code": 61,
       "regen": 5
      },
      {
       "zeit": "21:00",
-      "grad": 4,
+      "grad": 3,
       "code": 61,
-      "regen": 60
+      "regen": 98
      },
      {
       "zeit": "22:00",
-      "grad": 3,
+      "grad": 2,
       "code": 61,
-      "regen": 95
+      "regen": 100
      },
      {
       "zeit": "23:00",
@@ -620,31 +568,31 @@
       "zeit": "02:00",
       "grad": 3,
       "code": 61,
-      "regen": 95
+      "regen": 98
      },
      {
       "zeit": "03:00",
-      "grad": 4,
+      "grad": 3,
       "code": 61,
-      "regen": 88
+      "regen": 90
      },
      {
       "zeit": "04:00",
       "grad": 4,
-      "code": 55,
-      "regen": 75
+      "code": 61,
+      "regen": 63
      },
      {
       "zeit": "05:00",
       "grad": 4,
       "code": 61,
-      "regen": 80
+      "regen": 73
      },
      {
       "zeit": "06:00",
       "grad": 3,
       "code": 61,
-      "regen": 93
+      "regen": 75
      },
      {
       "zeit": "07:00",
@@ -654,9 +602,63 @@
      },
      {
       "zeit": "08:00",
-      "grad": 1,
+      "grad": 2,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
       "code": 61,
       "regen": 100
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 100
+     },
+     {
+      "zeit": "12:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 98
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
+      "code": 61,
+      "regen": 80
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 15
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 10
      }
     ]
    },
@@ -666,24 +668,24 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 5,
-     "code": 3,
-     "gefuehlt": 1,
-     "wind": 13,
-     "windAus": 217,
-     "feuchte": 75,
-     "druck": 986,
-     "niederschlag": 0,
-     "tag": 1
+     "grad": 4,
+     "code": 61,
+     "gefuehlt": 0,
+     "wind": 16,
+     "windAus": 131,
+     "feuchte": 70,
+     "druck": 972,
+     "niederschlag": 0.3,
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
      "code": 61,
      "max": 6,
      "min": 3,
-     "regen": 98,
-     "menge": 3.7,
-     "wind": 18,
+     "regen": 100,
+     "menge": 5.1,
+     "wind": 17,
      "windAus": 192,
      "uv": 1.1,
      "auf": "08:15",
@@ -691,14 +693,14 @@
     },
     "morgen": {
      "datum": "2027-01-02",
-     "code": 61,
+     "code": 80,
      "max": 5,
      "min": 2,
-     "regen": 93,
-     "menge": 2.3,
+     "regen": 95,
+     "menge": 1.5,
      "wind": 22,
-     "windAus": 252,
-     "uv": 0.9,
+     "windAus": 251,
+     "uv": 0.6,
      "auf": "08:15",
      "unter": "16:13"
     },
@@ -708,9 +710,9 @@
       "code": 61,
       "max": 6,
       "min": 3,
-      "regen": 98,
-      "menge": 3.7,
-      "wind": 18,
+      "regen": 100,
+      "menge": 5.1,
+      "wind": 17,
       "windAus": 192,
       "uv": 1.1,
       "auf": "08:15",
@@ -718,39 +720,39 @@
      },
      {
       "datum": "2027-01-02",
-      "code": 61,
+      "code": 80,
       "max": 5,
       "min": 2,
-      "regen": 93,
-      "menge": 2.3,
+      "regen": 95,
+      "menge": 1.5,
       "wind": 22,
-      "windAus": 252,
-      "uv": 0.9,
+      "windAus": 251,
+      "uv": 0.6,
       "auf": "08:15",
       "unter": "16:13"
      },
      {
       "datum": "2027-01-03",
-      "code": 85,
+      "code": 80,
       "max": 4,
       "min": 1,
-      "regen": 23,
-      "menge": 0.9,
+      "regen": 36,
+      "menge": 0.7,
       "wind": 11,
-      "windAus": 241,
+      "windAus": 251,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:14"
      },
      {
       "datum": "2027-01-04",
-      "code": 3,
+      "code": 85,
       "max": 2,
       "min": 0,
-      "regen": 12,
-      "menge": 0,
+      "regen": 25,
+      "menge": 0.1,
       "wind": 7,
-      "windAus": 256,
+      "windAus": 273,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:15"
@@ -758,12 +760,12 @@
      {
       "datum": "2027-01-05",
       "code": 3,
-      "max": 2,
+      "max": 3,
       "min": 0,
-      "regen": 4,
+      "regen": 5,
       "menge": 0,
       "wind": 8,
-      "windAus": 219,
+      "windAus": 240,
       "uv": 1.2,
       "auf": "08:14",
       "unter": "16:17"
@@ -773,11 +775,11 @@
       "code": 61,
       "max": 5,
       "min": 0,
-      "regen": 41,
+      "regen": 30,
       "menge": 0.6,
       "wind": 12,
       "windAus": 192,
-      "uv": 0.1,
+      "uv": 0.2,
       "auf": "08:14",
       "unter": "16:18"
      },
@@ -786,159 +788,159 @@
       "code": 61,
       "max": 11,
       "min": 5,
-      "regen": 73,
+      "regen": 78,
       "menge": 7.8,
       "wind": 28,
       "windAus": 228,
-      "uv": 0.4,
+      "uv": 0.7,
       "auf": "08:13",
       "unter": "16:19"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 3
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 8
-     },
-     {
-      "zeit": "13:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 13
-     },
-     {
-      "zeit": "14:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "18:00",
       "grad": 5,
       "code": 61,
-      "regen": 3
+      "regen": 8
      },
      {
       "zeit": "19:00",
       "grad": 4,
       "code": 61,
-      "regen": 63
+      "regen": 98
      },
      {
       "zeit": "20:00",
       "grad": 3,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "21:00",
-      "grad": 4,
+      "grad": 3,
       "code": 61,
-      "regen": 93
+      "regen": 88
      },
      {
       "zeit": "22:00",
       "grad": 4,
       "code": 61,
-      "regen": 63
+      "regen": 60
      },
      {
       "zeit": "23:00",
       "grad": 5,
       "code": 61,
-      "regen": 35
+      "regen": 53
      },
      {
       "zeit": "00:00",
-      "grad": 4,
+      "grad": 5,
       "code": 61,
-      "regen": 75
+      "regen": 68
      },
      {
       "zeit": "01:00",
       "grad": 5,
       "code": 61,
-      "regen": 65
+      "regen": 80
      },
      {
       "zeit": "02:00",
       "grad": 5,
       "code": 61,
-      "regen": 70
+      "regen": 85
      },
      {
       "zeit": "03:00",
       "grad": 5,
       "code": 61,
-      "regen": 78
+      "regen": 90
      },
      {
       "zeit": "04:00",
       "grad": 5,
       "code": 61,
-      "regen": 85
+      "regen": 95
      },
      {
       "zeit": "05:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
-      "regen": 93
+      "regen": 88
      },
      {
       "zeit": "06:00",
       "grad": 3,
-      "code": 61,
-      "regen": 80
+      "code": 3,
+      "regen": 78
      },
      {
       "zeit": "07:00",
       "grad": 3,
-      "code": 61,
-      "regen": 63
+      "code": 3,
+      "regen": 53
      },
      {
       "zeit": "08:00",
       "grad": 3,
       "code": 61,
-      "regen": 73
+      "regen": 58
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 63
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 30
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 18
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 80,
+      "regen": 3
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
      }
     ]
    },
@@ -948,26 +950,26 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 5,
-     "code": 3,
-     "gefuehlt": 1,
-     "wind": 14,
-     "windAus": 163,
-     "feuchte": 71,
-     "druck": 990,
-     "niederschlag": 0,
-     "tag": 1
+     "grad": 4,
+     "code": 61,
+     "gefuehlt": 0,
+     "wind": 15,
+     "windAus": 146,
+     "feuchte": 89,
+     "druck": 966,
+     "niederschlag": 0.4,
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
      "code": 63,
      "max": 6,
-     "min": 1,
+     "min": 2,
      "regen": 100,
-     "menge": 13.7,
-     "wind": 30,
-     "windAus": 174,
-     "uv": 0.6,
+     "menge": 15.8,
+     "wind": 28,
+     "windAus": 175,
+     "uv": 0.7,
      "auf": "08:34",
      "unter": "16:36"
     },
@@ -976,11 +978,11 @@
      "code": 53,
      "max": 5,
      "min": 2,
-     "regen": 100,
-     "menge": 4.2,
-     "wind": 27,
+     "regen": 99,
+     "menge": 2.4,
+     "wind": 25,
      "windAus": 264,
-     "uv": 1.2,
+     "uv": 1,
      "auf": "08:34",
      "unter": "16:37"
     },
@@ -989,12 +991,12 @@
       "datum": "2027-01-01",
       "code": 63,
       "max": 6,
-      "min": 1,
+      "min": 2,
       "regen": 100,
-      "menge": 13.7,
-      "wind": 30,
-      "windAus": 174,
-      "uv": 0.6,
+      "menge": 15.8,
+      "wind": 28,
+      "windAus": 175,
+      "uv": 0.7,
       "auf": "08:34",
       "unter": "16:36"
      },
@@ -1003,11 +1005,11 @@
       "code": 53,
       "max": 5,
       "min": 2,
-      "regen": 100,
-      "menge": 4.2,
-      "wind": 27,
+      "regen": 99,
+      "menge": 2.4,
+      "wind": 25,
       "windAus": 264,
-      "uv": 1.2,
+      "uv": 1,
       "auf": "08:34",
       "unter": "16:37"
      },
@@ -1015,51 +1017,51 @@
       "datum": "2027-01-03",
       "code": 61,
       "max": 6,
-      "min": 0,
-      "regen": 39,
-      "menge": 2.6,
+      "min": 1,
+      "regen": 51,
+      "menge": 2.4,
       "wind": 17,
-      "windAus": 258,
-      "uv": 1,
+      "windAus": 254,
+      "uv": 1.2,
       "auf": "08:34",
       "unter": "16:38"
      },
      {
       "datum": "2027-01-04",
       "code": 85,
-      "max": 4,
+      "max": 3,
       "min": 0,
-      "regen": 34,
-      "menge": 1.4,
-      "wind": 14,
-      "windAus": 231,
-      "uv": 0.3,
+      "regen": 59,
+      "menge": 1.1,
+      "wind": 16,
+      "windAus": 245,
+      "uv": 1.2,
       "auf": "08:34",
       "unter": "16:39"
      },
      {
       "datum": "2027-01-05",
       "code": 51,
-      "max": 4,
-      "min": 0,
-      "regen": 35,
-      "menge": 0.2,
-      "wind": 14,
-      "windAus": 158,
-      "uv": 0.9,
+      "max": 5,
+      "min": -1,
+      "regen": 28,
+      "menge": 0.3,
+      "wind": 15,
+      "windAus": 159,
+      "uv": 1.3,
       "auf": "08:34",
       "unter": "16:40"
      },
      {
       "datum": "2027-01-06",
-      "code": 61,
-      "max": 11,
+      "code": 80,
+      "max": 10,
       "min": 4,
-      "regen": 57,
-      "menge": 10.6,
-      "wind": 22,
-      "windAus": 234,
-      "uv": 0.1,
+      "regen": 59,
+      "menge": 12.6,
+      "wind": 20,
+      "windAus": 239,
+      "uv": 0.2,
       "auf": "08:33",
       "unter": "16:42"
      },
@@ -1068,80 +1070,26 @@
       "code": 51,
       "max": 7,
       "min": 3,
-      "regen": 55,
+      "regen": 65,
       "menge": 0.6,
       "wind": 21,
-      "windAus": 268,
-      "uv": 0.7,
+      "windAus": 267,
+      "uv": 0.3,
       "auf": "08:33",
       "unter": "16:43"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 29
-     },
-     {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 31
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 47
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 71
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 90
-     },
-     {
-      "zeit": "14:00",
+      "zeit": "18:00",
       "grad": 4,
       "code": 53,
-      "regen": 97
-     },
-     {
-      "zeit": "15:00",
-      "grad": 3,
-      "code": 63,
-      "regen": 99
-     },
-     {
-      "zeit": "16:00",
-      "grad": 3,
-      "code": 53,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 3,
-      "code": 55,
-      "regen": 100
-     },
-     {
-      "zeit": "18:00",
-      "grad": 3,
-      "code": 61,
       "regen": 100
      },
      {
       "zeit": "19:00",
       "grad": 4,
-      "code": 53,
+      "code": 61,
       "regen": 100
      },
      {
@@ -1153,74 +1101,128 @@
      {
       "zeit": "21:00",
       "grad": 4,
-      "code": 53,
-      "regen": 100
+      "code": 55,
+      "regen": 99
      },
      {
       "zeit": "22:00",
       "grad": 5,
-      "code": 61,
-      "regen": 100
+      "code": 53,
+      "regen": 98
      },
      {
       "zeit": "23:00",
       "grad": 2,
-      "code": 61,
-      "regen": 100
+      "code": 53,
+      "regen": 98
      },
      {
       "zeit": "00:00",
       "grad": 2,
       "code": 53,
-      "regen": 100
+      "regen": 99
      },
      {
       "zeit": "01:00",
       "grad": 2,
-      "code": 53,
-      "regen": 100
+      "code": 51,
+      "regen": 94
      },
      {
       "zeit": "02:00",
-      "grad": 3,
-      "code": 53,
-      "regen": 97
+      "grad": 4,
+      "code": 51,
+      "regen": 78
      },
      {
       "zeit": "03:00",
       "grad": 4,
-      "code": 53,
-      "regen": 92
+      "code": 51,
+      "regen": 57
      },
      {
       "zeit": "04:00",
       "grad": 4,
-      "code": 51,
-      "regen": 86
+      "code": 3,
+      "regen": 47
      },
      {
       "zeit": "05:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 79
+      "grad": 4,
+      "code": 51,
+      "regen": 59
      },
      {
       "zeit": "06:00",
-      "grad": 3,
+      "grad": 4,
       "code": 3,
-      "regen": 71
+      "regen": 82
      },
      {
       "zeit": "07:00",
       "grad": 3,
-      "code": 0,
-      "regen": 61
+      "code": 51,
+      "regen": 92
      },
      {
       "zeit": "08:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 76
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 0,
+      "regen": 48
+     },
+     {
+      "zeit": "10:00",
       "grad": 3,
       "code": 3,
-      "regen": 45
+      "regen": 29
+     },
+     {
+      "zeit": "11:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 28
+     },
+     {
+      "zeit": "12:00",
+      "grad": 5,
+      "code": 0,
+      "regen": 36
+     },
+     {
+      "zeit": "13:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 43
+     },
+     {
+      "zeit": "14:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 46
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 49
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 51
+     },
+     {
+      "zeit": "17:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 53
      }
     ]
    },
@@ -1231,14 +1233,14 @@
     "teil": "Westen",
     "jetzt": {
      "grad": 4,
-     "code": 3,
-     "gefuehlt": 1,
-     "wind": 12,
-     "windAus": 201,
-     "feuchte": 83,
-     "druck": 988,
-     "niederschlag": 0,
-     "tag": 1
+     "code": 61,
+     "gefuehlt": 0,
+     "wind": 13,
+     "windAus": 175,
+     "feuchte": 91,
+     "druck": 966,
+     "niederschlag": 0.2,
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
@@ -1246,10 +1248,10 @@
      "max": 7,
      "min": 2,
      "regen": 100,
-     "menge": 15.4,
-     "wind": 20,
-     "windAus": 202,
-     "uv": 0.6,
+     "menge": 17.2,
+     "wind": 19,
+     "windAus": 204,
+     "uv": 0.5,
      "auf": "08:24",
      "unter": "16:33"
     },
@@ -1257,11 +1259,11 @@
      "datum": "2027-01-02",
      "code": 80,
      "max": 6,
-     "min": 2,
-     "regen": 90,
-     "menge": 2.8,
+     "min": 1,
+     "regen": 98,
+     "menge": 1,
      "wind": 22,
-     "windAus": 246,
+     "windAus": 245,
      "uv": 1.1,
      "auf": "08:24",
      "unter": "16:34"
@@ -1273,10 +1275,10 @@
       "max": 7,
       "min": 2,
       "regen": 100,
-      "menge": 15.4,
-      "wind": 20,
-      "windAus": 202,
-      "uv": 0.6,
+      "menge": 17.2,
+      "wind": 19,
+      "windAus": 204,
+      "uv": 0.5,
       "auf": "08:24",
       "unter": "16:33"
      },
@@ -1284,51 +1286,51 @@
       "datum": "2027-01-02",
       "code": 80,
       "max": 6,
-      "min": 2,
-      "regen": 90,
-      "menge": 2.8,
+      "min": 1,
+      "regen": 98,
+      "menge": 1,
       "wind": 22,
-      "windAus": 246,
+      "windAus": 245,
       "uv": 1.1,
       "auf": "08:24",
       "unter": "16:34"
      },
      {
       "datum": "2027-01-03",
-      "code": 3,
+      "code": 85,
       "max": 5,
       "min": 1,
-      "regen": 13,
-      "menge": 0.4,
-      "wind": 9,
-      "windAus": 237,
-      "uv": 1,
+      "regen": 10,
+      "menge": 0.1,
+      "wind": 8,
+      "windAus": 231,
+      "uv": 1.3,
       "auf": "08:23",
       "unter": "16:35"
      },
      {
       "datum": "2027-01-04",
       "code": 3,
-      "max": 2,
-      "min": -1,
+      "max": 4,
+      "min": 0,
       "regen": 8,
       "menge": 0,
-      "wind": 6,
-      "windAus": 225,
-      "uv": 1.1,
+      "wind": 5,
+      "windAus": 235,
+      "uv": 0.9,
       "auf": "08:23",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-05",
       "code": 3,
-      "max": 2,
+      "max": 1,
       "min": -1,
-      "regen": 30,
+      "regen": 31,
       "menge": 0,
-      "wind": 6,
-      "windAus": 197,
-      "uv": 1.2,
+      "wind": 11,
+      "windAus": 207,
+      "uv": 1.3,
       "auf": "08:23",
       "unter": "16:37"
      },
@@ -1336,12 +1338,12 @@
       "datum": "2027-01-06",
       "code": 61,
       "max": 6,
-      "min": 0,
-      "regen": 57,
-      "menge": 4.5,
+      "min": 1,
+      "regen": 59,
+      "menge": 3.6,
       "wind": 10,
-      "windAus": 206,
-      "uv": 0.4,
+      "windAus": 203,
+      "uv": 0.5,
       "auf": "08:23",
       "unter": "16:38"
      },
@@ -1350,85 +1352,31 @@
       "code": 61,
       "max": 12,
       "min": 5,
-      "regen": 68,
+      "regen": 88,
       "menge": 21,
       "wind": 20,
       "windAus": 239,
-      "uv": 0.4,
+      "uv": 0.3,
       "auf": "08:22",
       "unter": "16:40"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 28
-     },
-     {
-      "zeit": "10:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 18
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "12:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 10
-     },
-     {
-      "zeit": "13:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "15:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "16:00",
-      "grad": 2,
-      "code": 63,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "18:00",
-      "grad": 4,
+      "grad": 2,
       "code": 61,
       "regen": 100
      },
      {
       "zeit": "19:00",
-      "grad": 6,
+      "grad": 5,
       "code": 61,
-      "regen": 100
+      "regen": 98
      },
      {
       "zeit": "20:00",
-      "grad": 5,
+      "grad": 6,
       "code": 61,
       "regen": 98
      },
@@ -1441,68 +1389,122 @@
      {
       "zeit": "22:00",
       "grad": 7,
-      "code": 80,
-      "regen": 93
+      "code": 61,
+      "regen": 88
      },
      {
       "zeit": "23:00",
       "grad": 6,
       "code": 61,
-      "regen": 90
+      "regen": 85
      },
      {
       "zeit": "00:00",
       "grad": 6,
       "code": 61,
-      "regen": 90
+      "regen": 98
      },
      {
       "zeit": "01:00",
-      "grad": 3,
+      "grad": 4,
       "code": 61,
-      "regen": 90
+      "regen": 93
      },
      {
       "zeit": "02:00",
       "grad": 4,
-      "code": 61,
-      "regen": 75
+      "code": 3,
+      "regen": 55
      },
      {
       "zeit": "03:00",
       "grad": 4,
       "code": 61,
-      "regen": 85
+      "regen": 48
      },
      {
       "zeit": "04:00",
       "grad": 4,
-      "code": 3,
-      "regen": 53
+      "code": 61,
+      "regen": 28
      },
      {
       "zeit": "05:00",
       "grad": 4,
       "code": 3,
-      "regen": 25
+      "regen": 43
      },
      {
       "zeit": "06:00",
       "grad": 4,
       "code": 61,
-      "regen": 40
+      "regen": 63
      },
      {
       "zeit": "07:00",
-      "grad": 4,
+      "grad": 3,
       "code": 80,
-      "regen": 40
+      "regen": 63
      },
      {
       "zeit": "08:00",
       "grad": 3,
       "code": 80,
-      "regen": 20
+      "regen": 50
+     },
+     {
+      "zeit": "09:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 13
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 18
      }
     ]
    },
@@ -1512,15 +1514,15 @@
     "lon": 9.18,
     "teil": "Süden",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 0,
-     "wind": 15,
-     "windAus": 199,
-     "feuchte": 73,
-     "druck": 974,
-     "niederschlag": 0,
-     "tag": 1
+     "grad": 5,
+     "code": 61,
+     "gefuehlt": -1,
+     "wind": 26,
+     "windAus": 202,
+     "feuchte": 82,
+     "druck": 954,
+     "niederschlag": 0.5,
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
@@ -1528,9 +1530,9 @@
      "max": 8,
      "min": 4,
      "regen": 100,
-     "menge": 17.3,
-     "wind": 31,
-     "windAus": 205,
+     "menge": 9.3,
+     "wind": 33,
+     "windAus": 206,
      "uv": 1,
      "auf": "08:16",
      "unter": "16:37"
@@ -1541,10 +1543,10 @@
      "max": 5,
      "min": 2,
      "regen": 100,
-     "menge": 5.5,
-     "wind": 29,
+     "menge": 8.5,
+     "wind": 30,
      "windAus": 243,
-     "uv": 1.3,
+     "uv": 1.2,
      "auf": "08:16",
      "unter": "16:38"
     },
@@ -1555,9 +1557,9 @@
       "max": 8,
       "min": 4,
       "regen": 100,
-      "menge": 17.3,
-      "wind": 31,
-      "windAus": 205,
+      "menge": 9.3,
+      "wind": 33,
+      "windAus": 206,
       "uv": 1,
       "auf": "08:16",
       "unter": "16:37"
@@ -1568,36 +1570,36 @@
       "max": 5,
       "min": 2,
       "regen": 100,
-      "menge": 5.5,
-      "wind": 29,
+      "menge": 8.5,
+      "wind": 30,
       "windAus": 243,
-      "uv": 1.3,
+      "uv": 1.2,
       "auf": "08:16",
       "unter": "16:38"
      },
      {
       "datum": "2027-01-03",
       "code": 85,
-      "max": 2,
+      "max": 3,
       "min": 1,
-      "regen": 50,
-      "menge": 1.8,
-      "wind": 12,
-      "windAus": 269,
-      "uv": 1.1,
+      "regen": 48,
+      "menge": 1,
+      "wind": 10,
+      "windAus": 273,
+      "uv": 1.3,
       "auf": "08:16",
       "unter": "16:39"
      },
      {
       "datum": "2027-01-04",
-      "code": 2,
+      "code": 85,
       "max": 2,
-      "min": -1,
-      "regen": 10,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 256,
-      "uv": 1.2,
+      "min": 0,
+      "regen": 20,
+      "menge": 0.3,
+      "wind": 5,
+      "windAus": 306,
+      "uv": 1,
       "auf": "08:15",
       "unter": "16:40"
      },
@@ -1606,24 +1608,24 @@
       "code": 3,
       "max": 1,
       "min": -1,
-      "regen": 26,
+      "regen": 5,
       "menge": 0,
       "wind": 6,
-      "windAus": 182,
+      "windAus": 200,
       "uv": 1.4,
       "auf": "08:15",
       "unter": "16:41"
      },
      {
       "datum": "2027-01-06",
-      "code": 66,
+      "code": 61,
       "max": 7,
       "min": 1,
-      "regen": 53,
-      "menge": 9.3,
+      "regen": 36,
+      "menge": 9,
       "wind": 11,
-      "windAus": 209,
-      "uv": 0.3,
+      "windAus": 206,
+      "uv": 0.5,
       "auf": "08:15",
       "unter": "16:42"
      },
@@ -1632,159 +1634,159 @@
       "code": 61,
       "max": 12,
       "min": 5,
-      "regen": 70,
+      "regen": 74,
       "menge": 11.1,
       "wind": 22,
       "windAus": 234,
-      "uv": 0.5,
+      "uv": 0.6,
       "auf": "08:15",
       "unter": "16:43"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "10:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 7,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 8,
-      "code": 3,
-      "regen": 5
-     },
-     {
-      "zeit": "15:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 78
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
       "zeit": "18:00",
-      "grad": 6,
-      "code": 63,
+      "grad": 5,
+      "code": 61,
       "regen": 100
      },
      {
       "zeit": "19:00",
-      "grad": 6,
-      "code": 63,
+      "grad": 5,
+      "code": 61,
       "regen": 100
      },
      {
       "zeit": "20:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 98
+      "grad": 6,
+      "code": 61,
+      "regen": 100
      },
      {
       "zeit": "21:00",
       "grad": 7,
-      "code": 61,
-      "regen": 85
+      "code": 80,
+      "regen": 95
      },
      {
       "zeit": "22:00",
       "grad": 7,
-      "code": 63,
-      "regen": 88
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
       "code": 61,
       "regen": 95
      },
      {
+      "zeit": "23:00",
+      "grad": 6,
+      "code": 80,
+      "regen": 98
+     },
+     {
       "zeit": "00:00",
       "grad": 5,
-      "code": 61,
+      "code": 63,
       "regen": 100
      },
      {
       "zeit": "01:00",
       "grad": 5,
       "code": 61,
-      "regen": 95
+      "regen": 93
      },
      {
       "zeit": "02:00",
-      "grad": 5,
+      "grad": 4,
       "code": 61,
-      "regen": 73
+      "regen": 68
      },
      {
       "zeit": "03:00",
       "grad": 4,
       "code": 61,
-      "regen": 60
+      "regen": 63
      },
      {
       "zeit": "04:00",
       "grad": 3,
       "code": 61,
-      "regen": 55
+      "regen": 60
      },
      {
       "zeit": "05:00",
       "grad": 3,
-      "code": 80,
-      "regen": 68
+      "code": 61,
+      "regen": 80
      },
      {
       "zeit": "06:00",
       "grad": 3,
       "code": 80,
-      "regen": 58
+      "regen": 75
      },
      {
       "zeit": "07:00",
-      "grad": 2,
+      "grad": 3,
       "code": 1,
-      "regen": 50
+      "regen": 53
      },
      {
       "zeit": "08:00",
       "grad": 2,
       "code": 1,
-      "regen": 18
+      "regen": 20
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
      }
     ]
    },
@@ -1794,25 +1796,25 @@
     "lon": 11.58,
     "teil": "Süden",
     "jetzt": {
-     "grad": 2,
-     "code": 0,
-     "gefuehlt": -2,
-     "wind": 15,
-     "windAus": 231,
-     "feuchte": 71,
-     "druck": 945,
+     "grad": 4,
+     "code": 61,
+     "gefuehlt": 0,
+     "wind": 10,
+     "windAus": 155,
+     "feuchte": 53,
+     "druck": 927,
      "niederschlag": 0,
-     "tag": 1
+     "tag": 0
     },
     "heute": {
      "datum": "2027-01-01",
      "code": 80,
      "max": 7,
      "min": 2,
-     "regen": 60,
-     "menge": 1.5,
-     "wind": 31,
-     "windAus": 215,
+     "regen": 75,
+     "menge": 1.6,
+     "wind": 27,
+     "windAus": 217,
      "uv": 1.4,
      "auf": "08:03",
      "unter": "16:30"
@@ -1820,13 +1822,13 @@
     "morgen": {
      "datum": "2027-01-02",
      "code": 80,
-     "max": 5,
+     "max": 6,
      "min": 0,
-     "regen": 43,
-     "menge": 0.2,
-     "wind": 35,
-     "windAus": 253,
-     "uv": 1.3,
+     "regen": 30,
+     "menge": 1.1,
+     "wind": 34,
+     "windAus": 255,
+     "uv": 1.2,
      "auf": "08:03",
      "unter": "16:31"
     },
@@ -1836,10 +1838,10 @@
       "code": 80,
       "max": 7,
       "min": 2,
-      "regen": 60,
-      "menge": 1.5,
-      "wind": 31,
-      "windAus": 215,
+      "regen": 75,
+      "menge": 1.6,
+      "wind": 27,
+      "windAus": 217,
       "uv": 1.4,
       "auf": "08:03",
       "unter": "16:30"
@@ -1847,13 +1849,13 @@
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 5,
+      "max": 6,
       "min": 0,
-      "regen": 43,
-      "menge": 0.2,
-      "wind": 35,
-      "windAus": 253,
-      "uv": 1.3,
+      "regen": 30,
+      "menge": 1.1,
+      "wind": 34,
+      "windAus": 255,
+      "uv": 1.2,
       "auf": "08:03",
       "unter": "16:31"
      },
@@ -1861,12 +1863,12 @@
       "datum": "2027-01-03",
       "code": 85,
       "max": 1,
-      "min": 0,
-      "regen": 61,
-      "menge": 2.3,
+      "min": -1,
+      "regen": 56,
+      "menge": 2,
       "wind": 13,
-      "windAus": 276,
-      "uv": 1.1,
+      "windAus": 280,
+      "uv": 1,
       "auf": "08:03",
       "unter": "16:32"
      },
@@ -1874,24 +1876,24 @@
       "datum": "2027-01-04",
       "code": 85,
       "max": 0,
-      "min": -2,
-      "regen": 50,
-      "menge": 1.4,
-      "wind": 10,
-      "windAus": 297,
-      "uv": 1.3,
+      "min": -1,
+      "regen": 41,
+      "menge": 0.7,
+      "wind": 12,
+      "windAus": 313,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:33"
      },
      {
       "datum": "2027-01-05",
-      "code": 71,
+      "code": 3,
       "max": 0,
-      "min": -3,
-      "regen": 33,
-      "menge": 0.6,
-      "wind": 10,
-      "windAus": 256,
+      "min": -2,
+      "regen": 23,
+      "menge": 0,
+      "wind": 12,
+      "windAus": 253,
       "uv": 1.5,
       "auf": "08:03",
       "unter": "16:34"
@@ -1900,12 +1902,12 @@
       "datum": "2027-01-06",
       "code": 61,
       "max": 4,
-      "min": -3,
-      "regen": 61,
+      "min": -2,
+      "regen": 66,
       "menge": 8.7,
       "wind": 12,
-      "windAus": 203,
-      "uv": 0.2,
+      "windAus": 206,
+      "uv": 1,
       "auf": "08:03",
       "unter": "16:35"
      },
@@ -1914,127 +1916,73 @@
       "code": 61,
       "max": 10,
       "min": 4,
-      "regen": 73,
+      "regen": 78,
       "menge": 14.1,
       "wind": 32,
       "windAus": 241,
-      "uv": 0.4,
+      "uv": 0.3,
       "auf": "08:03",
       "unter": "16:36"
      }
     ],
     "stunden": [
      {
-      "zeit": "09:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 8
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 4,
-      "code": 0,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 6,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "14:00",
-      "grad": 6,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "15:00",
-      "grad": 6,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "17:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
       "zeit": "18:00",
       "grad": 4,
-      "code": 61,
+      "code": 3,
       "regen": 0
      },
      {
       "zeit": "19:00",
       "grad": 5,
       "code": 61,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "20:00",
-      "grad": 5,
+      "grad": 7,
       "code": 61,
-      "regen": 13
+      "regen": 10
      },
      {
       "zeit": "21:00",
       "grad": 6,
       "code": 61,
-      "regen": 43
+      "regen": 45
      },
      {
       "zeit": "22:00",
-      "grad": 7,
+      "grad": 6,
       "code": 80,
-      "regen": 60
+      "regen": 75
      },
      {
       "zeit": "23:00",
       "grad": 6,
       "code": 80,
-      "regen": 60
+      "regen": 70
      },
      {
       "zeit": "00:00",
-      "grad": 5,
+      "grad": 6,
       "code": 80,
-      "regen": 43
+      "regen": 30
      },
      {
       "zeit": "01:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 15
+      "grad": 4,
+      "code": 80,
+      "regen": 8
      },
      {
       "zeit": "02:00",
       "grad": 5,
-      "code": 2,
-      "regen": 5
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "03:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
       "regen": 0
      },
@@ -2047,24 +1995,78 @@
      {
       "zeit": "05:00",
       "grad": 3,
-      "code": 3,
-      "regen": 5
+      "code": 2,
+      "regen": 10
      },
      {
       "zeit": "06:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 3
+      "grad": 3,
+      "code": 2,
+      "regen": 18
      },
      {
       "zeit": "07:00",
-      "grad": 2,
-      "code": 80,
-      "regen": 3
+      "grad": 3,
+      "code": 1,
+      "regen": 10
      },
      {
       "zeit": "08:00",
       "grad": 2,
+      "code": 2,
+      "regen": 3
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "10:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "17:00",
+      "grad": 3,
       "code": 2,
       "regen": 3
      }
@@ -2073,7 +2075,7 @@
   ],
   "text": [
    "Heute liegen die Höchstwerte zwischen 5 und 8 Grad.",
-   "Die Vorhersage für morgen, Samstag: im Norden und Osten Schneeschauer, im Süden und Westen Regenschauer.",
+   "Die Vorhersage für morgen, Samstag, im ganzen Land: Regenschauer.",
    "Die Temperaturen erreichen dann 4 bis 6 Grad.",
    "Am wärmsten wird es in Frankfurt mit 6 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
@@ -2088,19 +2090,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 4,
-       "regen": 6
+       "regen": 6.2
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 4,
-       "regen": 2.2
+       "regen": 4.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 3,
-       "regen": 5.6
+       "regen": 8.9
       }
      ]
     },
@@ -2110,20 +2112,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 4,
-       "regen": 6.6
+       "grad": 5,
+       "regen": 4.8
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 3.5
+       "regen": 7.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 3,
-       "regen": 8.2
+       "regen": 9.2
       }
      ]
     },
@@ -2134,13 +2136,13 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 2.3
+       "regen": 1.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
-       "regen": 3.5
+       "grad": 6,
+       "regen": 1.6
       },
       {
        "name": "ECMWF",
@@ -2157,19 +2159,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 3
+       "regen": 1.7
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 2.8
+       "regen": 2.5
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 4,
-       "regen": 5.4
+       "regen": 13.1
       }
      ]
     },
@@ -2180,7 +2182,7 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 6,
-       "regen": 2.8
+       "regen": 1
       },
       {
        "name": "GFS",
@@ -2192,7 +2194,7 @@
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 4
+       "regen": 3.1
       }
      ]
     },
@@ -2203,19 +2205,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 5.5
+       "regen": 8.5
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
-       "regen": 5.8
+       "grad": 4,
+       "regen": 3.7
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 7.1
+       "regen": 7.3
       }
      ]
     },
@@ -2225,20 +2227,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 0.2
+       "grad": 6,
+       "regen": 1.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 0.1
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 4,
-       "regen": 3.7
+       "regen": 1.5
       }
      ]
     }
@@ -2264,21 +2266,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 5 und 8 Grad. Die Vorhersage für morgen, S",
-   "d": "37bff96b32.mp3",
-   "l": 19.56,
-   "s": [
-    0.25,
-    3.63,
-    10.65,
-    13.9,
-    16.82
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2518,6 +2506,750 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "ende-des-tankrabatts-spritpreise",
+   "rubrik": "Wirtschaft",
+   "zeit": "2027-01-01T17:02:36.000Z",
+   "titel": "Preise für Benzin und Diesel steigen nach Ende des Tankrabatts",
+   "vorspann": "Mit Beginn des Jahres 2027 sind die Kraftstoffpreise in Deutschland nach dem Ende des sogenannten Tankrabatts spürbar angezogen. An den Zapfsäulen verteuerten sich Benzin und Diesel am Neujahrstag nach Erhebungen verschiedener Verbände um rund 17 Cent pro Liter.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Mit Beginn des Jahres 2027 ist der sogenannte Tankrabatt in Deutschland ausgelaufen, wodurch die Energiesteuer auf Kraftstoffe wieder vollständig erhoben wird.",
+    "An den Tankstellen verteuerten sich Super E10 und Diesel am Neujahrstag nach Angaben des ADAC im Bundesdurchschnitt um rund 17 Cent je Liter.",
+    "Während der Tankstellen-Interessenverband TIV den Mineralölkonzernen Preistreiberei vorwarf, verwies die Branche auf staatliche Vorgaben und höhere Kosten für Biokraftstoffe.",
+    "Zum 6. Januar soll ein befristeter Spritpreisdeckel eingeführt werden, der vom Bundeskartellamt überwacht werden soll."
+   ],
+   "einig": [
+    [
+     "Die Kraftstoffpreise stiegen am Morgen des 1. Januar um rund 17 Cent pro Liter.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Der sogenannte Tankrabatt hatte die steuerliche Belastung zuvor für drei Monate um 16,7 Cent pro Liter gesenkt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Mit dem Jahreswechsel endete zeitgleich die 12-Uhr-Regel für Preiserhöhungen an Tankstellen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Am Neujahrsmorgen um 8:15 Uhr kostete Super E10 im Bundesschnitt 2,053 Euro und Diesel 2,256 Euro.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "TIV-Sprecher Herbert Rabl kritisierte, die Konzerne machten Gewinne mit zuvor günstiger eingekauftem Sprit.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Vor dem Jahreswechsel führten Vorratskäufe an Silvester zu langen Schlangen an Tankstellen.",
+     [
+      "Tagesschau/ARD",
+      "Spiegel"
+     ]
+    ],
+    [
+     "Ab dem 6. Januar soll ein befristeter Spritpreisdeckel greifen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob die Erhöhung der Biokraftstoff-Quote einen spürbaren Einfluss auf die aktuellen Preise hat."
+   ],
+   "positionen": [
+    [
+     "Herbert Rabl (Sprecher Tankstellen-Interessenverband TIV)",
+     "Kritisierte die Preiserhöhungen als unfair, da Kraftstoffe vorab günstiger beschafft worden seien.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Alexander von Gersdorff (Sprecher Wirtschaftsverband Fuels und Energie)",
+     "Betonte, der Preisanstieg sei allein auf veränderte politische Rahmenbedingungen wie Steuerende und Bioquote zurückzuführen.",
+     "ZDFheute, Spiegel"
+    ],
+    [
+     "ADAC (Automobilclub)",
+     "Erklärte den durch den Wegfall der Steuersenkung begründbaren Preisanstieg mit 17 Cent für bereits vollständig ausgereizt.",
+     "Tagesschau/ARD, ZDFheute, Spiegel"
+    ],
+    [
+     "Manuela Schwesig (Ministerpräsidentin Mecklenburg-Vorpommern, SPD)",
+     "Forderte eine Übergewinnsteuer zur Abschöpfung von Gewinnen und bemängelte das Fehlen einer Anschlussregelung.",
+     "ZDFheute"
+    ],
+    [
+     "Katherina Reiche (Bundeswirtschaftsministerin, CDU)",
+     "Stellte klar, dass der Spritpreisdeckel kein Instrument zur Preissenkung sei, sondern lediglich Margen begrenze.",
+     "Spiegel"
+    ],
+    [
+     "Martin Werding (Wirtschaftsexperte)",
+     "Äußerte sich skeptisch gegenüber Preisdeckeln, da hohe Preise den Verbrauch dämpften.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Verbraucherorganisationen und Umweltverbände kommen nicht zu Wort.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 14:16",
+     "fokus": "Preiskurven und Tagesverlauf",
+     "text": "Berichtet über die Schwankungen der Kraftstoffpreise im Verlauf des Neujahrstages und die Daten des Portals Tankerkönig.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 3,
+      "woerter": 618,
+      "satzlaenge": 17,
+      "langeWoerter": 30
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 17:45",
+     "fokus": "Politik und Verbandsstreit",
+     "text": "Stellt die Kontroverse zwischen Verbänden dar und ergänzt politische Stimmen.",
+     "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 4,
+      "woerter": 840,
+      "satzlaenge": 17,
+      "langeWoerter": 34
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 18:02",
+     "fokus": "Kurze Faktenmeldung",
+     "text": "Beschränkt sich auf eine knappe Meldung über den Preisanstieg zum Jahreswechsel.",
+     "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 13:28",
+     "fokus": "Spritpreisdeckel und Silvester",
+     "text": "Liefert Details zum Spritpreisdeckel und schildert Vorfälle an Silvester.",
+     "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 2,
+      "woerter": 455,
+      "satzlaenge": 14,
+      "langeWoerter": 33
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 09:48",
+     "fokus": "Kurzer Agenturhinweis",
+     "text": "Meldet den Preissprung an den Zapfsäulen direkt nach Mitternacht.",
+     "url": "https://www.sueddeutsche.de/politik/bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Rechnerische Ursachen des Preisanstiegs",
+     "Der Verband Fuels und Energie macht im Spiegel neben dem Tankrabatt die höhere Bioquote verantwortlich, während der ADAC laut ZDFheute keine große Wirkung der Quote erwartete."
+    ],
+    [
+     "Einsatzprobleme an Silvester",
+     "Nur der Spiegel erwähnt den Zwischenfall, dass die Berliner Feuerwehr wegen geschlossener Tankstellen Fahrzeuge nicht betanken konnte."
+    ],
+    [
+     "Politische Forderungen",
+     "ZDFheute zitiert Forderungen von Manuela Schwesig nach einer Übergewinnsteuer, während der Spiegel Aussagen von Bundeswirtschaftsministerin Reiche zum Spritpreisdeckel bringt."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Mineralölkonzerne, Tankstellenbetreiber, Verbände und Autofahrer",
+    "was": "Anstieg der Kraftstoffpreise nach Steueränderungen",
+    "wann": "1. Januar 2027",
+    "wo": "Deutschland",
+    "wie": "Preise stiegen morgens um etwa 17 Cent und schwankten tagsüber",
+    "warum": "Auslaufen der Steuersenkung und Anhebung der Beimischungsquote laut Verbänden",
+    "quellenlage": "Mitteilungen von ADAC, Wirtschaftsverbänden, Landespolitik sowie Daten von Marktbeobachtungsportalen"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Mit dem Jahreswechsel ist in Deutschland die staatliche Steuersenkung auf Treibstoffe, der sogenannte Tankrabatt, ausgelaufen. In der Folge stiegen die Preise für Benzin und Diesel an den Tankstellen am Neujahrsmorgen an. Nach Erhebungen des Allgemeinen Deutschen Automobil-Clubs, kurz ADAC, kosteten die Kraftstoffe am Morgen rund 17 Cent pro Liter mehr als noch am Vorabend. Zeitgleich endete auch die zuvor gültige Zwölf-Uhr-Regelung für Preisanpassungen an den Stationen. Autofahrer sahen sich daher unmittelbar ab Mitternacht mit veränderten Zapfsäulenpreisen konfrontiert.",
+      "Bereits in den letzten Stunden vor dem Jahreswechsel hatte die bevorstehende Änderung an vielen Orten für ein hohes Kundenaufkommen gesorgt. Zahlreiche Menschen versuchten an Silvester und am Vortag, ihre Fahrzeuge noch vor Inkrafttreten der Preiserhöhung vollzutanken. Nach Angaben des Bundesverbands Freier Tankstellen kam es dabei mancherorts zu längeren Staus und Verkehrsbehinderungen vor den Geländen. In einzelnen Städten musste die Polizei eingreifen, um den Verkehr auf den Straßen zu regeln. Örtlich schlossen Stationen zeitweise früher, weil ihre Treibstoffvorräte aufgebraucht waren.",
+      "Am Vormittag des 1. Januar zeigte sich an den Zapfsäulen ein uneinheitliches Bild im bundesweiten Tagesverlauf. Nach dem ersten Preissprung in der Nacht gaben die Notierungen an einigen Stationen zunächst leicht nach. Um die Mittagszeit zogen die Tarife bei vielen Anbietern jedoch erneut an, bevor sie sich am späteren Nachmittag wieder etwas ermäßigten. Branchenvertreter führten diese Schwankungen auf das Zusammenspiel der neuen Rechtslage und das veränderte Meldeverhalten an einem Feiertag zurück."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Der ADAC ermittelte am Neujahrsmorgen um 8:15 Uhr für die Sorte Super E10 einen bundesweiten Durchschnittspreis von 2,053 Euro pro Liter. Für Dieselkraftstoff betrug der gemessene Mittelwert zu diesem Zeitpunkt 2,256 Euro je Liter. Gegenüber den Erhebungen am Vorabend entsprach dies bei beiden Kraftstoffsorten einem Zuwachs von knapp 17 Cent. Im Vergleich zum Donnerstagmorgen lag der Anstieg laut Auswertungen des Automobilclubs bei gut 20 Cent. Der Verkehrsclub stellte dazu fest, dass der rechnerisch durch das Steuerende begründbare Aufschlag damit bereits voll erreicht sei.",
+      "Der Wirtschaftsverband Fuels und Energie bezifferte das Plus am Neujahrstag nach eigenen Beobachtungen auf 17 bis 20 Cent je Liter. Daten des Preisportals Tankerkönig wiesen darauf hin, dass die Beträge schon kurz nach Mitternacht binnen einer Stunde um rund zwölf Cent stiegen. Nach einer leichten Beruhigung kletterten die Literpreise zur Mittagszeit innerhalb einer halben Stunde abermals um etwa sieben Cent. Um 14:30 Uhr meldete der ADAC für Super E10 im Schnitt 2,03 Euro und für Diesel 2,24 Euro. Am späten Nachmittag sanken die ermittelten Bundesmittelwerte auf 1,99 Euro für E10 sowie 2,21 Euro für Diesel.",
+      "Die Nachfragespitzen an Silvester führten an einzelnen Stationen zu logistischen Engpässen. Daniel Kaddik, Hauptgeschäftsführer des Bundesverbands Freier Tankstellen, berichtete von schwierigen Bedingungen an den Zapfsäulen. Einige Kunden seien mit großen Behältern mit bis zu 1000 Litern Fassungsvermögen auf Anhängern vorgefahren, um Kraftstoff zu lagern. Die Berliner Feuerwehr vermeldete am Neujahrstag zeitweise Probleme bei der Versorgung eigener Einsatzfahrzeuge. Feuerwehrkräfte berichteten laut einem Sprecher, dass Stationen wegen leerer Lagertanks geschlossen hatten."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Hintergrund des Preissprungs ist das Auslaufen der dreimonatigen Energiesteuersenkung, die als Tankrabatt bezeichnet wurde. Diese staatliche Maßnahme hatte die steuerliche Belastung für Kraftstoffe um 16,7 Cent pro Liter vermindert. Zeitgleich endete um Mitternacht die im vorangegangenen April eingeführte Zwölf-Uhr-Regel. Diese Vorschrift hatte den Betreibern vorgeschrieben, Preiserhöhungen ausschließlich einmal täglich zur Mittagszeit vorzunehmen. Durch den Wegfall beider Vorgaben konnten die Tankstellenbetreiber die geänderten Abgabensätze direkt ab Jahresbeginn weiterreichen.",
+      "Neben der Steueränderung trat zum 1. Januar eine Verschärfung der Treibhausgasminderungsquote in Kraft. Diese gesetzliche Vorgabe verpflichtet Mineralölunternehmen dazu, den Ausstoß von Klimagasen durch das Beimischen von Biokraftstoffen zu senken. Der Verband Fuels und Energie verwies darauf, dass Biokraftstoffe im Einkauf teurer seien als herkömmliche fossile Brennstoffe. Aus diesem Grund hatte der Verband vorab mit möglichen Gesamtaufschlägen von bis zu 30 Cent je Liter gerechnet. Der ADAC hingegen hatte im Vorfeld keine starken zusätzlichen Auswirkungen allein durch die Quote erwartet."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Kraftstoffpreise in Deutschland setzen sich aus mehreren Bestandteilen zusammen. Dazu gehören der Einkaufspreis für Rohöl am Weltmarkt sowie die Kosten für Weiterverarbeitung und Transport. Einen Teil des Endpreises machen staatliche Steuern und Abgaben wie die Energiesteuer, die Mehrwertsteuer und der CO2-Preis aus."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Kritik an der Umsetzung der Preiserhöhungen äußerte der Tankstellen-Interessenverband TIV. Dessen Sprecher Herbert Rabl kritisierte die Preisgestaltung zu Lasten der Kundschaft. Er erklärte, die Konzerne böten an Neujahr Kraftstoffe zu höheren Tarifen an, die sie zuvor noch unter den günstigeren Steuersätzen eingekauft hätten. Die Betreiber der örtlichen Markentankstellten legten die Endpreise zudem nicht selbst fest. Dem widersprach Alexander von Gersdorff als Sprecher des Wirtschaftsverbands Fuels und Energie. Die Steigerungen seien ausschließlich durch die veränderten gesetzlichen Rahmenbedingungen bedingt.",
+      "Aus der Politik forderte die mecklenburg-vorpommersche Ministerpräsidentin Manuela Schwesig von der SPD Konsequenzen. Sie sprach sich für die Einführung einer Übergewinnsteuer aus, um Gewinne der Mineralölkonzerne abzuschöpfen. Mit solchen staatlichen Einnahmen könnten Bürger und Betriebe bei den Fahrtkosten entlastet werden. Schwesig bezeichnete das Auslaufen des Tankrabatts ohne eine Nachfolgeregelung als Fehler. Der Wirtschaftswissenschaftler Martin Werding beurteilte staatliche Eingriffe in die Preisbildung skeptisch, da höhere Preise zum Einsparen von Energie anregten."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Bereits für den 6. Januar ist das Inkrafttreten einer neuen Regulierung in Form eines Spritpreisdeckels vorgesehen. Dieses Instrument wurde von der Länderkammer genehmigt und soll über die Markttransparenzstelle beim Bundeskartellamt gesteuert werden. Die Behörde legt künftig an Werktagen einen Höchstpreis fest, der nicht überschritten werden darf. Die Obergrenze basiert auf dem Großhandelspreis zuzüglich einer festen Marge für die Stationen sowie der Mehrwertsteuer. Für Autobahntankstellen ist wegen höherer Pacht- und Betriebskosten ein Zuschlag von 35 Cent pro Liter auf diesen Höchstwert vorgesehen.",
+      "Fachleute dämpfen jedoch die Erwartungen an eine deutliche Verbilligung durch das neue Instrument. Bundeswirtschaftsministerin Katherina Reiche von der CDU betonte, dass der Preisdeckel kein Werkzeug zur Senkung des Preisniveaus sei, sondern Gewinnspannen deckeln solle. Berechnungen des Leibniz-Instituts für Wirtschaftsforschung gehen davon aus, dass die Maßnahme vor allem Preisspitzen abschneidet. Einige Ökonomen warnen vor steigenden Durchschnittspreisen. Die Regelung ist zunächst auf vier Monate befristet, kann aber bis Ende 2027 verlängert werden."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "April 2026",
+     "Einführung der 12-Uhr-Regelung für Preiserhöhungen an Tankstellen"
+    ],
+    [
+     "Herbst 2026",
+     "Dreimonatige Senkung der Energiesteuer (Tankrabatt) gilt"
+    ],
+    [
+     "31. Dezember 2026",
+     "Lange Schlangen an vielen Tankstellen vor dem Jahreswechsel"
+    ],
+    [
+     "1. Januar 2027",
+     "Auslaufen von Tankrabatt und 12-Uhr-Regel führt zu Preisanstieg um etwa 17 Cent"
+    ],
+    [
+     "6. Januar 2027",
+     "Geplantes Inkrafttreten des bundesweiten Spritpreisdeckels"
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Manuela Schwesig",
+     "bildunterschrift": "Manuela Schwesig forderte eine Übergewinnsteuer für Mineralölkonzerne."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Katherina Reiche",
+     "bildunterschrift": "Bundeswirtschaftsministerin Katherina Reiche äußerte sich zum geplanten Spritpreisdeckel."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "Bundeskartellamt",
+     "bildunterschrift": "Das Bundeskartellamt soll künftig den Höchstpreis überwachen."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Gas station pump nozzle",
+     "bildunterschrift": "An den Zapfsäulen in Deutschland stiegen die Preise für Benzin und Diesel."
+    }
+   ],
+   "ort": {
+    "name": "Deutschland"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Entfernung wertender Ausdrücke wie 'Abzocke' aus dem Fließtext außerhalb von Zitaten.",
+    "Korrektur von Annahmen im Verständnis-Bereich auf rein belegte Basisdaten."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Tankrabatt",
+      "Eine zeitlich befristete Senkung der Energiesteuer durch den Staat, die Benzin und Diesel billiger machen sollte."
+     ],
+     [
+      "Spritpreisdeckel",
+      "Eine geplante staatliche Obergrenze für Kraftstoffpreise, die ab dem 6. Januar über das Bundeskartellamt geregelt werden soll."
+     ],
+     [
+      "Zwölf-Uhr-Regel",
+      "Eine bisherige Vorschrift, nach der Tankstellen ihre Preise im Tagesverlauf nur einmal genau zur Mittagszeit erhöhen durften."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente führen Verbände und Interessenvertretungen zur Begründung der aktuellen Spritpreise an?",
+     "Welche Rolle spielt das Bundeskartellamt bei der geplanten Einführung des Spritpreisdeckels ab dem 6. Januar?"
+    ],
+    "quiz": [
+     {
+      "frage": "Um wie viel Cent stiegen die Spritpreise am Neujahrsmorgen laut ADAC im Schnitt?",
+      "optionen": [
+       "Etwa 10 Cent",
+       "Etwa 17 Cent",
+       "Etwa 30 Cent"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut ADAC und übereinstimmenden Medienberichten stiegen die Spritpreise am Morgen um knapp 17 Cent."
+     },
+     {
+      "frage": "Welche Regelung endete zeitgleich mit dem Tankrabatt um Mitternacht?",
+      "optionen": [
+       "Die 12-Uhr-Regel",
+       "Die Autobahn-Maut",
+       "Die CO2-Steuer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die 12-Uhr-Regel für Preiserhöhungen an Tankstellen fiel mit dem Jahreswechsel weg."
+     },
+     {
+      "frage": "Ab welchem Datum soll der befristete Spritpreisdeckel greifen?",
+      "optionen": [
+       "1. Januar 2027",
+       "6. Januar 2027",
+       "1. Februar 2027"
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Spritpreisdeckel soll nach Angaben der Berichte ab dem 6. Januar gelten."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In Deutschland sind Benzin und Diesel zum neuen Jahr teurer geworden. Der Grund dafür ist das Ende des sogenannten Tankrabatts.",
+    "absaetze": [
+     "Ende des letzten Jahres gab es eine Steuererleichterung für Benzin und Diesel. Diese Erleichterung hieß Tankrabatt und dauerte drei Monate.",
+     "Mit dem neuen Jahr ist dieser Tankrabatt ausgelaufen. Deshalb müssen Autofahrer nun wieder mehr Steuern auf Kraftstoffe bezahlen.",
+     "Nach Angaben des Autofahrerclubs ADAC sind die Preise am Neujahrsmorgen um rund 17 Cent pro Liter gestiegen.",
+     "Verbände streiten nun darüber, ob diese Preiserhöhungen fair sind. Ab dem 6. Januar soll ein neuer Spritpreisdeckel gelten."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die Spritpreise in Deutschland sind zum Jahreswechsel spürbar gestiegen.",
+     "Nach Angaben des Automobilclubs ADAC betrug der Anstieg rund 17 Cent pro Liter.",
+     "Grund dafür ist das Ende des Tankrabatts und der Wegfall der Zwölf-Uhr-Regel.",
+     "Ab dem sechsten Januar soll ein befristeter Spritpreisdeckel eingeführt werden."
+    ],
+    "lang": [
+     "Die Kraftstoffpreise in Deutschland sind mit Beginn des Jahres 2027 deutlich gestiegen.",
+     "Nach Angaben des Allgemeinen Deutschen Automobil-Clubs erhöhten sich die Preise für Benzin und Diesel am Neujahrsmorgen um rund 17 Cent pro Liter.",
+     "Der Grund für den Anstieg ist das Auslaufen des sogenannten Tankrabatts.",
+     "Diese staatliche Maßnahme hatte die Energiesteuer in den vergangenen drei Monaten um 16,7 Cent pro Liter gesenkt.",
+     "Zeitgleich endete die Zwölf-Uhr-Regelung, weshalb Tankstellen ihre Preise direkt um Mitternacht erhöhen konnten.",
+     "Um Uhrzeit acht Uhr fünfzehn kostete Super E10 im bundesweiten Durchschnitt zwei Euro und fünf Cent.",
+     "Der Tankstellen-Interessenverband warft den Mineralölkonzernen daraufhin Preistreiberei vor.",
+     "Der Wirtschaftsverband Fuels und Energie erklärte dagegen, die Preiserhöhungen seien ausschließlich auf politische Rahmenbedingungen zurückzuführen.",
+     "Wirtschaftsexperten und die Politik diskutieren unterdessen über die Einführung eines Spritpreisdeckels.",
+     "Dieser Deckel soll vom Bundeskartellamt überwacht werden und ab dem sechsten Januar gelten."
+    ],
+    "einfach": [
+     "Benzin und Diesel kosten in Deutschland seit dem Neujahrstag mehr Geld.",
+     "Der Grund dafür ist das Ende des Tankrabatts.",
+     "Der Tankrabatt war eine staatliche Hilfe, die den Sprit billiger machte.",
+     "Nun stiegen die Preise laut dem Automobilclub ADAC um etwa 17 Cent pro Liter.",
+     "Verbände streiten darüber, ob die Konzerne zu viel Geld verlangen.",
+     "Ab dem sechsten Januar soll ein Deckel die Preise begrenzen."
+    ]
+   },
+   "kurz": [
+    "Der Tankrabatt in Deutschland ist zum Jahreswechsel 2027 ausgelaufen.",
+    "Die Spritpreise stiegen am Neujahrsmorgen um rund 17 Cent pro Liter.",
+    "Verbände und Politiker streiten über die Gründe und die Gewinnmargen der Konzerne.",
+    "Ein befristeter Spritpreisdeckel soll ab dem 6. Januar greifen."
+   ],
+   "fakten": [
+    [
+     "Preisanstieg Super E10 und Diesel am Morgen",
+     "rund 17 Cent pro Liter"
+    ],
+    [
+     "Durchschnittspreis Super E10 um 8:15 Uhr",
+     "2,053 Euro"
+    ],
+    [
+     "Durchschnittspreis Diesel um 8:15 Uhr",
+     "2,256 Euro"
+    ],
+    [
+     "Senkung durch den früheren Tankrabatt",
+     "16,7 Cent pro Liter"
+    ]
+   ],
+   "dossier": {
+    "slug": "spritpreise-tankrabatt-2027",
+    "titel": "Kraftstoffpreise und Steueränderungen Anfang 2027"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Deutschland",
+    "lat": 51.164,
+    "lon": 10.448
+   },
+   "version": 5
+  },
+  {
+   "id": "vierschanzentournee-deschwanden-neujahrsspringen",
+   "rubrik": "Sport",
+   "zeit": "2027-01-01T17:02:36.000Z",
+   "titel": "Gregor Deschwanden gewinnt Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen",
+   "vorspann": "Der Schweizer Skispringer Gregor Deschwanden hat das von schwierigen Wetterbedingungen geprägte Neujahrsspringen in Garmisch-Partenkirchen gewonnen. Nach starken und wechselhaften Winden wurde der Wettbewerb nach dem ersten Durchgang abgebrochen und als Finale gewertet.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Gregor Deschwanden aus der Schweiz hat das Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen gewonnen.",
+    "Wegen starker und wechselhafter Winde brach die Jury den Wettkampf nach dem ersten Durchgang ab und wertete ihn als Finale.",
+    "Andreas Wellinger erzielte als Siebter einen Achtungserfolg für das deutsche Team.",
+    "Die Vierschanzentournee wird mit den nächsten Stationen in Innsbruck und Bischofshofen in Österreich fortgesetzt."
+   ],
+   "einig": [
+    [
+     "Gregor Deschwanden aus der Schweiz hat das Neujahrsspringen in Garmisch-Partenkirchen gewonnen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk",
+      "Spiegel",
+      "Zeit"
+     ]
+    ],
+    [
+     "Das Springen wurde wegen schwieriger Windverhältnisse nach nur einem Durchgang abgebrochen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel",
+      "Zeit"
+     ]
+    ],
+    [
+     "Andreas Wellinger belegte als bester Deutscher den siebten Platz.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Jan Hörl aus Österreich belegte den zweiten Platz.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob alle Windmessungen an der Schanze absolut fehlerfrei waren, wird in den Berichten nicht abschließend bewertet, jedoch wird von irregulären und chaotischen Bedingungen gesprochen."
+   ],
+   "positionen": [
+    [
+     "Bundestrainer Andreas Mitter",
+     "Hielt den Abbruch des Wettkampfs für korrekt, da ein zweiter Durchgang bei diesen Bedingungen keinen Sinn mache.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Skispringer Jan Hörl",
+     "Bezeichnete die Bedingungen als extrem, verwies aber darauf, dass Skispringer diese gewohnt sind, da es sich um einen Freiluftsport handele.",
+     "Tagesschau/ARD"
+    ],
+    [
+     "Skispringer Karl Geiger",
+     "Warnte im Vorfeld vor zu hohen Erwartungen (\"Ihr dürft jetzt kein Wunder erwarten\").",
+     "Tagesschau/ARD"
+    ]
+   ],
+   "fehlend": "Stimmen des internationalen Skiverbandes FIS oder der Jury-Mitglieder selbst kommen in den Berichten nur indirekt durch ihre Handlungen und Entscheidungen vor.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 17:54",
+     "fokus": "Zitate und DSV-Perspektive",
+     "text": "Berichtet ausführlich über die Aussagen von Wellinger, Deschwanden, Mitter und Hörl. Beleuchtet die schwierigen Windbedingungen und die Situation des deutschen Teams.",
+     "url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "leicht",
+      "fuerWen": "kurze Sätze, wenig Fachwörter – gut zum Einstieg",
+      "klasse": 8,
+      "minuten": 3,
+      "woerter": 551,
+      "satzlaenge": 17,
+      "langeWoerter": 29
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 17:12",
+     "fokus": "Verkürzter Ablauf und Zuschauerzahl",
+     "text": "Erwähnt die Zuschauerzahl von 20.000 in Garmisch und gibt eine Übersicht über die Platzierungen der internationalen Topfavoriten.",
+     "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 2,
+      "woerter": 434,
+      "satzlaenge": 13,
+      "langeWoerter": 36
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 18:02",
+     "fokus": "–",
+     "text": "Der Schweizer Skispringer Gregor Deschwanden hat das Neujahrsspringen der 75. Vierschanzentournee gewonnen.",
+     "url": "https://www.deutschlandfunk.de/schweizer-gregor-deschwanden-gewinnt-neujahrsspringen-102.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 17:39",
+     "fokus": "Sprungweiten und Ablaufdetails",
+     "text": "Nennt konkrete Sprungweiten wie die 143 Meter von Jan Hörl und beschreibt die Benachteiligung von Springer Domen Prevc im Detail.",
+     "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-abbruch-nach-einem-durchgang-a-54c259dc-5ab9-4dc5-b9a0-77bc8e4ca83e#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 335,
+      "satzlaenge": 20,
+      "langeWoerter": 36
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 17:34",
+     "fokus": "–",
+     "text": "Aufgrund schwieriger Wetterverhältnisse muss das Neujahrsspringen nach einem Durchgang beendet werden. Der Schweizer Skispringer Gregor Deschwanden gewinnt überraschend.",
+     "url": "https://www.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Details zu Weiten",
+     "Einige Berichte wie der Spiegel nennen exakte Weiten wie die 143 Meter von Jan Hörl, während andere Berichte sich auf die Platzierungen konzentrieren."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Skispringer Gregor Deschwanden",
+    "was": "Gewinnt Neujahrsspringen der Vierschanzentournee nach nur einem Durchgang",
+    "wann": "2027-01-01",
+    "wo": "Garmisch-Partenkirchen",
+    "wie": "Durch einen Sprung auf 136 Meter bei stark wechselhaften Winden",
+    "warum": "Wegen gefährlicher Windbedingungen entschied die Jury auf den Abbruch.",
+    "quellenlage": "Öffentlich-rechtliche Medien und Print-Wochenmedien"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das Springen in Garmisch-Partenkirchen",
+     "absaetze": [
+      "Das Neujahrsspringen der Vierschanzentournee in Garmisch-Partenkirchen fand unter extrem schwierigen Windbedingungen statt. Der Schweizer Skispringer Gregor Deschwanden nutzte die chaotischen Winde für einen Sprung auf 136 Meter und sicherte sich damit den Tagessieg. Nach dem ersten Durchgang brach die Jury das Event ab und wertete es als Finale, da die Gefahr für die Athleten zu groß war. Das Springen war laut Tagesschau/ARD weit entfernt von einem fairen Wettkampf, da vor allem am Ende des ersten Durchgangs der Rücken- und Seitenwind teilweise sieben Meter pro Sekunde betrug und stark wechselhaft war. Die Wettervorhersage kündigte zudem Regen und ein noch stärkeres Sturmtief an, weshalb kein zweiter Durchgang mehr durchgeführt wurde.",
+      "Auf dem Podest landeten hinter dem Sieger Gregor Deschwanden der Österreicher Jan Hörl auf Rang zwei sowie der Gesamtführende Marius Lindvik aus Norwegen auf Platz drei. Jan Hörl sprang laut Spiegel 143 Meter weit, landete jedoch aufgrund von Wind- und Haltungspunkten auf dem zweiten Platz. Marius Lindvik rettete sich bei starkem Rückenwind gegen Ende des ersten und einzigen Durchgangs auf 130 Meter. Laut Spiegel musste der slowenische Mitfavorit Domen Prevc lange warten und landete schließlich auf Platz 25, wodurch seine Chancen auf den Gesamtsieg der Tournee verflogen sind. Auch der Japaner Ryoyu Kobayashi hatte laut ZDFheute Pech mit den Bedingungen und belegte den 24. Platz.",
+      "Für den Deutschen Skiverband verlief das Springen erfolgreicher als der Auftakt. Andreas Wellinger sprang im Wind-Chaos auf 131,5 Meter und belegte den siebten Platz, was einen beachtlichen Erfolg darstellt. Luca Roth kam auf den zwölften Platz, während der Weltcup-Debütant Lasse Deimel den 13. Rang erreichte. Karl Geiger, der in Oberstdorf noch der beste Deutsche war, schaffte es nach einem Sprung auf 125,5 Meter nicht unter die Top-Platzierten. Weitere deutsche Starter wie Olympiasieger Philipp Raimund, Pius Paschke und Jannik Faißt verpassten ebenfalls die vorderen Ränge."
+     ]
+    },
+    {
+     "ueberschrift": "Ablauf und organisatorische Maßnahmen",
+     "absaetze": [
+      "Der Wettkampfstart war aufgrund ungünstiger Windprognosen von 16:30 Uhr auf 15:15 Uhr nach vorne verlegt worden. Ein Probedurchgang entfiel ersatzlos, um Zeit zu gewinnen und auf die Wetterlage zu reagieren. Die Sprünge der K.o.-Duell-Paarungen fanden zu unterschiedlichen Zeiten unter wechselnden Bedingungen statt. Die Springer, die früh an der Reihe waren, profitierten teilweise von stabileren Fenstern. Der spätere Tagessieger Gregor Deschwanden startete als Qualifikations-19. im siebten der 25 Paare. Die Topfavoriten, die am späteren Nachmittag starten mussten, hatten mit zunehmend schwierigeren und teils nahezu irregulären Bedingungen zu kämpfen. Vor Ort verfolgten laut ZDFheute 20.000 Zuschauer das Springen auf der Olympiaschanze.",
+      "Die Jury stand während des ersten Durchgangs unter Beobachtung, da die Windpausen immer länger wurden und das Warten für die Athleten zunahm. Trotz der schwierigen Verhältnisse hielt die Wettkampfleitung zunächst an dem Plan fest, einen zweiten Durchgang zu starten. Angesichts der schlechten Wetterprognosen mit herannahendem Regen und Sturmtief entschied sich die Jury dann jedoch für den Abbruch. Die Entscheidung wurde von den Verantwortlichen und Sportlern als notwendig erachtet, um die Sicherheit der Skispringer zu gewährleisten. Bundestrainer Andreas Mitter bezeichnete die Entscheidung der Wettkampfleitung kurz vor der Bekanntgabe als korrekt."
+     ]
+    },
+    {
+     "ueberschrift": "Vorgeschichte und Gesamtwertung",
+     "absaetze": [
+      "Das Springen in Garmisch-Partenkirchen war das zweite Event der 75. Vierschanzentournee der Männer. Den Auftakt der Tournee in Oberstdorf hatte der Norweger Marius Lindvik gewonnen. Das deutsche Team war mit den Ergebnissen des Auftaktspringens unzufrieden gewesen und sprach von einer schwierigen Ausgangslage. Der DSV hatte das Aufgebot für das Heimspiel in Garmisch durch die Nationale Gruppe um Springer wie Luca Roth und Lasse Deimel aufgestockt. Im Vorfeld des Springens in Garmisch hatte der fünfmalige Weltmeister Karl Geiger betont, dass kein Wunder zu erwarten sei.",
+      "Nach den Wettbewerben in Deutschland zieht der gesamte Tournee-Tross weiter nach Österreich. Am 3. Januar steht das Springen in Innsbruck auf dem Programm. Das Finale der Vierschanzentournee findet traditionell am 6. Januar mit dem Dreikönigsspringen in Bischofshofen statt. Die Frauen tragen ihre Wettbewerbe im Rahmen der Tournee jeweils einen Tag vor den Männern aus, wobei die junge Deutsche Anna-Fay Scharfenberg zuvor einen Podest-Coup erzielt hatte."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Die Vierschanzentournee ist eine traditionsreiche Serie von Skisprung-Wettbewerben, die jährlich um den Jahreswechsel in Deutschland und Österreich ausgetragen wird. Sie umfasst traditionell vier Stationen in Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Die Gesamtwertung ergibt sich aus den Punkten aller vier Einzelspringen, wobei Stürze oder schlechte Windbedingungen erhebliche Auswirkungen auf das Gesamtklassement haben können. Das K.o.-System im ersten Durchgang teilt das Teilnehmerfeld in direkte Duelle ein.",
+      "Skispringen ist eine Freiluftsportart, die stark von meteorologischen Einflüssen wie Wind und Niederschlag abhängig ist. Die Wettkampfjury entscheidet über Startfreigaben, Verkürzungen des Anlaufs oder den Abbruch eines Durchgangs, wenn die Sicherheit der Athleten durch zu starken Wind nicht mehr gewährleistet werden kann. Rücken- und Seitenwind können die Flugphase stark verkürzen oder verlängern und sorgen bei wechselhaften Bedingungen oft für große Leistungsunterschiede zwischen den Springern."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der Schweizer Tagessieger Gregor Deschwanden äußerte sich überrascht über seinen Erfolg und erklärte laut Tagesschau/ARD, dass er einen solchen Ausgang am Morgen nicht erwartet habe. Der zweimalige Olympiasieger Andreas Wellinger sprach von einem gelungenen Start ins neue Jahr und zeigte sich erfreut über den Wert seines Sprungs. Bundestrainer Andreas Mitter erklärte laut Tagesschau/ARD vor dem offiziellen Abbruch, dass ein zweiter Durchgang keinen Sinn mehr mache. Der österreichische Springer Jan Hörl äußerte sich pragmatisch zu den Bedingungen und verwies darauf, dass Skispringen ein Freiluftsport sei.",
+      "Der deutsche Skispringer Karl Geiger hatte vor dem Springen gewarnt, dass man kein Wunder erwarten dürfe. Nach dem Springen in Oberstdorf hatte er als bester Deutscher den 16. Platz belegt. Weitere Trainer und Athleten äußerten sich in Interviews mit den beteiligten Medien zu den Herausforderungen durch das Wind-Chaos."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Für die Athleten der Vierschanzentournee geht es unmittelbar nach dem Wettkampf in Garmisch-Partenkirchen weiter nach Österreich. Die nächste Station ist Innsbruck, wo am 3. Januar das Training und die Qualifikation beziehungsweise das Springen anstehen. Den Abschluss der 75. Vierschanzentournee bildet das Springen in Bischofshofen am 6. Januar 2027.",
+      "Die Frauen-Wettbewerbe der Tournee werden jeweils am Tag vor den Männern an den entsprechenden Orten ausgetragen."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "2027-01-01",
+     "Das Neujahrsspringen in Garmisch-Partenkirchen wird wegen starker Winde nach einem Durchgang abgebrochen."
+    ],
+    [
+     "2027-01-03",
+     "Nächste Station der Vierschanzentournee in Innsbruck."
+    ],
+    [
+     "2027-01-06",
+     "Abschluss der Vierschanzentournee mit dem Springen in Bischofshofen."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Gregor Deschwanden ski jumper",
+     "bildunterschrift": "Gregor Deschwanden gewann das Neujahrsspringen in Garmisch-Partenkirchen."
+    },
+    {
+     "art": "person",
+     "suchbegriff": "Andreas Wellinger ski jumper",
+     "bildunterschrift": "Andreas Wellinger erreichte als bester Deutscher den siebten Platz."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Garmisch-Partenkirchen ski jump",
+     "bildunterschrift": "Die Olympiaschanze in Garmisch-Partenkirchen war Schauplatz des windbedingten Wettkampfs."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Four Hills Tournament",
+     "bildunterschrift": "Die Vierschanzentournee ist eine traditionsreiche Skisprungserie in Deutschland und Österreich."
+    }
+   ],
+   "ort": {
+    "name": "Garmisch-Partenkirchen, Deutschland"
+   },
+   "geprueft": false,
+   "korrekturen": [],
+   "wortwarnung": [
+    "Chaos"
+   ],
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Garmisch-Partenkirchen, Deutschland",
+    "lat": 47.492,
+    "lon": 11.096
+   },
+   "version": 5
+  },
   {
    "id": "brandkatastrophe-crans-montana",
    "rubrik": "Welt",
@@ -3031,7 +3763,7 @@
     {
      "k": "Ein Jahr nach dem Brand in der Bar Le Constellation haben Hinterbliebene und Übe",
      "d": "862f90e367.mp3",
-     "l": 54.0,
+     "l": 54,
      "s": [
       0.25,
       8.8,
@@ -3517,7 +4249,7 @@
      "l": 14.45,
      "s": [
       0.25,
-      4.0,
+      4,
       10.09
      ],
      "g": "m",
