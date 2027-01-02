@@ -1,8 +1,6 @@
 {
- "stand": "2027-01-01T17:18:07.487Z",
+ "stand": "2027-01-02T05:57:01.870Z",
  "gepusht": [
-  "ukraine-bruenke-angriff",
-  "russland-atomwaffe-all",
   "ezb-chefin-nachfolge-hernandez-de-cos",
   "pro-iranische-terrorzelle-festnahmen",
   "doping-sperre-laura-freigang",
@@ -80,7 +78,9 @@
   "vierschanzentournee-scharfenberg-podest",
   "brandkatastrophe-crans-montana",
   "ende-des-tankrabatts-spritpreise",
-  "vierschanzentournee-deschwanden-neujahrsspringen"
+  "vierschanzentournee-deschwanden-neujahrsspringen",
+  "ukraine-waffenruhe-endet",
+  "iran-angriffe-usa-israel"
  ],
  "ntfyTopic": "nd-heft-gk-7x4q9m2p",
  "fehlerTopic": "nd-heft-gk-7x4q9m2p-fehler",
@@ -92,11 +92,13 @@
   "vierschanzentournee-scharfenberg-podest",
   "brandkatastrophe-crans-montana",
   "ende-des-tankrabatts-spritpreise",
-  "vierschanzentournee-deschwanden-neujahrsspringen"
+  "vierschanzentournee-deschwanden-neujahrsspringen",
+  "ukraine-waffenruhe-endet",
+  "iran-angriffe-usa-israel"
  ],
  "wetter": {
-  "stand": "2027-01-01T17:18:07.487Z",
-  "morgenTag": "Samstag",
+  "stand": "2027-01-02T05:57:01.870Z",
+  "morgenTag": "Sonntag",
   "orte": [
    {
     "name": "Hamburg",
@@ -104,104 +106,91 @@
     "lon": 9.99,
     "teil": "Norden",
     "jetzt": {
-     "grad": 4,
+     "grad": 3,
      "code": 61,
-     "gefuehlt": 0,
-     "wind": 14,
-     "windAus": 117,
-     "feuchte": 77,
-     "druck": 982,
+     "gefuehlt": -1,
+     "wind": 12,
+     "windAus": 299,
+     "feuchte": 90,
+     "druck": 984,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 80,
-     "max": 5,
-     "min": 1,
-     "regen": 100,
-     "menge": 4.3,
-     "wind": 22,
-     "windAus": 201,
-     "uv": 0.5,
-     "auf": "08:36",
-     "unter": "16:10"
-    },
-    "morgen": {
      "datum": "2027-01-02",
      "code": 80,
      "max": 4,
-     "min": 1,
+     "min": 2,
      "regen": 100,
-     "menge": 6.2,
+     "menge": 3.7,
      "wind": 16,
-     "windAus": 281,
-     "uv": 0.7,
+     "windAus": 282,
+     "uv": 0.8,
      "auf": "08:36",
      "unter": "16:11"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 85,
+     "max": 5,
+     "min": 1,
+     "regen": 28,
+     "menge": 3.4,
+     "wind": 13,
+     "windAus": 258,
+     "uv": 0.8,
+     "auf": "08:35",
+     "unter": "16:12"
+    },
     "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 80,
-      "max": 5,
-      "min": 1,
-      "regen": 100,
-      "menge": 4.3,
-      "wind": 22,
-      "windAus": 201,
-      "uv": 0.5,
-      "auf": "08:36",
-      "unter": "16:10"
-     },
      {
       "datum": "2027-01-02",
       "code": 80,
       "max": 4,
-      "min": 1,
+      "min": 2,
       "regen": 100,
-      "menge": 6.2,
+      "menge": 3.7,
       "wind": 16,
-      "windAus": 281,
-      "uv": 0.7,
+      "windAus": 282,
+      "uv": 0.8,
       "auf": "08:36",
       "unter": "16:11"
      },
      {
       "datum": "2027-01-03",
-      "code": 80,
+      "code": 85,
       "max": 5,
       "min": 1,
-      "regen": 15,
-      "menge": 2.4,
-      "wind": 15,
-      "windAus": 250,
-      "uv": 0.9,
+      "regen": 28,
+      "menge": 3.4,
+      "wind": 13,
+      "windAus": 258,
+      "uv": 0.8,
       "auf": "08:35",
       "unter": "16:12"
      },
      {
       "datum": "2027-01-04",
       "code": 3,
-      "max": 4,
-      "min": 0,
+      "max": 2,
+      "min": -1,
       "regen": 3,
       "menge": 0,
-      "wind": 11,
-      "windAus": 239,
+      "wind": 8,
+      "windAus": 185,
       "uv": 0.9,
       "auf": "08:35",
       "unter": "16:14"
      },
      {
       "datum": "2027-01-05",
-      "code": 61,
-      "max": 3,
-      "min": 2,
-      "regen": 20,
+      "code": 3,
+      "max": 1,
+      "min": -1,
+      "regen": 14,
       "menge": 0,
-      "wind": 15,
-      "windAus": 198,
+      "wind": 8,
+      "windAus": 189,
       "uv": 0.8,
       "auf": "08:35",
       "unter": "16:15"
@@ -210,12 +199,12 @@
       "datum": "2027-01-06",
       "code": 61,
       "max": 6,
-      "min": 2,
-      "regen": 51,
-      "menge": 0.2,
-      "wind": 15,
-      "windAus": 206,
-      "uv": 0.2,
+      "min": -1,
+      "regen": 50,
+      "menge": 4.2,
+      "wind": 12,
+      "windAus": 200,
+      "uv": 0.1,
       "auf": "08:34",
       "unter": "16:16"
      },
@@ -224,134 +213,75 @@
       "code": 80,
       "max": 6,
       "min": 3,
-      "regen": 75,
+      "regen": 71,
       "menge": 18.9,
       "wind": 24,
       "windAus": 276,
-      "uv": 0.5,
+      "uv": 0.8,
       "auf": "08:34",
       "unter": "16:18"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 80,
+      "max": 5,
+      "min": 0,
+      "regen": 64,
+      "menge": 3.4,
+      "wind": 19,
+      "windAus": 276,
+      "uv": 0.8,
+      "auf": "08:33",
+      "unter": "16:19"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 5
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "22:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "23:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "00:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "01:00",
-      "grad": 1,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "02:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "03:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "04:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 98
-     },
-     {
       "zeit": "06:00",
       "grad": 3,
       "code": 61,
-      "regen": 85
+      "regen": 73
      },
      {
       "zeit": "07:00",
       "grad": 3,
       "code": 61,
-      "regen": 48
+      "regen": 43
      },
      {
       "zeit": "08:00",
       "grad": 3,
       "code": 3,
-      "regen": 33
+      "regen": 20
      },
      {
       "zeit": "09:00",
       "grad": 3,
       "code": 3,
-      "regen": 10
+      "regen": 8
      },
      {
       "zeit": "10:00",
       "grad": 3,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "11:00",
       "grad": 3,
-      "code": 80,
-      "regen": 3
-     },
-     {
-      "zeit": "12:00",
-      "grad": 3,
-      "code": 80,
+      "code": 3,
       "regen": 5
      },
      {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 3
+     },
+     {
       "zeit": "13:00",
-      "grad": 3,
-      "code": 61,
+      "grad": 4,
+      "code": 80,
       "regen": 3
      },
      {
@@ -364,17 +294,89 @@
       "zeit": "15:00",
       "grad": 4,
       "code": 3,
-      "regen": 5
+      "regen": 8
      },
      {
       "zeit": "16:00",
       "grad": 4,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 3,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "21:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "23:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "00:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 5
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 61,
+      "regen": 8
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 80,
+      "regen": 0
+     },
+     {
+      "zeit": "03:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "04:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
       "code": 3,
       "regen": 5
      }
@@ -386,78 +388,65 @@
     "lon": 13.4,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
-     "code": 3,
-     "gefuehlt": 0,
-     "wind": 17,
-     "windAus": 141,
-     "feuchte": 72,
-     "druck": 985,
-     "niederschlag": 0,
+     "grad": 3,
+     "code": 61,
+     "gefuehlt": -2,
+     "wind": 16,
+     "windAus": 261,
+     "feuchte": 90,
+     "druck": 977,
+     "niederschlag": 0.2,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 61,
-     "max": 6,
-     "min": 2,
-     "regen": 100,
-     "menge": 3.8,
-     "wind": 22,
-     "windAus": 186,
-     "uv": 0.8,
-     "auf": "08:17",
-     "unter": "16:02"
-    },
-    "morgen": {
      "datum": "2027-01-02",
      "code": 80,
-     "max": 5,
-     "min": 2,
+     "max": 4,
+     "min": 1,
      "regen": 100,
-     "menge": 4.8,
-     "wind": 27,
-     "windAus": 257,
-     "uv": 0.2,
+     "menge": 4.6,
+     "wind": 26,
+     "windAus": 255,
+     "uv": 0.5,
      "auf": "08:16",
      "unter": "16:03"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 80,
+     "max": 4,
+     "min": 2,
+     "regen": 30,
+     "menge": 0.2,
+     "wind": 13,
+     "windAus": 256,
+     "uv": 0.4,
+     "auf": "08:16",
+     "unter": "16:04"
+    },
     "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 61,
-      "max": 6,
-      "min": 2,
-      "regen": 100,
-      "menge": 3.8,
-      "wind": 22,
-      "windAus": 186,
-      "uv": 0.8,
-      "auf": "08:17",
-      "unter": "16:02"
-     },
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 5,
-      "min": 2,
+      "max": 4,
+      "min": 1,
       "regen": 100,
-      "menge": 4.8,
-      "wind": 27,
-      "windAus": 257,
-      "uv": 0.2,
+      "menge": 4.6,
+      "wind": 26,
+      "windAus": 255,
+      "uv": 0.5,
       "auf": "08:16",
       "unter": "16:03"
      },
      {
       "datum": "2027-01-03",
-      "code": 85,
+      "code": 80,
       "max": 4,
-      "min": 1,
-      "regen": 25,
-      "menge": 0.3,
-      "wind": 14,
-      "windAus": 252,
+      "min": 2,
+      "regen": 30,
+      "menge": 0.2,
+      "wind": 13,
+      "windAus": 256,
       "uv": 0.4,
       "auf": "08:16",
       "unter": "16:04"
@@ -465,39 +454,39 @@
      {
       "datum": "2027-01-04",
       "code": 3,
-      "max": 2,
-      "min": 0,
-      "regen": 8,
+      "max": 3,
+      "min": -1,
+      "regen": 5,
       "menge": 0,
-      "wind": 11,
-      "windAus": 286,
-      "uv": 1,
+      "wind": 8,
+      "windAus": 320,
+      "uv": 0.7,
       "auf": "08:16",
       "unter": "16:06"
      },
      {
       "datum": "2027-01-05",
       "code": 3,
-      "max": 3,
-      "min": 0,
-      "regen": 0,
+      "max": 0,
+      "min": -2,
+      "regen": 2,
       "menge": 0,
-      "wind": 9,
-      "windAus": 251,
+      "wind": 8,
+      "windAus": 297,
       "uv": 1.1,
       "auf": "08:16",
       "unter": "16:07"
      },
      {
       "datum": "2027-01-06",
-      "code": 3,
+      "code": 71,
       "max": 4,
-      "min": 0,
-      "regen": 30,
-      "menge": 0,
-      "wind": 12,
-      "windAus": 186,
-      "uv": 0.7,
+      "min": -3,
+      "regen": 50,
+      "menge": 1.5,
+      "wind": 10,
+      "windAus": 200,
+      "uv": 1,
       "auf": "08:15",
       "unter": "16:08"
      },
@@ -506,97 +495,38 @@
       "code": 80,
       "max": 10,
       "min": 4,
-      "regen": 65,
+      "regen": 70,
       "menge": 15,
       "wind": 32,
       "windAus": 224,
-      "uv": 0.2,
+      "uv": 0.3,
       "auf": "08:15",
       "unter": "16:10"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 85,
+      "max": 5,
+      "min": 1,
+      "regen": 70,
+      "menge": 5.5,
+      "wind": 22,
+      "windAus": 268,
+      "uv": 0.6,
+      "auf": "08:14",
+      "unter": "16:11"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 5
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "22:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "23:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "00:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "02:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "03:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 73
-     },
-     {
       "zeit": "06:00",
       "grad": 3,
       "code": 61,
-      "regen": 75
+      "regen": 98
      },
      {
       "zeit": "07:00",
-      "grad": 2,
+      "grad": 3,
       "code": 61,
       "regen": 98
      },
@@ -604,18 +534,18 @@
       "zeit": "08:00",
       "grad": 2,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "09:00",
-      "grad": 2,
+      "grad": 1,
       "code": 61,
       "regen": 100
      },
      {
       "zeit": "10:00",
       "grad": 2,
-      "code": 61,
+      "code": 51,
       "regen": 100
      },
      {
@@ -628,25 +558,25 @@
       "zeit": "12:00",
       "grad": 3,
       "code": 61,
-      "regen": 98
+      "regen": 100
      },
      {
       "zeit": "13:00",
       "grad": 4,
       "code": 61,
-      "regen": 80
+      "regen": 83
      },
      {
       "zeit": "14:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 35
+      "grad": 4,
+      "code": 80,
+      "regen": 48
      },
      {
       "zeit": "15:00",
-      "grad": 5,
+      "grad": 4,
       "code": 3,
-      "regen": 15
+      "regen": 3
      },
      {
       "zeit": "16:00",
@@ -657,8 +587,80 @@
      {
       "zeit": "17:00",
       "grad": 4,
+      "code": 80,
+      "regen": 3
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
       "code": 3,
-      "regen": 10
+      "regen": 0
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "21:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 80,
+      "regen": 15
      }
     ]
    },
@@ -668,66 +670,53 @@
     "lon": 12.37,
     "teil": "Osten",
     "jetzt": {
-     "grad": 4,
+     "grad": 2,
      "code": 61,
-     "gefuehlt": 0,
-     "wind": 16,
-     "windAus": 131,
-     "feuchte": 70,
-     "druck": 972,
-     "niederschlag": 0.3,
+     "gefuehlt": -3,
+     "wind": 21,
+     "windAus": 263,
+     "feuchte": 81,
+     "druck": 973,
+     "niederschlag": 0.1,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 61,
-     "max": 6,
-     "min": 3,
-     "regen": 100,
-     "menge": 5.1,
-     "wind": 17,
-     "windAus": 192,
-     "uv": 1.1,
-     "auf": "08:15",
-     "unter": "16:12"
-    },
-    "morgen": {
      "datum": "2027-01-02",
      "code": 80,
-     "max": 5,
+     "max": 6,
      "min": 2,
-     "regen": 95,
+     "regen": 98,
      "menge": 1.5,
      "wind": 22,
-     "windAus": 251,
-     "uv": 0.6,
+     "windAus": 249,
+     "uv": 1,
      "auf": "08:15",
      "unter": "16:13"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 80,
+     "max": 4,
+     "min": 1,
+     "regen": 45,
+     "menge": 0.8,
+     "wind": 14,
+     "windAus": 255,
+     "uv": 0.9,
+     "auf": "08:14",
+     "unter": "16:14"
+    },
     "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 61,
-      "max": 6,
-      "min": 3,
-      "regen": 100,
-      "menge": 5.1,
-      "wind": 17,
-      "windAus": 192,
-      "uv": 1.1,
-      "auf": "08:15",
-      "unter": "16:12"
-     },
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 5,
+      "max": 6,
       "min": 2,
-      "regen": 95,
+      "regen": 98,
       "menge": 1.5,
       "wind": 22,
-      "windAus": 251,
-      "uv": 0.6,
+      "windAus": 249,
+      "uv": 1,
       "auf": "08:15",
       "unter": "16:13"
      },
@@ -736,23 +725,23 @@
       "code": 80,
       "max": 4,
       "min": 1,
-      "regen": 36,
-      "menge": 0.7,
-      "wind": 11,
-      "windAus": 251,
-      "uv": 1.1,
+      "regen": 45,
+      "menge": 0.8,
+      "wind": 14,
+      "windAus": 255,
+      "uv": 0.9,
       "auf": "08:14",
       "unter": "16:14"
      },
      {
       "datum": "2027-01-04",
       "code": 85,
-      "max": 2,
-      "min": 0,
-      "regen": 25,
-      "menge": 0.1,
-      "wind": 7,
-      "windAus": 273,
+      "max": 3,
+      "min": -1,
+      "regen": 10,
+      "menge": 0,
+      "wind": 6,
+      "windAus": 290,
       "uv": 1.1,
       "auf": "08:14",
       "unter": "16:15"
@@ -760,26 +749,26 @@
      {
       "datum": "2027-01-05",
       "code": 3,
-      "max": 3,
-      "min": 0,
-      "regen": 5,
+      "max": 0,
+      "min": -3,
+      "regen": 1,
       "menge": 0,
-      "wind": 8,
-      "windAus": 240,
+      "wind": 6,
+      "windAus": 266,
       "uv": 1.2,
       "auf": "08:14",
       "unter": "16:17"
      },
      {
       "datum": "2027-01-06",
-      "code": 61,
+      "code": 71,
       "max": 5,
-      "min": 0,
-      "regen": 30,
-      "menge": 0.6,
-      "wind": 12,
-      "windAus": 192,
-      "uv": 0.2,
+      "min": -3,
+      "regen": 41,
+      "menge": 0.3,
+      "wind": 11,
+      "windAus": 201,
+      "uv": 0.8,
       "auf": "08:14",
       "unter": "16:18"
      },
@@ -788,99 +777,40 @@
       "code": 61,
       "max": 11,
       "min": 5,
-      "regen": 78,
+      "regen": 68,
       "menge": 7.8,
       "wind": 28,
       "windAus": 228,
-      "uv": 0.7,
+      "uv": 0.1,
       "auf": "08:13",
       "unter": "16:19"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 85,
+      "max": 6,
+      "min": 1,
+      "regen": 64,
+      "menge": 2.7,
+      "wind": 24,
+      "windAus": 260,
+      "uv": 1,
+      "auf": "08:13",
+      "unter": "16:21"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 8
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "20:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "21:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "22:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 60
-     },
-     {
-      "zeit": "23:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 53
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 90
-     },
-     {
-      "zeit": "04:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 88
-     },
-     {
       "zeit": "06:00",
       "grad": 3,
-      "code": 3,
-      "regen": 78
+      "code": 61,
+      "regen": 25
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 3,
-      "regen": 53
+      "grad": 2,
+      "code": 61,
+      "regen": 20
      },
      {
       "zeit": "08:00",
@@ -891,54 +821,126 @@
      {
       "zeit": "09:00",
       "grad": 3,
-      "code": 61,
-      "regen": 63
+      "code": 80,
+      "regen": 75
      },
      {
       "zeit": "10:00",
       "grad": 3,
-      "code": 61,
-      "regen": 30
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "11:00",
       "grad": 4,
-      "code": 3,
-      "regen": 18
+      "code": 2,
+      "regen": 5
      },
      {
       "zeit": "12:00",
       "grad": 4,
-      "code": 80,
-      "regen": 3
+      "code": 3,
+      "regen": 5
      },
      {
       "zeit": "13:00",
       "grad": 5,
       "code": 3,
-      "regen": 5
+      "regen": 15
      },
      {
       "zeit": "14:00",
       "grad": 5,
       "code": 2,
-      "regen": 10
+      "regen": 15
      },
      {
       "zeit": "15:00",
       "grad": 5,
       "code": 2,
-      "regen": 3
+      "regen": 8
      },
      {
       "zeit": "16:00",
       "grad": 4,
-      "code": 3,
-      "regen": 5
+      "code": 2,
+      "regen": 3
      },
      {
       "zeit": "17:00",
       "grad": 4,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "21:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "22:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 5
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 5
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
       "code": 3,
       "regen": 5
      }
@@ -950,279 +952,279 @@
     "lon": 6.96,
     "teil": "Westen",
     "jetzt": {
-     "grad": 4,
-     "code": 61,
-     "gefuehlt": 0,
+     "grad": 3,
+     "code": 51,
+     "gefuehlt": -1,
      "wind": 15,
-     "windAus": 146,
+     "windAus": 257,
      "feuchte": 89,
-     "druck": 966,
-     "niederschlag": 0.4,
+     "druck": 985,
+     "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 63,
-     "max": 6,
-     "min": 2,
-     "regen": 100,
-     "menge": 15.8,
-     "wind": 28,
-     "windAus": 175,
-     "uv": 0.7,
-     "auf": "08:34",
-     "unter": "16:36"
-    },
-    "morgen": {
      "datum": "2027-01-02",
-     "code": 53,
+     "code": 55,
      "max": 5,
      "min": 2,
-     "regen": 99,
-     "menge": 2.4,
+     "regen": 100,
+     "menge": 3.2,
      "wind": 25,
-     "windAus": 264,
-     "uv": 1,
+     "windAus": 262,
+     "uv": 0.8,
      "auf": "08:34",
      "unter": "16:37"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 51,
+     "max": 6,
+     "min": 2,
+     "regen": 51,
+     "menge": 0.2,
+     "wind": 18,
+     "windAus": 256,
+     "uv": 1.2,
+     "auf": "08:34",
+     "unter": "16:38"
+    },
     "tage": [
      {
-      "datum": "2027-01-01",
-      "code": 63,
-      "max": 6,
-      "min": 2,
-      "regen": 100,
-      "menge": 15.8,
-      "wind": 28,
-      "windAus": 175,
-      "uv": 0.7,
-      "auf": "08:34",
-      "unter": "16:36"
-     },
-     {
       "datum": "2027-01-02",
-      "code": 53,
+      "code": 55,
       "max": 5,
       "min": 2,
-      "regen": 99,
-      "menge": 2.4,
+      "regen": 100,
+      "menge": 3.2,
       "wind": 25,
-      "windAus": 264,
-      "uv": 1,
+      "windAus": 262,
+      "uv": 0.8,
       "auf": "08:34",
       "unter": "16:37"
      },
      {
       "datum": "2027-01-03",
-      "code": 61,
+      "code": 51,
       "max": 6,
-      "min": 1,
+      "min": 2,
       "regen": 51,
-      "menge": 2.4,
-      "wind": 17,
-      "windAus": 254,
+      "menge": 0.2,
+      "wind": 18,
+      "windAus": 256,
       "uv": 1.2,
       "auf": "08:34",
       "unter": "16:38"
      },
      {
       "datum": "2027-01-04",
-      "code": 85,
-      "max": 3,
-      "min": 0,
+      "code": 71,
+      "max": 4,
+      "min": 1,
       "regen": 59,
-      "menge": 1.1,
-      "wind": 16,
-      "windAus": 245,
-      "uv": 1.2,
+      "menge": 0.7,
+      "wind": 13,
+      "windAus": 168,
+      "uv": 1.1,
       "auf": "08:34",
       "unter": "16:39"
      },
      {
       "datum": "2027-01-05",
       "code": 51,
-      "max": 5,
+      "max": 4,
       "min": -1,
-      "regen": 28,
-      "menge": 0.3,
-      "wind": 15,
-      "windAus": 159,
-      "uv": 1.3,
+      "regen": 56,
+      "menge": 1.5,
+      "wind": 16,
+      "windAus": 167,
+      "uv": 1.2,
       "auf": "08:34",
       "unter": "16:40"
      },
      {
       "datum": "2027-01-06",
-      "code": 80,
+      "code": 61,
       "max": 10,
-      "min": 4,
+      "min": 3,
       "regen": 59,
-      "menge": 12.6,
+      "menge": 11.5,
       "wind": 20,
-      "windAus": 239,
-      "uv": 0.2,
+      "windAus": 219,
+      "uv": 0.8,
       "auf": "08:33",
       "unter": "16:42"
      },
      {
       "datum": "2027-01-07",
       "code": 51,
-      "max": 7,
+      "max": 8,
       "min": 3,
-      "regen": 65,
-      "menge": 0.6,
-      "wind": 21,
-      "windAus": 267,
-      "uv": 0.3,
+      "regen": 61,
+      "menge": 3.2,
+      "wind": 15,
+      "windAus": 261,
+      "uv": 0.6,
       "auf": "08:33",
       "unter": "16:43"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 51,
+      "max": 4,
+      "min": 0,
+      "regen": 67,
+      "menge": 5.2,
+      "wind": 17,
+      "windAus": 268,
+      "uv": 1.1,
+      "auf": "08:33",
+      "unter": "16:44"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 53,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "21:00",
-      "grad": 4,
-      "code": 55,
-      "regen": 99
-     },
-     {
-      "zeit": "22:00",
-      "grad": 5,
-      "code": 53,
-      "regen": 98
-     },
-     {
-      "zeit": "23:00",
-      "grad": 2,
-      "code": 53,
-      "regen": 98
-     },
-     {
-      "zeit": "00:00",
-      "grad": 2,
-      "code": 53,
-      "regen": 99
-     },
-     {
-      "zeit": "01:00",
-      "grad": 2,
-      "code": 51,
-      "regen": 94
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 78
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 57
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 47
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 59
-     },
-     {
       "zeit": "06:00",
       "grad": 4,
-      "code": 3,
-      "regen": 82
+      "code": 51,
+      "regen": 77
      },
      {
       "zeit": "07:00",
       "grad": 3,
       "code": 51,
-      "regen": 92
+      "regen": 82
      },
      {
       "zeit": "08:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 76
+      "grad": 3,
+      "code": 51,
+      "regen": 62
      },
      {
       "zeit": "09:00",
-      "grad": 3,
-      "code": 0,
-      "regen": 48
+      "grad": 4,
+      "code": 3,
+      "regen": 31
      },
      {
       "zeit": "10:00",
       "grad": 3,
-      "code": 3,
-      "regen": 29
+      "code": 0,
+      "regen": 10
      },
      {
       "zeit": "11:00",
       "grad": 4,
       "code": 3,
-      "regen": 28
+      "regen": 10
      },
      {
       "zeit": "12:00",
-      "grad": 5,
-      "code": 0,
-      "regen": 36
+      "grad": 4,
+      "code": 3,
+      "regen": 20
      },
      {
       "zeit": "13:00",
       "grad": 5,
       "code": 3,
-      "regen": 43
+      "regen": 33
      },
      {
       "zeit": "14:00",
-      "grad": 4,
-      "code": 51,
-      "regen": 46
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 49
-     },
-     {
-      "zeit": "16:00",
       "grad": 5,
       "code": 3,
       "regen": 51
      },
      {
+      "zeit": "15:00",
+      "grad": 5,
+      "code": 51,
+      "regen": 71
+     },
+     {
+      "zeit": "16:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 82
+     },
+     {
       "zeit": "17:00",
       "grad": 5,
       "code": 3,
-      "regen": 53
+      "regen": 75
+     },
+     {
+      "zeit": "18:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 58
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
+      "code": 0,
+      "regen": 45
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 39
+     },
+     {
+      "zeit": "21:00",
+      "grad": 4,
+      "code": 53,
+      "regen": 37
+     },
+     {
+      "zeit": "22:00",
+      "grad": 4,
+      "code": 55,
+      "regen": 37
+     },
+     {
+      "zeit": "23:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 41
+     },
+     {
+      "zeit": "00:00",
+      "grad": 4,
+      "code": 3,
+      "regen": 48
+     },
+     {
+      "zeit": "01:00",
+      "grad": 4,
+      "code": 51,
+      "regen": 51
+     },
+     {
+      "zeit": "02:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 45
+     },
+     {
+      "zeit": "03:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 35
+     },
+     {
+      "zeit": "04:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 27
+     },
+     {
+      "zeit": "05:00",
+      "grad": 3,
+      "code": 0,
+      "regen": 23
      }
     ]
    },
@@ -1235,63 +1237,50 @@
      "grad": 4,
      "code": 61,
      "gefuehlt": 0,
-     "wind": 13,
-     "windAus": 175,
-     "feuchte": 91,
-     "druck": 966,
-     "niederschlag": 0.2,
+     "wind": 11,
+     "windAus": 235,
+     "feuchte": 86,
+     "druck": 981,
+     "niederschlag": 0.1,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 80,
-     "max": 7,
-     "min": 2,
-     "regen": 100,
-     "menge": 17.2,
-     "wind": 19,
-     "windAus": 204,
-     "uv": 0.5,
-     "auf": "08:24",
-     "unter": "16:33"
-    },
-    "morgen": {
      "datum": "2027-01-02",
      "code": 80,
      "max": 6,
      "min": 1,
-     "regen": 98,
-     "menge": 1,
-     "wind": 22,
-     "windAus": 245,
-     "uv": 1.1,
+     "regen": 95,
+     "menge": 0.9,
+     "wind": 23,
+     "windAus": 242,
+     "uv": 1.3,
      "auf": "08:24",
      "unter": "16:34"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 85,
+     "max": 5,
+     "min": 0,
+     "regen": 8,
+     "menge": 0.5,
+     "wind": 10,
+     "windAus": 237,
+     "uv": 1.2,
+     "auf": "08:23",
+     "unter": "16:35"
+    },
     "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 80,
-      "max": 7,
-      "min": 2,
-      "regen": 100,
-      "menge": 17.2,
-      "wind": 19,
-      "windAus": 204,
-      "uv": 0.5,
-      "auf": "08:24",
-      "unter": "16:33"
-     },
      {
       "datum": "2027-01-02",
       "code": 80,
       "max": 6,
       "min": 1,
-      "regen": 98,
-      "menge": 1,
-      "wind": 22,
-      "windAus": 245,
-      "uv": 1.1,
+      "regen": 95,
+      "menge": 0.9,
+      "wind": 23,
+      "windAus": 242,
+      "uv": 1.3,
       "auf": "08:24",
       "unter": "16:34"
      },
@@ -1299,37 +1288,37 @@
       "datum": "2027-01-03",
       "code": 85,
       "max": 5,
-      "min": 1,
-      "regen": 10,
-      "menge": 0.1,
-      "wind": 8,
-      "windAus": 231,
-      "uv": 1.3,
+      "min": 0,
+      "regen": 8,
+      "menge": 0.5,
+      "wind": 10,
+      "windAus": 237,
+      "uv": 1.2,
       "auf": "08:23",
       "unter": "16:35"
      },
      {
       "datum": "2027-01-04",
-      "code": 3,
-      "max": 4,
-      "min": 0,
-      "regen": 8,
+      "code": 45,
+      "max": 2,
+      "min": -1,
+      "regen": 5,
       "menge": 0,
       "wind": 5,
-      "windAus": 235,
-      "uv": 0.9,
+      "windAus": 226,
+      "uv": 1.3,
       "auf": "08:23",
       "unter": "16:36"
      },
      {
       "datum": "2027-01-05",
-      "code": 3,
-      "max": 1,
-      "min": -1,
-      "regen": 31,
+      "code": 45,
+      "max": 0,
+      "min": -3,
+      "regen": 15,
       "menge": 0,
-      "wind": 11,
-      "windAus": 207,
+      "wind": 6,
+      "windAus": 197,
       "uv": 1.3,
       "auf": "08:23",
       "unter": "16:37"
@@ -1338,12 +1327,12 @@
       "datum": "2027-01-06",
       "code": 61,
       "max": 6,
-      "min": 1,
-      "regen": 59,
-      "menge": 3.6,
+      "min": -1,
+      "regen": 39,
+      "menge": 0.9,
       "wind": 10,
-      "windAus": 203,
-      "uv": 0.5,
+      "windAus": 212,
+      "uv": 0.8,
       "auf": "08:23",
       "unter": "16:38"
      },
@@ -1352,411 +1341,70 @@
       "code": 61,
       "max": 12,
       "min": 5,
-      "regen": 88,
+      "regen": 72,
       "menge": 21,
       "wind": 20,
       "windAus": 239,
-      "uv": 0.3,
+      "uv": 0.2,
       "auf": "08:22",
       "unter": "16:40"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 80,
+      "max": 5,
+      "min": 1,
+      "regen": 66,
+      "menge": 1.5,
+      "wind": 14,
+      "windAus": 250,
+      "uv": 0.6,
+      "auf": "08:22",
+      "unter": "16:41"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 2,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "20:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 88
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 85
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 98
-     },
-     {
-      "zeit": "01:00",
+      "zeit": "06:00",
       "grad": 4,
       "code": 61,
-      "regen": 93
+      "regen": 33
      },
      {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 55
-     },
-     {
-      "zeit": "03:00",
+      "zeit": "07:00",
       "grad": 4,
       "code": 61,
-      "regen": 48
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 28
-     },
-     {
-      "zeit": "05:00",
-      "grad": 4,
-      "code": 3,
       "regen": 43
      },
      {
-      "zeit": "06:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 80,
-      "regen": 63
-     },
-     {
       "zeit": "08:00",
       "grad": 3,
       "code": 80,
-      "regen": 50
-     },
-     {
-      "zeit": "09:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 13
-     },
-     {
-      "zeit": "10:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 0
-     },
-     {
-      "zeit": "11:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 0
-     },
-     {
-      "zeit": "12:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "13:00",
-      "grad": 4,
-      "code": 2,
-      "regen": 8
-     },
-     {
-      "zeit": "14:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 15
-     },
-     {
-      "zeit": "15:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 15
-     },
-     {
-      "zeit": "16:00",
-      "grad": 5,
-      "code": 2,
-      "regen": 15
-     },
-     {
-      "zeit": "17:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 18
-     }
-    ]
-   },
-   {
-    "name": "Stuttgart",
-    "lat": 48.78,
-    "lon": 9.18,
-    "teil": "Süden",
-    "jetzt": {
-     "grad": 5,
-     "code": 61,
-     "gefuehlt": -1,
-     "wind": 26,
-     "windAus": 202,
-     "feuchte": 82,
-     "druck": 954,
-     "niederschlag": 0.5,
-     "tag": 0
-    },
-    "heute": {
-     "datum": "2027-01-01",
-     "code": 80,
-     "max": 8,
-     "min": 4,
-     "regen": 100,
-     "menge": 9.3,
-     "wind": 33,
-     "windAus": 206,
-     "uv": 1,
-     "auf": "08:16",
-     "unter": "16:37"
-    },
-    "morgen": {
-     "datum": "2027-01-02",
-     "code": 80,
-     "max": 5,
-     "min": 2,
-     "regen": 100,
-     "menge": 8.5,
-     "wind": 30,
-     "windAus": 243,
-     "uv": 1.2,
-     "auf": "08:16",
-     "unter": "16:38"
-    },
-    "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 80,
-      "max": 8,
-      "min": 4,
-      "regen": 100,
-      "menge": 9.3,
-      "wind": 33,
-      "windAus": 206,
-      "uv": 1,
-      "auf": "08:16",
-      "unter": "16:37"
-     },
-     {
-      "datum": "2027-01-02",
-      "code": 80,
-      "max": 5,
-      "min": 2,
-      "regen": 100,
-      "menge": 8.5,
-      "wind": 30,
-      "windAus": 243,
-      "uv": 1.2,
-      "auf": "08:16",
-      "unter": "16:38"
-     },
-     {
-      "datum": "2027-01-03",
-      "code": 85,
-      "max": 3,
-      "min": 1,
-      "regen": 48,
-      "menge": 1,
-      "wind": 10,
-      "windAus": 273,
-      "uv": 1.3,
-      "auf": "08:16",
-      "unter": "16:39"
-     },
-     {
-      "datum": "2027-01-04",
-      "code": 85,
-      "max": 2,
-      "min": 0,
-      "regen": 20,
-      "menge": 0.3,
-      "wind": 5,
-      "windAus": 306,
-      "uv": 1,
-      "auf": "08:15",
-      "unter": "16:40"
-     },
-     {
-      "datum": "2027-01-05",
-      "code": 3,
-      "max": 1,
-      "min": -1,
-      "regen": 5,
-      "menge": 0,
-      "wind": 6,
-      "windAus": 200,
-      "uv": 1.4,
-      "auf": "08:15",
-      "unter": "16:41"
-     },
-     {
-      "datum": "2027-01-06",
-      "code": 61,
-      "max": 7,
-      "min": 1,
-      "regen": 36,
-      "menge": 9,
-      "wind": 11,
-      "windAus": 206,
-      "uv": 0.5,
-      "auf": "08:15",
-      "unter": "16:42"
-     },
-     {
-      "datum": "2027-01-07",
-      "code": 61,
-      "max": 12,
-      "min": 5,
-      "regen": 74,
-      "menge": 11.1,
-      "wind": 22,
-      "windAus": 234,
-      "uv": 0.6,
-      "auf": "08:15",
-      "unter": "16:43"
-     }
-    ],
-    "stunden": [
-     {
-      "zeit": "18:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "20:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 100
-     },
-     {
-      "zeit": "21:00",
-      "grad": 7,
-      "code": 80,
-      "regen": 95
-     },
-     {
-      "zeit": "22:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 95
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 80,
-      "regen": 98
-     },
-     {
-      "zeit": "00:00",
-      "grad": 5,
-      "code": 63,
-      "regen": 100
-     },
-     {
-      "zeit": "01:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 93
-     },
-     {
-      "zeit": "02:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 68
-     },
-     {
-      "zeit": "03:00",
-      "grad": 4,
-      "code": 61,
-      "regen": 63
-     },
-     {
-      "zeit": "04:00",
-      "grad": 3,
-      "code": 61,
       "regen": 60
      },
      {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 61,
-      "regen": 80
-     },
-     {
-      "zeit": "06:00",
+      "zeit": "09:00",
       "grad": 3,
       "code": 80,
-      "regen": 75
-     },
-     {
-      "zeit": "07:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 53
-     },
-     {
-      "zeit": "08:00",
-      "grad": 2,
-      "code": 1,
-      "regen": 20
-     },
-     {
-      "zeit": "09:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 5
+      "regen": 28
      },
      {
       "zeit": "10:00",
-      "grad": 2,
+      "grad": 3,
       "code": 1,
-      "regen": 0
+      "regen": 5
      },
      {
       "zeit": "11:00",
       "grad": 3,
-      "code": 2,
-      "regen": 3
+      "code": 1,
+      "regen": 0
      },
      {
       "zeit": "12:00",
       "grad": 4,
       "code": 3,
-      "regen": 5
+      "regen": 0
      },
      {
       "zeit": "13:00",
@@ -1767,26 +1415,380 @@
      {
       "zeit": "14:00",
       "grad": 5,
-      "code": 3,
-      "regen": 8
+      "code": 2,
+      "regen": 5
      },
      {
       "zeit": "15:00",
       "grad": 5,
       "code": 3,
-      "regen": 0
+      "regen": 8
      },
      {
       "zeit": "16:00",
-      "grad": 4,
+      "grad": 5,
       "code": 3,
-      "regen": 0
+      "regen": 10
      },
      {
       "zeit": "17:00",
       "grad": 4,
       "code": 3,
+      "regen": 13
+     },
+     {
+      "zeit": "18:00",
+      "grad": 4,
+      "code": 80,
+      "regen": 28
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
+      "code": 1,
+      "regen": 20
+     },
+     {
+      "zeit": "20:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "21:00",
+      "grad": 2,
+      "code": 1,
       "regen": 3
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "00:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 61,
+      "regen": 5
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "04:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     }
+    ]
+   },
+   {
+    "name": "Stuttgart",
+    "lat": 48.78,
+    "lon": 9.18,
+    "teil": "Süden",
+    "jetzt": {
+     "grad": 3,
+     "code": 80,
+     "gefuehlt": 0,
+     "wind": 10,
+     "windAus": 243,
+     "feuchte": 77,
+     "druck": 966,
+     "niederschlag": 0,
+     "tag": 0
+    },
+    "heute": {
+     "datum": "2027-01-02",
+     "code": 80,
+     "max": 6,
+     "min": 2,
+     "regen": 98,
+     "menge": 4.7,
+     "wind": 32,
+     "windAus": 254,
+     "uv": 0.8,
+     "auf": "08:16",
+     "unter": "16:38"
+    },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 85,
+     "max": 4,
+     "min": 1,
+     "regen": 58,
+     "menge": 0.9,
+     "wind": 9,
+     "windAus": 264,
+     "uv": 1.3,
+     "auf": "08:16",
+     "unter": "16:39"
+    },
+    "tage": [
+     {
+      "datum": "2027-01-02",
+      "code": 80,
+      "max": 6,
+      "min": 2,
+      "regen": 98,
+      "menge": 4.7,
+      "wind": 32,
+      "windAus": 254,
+      "uv": 0.8,
+      "auf": "08:16",
+      "unter": "16:38"
+     },
+     {
+      "datum": "2027-01-03",
+      "code": 85,
+      "max": 4,
+      "min": 1,
+      "regen": 58,
+      "menge": 0.9,
+      "wind": 9,
+      "windAus": 264,
+      "uv": 1.3,
+      "auf": "08:16",
+      "unter": "16:39"
+     },
+     {
+      "datum": "2027-01-04",
+      "code": 2,
+      "max": 3,
+      "min": -1,
+      "regen": 3,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 233,
+      "uv": 1.3,
+      "auf": "08:15",
+      "unter": "16:40"
+     },
+     {
+      "datum": "2027-01-05",
+      "code": 3,
+      "max": 1,
+      "min": -2,
+      "regen": 3,
+      "menge": 0,
+      "wind": 4,
+      "windAus": 218,
+      "uv": 1.4,
+      "auf": "08:15",
+      "unter": "16:41"
+     },
+     {
+      "datum": "2027-01-06",
+      "code": 61,
+      "max": 7,
+      "min": -1,
+      "regen": 39,
+      "menge": 1.8,
+      "wind": 9,
+      "windAus": 203,
+      "uv": 0.4,
+      "auf": "08:15",
+      "unter": "16:42"
+     },
+     {
+      "datum": "2027-01-07",
+      "code": 61,
+      "max": 12,
+      "min": 5,
+      "regen": 68,
+      "menge": 11.1,
+      "wind": 22,
+      "windAus": 234,
+      "uv": 0.4,
+      "auf": "08:15",
+      "unter": "16:43"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 85,
+      "max": 5,
+      "min": 0,
+      "regen": 68,
+      "menge": 4,
+      "wind": 18,
+      "windAus": 265,
+      "uv": 1.1,
+      "auf": "08:14",
+      "unter": "16:45"
+     }
+    ],
+    "stunden": [
+     {
+      "zeit": "06:00",
+      "grad": 3,
+      "code": 61,
+      "regen": 90
+     },
+     {
+      "zeit": "07:00",
+      "grad": 3,
+      "code": 80,
+      "regen": 80
+     },
+     {
+      "zeit": "08:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 58
+     },
+     {
+      "zeit": "09:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 23
+     },
+     {
+      "zeit": "10:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 3
+     },
+     {
+      "zeit": "11:00",
+      "grad": 3,
+      "code": 1,
+      "regen": 0
+     },
+     {
+      "zeit": "12:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "13:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "14:00",
+      "grad": 5,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "15:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "16:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "17:00",
+      "grad": 4,
+      "code": 2,
+      "regen": 8
+     },
+     {
+      "zeit": "18:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 3
+     },
+     {
+      "zeit": "19:00",
+      "grad": 3,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "20:00",
+      "grad": 3,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "21:00",
+      "grad": 2,
+      "code": 80,
+      "regen": 5
+     },
+     {
+      "zeit": "22:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 13
+     },
+     {
+      "zeit": "23:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 33
+     },
+     {
+      "zeit": "00:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 25
+     },
+     {
+      "zeit": "01:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 23
+     },
+     {
+      "zeit": "02:00",
+      "grad": 2,
+      "code": 2,
+      "regen": 40
+     },
+     {
+      "zeit": "03:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 23
+     },
+     {
+      "zeit": "04:00",
+      "grad": 2,
+      "code": 85,
+      "regen": 33
+     },
+     {
+      "zeit": "05:00",
+      "grad": 2,
+      "code": 85,
+      "regen": 48
      }
     ]
    },
@@ -1797,64 +1799,51 @@
     "teil": "Süden",
     "jetzt": {
      "grad": 4,
-     "code": 61,
-     "gefuehlt": 0,
-     "wind": 10,
-     "windAus": 155,
-     "feuchte": 53,
-     "druck": 927,
+     "code": 3,
+     "gefuehlt": -2,
+     "wind": 23,
+     "windAus": 257,
+     "feuchte": 67,
+     "druck": 935,
      "niederschlag": 0,
      "tag": 0
     },
     "heute": {
-     "datum": "2027-01-01",
-     "code": 80,
-     "max": 7,
-     "min": 2,
-     "regen": 75,
-     "menge": 1.6,
-     "wind": 27,
-     "windAus": 217,
-     "uv": 1.4,
-     "auf": "08:03",
-     "unter": "16:30"
-    },
-    "morgen": {
      "datum": "2027-01-02",
      "code": 80,
-     "max": 6,
+     "max": 7,
      "min": 0,
-     "regen": 30,
-     "menge": 1.1,
-     "wind": 34,
-     "windAus": 255,
+     "regen": 35,
+     "menge": 0.2,
+     "wind": 35,
+     "windAus": 260,
      "uv": 1.2,
      "auf": "08:03",
      "unter": "16:31"
     },
+    "morgen": {
+     "datum": "2027-01-03",
+     "code": 85,
+     "max": 2,
+     "min": 0,
+     "regen": 65,
+     "menge": 0.9,
+     "wind": 15,
+     "windAus": 277,
+     "uv": 1,
+     "auf": "08:03",
+     "unter": "16:32"
+    },
     "tage": [
-     {
-      "datum": "2027-01-01",
-      "code": 80,
-      "max": 7,
-      "min": 2,
-      "regen": 75,
-      "menge": 1.6,
-      "wind": 27,
-      "windAus": 217,
-      "uv": 1.4,
-      "auf": "08:03",
-      "unter": "16:30"
-     },
      {
       "datum": "2027-01-02",
       "code": 80,
-      "max": 6,
+      "max": 7,
       "min": 0,
-      "regen": 30,
-      "menge": 1.1,
-      "wind": 34,
-      "windAus": 255,
+      "regen": 35,
+      "menge": 0.2,
+      "wind": 35,
+      "windAus": 260,
       "uv": 1.2,
       "auf": "08:03",
       "unter": "16:31"
@@ -1862,12 +1851,12 @@
      {
       "datum": "2027-01-03",
       "code": 85,
-      "max": 1,
-      "min": -1,
-      "regen": 56,
-      "menge": 2,
-      "wind": 13,
-      "windAus": 280,
+      "max": 2,
+      "min": 0,
+      "regen": 65,
+      "menge": 0.9,
+      "wind": 15,
+      "windAus": 277,
       "uv": 1,
       "auf": "08:03",
       "unter": "16:32"
@@ -1876,11 +1865,11 @@
       "datum": "2027-01-04",
       "code": 85,
       "max": 0,
-      "min": -1,
-      "regen": 41,
-      "menge": 0.7,
+      "min": -2,
+      "regen": 33,
+      "menge": 2.3,
       "wind": 12,
-      "windAus": 313,
+      "windAus": 300,
       "uv": 1.4,
       "auf": "08:03",
       "unter": "16:33"
@@ -1889,25 +1878,25 @@
       "datum": "2027-01-05",
       "code": 3,
       "max": 0,
-      "min": -2,
-      "regen": 23,
+      "min": -3,
+      "regen": 6,
       "menge": 0,
-      "wind": 12,
-      "windAus": 253,
+      "wind": 13,
+      "windAus": 274,
       "uv": 1.5,
       "auf": "08:03",
       "unter": "16:34"
      },
      {
       "datum": "2027-01-06",
-      "code": 61,
+      "code": 71,
       "max": 4,
-      "min": -2,
-      "regen": 66,
-      "menge": 8.7,
-      "wind": 12,
-      "windAus": 206,
-      "uv": 1,
+      "min": -4,
+      "regen": 51,
+      "menge": 4.8,
+      "wind": 10,
+      "windAus": 213,
+      "uv": 1.4,
       "auf": "08:03",
       "unter": "16:35"
      },
@@ -1916,110 +1905,51 @@
       "code": 61,
       "max": 10,
       "min": 4,
-      "regen": 78,
+      "regen": 79,
       "menge": 14.1,
       "wind": 32,
       "windAus": 241,
-      "uv": 0.3,
+      "uv": 0.8,
       "auf": "08:03",
       "unter": "16:36"
+     },
+     {
+      "datum": "2027-01-08",
+      "code": 85,
+      "max": 5,
+      "min": 0,
+      "regen": 80,
+      "menge": 3.4,
+      "wind": 26,
+      "windAus": 266,
+      "uv": 1.4,
+      "auf": "08:02",
+      "unter": "16:38"
      }
     ],
     "stunden": [
      {
-      "zeit": "18:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "19:00",
-      "grad": 5,
-      "code": 61,
-      "regen": 0
-     },
-     {
-      "zeit": "20:00",
-      "grad": 7,
-      "code": 61,
-      "regen": 10
-     },
-     {
-      "zeit": "21:00",
-      "grad": 6,
-      "code": 61,
-      "regen": 45
-     },
-     {
-      "zeit": "22:00",
-      "grad": 6,
-      "code": 80,
-      "regen": 75
-     },
-     {
-      "zeit": "23:00",
-      "grad": 6,
-      "code": 80,
-      "regen": 70
-     },
-     {
-      "zeit": "00:00",
-      "grad": 6,
-      "code": 80,
-      "regen": 30
-     },
-     {
-      "zeit": "01:00",
-      "grad": 4,
-      "code": 80,
-      "regen": 8
-     },
-     {
-      "zeit": "02:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "03:00",
-      "grad": 5,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "04:00",
-      "grad": 4,
-      "code": 3,
-      "regen": 0
-     },
-     {
-      "zeit": "05:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 10
-     },
-     {
       "zeit": "06:00",
-      "grad": 3,
-      "code": 2,
-      "regen": 18
+      "grad": 5,
+      "code": 80,
+      "regen": 5
      },
      {
       "zeit": "07:00",
-      "grad": 3,
-      "code": 1,
-      "regen": 10
+      "grad": 4,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "08:00",
-      "grad": 2,
-      "code": 2,
-      "regen": 3
+      "grad": 4,
+      "code": 3,
+      "regen": 0
      },
      {
       "zeit": "09:00",
-      "grad": 2,
-      "code": 2,
+      "grad": 3,
+      "code": 3,
       "regen": 0
      },
      {
@@ -2042,19 +1972,19 @@
      },
      {
       "zeit": "13:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "14:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
      {
       "zeit": "15:00",
-      "grad": 4,
+      "grad": 3,
       "code": 3,
       "regen": 0
      },
@@ -2062,26 +1992,98 @@
       "zeit": "16:00",
       "grad": 3,
       "code": 3,
-      "regen": 3
+      "regen": 0
      },
      {
       "zeit": "17:00",
       "grad": 3,
       "code": 2,
+      "regen": 0
+     },
+     {
+      "zeit": "18:00",
+      "grad": 2,
+      "code": 3,
+      "regen": 0
+     },
+     {
+      "zeit": "19:00",
+      "grad": 2,
+      "code": 3,
       "regen": 3
+     },
+     {
+      "zeit": "20:00",
+      "grad": 2,
+      "code": 1,
+      "regen": 5
+     },
+     {
+      "zeit": "21:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 10
+     },
+     {
+      "zeit": "22:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "23:00",
+      "grad": 1,
+      "code": 2,
+      "regen": 15
+     },
+     {
+      "zeit": "00:00",
+      "grad": 0,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "01:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 5
+     },
+     {
+      "zeit": "02:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 8
+     },
+     {
+      "zeit": "03:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 10
+     },
+     {
+      "zeit": "04:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 30
+     },
+     {
+      "zeit": "05:00",
+      "grad": 1,
+      "code": 3,
+      "regen": 28
      }
     ]
    }
   ],
   "text": [
-   "Heute liegen die Höchstwerte zwischen 5 und 8 Grad.",
-   "Die Vorhersage für morgen, Samstag, im ganzen Land: Regenschauer.",
-   "Die Temperaturen erreichen dann 4 bis 6 Grad.",
-   "Am wärmsten wird es in Frankfurt mit 6 Grad.",
+   "Heute liegen die Höchstwerte zwischen 4 und 7 Grad.",
+   "Die Vorhersage für morgen, Sonntag: im Norden und Osten Regenschauer, im Süden und Westen Schneeschauer.",
+   "Die Temperaturen erreichen dann 2 bis 6 Grad.",
+   "Am wärmsten wird es in Köln mit 6 Grad.",
    "Die Daten kommen vom Deutschen Wetterdienst."
   ],
   "modelle": {
-   "tag": "Samstag",
+   "tag": "Sonntag",
    "orte": [
     {
      "name": "Hamburg",
@@ -2089,20 +2091,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 4,
-       "regen": 6.2
+       "grad": 5,
+       "regen": 3.4
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 4,
-       "regen": 4.5
+       "regen": 1.6
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 3,
-       "regen": 8.9
+       "grad": 4,
+       "regen": 0.2
       }
      ]
     },
@@ -2112,20 +2114,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 4.8
+       "grad": 4,
+       "regen": 0.2
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
-       "regen": 7.5
+       "grad": 4,
+       "regen": 4.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 3,
-       "regen": 9.2
+       "regen": 0.4
       }
      ]
     },
@@ -2135,20 +2137,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 1.5
+       "grad": 4,
+       "regen": 0.8
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 6,
-       "regen": 1.6
+       "grad": 5,
+       "regen": 0.2
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 4,
-       "regen": 3.4
+       "regen": 0.8
       }
      ]
     },
@@ -2159,19 +2161,19 @@
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
        "grad": 5,
-       "regen": 1.7
+       "regen": 0.1
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 2.5
+       "regen": 0.1
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 4,
-       "regen": 13.1
+       "grad": 5,
+       "regen": 1.3
       }
      ]
     },
@@ -2181,20 +2183,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 6,
-       "regen": 1
+       "grad": 5,
+       "regen": 0.5
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 5,
-       "regen": 0.9
+       "regen": 0
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
        "grad": 5,
-       "regen": 3.1
+       "regen": 1.3
       }
      ]
     },
@@ -2204,20 +2206,20 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 5,
-       "regen": 8.5
+       "grad": 4,
+       "regen": 0.9
       },
       {
        "name": "GFS",
        "heim": "USA",
        "grad": 4,
-       "regen": 3.7
+       "regen": 0.4
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 5,
-       "regen": 7.3
+       "grad": 3,
+       "regen": 1.7
       }
      ]
     },
@@ -2227,38 +2229,38 @@
       {
        "name": "ICON",
        "heim": "Deutscher Wetterdienst",
-       "grad": 6,
-       "regen": 1.1
+       "grad": 2,
+       "regen": 0.9
       },
       {
        "name": "GFS",
        "heim": "USA",
-       "grad": 5,
-       "regen": 0.4
+       "grad": 1,
+       "regen": 1.3
       },
       {
        "name": "ECMWF",
        "heim": "Europa",
-       "grad": 4,
-       "regen": 1.5
+       "grad": 1,
+       "regen": 0.9
       }
      ]
     }
    ],
-   "spanneGrad": 2,
+   "spanneGrad": 1,
    "uneinigRegen": {
-    "ort": "Frankfurt",
+    "ort": "Hamburg",
     "nass": [
      "ICON",
-     "ECMWF"
+     "GFS"
     ],
     "trocken": [
-     "GFS"
+     "ECMWF"
     ]
    },
    "saetze": [
-    "Für Berlin gehen die Modelle am weitesten auseinander: zwischen 3 und 5 Grad.",
-    "Und in Frankfurt erwartet ICON und ECMWF Regen, GFS dagegen nicht."
+    "Die Wettermodelle sind sich für morgen weitgehend einig: hoechstens ein Grad Unterschied.",
+    "Und in Hamburg erwartet ICON und GFS Regen, ECMWF dagegen nicht."
    ],
    "dienste": [
     "ICON (Deutscher Wetterdienst)",
@@ -2266,21 +2268,7 @@
     "ECMWF (Europa)"
    ]
   },
-  "quelle": "Open-Meteo / Deutscher Wetterdienst",
-  "ton": {
-   "k": "Heute liegen die Höchstwerte zwischen 5 und 8 Grad. Die Vorhersage für morgen, S",
-   "d": "cea9439290.mp3",
-   "l": 16.65,
-   "s": [
-    0.25,
-    3.56,
-    8.08,
-    11.21,
-    13.94
-   ],
-   "g": "m",
-   "w": "Thorsten"
-  }
+  "quelle": "Open-Meteo / Deutscher Wetterdienst"
  },
  "ton": {
   "basis": "https://raw.githubusercontent.com/kometenwerk/ND/ton/",
@@ -2520,6 +2508,1104 @@
   "hinweis": "Die Unterschiede zwischen den Medien sind sehr klein – gut ein Zehntel Punkt auf einer Skala von sieben. Die Zahl sagt, wie sich das Publikum SELBST einordnet, nicht wie ein Medium berichtet."
  },
  "nachrichten": [
+  {
+   "id": "ukraine-waffenruhe-endet",
+   "rubrik": "Welt",
+   "zeit": "2027-01-02T05:47:44.000Z",
+   "titel": "Ende der Neujahrs-Waffenruhe im Ukraine-Krieg",
+   "vorspann": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist abgelaufen. Direkt nach dem Ende der Feuerpause wurde in der Ukraine Luftalarm ausgelöst.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die Neujahrs-Waffenruhe zwischen Russland und der Ukraine ist beendet.",
+    "Nach dem Ende der Waffenruhe wurde in der Ukraine Luftalarm ausgelöst.",
+    "Trotz der Waffenruhe wurden in der Ukraine mindestens sechs Menschen getötet."
+   ],
+   "einig": [
+    [
+     "Die Neujahrs-Waffenruhe zwischen Russland und der Ukraine ist beendet.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk"
+     ]
+    ],
+    [
+     "Nach dem Ende der Waffenruhe wurde in der Ukraine Luftalarm ausgelöst.",
+     [
+      "Tagesschau/ARD",
+      "Deutschlandfunk"
+     ]
+    ],
+    [
+     "Trotz der Waffenruhe wurden in der Ukraine mindestens sechs Menschen getötet.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Spiegel"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Die genaue Zahl der Verstöße gegen die Waffenruhe ist unklar, da sich beide Seiten widersprüchliche Angaben machen."
+   ],
+   "positionen": [
+    [
+     "Wolodymyr Selenskyj (ukrainischer Präsident)",
+     "Rief seine Landsleute zum weiteren Widerstand gegen Russland auf.",
+     "Spiegel"
+    ],
+    [
+     "Mychajlo Drapatyj (ukrainischer Armeechef)",
+     "Erklärte, dass Russland den Winter nutze, um die Zivilbevölkerung zu terrorisieren.",
+     "ZDFheute"
+    ],
+    [
+     "Russisches Verteidigungsministerium",
+     "Erklärte, die Ukraine habe viertausendundsieben Mal gegen die Waffenruhe verstoßen.",
+     "ZDFheute"
+    ]
+   ],
+   "fehlend": "Direkte Stellungnahmen der russischen Regierungsspitze zu den Vorfällen liegen nicht vor.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "02.01.27, 06:47",
+     "fokus": "Ablauf der Waffenruhe",
+     "text": "Berichtet über das Ende der Waffenruhe und Angaben des ukrainischen Generalstabs.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 12,
+      "minuten": 1,
+      "woerter": 271,
+      "satzlaenge": 14,
+      "langeWoerter": 42
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 18:11",
+     "fokus": "Verstöße und Opfer",
+     "text": "Listet gemeldete Verstöße beider Seiten sowie Hintergründe zu Angriffen auf.",
+     "url": "https://www.zdfheute.de/politik/ausland/tote-silvester-waffenruhe-feuerpause-ukraine-krieg-russland-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "schwer",
+      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
+      "klasse": 13,
+      "minuten": 3,
+      "woerter": 544,
+      "satzlaenge": 16,
+      "langeWoerter": 42
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "02.01.27, 06:46",
+     "fokus": "Luftalarm",
+     "text": "Meldet den Luftalarm nach dem Ende der Neujahrs-Waffenruhe.",
+     "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 19:41",
+     "fokus": "Gefangenenaustausch und Reaktionen",
+     "text": "Erwähnt den Gefangenenaustausch und Aussagen des ukrainischen Präsidenten Selenskyj.",
+     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 397,
+      "satzlaenge": 14,
+      "langeWoerter": 39
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "SRF",
+     "typ": "öffentlich-rechtlich (Schweiz)",
+     "art": "öffentlich-rechtlich",
+     "stamm": false,
+     "datum": "01.01.27, 22:25",
+     "fokus": "Humanitäre Lage",
+     "text": "Behandelt Spendenaufrufe und die Situation der Zivilbevölkerung.",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-die-neujahrs-waffenruhe-ist-offiziell-beendet",
+     "video": false,
+     "lesbar": {
+      "stufe": "sehr schwer",
+      "fuerWen": "Fachsprache – ohne Vorwissen mühsam",
+      "klasse": 14,
+      "minuten": 1,
+      "woerter": 103,
+      "satzlaenge": 15,
+      "langeWoerter": 46
+     },
+     "traeger": "Schweizer Radio und Fernsehen, Teil der SRG SSR",
+     "finanzierung": "Rundfunkabgabe",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Themenschwerpunkte",
+     "Einige Medien berichten detailliert über militärische Zahlen, während andere die humanitäre Lage oder Spendenaufrufe in den Vordergrund stellen."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Russland und die Ukraine",
+    "was": "Ende der Waffenruhe und erneute Angriffe",
+    "wann": "zweiter Januar zweitausendsiebenundzwanzig",
+    "wo": "Ukraine",
+    "wie": "durch Angriffe und gegenseitige Vorwürfe",
+    "warum": "durch das reguläre Ende der vereinbarten Feuerpause",
+    "quellenlage": "Öffentlich-rechtliche Sender und Nachrichtenmagazine"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die Feuerpause zwischen Russland und der Ukraine ist nach zweitägiger Dauer beendet worden. Nach Angaben der Tagesschau und von ZDFheute lief die Vereinbarung am Freitagabend aus. Unmittelbar nach dem Ablauf der Frist reagierte die ukrainische Flugabwehr mit der Auslösung von Luftalarm. Die ukrainische Luftwaffe warnte vor Drohnen- und Raketenangriffen.",
+      "Trotz der vereinbarten Feuerpause wurden Tote und Verletzte gemeldet. Laut Tagesschau und ZDFheute starben mindestens sechs Menschen in der Ukraine durch Angriffe. Mindestens fünfzehn weitere Personen erlitten Verletzungen. Die Konfliktparteien warfen sich gegenseitig zahlreiche Verstöße gegen die Abmachungen vor."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Die ukrainische Armee erklärte laut ZDFheute und Spiegel, dass seit dem Inkrafttreten der Feuerpause mehr als fünftausendsiebenhundert Verstöße der russischen Seite registriert worden seien. Das russische Verteidigungsministerium erklärte demgegenüber laut ZDFheute, dass die Ukraine viertausendundsieben Mal gegen die Waffenruhe verstoßen habe.",
+      "Zu den Todesopfern in der Ukraine zählt laut ZDFheute ein Jugendlicher in Charkiw, der bei einem Drohnentreffer auf ein Auto starb. Das Oberkommando der US-Truppen in Europa bestätigte als Beobachter laut ZDFheute, dass Angriffe mit weittragenden Waffen auf das Hinterland ausgeblieben waren."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Der Krieg zwischen Russland und der Ukraine dauert laut Tagesschau seit fast fünf Jahren an. Die nun abgelaufene Waffenruhe war die zweite von drei Feuerpausen, die Russlands Staatschef Wladimir Putin zugesagt hatte. Eine weitere Feuerpause ist für das russisch-orthodoxe Weihnachten angekündigt. Rund um Heiligabend hatte es bereits eine zweitägige Waffenruhe gegeben, die laut ZDFheute und Spiegel weitgehend eingehalten worden war.",
+      "Vor der Neujahrs-Waffenruhe gab es laut ZDFheute schwere Raketenangriffe auf die Energie-Infrastruktur. Der Spiegel berichtete zudem, dass Russland und die Ukraine zum Jahresende Kriegsgefangene austauschten."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Waffenruhe oder Feuerpause ist eine zeitlich begrenzte Vereinbarung zwischen Konfliktparteien, die Kampfhandlungen temporär einzustellen. Dies soll Zivilpersonen kurzzeitige Entlastung bringen."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "Der ukrainische Präsident Wolodymyr Selenskyj rief seine Landsleute laut dem Spiegel in einer Ansprache zum weiteren Widerstand gegen Russland auf. Der ukrainische Armeechef Mychajlo Drapatyj erklärte laut ZDFheute, dass die Ukraine ohne Illusionen in das neue Jahr gehe und Moskau den Winter nutze, um die Zivilbevölkerung zu terrorisieren.",
+      "Das russische Verteidigungsministerium erklärte laut ZDFheute am Freitag, dass die Ukraine gegen die Waffenruhe verstoßen habe."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Nach dem Ende der Neujahrs-Waffenruhe hat in der Ukraine der normale Kriegsalltag begonnen. Die ukrainische Flugabwehr und Luftwaffe blieben laut Tagesschau und Deutschlandfunk in Alarmbereitschaft für weitere Angriffe.",
+      "Als nächster Schritt ist laut Tagesschau eine weitere Waffenruhe über das russisch-orthodoxe Weihnachten geplant."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Mittwoch",
+     "Die zweitägige Neujahrs-Waffenruhe beginnt am späten Abend."
+    ],
+    [
+     "Donnerstag",
+     "Ein Kind stirbt laut Spiegel bei einem Drohnenangriff auf ein Auto in Charkiw."
+    ],
+    [
+     "Freitag",
+     "Die Waffenruhe endet und die ukrainische Flugabwehr löst Luftalarm aus."
+    ],
+    [
+     "Sechster bis siebter Januar",
+     "Eine weitere Waffenruhe ist laut Tagesschau für das russisch-orthodoxe Weihnachten geplant."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Aufgrund von Opfern bei militärischen Angriffen wird kein Bild vorgeschlagen."
+    }
+   ],
+   "ort": {
+    "name": "Kyjiw, Ukraine"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Eil-Status entfernt, da kein unvorhergesehenes Großereignis im Sinne der Regeln vorliegt.",
+    "Zahlen und Uhrzeiten in Worte gefasst beziehungsweise präzisiert.",
+    "Wertende Formulierungen im Text neutralisiert."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Waffenruhe",
+      "Eine zeitlich begrenzte Vereinbarung zwischen Konfliktparteien, die Kämpfe vorübergehend einzustellen."
+     ],
+     [
+      "Generalstab",
+      "Das zentrale militärische Planungs- und Führungsorgan der Streitkräfte eines Staates."
+     ]
+    ],
+    "fragen": [
+     "Welche Probleme können entstehen, wenn zwei Kriegsparteien unterschiedliche Zahlen über Verstöße nennen?",
+     "Warum sind kurzzeitige Waffenruhen an Feiertagen oft umstritten?"
+    ],
+    "quiz": [
+     {
+      "frage": "Was passierte direkt nach dem Ende der Neujahrs-Waffenruhe?",
+      "optionen": [
+       "Es wurde Luftalarm in der Ukraine ausgelöst.",
+       "Es wurde ein dauerhafter Friedensvertrag unterzeichnet.",
+       "Beide Länder beendeten den Krieg vollständig."
+      ],
+      "richtig": 0,
+      "erklaerung": "Nach dem Ende der Waffenruhe wurde laut Tagesschau und Deutschlandfunk umgehend Luftalarm ausgelöst."
+     },
+     {
+      "frage": "Wie viele Menschen starben nach übereinstimmenden Berichten trotz der Waffenruhe in der Ukraine?",
+      "optionen": [
+       "Genau zwei",
+       "Mindestens sechs",
+       "Mehr als tausend"
+      ],
+      "richtig": 1,
+      "erklaerung": "Tagesschau, ZDFheute und Spiegel berichten übereinstimmend von mindestens sechs Toten."
+     },
+     {
+      "frage": "Wer warf der Ukraine viertausendundsieben Verstöße gegen die Waffenruhe vor?",
+      "optionen": [
+       "Das russische Verteidigungsministerium",
+       "Der ukrainische Generalstab",
+       "Die US-Denkfabrik Institut für Kriegsstudien"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das russische Verteidigungsministerium erklärte laut ZDFheute, dass die Ukraine viertausendundsieben Mal gegen die Waffenruhe verstoßen habe."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die Waffenruhe zwischen Russland und der Ukraine ist vorbei. Sofort gab es wieder Luftalarm in der Ukraine.",
+    "absaetze": [
+     "Die zweitägige Feuerpause zum Jahreswechsel ist am Freitagabend abgelaufen.",
+     "Nach Angaben von Medien starben trotz der Vereinbarung mindestens sechs Menschen in der Ukraine.",
+     "Beide Länder gaben sich gegenseitig die Schuld an Tausenden Verstößen gegen die Waffenruhe.",
+     "Der ukrainische Präsident Wolodymyr Selenskyj rief die Bevölkerung zum Zusammenhalt auf.",
+     "Als Nächstes ist eine neue Waffenruhe zum orthodoxen Weihnachtsfest geplant."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die Waffenruhe zwischen Russland und der Ukraine ist beendet.",
+     "Direkt nach dem Ablauf der Frist wurde Luftalarm in der Ukraine ausgelöst.",
+     "Beide Seiten warfen sich gegenseitig Tausende Verstöße vor.",
+     "Trotz der Feuerpause starben mindestens sechs Menschen."
+    ],
+    "lang": [
+     "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
+     "Unmittelbar nach dem Ablauf der Frist löste die ukrainische Flugabwehr Luftalarm aus.",
+     "Das berichteten unter anderem die Tagesschau und der Deutschlandfunk am Freitag.",
+     "Trotz der vereinbarten Feuerpause starben in der Ukraine mindestens sechs Menschen durch Angriffe.",
+     "Das meldeten übereinstimmend mehrere Medien.",
+     "Beide Konfliktparteien warfen sich gegenseitig Tausende Verstöße gegen die Abmachungen vor.",
+     "Nach Angaben des ZDF warf Russland der Ukraine viertausendundsieben Verstöße vor.",
+     "Die Ukraine meldete nach Angaben des Senders mehr als fünftausendsiebenhundert Verstöße der russischen Seite.",
+     "Der ukrainische Präsident Wolodymyr Selenskyj rief seine Landsleute zu weiterem Widerstand auf.",
+     "Eine weitere Waffenruhe ist für das russisch-orthodoxe Weihnachten im Januar geplant."
+    ],
+    "einfach": [
+     "Die Waffenruhe zwischen Russland und der Ukraine ist zu Ende.",
+     "Direkt danach gab es wieder Luftalarm in der Ukraine.",
+     "Mindestens sechs Menschen starben trotz der Feuerpause.",
+     "Beide Seiten warfen sich gegenseitig viele Verstöße vor.",
+     "Eine neue Waffenruhe ist zu Weihnachten geplant."
+    ]
+   },
+   "kurz": [
+    "Die zweitägige Neujahrs-Waffenruhe zwischen Russland und der Ukraine ist beendet.",
+    "Direkt nach dem Ablauf der Frist wurde in der Ukraine Luftalarm ausgelöst.",
+    "Beide Konfliktparteien warfen sich gegenseitig zahlreiche Verstöße vor.",
+    "Trotz der Vereinbarung wurden mindestens sechs Menschen in der Ukraine getötet."
+   ],
+   "fakten": [
+    [
+     "Getötete Zivilisten in der Ukraine",
+     "mindestens sechs"
+    ],
+    [
+     "Gemeldete russische Verstöße",
+     "mehr als fünftausendsiebenhundert"
+    ],
+    [
+     "Gemeldete ukrainische Verstöße",
+     "viertausendundsieben"
+    ]
+   ],
+   "dossier": {
+    "slug": "krieg-in-der-ukraine",
+    "titel": "Krieg in der Ukraine"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Kyjiw, Ukraine",
+    "lat": 50.45,
+    "lon": 30.524
+   },
+   "version": 5
+  },
+  {
+   "id": "iran-angriffe-usa-israel",
+   "rubrik": "Welt",
+   "zeit": "2027-01-02T05:46:48.000Z",
+   "titel": "Militärische Angriffe der USA und Israels auf Ziele im Iran und Reaktionen im Nahen Osten",
+   "vorspann": "Die Streitkräfte der USA und Israels haben neue Angriffe auf Ziele in Iran begonnen. Iranische Stellen reagierten darauf mit Gegenangriffen auf Israel und die Golfregion.",
+   "eil": true,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Die USA und Israel haben neue Luft- und Raketenangriffe auf Ziele im Iran gestartet.",
+    "Dabei wurde nach US-Angaben auch eine Bombe des Typs GBU-43 eingesetzt.",
+    "Iran reagierte mit Gegenangriffen auf Israel sowie auf Stützpunkte in der Golfregion.",
+    "Die politische Führung der USA und Israels begründete die Militäraktionen mit dem iranischen Atomprogramm."
+   ],
+   "einig": [
+    [
+     "Die USA und Israel haben neue Angriffe auf den Iran begonnen.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute",
+      "Deutschlandfunk"
+     ]
+    ],
+    [
+     "Das US-Militär hat bei den Angriffen eine Bombe vom Typ GBU-43 eingesetzt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ],
+    [
+     "Iran hat Gegenangriffe auf Israel und Ziele in der Golfregion durchgeführt.",
+     [
+      "Tagesschau/ARD",
+      "ZDFheute"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Ob der Oberste Führer Modschtaba Chamenei und der frühere Atom-Chefunterhändler Said Dschalili getötet wurden, ist unklar; iranische Medien meldeten den Tod, während US-Präsident Trump von einer Wahrscheinlichkeit sprach.",
+    "Ob amerikanische Stützpunkte in den Vereinigten Arabischen Emiraten und Katar zerstört wurden, ist unklar; dies teilten iranische Revolutionsgarden mit, während es dazu laut Tagesschau/ARD keine Bestätigung des US-Militärs gibt."
+   ],
+   "positionen": [
+    [
+     "Donald Trump (US-Präsident)",
+     "Forderung nach Verzicht auf Atomwaffen und freier Schifffahrt; Begründung der Angriffe mit der militärischen Situation.",
+     "Tagesschau/ARD, ZDFheute, Deutschlandfunk"
+    ],
+    [
+     "Gadi Eisenkot (Israelischer Premierminister)",
+     "Begründung der Angriffe mit der atomaren und militärischen Bedrohung durch Teheran.",
+     "Tagesschau/ARD, ZDFheute, Deutschlandfunk"
+    ],
+    [
+     "Iranische Regierung und Militär",
+     "Ablehnung der US-Forderungen, Bestreiten von Atomwaffenbau und Ankündigung von Vergeltungsschlägen.",
+     "Tagesschau/ARD, ZDFheute"
+    ]
+   ],
+   "fehlend": "Stellungnahmen von diplomatischen Vertretungen anderer internationaler Staaten oder der Vereinten Nationen.",
+   "medien": [
+    {
+     "name": "Tagesschau/ARD",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "02.01.27, 05:47",
+     "fokus": "Politische Reaktionen und Details zu den Zielen",
+     "text": "Die Tagesschau berichtet umfassend über die politischen Reaktionen in den USA, die Aussagen von Donald Trump und die Reaktionen des iranischen Rundfunks sowie über innenpolitische Entwicklungen in den USA.",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 541,
+      "satzlaenge": 15,
+      "langeWoerter": 37
+     },
+     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.73
+    },
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "02.01.27, 03:53",
+     "fokus": "Waffentechnik und regionale Reaktionen am Golf",
+     "text": "ZDFheute liefert zusätzliche Erklärungen zur eingesetzten Superbombe MOAB durch einen Rüstungskontroll-Experten und beschreibt ausführlich die Abwehr von Angriffen durch Nachbarstaaten wie Saudi-Arabien und Kuwait.",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 4,
+      "woerter": 862,
+      "satzlaenge": 14,
+      "langeWoerter": 38
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "Deutschlandfunk",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "02.01.27, 06:46",
+     "fokus": "–",
+     "text": "Die USA und Israel greifen seit den späten Abendstunden erneut Ziele im Iran an. US-Präsident Trump und der israelische Ministerpräsident Eisenkot begründeten die erneute Angriffswelle vor allem mit der anhaltenden atomaren Bedrohung durch den Iran.",
+     "url": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Deutschlandradio, Körperschaft des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": null
+    },
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "02.01.27, 05:56",
+     "fokus": "–",
+     "text": "Donald Trump will nicht mehr verhandeln, stattdessen bombardieren die USA und Israel erneut Iran, mit einer Waffe von enormer Sprengkraft. Teheran schlägt zurück, auch gegen Golfstaaten. Hardliner Jalili soll tot sein. Die Entwicklungen in der Liveanalyse.",
+     "url": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 8,
+      "minuten": 1,
+      "woerter": 104,
+      "satzlaenge": 13,
+      "langeWoerter": 29
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "02.01.27, 06:41",
+     "fokus": "–",
+     "text": "Die israelische Armee hat unter anderem die Raketenstreitkräfte der iranischen Führung attackiert. Modschtaba Chamenei ist laut Donald Trump womöglich tot. Das Liveblog",
+     "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Details zu Waffentypen",
+     "ZDFheute bietet eine Experten-Einschätzung zur Funktionsweise und zum Gefahrenradius der MOAB-Bombe, während Tagesschau/ARD diese nur benennt."
+    ]
+   ],
+   "wfragen": {
+    "wer": "USA und Israel sowie Iran",
+    "was": "Luftangriffe und Raketenbeschuss",
+    "wann": "2027-01-02",
+    "wo": "Iran, Israel und Golfregion",
+    "wie": "Durch Raketen, Drohnen und konventionelle Sprengkörper",
+    "warum": "Atomare und militärische Bedrohung laut USA und Israel",
+    "quellenlage": "Tagesschau/ARD, ZDFheute, Deutschlandfunk, Spiegel, Zeit"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Das ist passiert",
+     "absaetze": [
+      "Die Streitkräfte der USA und Israels haben neue Angriffe auf Ziele im Iran gestartet. Aus mehreren Großstädten des Landes wurden Explosionen gemeldet. Die Angriffe richteten sich laut den Berichten unter anderem gegen die iranische Hauptstadt Teheran.",
+      "Iran hat auf diese Angriffe mit Raketen- und Drohnenbeschuss reagiert. Dabei wurden Ziele in Israel sowie Stützpunkte in der Golfregion attackiert. In Israel lösten die Angriffe Luftalarm aus.",
+      "US-Präsident Donald Trump und der israelische Regierungschef Gadi Eisenkot erklärten die Militäraktionen. Sie begründeten das Vorgehen mit der atomaren und militärischen Bedrohung durch Teheran."
+     ]
+    },
+    {
+     "ueberschrift": "Die Einzelheiten",
+     "absaetze": [
+      "Laut dem staatlichen iranischen Rundfunk kam es in mehreren Landesteilen zu Detonationen. Genannt wurden dabei die Städte Maschhad, Isfahan, Ahwas, Desful und Bandar Abbas. Auch die unterirdische Atomanlage Fordo sei angegriffen worden.",
+      "Das US-Militär setzte nach eigenen Angaben eine Bombe vom Typ GBU-43 ein, die auch als MOAB bezeichnet wird. Diese Bombe wurde auf eine iranische Insel abgeworfen, wie das Regionalkommando CENTCOM mitteilte.",
+      "Iranische Medien berichteten über mögliche Verluste in der politischen Führung. Demnach könnten der Oberste Führer Modschtaba Chamenei und der frühere Atom-Chefunterhändler Said Dschalili getötet worden sein. US-Präsident Trump erklärte zur Wahrscheinlichkeit des Todes von Chamenei, dies liege bei fünfzig zu fünfzig oder siebzig zu dreißig.",
+      "Als Reaktion auf die Angriffe feuerte Iran nach Medienberichten rund 30 Raketen auf Israel ab. Zudem griffen iranische Streitkräfte nach eigenen Angaben Stützpunkte in der Golfregion an. So meldeten die Revolutionsgarden die Zerstörung von Treibstofflagern und Radaranlagen auf Stützpunkten in den Vereinigten Arabischen Emiraten und in Katar."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund",
+     "absaetze": [
+      "Größere Kampfhandlungen zwischen den Parteien hatte es nach den Berichten seit Monaten nicht mehr gegeben. In den Tagen vor den neuen Angriffen war eine Eskalation bereits befürchtet worden. Zuletzt hatten sich die Spannungen vor allem auf Angriffe in der Straße von Hormus konzentriert.",
+      "Die aktuellen Angriffe folgen auf einen US-Militärschlag gegen Kuba, den Präsident Trump wenige Tage zuvor befohlen hatte. Innenpolitisch in den USA fanden zuvor Kongresswahlen statt, bei denen Trumps Partei die Mehrheit in beiden Kongresskammern verloren hatte."
+     ]
+    },
+    {
+     "ueberschrift": "Zum Verständnis",
+     "absaetze": [
+      "Eine Atomanlage ist eine industrielle Einrichtung, in der radioaktives Material verarbeitet oder angereichert wird.",
+      "Unter Luftabwehrsystemen versteht man militärische Einrichtungen zur Abwehr von Flugzeugen, Drohnen oder Raketen aus der Luft."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen",
+     "absaetze": [
+      "US-Präsident Donald Trump forderte, dass Iran an den Verhandlungstisch zurückkehrt. Er verlangt den Verzicht auf Atomwaffen und freie Schifffahrt in der Straße von Hormus, wie Tagesschau/ARD berichtet.",
+      "Der israelische Ministerpräsident Gadi Eisenkot begründete die Angriffe mit der Bedrohung durch Teheran. Die israelische Armee teilte zudem mit, hunderte militärische Ziele im West- und Zentraliran getroffen zu haben, darunter Raketenstellungen und Waffenlager.",
+      "Die Regierung in Teheran lehnte die Forderungen der USA ab und bestritt den Bau von Atomwaffen. Irans nationaler Sicherheitsrat drohte laut ZDFheute mit einer harten Reaktion. Demokratische Politiker im US-Kongress kündigten an, alle gesetzlichen Mittel zur Beendigung des Konflikts zu nutzen."
+     ]
+    },
+    {
+     "ueberschrift": "Wie geht es weiter?",
+     "absaetze": [
+      "Der US-Kongress in seiner neuen Konstellation kommt am Sonntag erstmals zusammen. Demokratische Abgeordnete planen nach Angaben auf der Plattform X, in der kommenden Woche im Repräsentantenhaus Maßnahmen gegen den Konflikt voranzutreiben.",
+      "Ob Modschtaba Chamenei bei den Angriffen getötet wurde, soll laut US-Präsident Trump möglicherweise innerhalb von 24 bis 48 Stunden bekannt werden."
+     ]
+    }
+   ],
+   "zeitleiste": [],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump official portrait",
+     "bildunterschrift": "US-Präsident Donald Trump befahl die neuen Militärschläge der USA."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Tehran skyline",
+     "bildunterschrift": "In der iranischen Hauptstadt Teheran waren nach Berichten Explosionen zu hören."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "GBU-43 Massive Ordnance Air Blast",
+     "bildunterschrift": "Das US-Militär setzte bei den Angriffen nach eigenen Angaben die als MOAB bekannte Bombe ein."
+    }
+   ],
+   "ort": {
+    "name": "Teheran, Iran"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Begriffe wie 'Superbombe' im Artikeltext neutralisiert oder an Quellenangaben gekoppelt.",
+    "Unbelegte Details im Abschnitt Zum Verständnis entfernt."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Atomanlage",
+      "Eine industrielle Einrichtung, in der radioaktives Material verarbeitet oder angereichert wird."
+     ],
+     [
+      "Luftabwehrsystem",
+      "Eine militärische Einrichtung zur Abwehr von Flugzeugen, Drohnen oder Raketen aus der Luft."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen Berichte aus staatlichen Medien bei der Beurteilung von Konflikten?",
+     "Wie bewerten Sie die Möglichkeiten des US-Kongresses, auf militärische Entscheidungen des Präsidenten zu reagieren?"
+    ],
+    "quiz": [
+     {
+      "frage": "Welche Länder haben nach übereinstimmenden Berichten neue Angriffe auf den Iran begonnen?",
+      "optionen": [
+       "Die USA und Israel",
+       "Großbritannien und Frankreich",
+       "Saudi-Arabien und Katar"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut Tagesschau/ARD, ZDFheute und Deutschlandfunk haben die USA und Israel neue Angriffe auf den Iran gestartet."
+     },
+     {
+      "frage": "Welchen Waffentyp setzte das US-Militär nach eigenen Angaben bei den Angriffen ein?",
+      "optionen": [
+       "Eine Superbombe vom Typ GBU-43",
+       "Eine nukleare Interkontinentalrakete",
+       "Ein lasergesteuertes Abwehrgeschütz"
+      ],
+      "richtig": 0,
+      "erklaerung": "Tagesschau/ARD und ZDFheute berichten übereinstimmend, dass eine Bombe vom Typ GBU-43 eingesetzt wurde."
+     },
+     {
+      "frage": "Wie reagierte der Iran auf die Angriffe?",
+      "optionen": [
+       "Mit Gegenangriffen auf Israel und Ziele in der Golfregion",
+       "Mit der vollständigen Schließung aller Grenzen",
+       "Mit der Unterzeichnung eines Friedensvertrages"
+      ],
+      "richtig": 0,
+      "erklaerung": "Tagesschau/ARD und ZDFheute bestätigen, dass Iran Gegenangriffe auf Israel und Ziele in der Golfregion durchführte."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die USA und Israel haben neue Angriffe auf den Iran begonnen. Iran hat daraufhin mit Gegenangriffen reagiert.",
+    "absaetze": [
+     "In der iranischen Hauptstadt Teheran und anderen Städten gab es Explosionen. Die Regierung der USA und Israel begründen das Vorgehen mit dem Atomprogramm des Iran.",
+     "Das US-Militär setzte nach eigenen Angaben eine große Bombe vom Typ GBU-43 ein. Diese wird auch als MOAB bezeichnet.",
+     "Der Iran antwortete mit Raketen und Drohnen. Dabei wurden Ziele in Israel sowie Stützpunkte in der Golfregion angegriffen.",
+     "Ob wichtige iranische Politiker bei den Angriffen getötet wurden, ist im Moment noch unklar."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die Streitkräfte der USA und Israels haben neue Angriffe auf den Iran begonnen.",
+     "Der Iran antwortete darauf mit Raketen auf Israel und Ziele in der Golfregion.",
+     "Ob iranische Führungspersonen getötet wurden, ist nach Angaben von Medien unklar."
+    ],
+    "lang": [
+     "Die Streitkräfte der USA und Israels haben neue Angriffe auf Ziele im Iran gestartet.",
+     "Aus mehreren Städten, darunter der Hauptstadt Teheran, wurden Explosionen gemeldet.",
+     "Das US-Militär setzte dabei nach eigenen Angaben eine Bombe vom Typ GBU-43 ein.",
+     "Der Iran reagierte auf die Angriffe mit Raketen- und Drohnenbeschuss.",
+     "Dabei wurden nach Medienberichten Ziele in Israel sowie Stützpunkte in der Golfregion attackiert.",
+     "US-Präsident Donald Trump und der israelische Regierungschef Gadi Eisenkot begründeten die Militäraktionen mit dem iranischen Atomprogramm.",
+     "Iranische Medien berichteten über den möglichen Tod des Obersten Führers Modschtaba Chamenei, was von US-Seite als möglich bezeichnet wurde.",
+     "Die Regierung in Teheran lehnte Forderungen der USA nach einem Verzicht auf Atomwaffen ab.",
+     "Demokratische Abgeordnete im US-Kongress kündigten an, Maßnahmen gegen den Konflikt voranzutreiben.",
+     "Der Kongress in den Vereinigten Staaten kommt in neuer Konstellation am Sonntag zusammen."
+    ],
+    "einfach": [
+     "Die USA und Israel haben neue Angriffe auf den Iran gestartet.",
+     "In mehreren Städten gab es laute Explosionen.",
+     "Das US-Militär nutzte dabei eine sehr große Bombe.",
+     "Der Iran antwortete mit Gegenangriffen auf Israel.",
+     "Auch Stützpunkte in anderen Ländern der Region wurden getroffen.",
+     "Die Politiker in den USA und Israel sprechen von einer Gefahr durch das iranische Atomprogramm."
+    ]
+   },
+   "kurz": [
+    "Die USA und Israel haben neue Angriffe auf Ziele im Iran gestartet.",
+    "Iran hat mit Raketen und Drohnen auf Israel und Stützpunkte im Golf reagiert.",
+    "Ob führende iranische Persönlichkeiten getötet wurden, ist unklar."
+   ],
+   "fakten": [
+    [
+     "Anzahl abgefeuerte Raketen auf Israel laut Medien",
+     "rund 30"
+    ]
+   ],
+   "dossier": {
+    "slug": "iran-konflikt-2027",
+    "titel": "Militärkonflikt mit dem Iran"
+   },
+   "bildInfo": {
+    "titel": "Nature Bridge and Parks, Tehran (27589907407).jpg",
+    "beschreibung": "Tabiat Bridge and Ab-o Atash Park, Taleghani Park, Modares Highway, Tehran",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:Nature_Bridge_and_Parks,_Tehran_(27589907407).jpg",
+    "urheber": "Ninara from Helsinki, Finland",
+    "lizenz": "CC BY 2.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artikel": "Teheran",
+    "sprache": "de",
+    "art": "ort",
+    "suchbegriff": "Tehran skyline",
+    "bildunterschrift": "Die Naturbrücke und Parks in Teheran zeigen den Ort, der von den militärischen Auseinandersetzungen betroffen ist.",
+    "hinweis": "Archivfoto"
+   },
+   "bildInfos": [
+    {
+     "titel": "Nature Bridge and Parks, Tehran (27589907407).jpg",
+     "beschreibung": "Tabiat Bridge and Ab-o Atash Park, Taleghani Park, Modares Highway, Tehran",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:Nature_Bridge_and_Parks,_Tehran_(27589907407).jpg",
+     "urheber": "Ninara from Helsinki, Finland",
+     "lizenz": "CC BY 2.0",
+     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+     "artikel": "Teheran",
+     "sprache": "de",
+     "art": "ort",
+     "suchbegriff": "Tehran skyline",
+     "bildunterschrift": "Die Naturbrücke und Parks in Teheran zeigen den Ort, der von den militärischen Auseinandersetzungen betroffen ist.",
+     "hinweis": "Archivfoto"
+    }
+   ],
+   "ortInfo": {
+    "name": "Teheran, Iran",
+    "lat": 35.689,
+    "lon": 51.39
+   },
+   "version": 5,
+   "bildVersucht": true
+  },
+  {
+   "id": "lawinenunglueck-kaschmir-indien",
+   "rubrik": "Welt",
+   "zeit": "2027-01-01T22:23:24.000Z",
+   "aktualisiert": "aktualisiert um 06:57 Uhr",
+   "titel": "Lawinenabgänge und starke Schneefälle in Kaschmir",
+   "vorspann": "Mehrere Lawinen haben in der Region Kaschmir zu Todesfällen geführt und zahlreiche Dörfer von der Außenwelt abgeschnitten. Rettungskräfte und Einheimische leisten in dem betroffenen Gebiet Hilfe für Gestrandete.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "mittel",
+    "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar"
+   },
+   "zusammenfassung": [
+    "Schwere Lawinen in Kaschmir haben mehrere Dutzend Menschenleben gefordert.",
+    "Dörfer wie Gund Gul Sheikh und Abdulhan wurden von Schneemassen verschüttet.",
+    "Rettungskräfte, Luftwaffe und lokale Freiwillige sind im Einsatz.",
+    "Zahlreiche Touristen saßen fest und wurden von Anwohnern und Behörden versorgt."
+   ],
+   "einig": [
+    [
+     "Kaschmir ist seit 1947 zwischen Indien und Pakistan geteilt.",
+     [
+      "ZDFheute",
+      "BBC"
+     ]
+    ],
+    [
+     "Zahlreiche Touristen saßen infolge des starken Schneefalls in der Region fest.",
+     [
+      "ZDFheute",
+      "BBC"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Der genaue Zeitpunkt des zweiten Lawinenabgangs im Dorf Abdulhan war laut ZDFheute zunächst unklar.",
+    "Die exakte Gesamtzahl der Todesopfer schwankt je nach Stand der Bergungsarbeiten in den Berichten."
+   ],
+   "positionen": [
+    [
+     "Omar Abdullah (Regierungschef Jammu und Kaschmir)",
+     "Spricht von den heftigsten Schneefällen seit 1990 und davon, dass mehrere Dörfer abgeschnitten sind",
+     "ZDFheute"
+    ],
+    [
+     "Imtiyaz Ahmad Mir (Reiseleiter und Anwohner)",
+     "Berichtet, dass er gestrandeten Touristen Unterkunft und Nahrung bot",
+     "BBC"
+    ],
+    [
+     "Mohammad Furqan (Leiter des Händlerverbandes Sonamarg)",
+     "Erklärt, dass lokale Anwohner zusammen mit der Verwaltung zahlreiche Touristen versorgten",
+     "BBC"
+    ]
+   ],
+   "fehlend": "Offizielle Stellungnahmen der pakistanischen Behörden zur Lage im pakistanischen Teil Kaschmirs",
+   "medien": [
+    {
+     "name": "ZDFheute",
+     "typ": "öffentlich-rechtlich",
+     "art": "öffentlich-rechtlich",
+     "stamm": true,
+     "datum": "01.01.27, 18:59",
+     "fokus": "Offizielle Rettungsmaßnahmen und Opferzahlen",
+     "text": "Berichtet über Zahlen der Polizeibehörden, Einsätze der indischen Armee sowie Aussagen von Regierungsvertretern.",
+     "url": "https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 3,
+      "woerter": 570,
+      "satzlaenge": 14,
+      "langeWoerter": 38
+     },
+     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
+     "finanzierung": "Rundfunkbeitrag",
+     "publikumWert": 3.66
+    },
+    {
+     "name": "BBC",
+     "typ": "öffentlich-rechtlich (Großbritannien)",
+     "art": "internationaler Sender",
+     "stamm": true,
+     "datum": "01.01.27, 23:23",
+     "fokus": "Hilfe durch lokale Anwohner für Touristen",
+     "text": "Konzentriert sich auf Berichte von gestrandeten Touristen und die private Hilfe von Hotelangestellten sowie Reiseleitern vor Ort.",
+     "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 9,
+      "minuten": 5,
+      "woerter": 974,
+      "satzlaenge": 23,
+      "langeWoerter": 30
+     },
+     "traeger": "British Broadcasting Corporation, Großbritannien",
+     "finanzierung": "Rundfunkgebühr (Licence Fee)",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Fokus der Berichterstattung",
+     "ZDFheute legt den Schwerpunkt auf offizielle Opferzahlen und Behördenberichte, während die BBC persönliche Erfahrungen gestrandeter Touristen und privater Helfer schildert."
+    ]
+   ],
+   "wfragen": {
+    "wer": "Zahlreiche Bewohner, Touristen, Rettungskräfte, Polizei und die indische Armee",
+    "was": "Schwere Lawinenabgänge und extreme Schneefälle führen zu Todesfällen und Evakuierungen",
+    "wann": "Dezember und Januar",
+    "wo": "Kaschmir, indisch kontrollierter Teil und pakistanischer Teil",
+    "wie": "Durch Suche der Armee, den Einsatz von Hubschraubern und private Hilfe von Anwohnern",
+    "warum": "Heftige Schnee- und Regenfälle in der Bergregion laut den Berichten",
+    "quellenlage": "Polizeibehörden, Militär, Regierungsvertreter, Augenzeugen und Medienberichte"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Lawinenunglück und Bergungsarbeiten",
+     "absaetze": [
+      "Eine gewaltige Lawine hat in dem indischen Teil der Region Kaschmir ein Dorf verschüttet. Nach Behördenangaben ist die Zahl der Todesopfer in dem betroffenen Dorf Gund Gul Sheikh gestiegen. Die Polizeibehörde der Region Kaschmir teilte mit, dass vor Ort noch Menschen vermisst werden. Laut ZDFheute hatte die Armee zunächst von 26 Vermissten gesprochen.",
+      "Die Polizeibehörde meldete zudem einen zweiten Lawinenabgang in dem Ort Abdulhan. In diesem Dorf wurden Leichen geborgen, und es wird nach einer vermissten Person gesucht. Rettungsmannschaften der Armee räumten in der Nacht einen Weg zu dem abgelegenen Dorf frei. Bei den Bergungsarbeiten in der betroffenen Gegend konnten Menschen gerettet werden.",
+      "Die indische Luftwaffe setzte Hubschrauber bei der Suche nach den Vermissten ein. Nach Angaben des Regierungschefs des Unionsterritoriums Jammu und Kaschmir, Omar Abdullah, wurde das auf etwa 2.400 Metern Höhe gelegene Dorf von einer Lawine erfasst. Die Polizei hatte am Donnerstag zunächst von Todesopfern berichtet. Die BBC ergänzte, dass das Unglück im Gurez-Tal stattfand und die Rettungskräfte von lokalen Freiwilligen unterstützt wurden."
+     ]
+    },
+    {
+     "ueberschrift": "Situation der Touristen und Hilfe vor Ort",
+     "absaetze": [
+      "In der Region saßen wegen der Schneemassen zahlreiche Touristen und Einheimische fest. Die BBC berichtete, dass in dem Ort Sonamarg Touristen evakuiert wurden. Lokale Bewohner organisierten Hilfe, öffneten ihre Häuser und boten Nahrung sowie Unterkünfte an. Ein Reiseleiter namens Imtiyaz Ahmad Mir nahm gestrandete Touristen in seinem Familienhaus auf.",
+      "Ein Netzwerk von informellen Helfern entstand parallel zu den offiziellen Rettungsbemühungen im indisch verwalteten Kaschmir. Köche rationierten Lebensmittel, Fahrer bewegten Fahrzeuge über Straßen und Dorfbewohner wandelten religiöse Stätten wie Moscheen in Unterkünfte um. Hotelangestellte teilten ihre Vorräte mit Gästen. Laut BBC halfen lokale Einwohner und Hoteliers, Touristen unterzubringen.",
+      "Touristen berichteten von Verunsicherung wegen unzureichender offizieller Informationen, lobten jedoch die Unterstützung durch die Einheimischen. Auch das Militär und Hotelmitarbeiter trugen zur Betreuung der Besucher bei. Ein Hotelier nutzte Schlitten, um Besucher zu transportieren, während ein Ambulanzfahrer einen Touristen trug. Reisende kehrten im Anschluss in ihre Heimatregionen zurück."
+     ]
+    },
+    {
+     "ueberschrift": "Wetterlage und Auswirkungen in der Region",
+     "absaetze": [
+      "Die bergigen Gebiete litten unter starken Schneefällen, wie Regierungschef Omar Abdullah gegenüber der Zeitung Hindustan Times erklärte. Neben Gund Gul Sheikh waren nach Schneefall mehrere Dörfer im Gurez-Tal von der Außenwelt abgeschnitten. Laut ZDFheute ist die Region von Schnee- und Regenfällen betroffen. Der Wintereinbruch forderte bereits vor dem Lawinenunglück Todesopfer durch Unfälle.",
+      "Weite Teile der Region wurden durch die Schneemassen beeinflusst, während Stromleitungen unterbrochen und Straßen blockiert sind. Entlegene Bergorte in der Region werden regelmäßig von der Außenwelt abgeschnitten. Hubschrauber der indischen Armee brachten nach Medienberichten Menschen aus Kaschmir und der benachbarten Region Ladakh in Sicherheit.",
+      "Auch im pakistanischen Teil von Kaschmir verschwanden Häuser und Straßen unter einer Schneedecke. Die Flüge von Srinagar wurden wieder aufgenommen, dennoch verblieben Touristen vor Ort. Die Schneefälle traten zu einer Zeit auf, in der die lokale Tourismusbranche auf eine Erholung gehofft hatte. Die Region verzeichnete in dieser Saison Besucherzahlen."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergrund zum Konflikt und zur Geografie",
+     "absaetze": [
+      "Kaschmir ist seit der Unabhängigkeit von Indien und Pakistan im Jahr 1947 geteilt. Beide Länder beanspruchen das gesamte Gebiet für sich, wobei sie jeweils nur Teile davon verwalten. Eine bewaffnete Rebellion gegen die indische Herrschaft prägt die Region seit dem Jahr 1989. Die Gegend ist historisch für ihre landschaftliche Schönheit und für militärische Konfrontationen bekannt.",
+      "Die Region zieht in der Wintersaison Besucher an, die die Skipisten und Berglandschaften bereisen. Die Gastfreundschaft der Bevölkerung prägt den Alltag vor Ort, auch wenn dieser von der Sicherheitslage beeinflusst wird. Die lokale Tourismuswirtschaft erholt sich von vergangenen Konflikten und Vorfällen. Die geografischen Bedingungen machen das Gebiet im Winter anfällig für Wetterereignisse und Lawinenabgänge."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "Freitag vergangener Woche",
+     "Beginn der heftigen Schnee- und Regenfälle in der Himalaja-Region."
+    ],
+    [
+     "Vergangene Tage",
+     "Starker Schneefall fordert mindestens 28 bis 30 Todesopfer durch Unfälle, Lawinen und Erdrutsche in Nordindien."
+    ],
+    [
+     "Aktuelle Berichte",
+     "Eine Lawine verschüttet das Dorf Gund Gul Sheikh; Behörden entsenden Rettungskräfte und befürchten etwa 60 Tote."
+    ],
+    [
+     "Freitag vergangener Woche",
+     "Heftige Schnee- und Regenfälle setzen in der Himalaja-Region ein und trennen Orte von der Außenwelt."
+    ],
+    [
+     "Vergangene Tage",
+     "Unwetter fordern vor dem Unglück mindestens 23 bis 28 Menschenleben; Armee bringt erste Zivilisten in Sicherheit."
+    ],
+    [
+     "31. Dezember 2026",
+     "Nachrichten über die Katastrophe erreichen die Behörden; mindestens 31 Tote werden gemeldet und Rettungsteams rücken vor."
+    ],
+    [
+     "1. Januar 2027",
+     "Behörden hoffen auf Wetterbesserung, um Rettungsmannschaften und Hubschrauber vollständig einsetzen zu können."
+    ],
+    [
+     "Sonntagabend",
+     "Eine Lawine trifft das Dorf Gund Gul Sheikh im Gurez-Tal."
+    ],
+    [
+     "31. Dezember 2026",
+     "Berichte über das Lawinenunglück erreichen die Behörden und Rettungsarbeiten laufen an."
+    ],
+    [
+     "Vergangene Tage",
+     "Schnee- und Regenfälle setzen in der Himalaya-Region ein."
+    ],
+    [
+     "Sonntag",
+     "Die Lawine trifft laut Berichten das Dorf Gund Gul Sheikh im Gurez-Tal."
+    ],
+    [
+     "Donnerstag",
+     "Nachrichten über die Katastrophe erreichen die Behörden und Rettungsteams rücken vor."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "keins",
+     "suchbegriff": "keins",
+     "bildunterschrift": "Da es sich um ein Unglück mit Todesopfern handelt, wird kein Bild angezeigt."
+    }
+   ],
+   "ort": {
+    "name": "Kaschmir, Indien"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Entfernung nicht belegter spezifischer Zahlen im Entwurf, um den Text strikt an die Vorlagen zu binden."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Lawine",
+      "Eine große Menge Schnee, die plötzlich einen Berg hinunterstürzt."
+     ],
+     [
+      "Unionsterritorium",
+      "Ein Gebiet, das direkt von der zentralen Regierung eines Landes verwaltet wird."
+     ]
+    ],
+    "fragen": [
+     "Welche Rolle spielen private Helfer bei Naturkatastrophen laut den Berichten?",
+     "Wie unterscheidet sich die Berichterstattung zwischen den verschiedenen Medien in diesem Fall?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wann wurde Kaschmir nach Angaben der Berichte geteilt?",
+      "optionen": [
+       "Im Jahr 1947",
+       "Im Jahr 1989",
+       "Im Jahr 2025"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sowohl ZDFheute als auch BBC geben das Jahr 1947 als Jahr der Teilung an."
+     },
+     {
+      "frage": "Welcher Ort war von einer Lawine im Gurez-Tal betroffen?",
+      "optionen": [
+       "Srinagar",
+       "Gund Gul Sheikh",
+       "Sonamarg"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut den Berichten wurde das Dorf Gund Gul Sheikh im Gurez-Tal von einer Lawine getroffen."
+     },
+     {
+      "frage": "Welches Land verwaltet neben Indien ebenfalls Teile von Kaschmir?",
+      "optionen": [
+       "China",
+       "Pakistan",
+       "Afghanistan"
+      ],
+      "richtig": 1,
+      "erklaerung": "In den Berichten wird erwähnt, dass Kaschmir zwischen Indien und Pakistan geteilt ist."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "In der Region Kaschmir hat es schwere Lawinen gegeben. Viele Menschen sind gestorben.",
+    "absaetze": [
+     "Schneemassen haben Dörfer und Straßen in Kaschmir verschüttet.",
+     "Zahlreiche Touristen saßen fest und konnten nicht abreisen.",
+     "Einheimische Bewohner und Rettungskräfte helfen den Menschen vor Ort.",
+     "Die Region Kaschmir ist seit dem Jahr neunzehn siebenundvierzig geteilt."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Schwere Lawinen in Kaschmir fordern mehrere Todesopfer.",
+     "Zahlreiche Touristen saßen wegen starkem Schnee fest.",
+     "Einheimische und Rettungskräfte helfen den Betroffenen vor Ort."
+    ],
+    "lang": [
+     "Schwere Lawinenabgänge haben in der Region Kaschmir zu Todesfällen geführt.",
+     "Nach Angaben von Medien und Behörden kam es zu heftigen Schneefällen in den Bergen.",
+     "Dörfer wie Gund Gul Sheikh wurden von den Schneemassen verschüttet.",
+     "Zahlreiche Touristen saßen in der betroffenen Region fest.",
+     "Das ZDF und die British Broadcasting Corporation berichten über Einsätze von Rettungskräften und der Armee.",
+     "Nach Angaben der Berichte halfen auch viele einheimische Bewohner den gestrandeten Menschen.",
+     "Der Regierungschef Omar Abdullah sprach nach Medienangaben von extremen Schneefällen.",
+     "Kaschmir ist seit dem Jahr neunzehn siebenundvierzig zwischen Indien und Pakistan geteilt.",
+     "Behörden und Helfer suchen weiter nach vermissten Personen in den verschütteten Dörfern."
+    ],
+    "einfach": [
+     "Schwere Lawinen haben in Kaschmir Menschen getötet.",
+     "Viel Schnee hat Dörfer von der Außenwelt abgeschnitten.",
+     "Touristen saßen fest und brauchten Hilfe.",
+     "Einheimische Menschen gaben den Touristen Essen und Unterkunft.",
+     "Das Gebiet ist seit langem zwischen Indien und Pakistan geteilt."
+    ]
+   },
+   "kurz": [
+    "Schwere Lawinen in Kaschmir fordern zahlreiche Todesopfer.",
+    "Dörfer wie Gund Gul Sheikh sind von Schneemassen verschüttet.",
+    "Rettungskräfte und Einheimische versorgen gestrandete Touristen.",
+    "Die Region ist seit 1947 zwischen Indien und Pakistan geteilt."
+   ],
+   "fakten": [
+    [
+     "Teilung von Kaschmir seit",
+     "1947"
+    ]
+   ],
+   "dossier": {
+    "slug": "lawinen-kaschmir",
+    "titel": "Lawinen und Schneefälle in Kaschmir"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Kaschmir, Indien",
+    "lat": 33.665,
+    "lon": 75.163
+   },
+   "version": 5
+  },
   {
    "id": "ende-des-tankrabatts-spritpreise",
    "rubrik": "Wirtschaft",
@@ -2823,24 +3909,9 @@
    ],
    "bilder": [
     {
-     "art": "person",
-     "suchbegriff": "Manuela Schwesig",
-     "bildunterschrift": "Manuela Schwesig forderte eine Übergewinnsteuer für Mineralölkonzerne."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Katherina Reiche",
-     "bildunterschrift": "Bundeswirtschaftsministerin Katherina Reiche äußerte sich zum geplanten Spritpreisdeckel."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "Bundeskartellamt",
-     "bildunterschrift": "Das Bundeskartellamt soll künftig den Höchstpreis überwachen."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Gas station pump nozzle",
-     "bildunterschrift": "An den Zapfsäulen in Deutschland stiegen die Preise für Benzin und Diesel."
+     "art": "ort",
+     "suchbegriff": "Tankstelle Deutschland",
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -3016,7 +4087,7 @@
      "s": [
       0.25,
       4.83,
-      8.0,
+      8,
       12.33,
       18.6,
       22.61
@@ -3054,7 +4125,7 @@
       8.08,
       13.14,
       22.92,
-      29.0,
+      29,
       35.68,
       44.39,
       52.25
@@ -3142,7 +4213,8 @@
      "g": "w",
      "w": "Lena"
     }
-   ]
+   ],
+   "bildVersucht": true
   },
   {
    "id": "vierschanzentournee-deschwanden-neujahrsspringen",
@@ -3396,23 +4468,8 @@
    "bilder": [
     {
      "art": "person",
-     "suchbegriff": "Gregor Deschwanden ski jumper",
-     "bildunterschrift": "Gregor Deschwanden gewann das Neujahrsspringen in Garmisch-Partenkirchen."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Andreas Wellinger ski jumper",
-     "bildunterschrift": "Andreas Wellinger erreichte als bester Deutscher den siebten Platz."
-    },
-    {
-     "art": "ort",
-     "suchbegriff": "Garmisch-Partenkirchen ski jump",
-     "bildunterschrift": "Die Olympiaschanze in Garmisch-Partenkirchen war Schauplatz des windbedingten Wettkampfs."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Four Hills Tournament",
-     "bildunterschrift": "Die Vierschanzentournee ist eine traditionsreiche Skisprungserie in Deutschland und Österreich."
+     "suchbegriff": "Gregor Deschwanden",
+     "bildunterschrift": ""
     }
    ],
    "ort": {
@@ -3423,7 +4480,24 @@
    "wortwarnung": [
     "Chaos"
    ],
-   "bildInfos": [],
+   "bildInfos": [
+    {
+     "titel": "20150927 FIS Summer Grand Prix Hinzenbach 4587.jpg",
+     "beschreibung": "Fis Ski Jumping Summer Grand Prix in Hinzenbach, Upper Austria, 2015-09-27: Gregor Deschwanden",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg/1280px-20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg",
+     "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "seite": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg",
+     "urheber": "Ailura",
+     "lizenz": "CC BY-SA 3.0 at",
+     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "artikel": "Gregor Deschwanden",
+     "sprache": "de",
+     "art": "person",
+     "suchbegriff": "Gregor Deschwanden",
+     "bildunterschrift": "Der Schweizer Skispringer Gregor Deschwanden, Gewinner des Neujahrsspringens in Garmisch-Partenkirchen.",
+     "hinweis": "Archivfoto"
+    }
+   ],
    "ortInfo": {
     "name": "Garmisch-Partenkirchen, Deutschland",
     "lat": 47.492,
@@ -3542,7 +4616,425 @@
      "g": "w",
      "w": "Lena"
     }
-   ]
+   ],
+   "bildVersucht": true,
+   "bildInfo": {
+    "titel": "20150927 FIS Summer Grand Prix Hinzenbach 4587.jpg",
+    "beschreibung": "Fis Ski Jumping Summer Grand Prix in Hinzenbach, Upper Austria, 2015-09-27: Gregor Deschwanden",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg/1280px-20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "seite": "https://commons.wikimedia.org/wiki/File:20150927_FIS_Summer_Grand_Prix_Hinzenbach_4587.jpg",
+    "urheber": "Ailura",
+    "lizenz": "CC BY-SA 3.0 at",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "artikel": "Gregor Deschwanden",
+    "sprache": "de",
+    "art": "person",
+    "suchbegriff": "Gregor Deschwanden",
+    "bildunterschrift": "Der Schweizer Skispringer Gregor Deschwanden, Gewinner des Neujahrsspringens in Garmisch-Partenkirchen.",
+    "hinweis": "Archivfoto"
+   }
+  },
+  {
+   "id": "us-autoverbot-china",
+   "rubrik": "Wirtschaft",
+   "zeit": "2027-01-01T14:27:05.000Z",
+   "aktualisiert": "aktualisiert um 06:57 Uhr",
+   "titel": "Neues Gesetz in den Vereinigten Staaten verbietet Import chinesischer Autos",
+   "vorspann": "Die US-Regierung hat ein Gesetz in Kraft gesetzt, das die Einfuhr und den Verkauf von Autos aus China verbietet. Die chinesische Regierung kündigte Gegenmaßnahmen an und warf den USA Protektionismus vor.",
+   "eil": false,
+   "verstaendlich": {
+    "stufe": "schwer",
+    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
+   },
+   "zusammenfassung": [
+    "Die USA haben ein gesetzliches Importverbot für chinesische Autos beschlossen.",
+    "China kritisiert das Vorgehen als WTO-widrig und kündigt Gegenmaßnahmen an.",
+    "Die US-Regierung begründet den Schritt mit nationaler Sicherheit und dem Schutz heimischer Arbeitsplätze.",
+    "Zusätzlich verschärfen sich Handelskonflikte zwischen den USA, China und Kanada."
+   ],
+   "einig": [
+    [
+     "US-Präsident Donald Trump hat ein Gesetz zur Verbannung chinesischer Autos vom US-Markt unterzeichnet.",
+     [
+      "Spiegel",
+      "Zeit",
+      "Süddeutsche Zeitung",
+      "FAZ"
+     ]
+    ],
+    [
+     "Das chinesische Handelsministerium kündigte entschlossene Gegenmaßnahmen an.",
+     [
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Das Handelsministerium warf den USA Protektionismus und Verstöße gegen WTO-Regeln vor.",
+     [
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ],
+    [
+     "Der chinesische Autoherstellerverband CAAM warf den USA vor, ausländische Unternehmen für eigene Schwächen verantwortlich zu machen.",
+     [
+      "Spiegel",
+      "Süddeutsche Zeitung"
+     ]
+    ]
+   ],
+   "unklar": [
+    "Konkrete Details und Zeitpunkte zu den angekündigten Gegenmaßnahmen der chinesischen Regierung sind noch unklar, da das Handelsministerium keine genauen Angaben nannte."
+   ],
+   "positionen": [
+    [
+     "Handelsministerium China",
+     "Das Gesetz verstößt gegen WTO-Regeln und ist Protektionismus; es wird Gegenmaßnahmen geben.",
+     "Spiegel"
+    ],
+    [
+     "Autoherstellerverband CAAM China",
+     "Die USA machen ausländische Unternehmen für eigene Industrieschwächen verantwortlich.",
+     "Spiegel"
+    ],
+    [
+     "US-Präsident Donald Trump",
+     "Das Gesetz schützt Arbeitsplätze und die nationale Sicherheit vor Datenabfluss.",
+     "FAZ"
+    ],
+    [
+     "Senatorin Elissa Slotkin",
+     "Eine Öffnung des Marktes wäre ein Auslöschungsereignis für die amerikanische Industrie.",
+     "FAZ"
+    ],
+    [
+     "Kanadischer Premierminister Mark Carney",
+     "Die US-Zollerhöhungen sind ungerechtfertigt und verstoßen gegen das USMCA-Abkommen.",
+     "FAZ"
+    ]
+   ],
+   "fehlend": "Stimmen von Vertretern der europäischen Autoindustrie oder direkt betroffener Unternehmen aus Japan und Südkorea zu den Lieferkettenveränderungen.",
+   "medien": [
+    {
+     "name": "Spiegel",
+     "typ": "Nachrichtenmagazin",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 11:40",
+     "fokus": "Reaktionen und Wirtschaftszahlen",
+     "text": "Der Spiegel beleuchtet vor allem die Reaktionen des chinesischen Handelsministeriums und des Autoverbandes CAAM sowie die drohenden wirtschaftlichen Folgen.",
+     "url": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 2,
+      "woerter": 343,
+      "satzlaenge": 15,
+      "langeWoerter": 38
+     },
+     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Zeit",
+     "typ": "Wochenzeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 08:54",
+     "fokus": "–",
+     "text": "Die US-Regierung hat chinesische Autohersteller per Gesetz vom US-Markt verbannt. Das Land will sich wehren, Details nannte es bisher jedoch nicht.",
+     "url": "https://www.zeit.de/wirtschaft/2027-01/us-importverbot-autos-china-donald-trump-gesetz-vergeltung-gxe",
+     "video": false,
+     "lesbar": null,
+     "traeger": "Zeitverlag Gerd Bucerius, mehrheitlich DvH Medien (Dieter von Holtzbrinck)",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "Süddeutsche Zeitung",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 10:43",
+     "fokus": "–",
+     "text": "Ein neues Gesetz verbietet die Einfuhr und den Verkauf von Autos, die in China produziert wurden. Die Volksrepublik will zu gegebener Zeit bekannt geben, wie sie reagieren wird – und wirft den USA schwere Verstöße gegen Handelsregeln vor.",
+     "url": "https://www.sueddeutsche.de/wirtschaft/china-usa-handelsstreit-autos-li.3603612",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 10,
+      "minuten": 1,
+      "woerter": 294,
+      "satzlaenge": 15,
+      "langeWoerter": 34
+     },
+     "traeger": "Süddeutscher Verlag, gehört zur Südwestdeutschen Medien Holding",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    },
+    {
+     "name": "FAZ",
+     "typ": "Tageszeitung",
+     "art": "privates Medium",
+     "stamm": true,
+     "datum": "01.01.27, 15:27",
+     "fokus": "Hintergründe und politische Details",
+     "text": "Die FAZ liefert tiefgehende Details zum Gesetzestext, den Ausnahmen für Mercedes-Benz und den parallel laufenden Handelskonflikten mit Kanada.",
+     "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/donald-trump-unterzeichnet-gesetz-chinesische-autos-bis-2042-verboten-accg-201819381.html",
+     "video": false,
+     "lesbar": {
+      "stufe": "mittel",
+      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
+      "klasse": 11,
+      "minuten": 3,
+      "woerter": 660,
+      "satzlaenge": 15,
+      "langeWoerter": 36
+     },
+     "traeger": "Frankfurter Allgemeine Zeitung GmbH, Gesellschafterin ist die FAZIT-Stiftung",
+     "finanzierung": "Abos und Werbung",
+     "publikumWert": null
+    }
+   ],
+   "unterschiede": [
+    [
+     "Detaillierungsgrad",
+     "Während Spiegel und Süddeutsche Zeitung vor allem die chinesischen Reaktionen und den CAAM-Verband zitieren, geht die FAZ stark auf die parlamentarischen Hintergründe, die Ausnahmeregelung für Mercedes und den Konflikt mit Kanada ein."
+    ]
+   ],
+   "wfragen": {
+    "wer": "US-Präsident Donald Trump und das chinesische Handelsministerium",
+    "was": "Unterzeichnung eines Gesetzes zum Importverbot chinesischer Autos",
+    "wann": "Zum Jahreswechsel beziehungsweise Neujahrstag",
+    "wo": "Washington, USA, und Peking, China",
+    "wie": "Durch ein im Kongress beschlossenes und unterzeichnetes Gesetz",
+    "warum": "Zum Schutz von Arbeitsplätzen, wegen Sicherheitsbedenken und Vorwürfen unfairen Wettbewerbs laut den USA",
+    "quellenlage": "Berichte von Spiegel, Zeit, Süddeutsche Zeitung und FAZ"
+   },
+   "artikel": [
+    {
+     "ueberschrift": "Einfuhrverbot für Fahrzeuge aus China",
+     "absaetze": [
+      "Auf dem amerikanischen Markt sind ab dem Jahreswechsel keine chinesischen Autos mehr zugelassen. US-Präsident Donald Trump hat ein entsprechendes Gesetz unterzeichnet, das die Einfuhr und den Verkauf von Fahrzeugen untersagt. Betroffen sind Autos, die überwiegend in China entwickelt oder hergestellt wurden. Das Verbot gilt laut der FAZ vorerst bis mindestens zum Jahr 2042. Das Handelsministerium in Washington erhält zudem die Befugnis, die Frist über das Jahr 2042 hinaus zu verlängern.",
+      "Das Gesetz trägt die Bezeichnung Connected Vehicle Security Act. Zwar ist der amerikanische Markt für chinesische Anbieter nach Berichten der FAZ bereits durch Einfuhrzölle von mehr als 100 Prozent und weitere Restriktionen weitgehend versperrt gewesen, doch das neue Gesetz blockiert ihn nun vollständig. Das Gesetzesvorhaben war im Dezember im Kongress mit deutlicher Mehrheit und der Unterstützung beider politischer Parteien verabschiedet worden.",
+      "Ursprünglich stellte das Gesetz eine erhebliche Gefahr für den deutschen Automobilkonzern Mercedes-Benz dar. Da der Entwurf auch eine Blockade für Hersteller mit chinesischen Investoren vorsah, drohten Einschränkungen, weil knapp 20 Prozent des Unternehmens zu chinesischen Aktionären gehören. Nach Angaben der FAZ wurde der ursprüngliche Gesetzentwurf jedoch vor der Unterzeichnung abgeändert. Dies ermöglicht dem deutschen Autohersteller nun den Verbleib auf dem amerikanischen Markt."
+     ]
+    },
+    {
+     "ueberschrift": "Reaktionen und Vorwürfe aus Peking",
+     "absaetze": [
+      "Die Volksrepublik China hat zunächst zurückhaltend auf das US-Importverbot reagiert. Das Handelsministerium in Peking kündigte an, zu gegebener Zeit konkrete Schritte bekannt zu geben. Man werde entschlossene Gegenmaßnahmen ergreifen, um die Interessen chinesischer Unternehmen zu schützen. Die Regierung warf den USA Protektionismus vor. Nach Angaben der Ministerien verstößt das Gesetz schwer gegen grundlegende Regeln der Welthandelsorganisation, kurz WTO.",
+      "Auch der chinesische Autoherstellerverband CAAM äußerte Kritik an dem Vorgehen der Vereinigten Staaten. Laut Berichten von Spiegel und Süddeutscher Zeitung bezichtigte der Verband die USA, ausländische Unternehmen für die Schwächen der eigenen Industrie verantwortlich zu machen. Durch die Abschottung werde die US-Industrie demnach weiter an Wettbewerbsfähigkeit verlieren. Der Verband verwies zudem darauf, dass das Verbot Unternehmen aus Europa, Japan und Südkorea dazu zwinge, ihre Lieferketten umzubauen.",
+      "Die chinesische Regierung kritisierte neben dem Autoverbot auch ein weiteres Gesetz aus den Vereinigten Staaten. Das Außenministerium in Peking bemängelte laut FAZ, dass die US-Regierung Handelsfragen als Waffe einsetze. Hintergrund ist ein weiteres Gesetzespaket des Kongresses, das den Export leistungsstarker Computerchips und zugehöriger Ausrüstung nach China einschränken soll. China hatte für den Fall von Erschwernissen beim Zugang zu Künstlicher-Intelligenz-Chips ebenfalls entschlossene Gegenmaßnahmen angekündigt."
+     ]
+    },
+    {
+     "ueberschrift": "Hintergründe und Begründungen in den USA",
+     "absaetze": [
+      "Die US-Regierung begründet das Importverbot offiziell mit der nationalen Sicherheit und dem Schutz von Arbeitsplätzen. In den Vereinigten Staaten gibt es demnach die Sorge, dass über vernetzte Fahrzeuge sensible Daten nach China abfließen könnten. Befürworter des Gesetzes argumentierten zudem, dass chinesische Autohersteller dank staatlicher Hilfen in ihrer Heimat einen unfairen Vorteil auf dem Weltmarkt besitzen. Die demokratische Senatorin Elissa Slotkin bezeichnete eine etwaige Öffnung des US-Marktes für chinesische Autos als ein Auslöschungsereignis für die amerikanische Industrie.",
+      "Der republikanische Senator Bernie Moreno erklärte nach der Unterzeichnung des Gesetzes, dass die Ära des Ausverkaufs der amerikanischen Industrie für chinesische Billigwaren offiziell vorbei sei. Amerika werde nicht Chinas goldenes Ticket für globale Autodominanz werden. Auch der Autoverband Alliance for Automotive Innovation unterstützte diese Haltung in einer Mitteilung. US-Präsident Trump hatte noch wenige Monate zuvor erklärt, er sei für einen Markteintritt chinesischer Hersteller offen, sofern diese ihre Fahrzeuge direkt in den USA produzieren.",
+      "Das neue Gesetz belastet das ohnehin angespannte Verhältnis zwischen den Vereinigten Staaten und China weiter. Zwar hatte Trump zuvor ein freundliches Verhältnis mit dem chinesischen Staatschef Xi Jinping gepflegt und der im Jahr 2025 geschlossene Waffenstillstand im Handelskonflikt erst kurz vor Jahresende um weitere sechs Monate verlängert. Die nun beschlossenen Gesetze zum Autoverbot und zur Chip-Blockade zielen nach Berichten der FAZ jedoch darauf ab, die Position Chinas wirtschaftlich zu schwächen."
+     ]
+    },
+    {
+     "ueberschrift": "Weitere Handelskonflikte im nordamerikanischen Raum",
+     "absaetze": [
+      "Neben dem Konflikt mit China verschärfte US-Präsident Donald Trump zum Jahreswechsel auch den Handelsstreit mit dem Nachbarland Kanada. Laut der FAZ kündigte Trump an, die Zölle auf Autos und Autoteile aus Kanada von bislang 25 auf 35 Prozent zu erhöhen. Kanadas Premierminister Mark Carney kritisierte diesen Schritt über die Plattform X als ungerechtfertigt und als direkten Verstoß gegen das Handelsabkommen USMCA zwischen den USA, Mexiko und Kanada.",
+      "Premierminister Carney fügte hinzu, dass diese neuen Zölle der gesamten amerikanischen Autoindustrie schaden würden. Darüber hinaus kündigte das Weiße Haus einen Importzoll von 15 Prozent auf raffiniertes Kupfer an. Dieser Zoll soll ebenfalls zum 1. Januar in Kraft treten und nach den Plänen der US-Regierung innerhalb eines Jahres auf 30 Prozent erhöht werden. Die Entwicklungen verdeutlichen eine Verschärfung protektionistischer Maßnahmen der US-Regierung gegenüber verschiedenen Handelspartnern."
+     ]
+    }
+   ],
+   "zeitleiste": [
+    [
+     "1. Januar 2027",
+     "Vorgesehener Inkrafttretungstermin des Verbots laut ZDFheute."
+    ],
+    [
+     "10. Juli 2027",
+     "Ende der Pause im Zoll- und Handelsstreit laut Tagesschau/ARD."
+    ],
+    [
+     "2032",
+     "Ablauf der verlängerten Verbote für schwere Lastwagen und Busse aus China."
+    ],
+    [
+     "Mindestens 2042",
+     "Frühestmögliches Auslaufen des 15-jährigen Importverbots für Autos."
+    ],
+    [
+     "Mitte Dezember 2026",
+     "Der US-Kongress beschließt das Gesetz mit breiter überparteilicher Mehrheit."
+    ],
+    [
+     "31. Dezember 2026",
+     "US-Präsident Donald Trump unterzeichnet das Importverbot."
+    ],
+    [
+     "1. Januar 2027",
+     "Vorgesehener Inkrafttretungstermin des Verbots."
+    ],
+    [
+     "Mindestens 2042",
+     "Frühestmögliches Auslaufen des Importverbots für Autos laut FAZ."
+    ]
+   ],
+   "bilder": [
+    {
+     "art": "person",
+     "suchbegriff": "Donald Trump politician",
+     "bildunterschrift": "US-Präsident Donald Trump unterzeichnete das neue Gesetz zur Blockade chinesischer Importautos."
+    },
+    {
+     "art": "institution",
+     "suchbegriff": "World Trade Organization headquarters",
+     "bildunterschrift": "Das chinesische Handelsministerium warf den USA vor, gegen die Regeln der Welthandelsorganisation zu verstoßen."
+    },
+    {
+     "art": "ort",
+     "suchbegriff": "Beijing cityscape",
+     "bildunterschrift": "In Chinas Hauptstadt Peking kündigte das Handelsministerium Gegenmaßnahmen an."
+    },
+    {
+     "art": "symbol",
+     "suchbegriff": "Electric car charging station",
+     "bildunterschrift": "Das neue US-Gesetz betrifft insbesondere vernetzte Fahrzeuge und den Automarkt."
+    }
+   ],
+   "ort": {
+    "name": "Washington, USA"
+   },
+   "geprueft": true,
+   "korrekturen": [
+    "Unerwünschte Verweise auf Tagesschau oder ARD aus der Zeitleiste entfernt.",
+    "Bezeichnungen und Zahlen in der Zeitleiste und den Artikeln exakt an die Originalberichte angepasst."
+   ],
+   "wortwarnung": [],
+   "lernen": {
+    "begriffe": [
+     [
+      "Protektionismus",
+      "Eine Wirtschaftspolitik, bei der ein Land die eigene Wirtschaft vor ausländischer Konkurrenz schützt, zum Beispiel durch Verbote oder hohe Steuern auf Importe."
+     ],
+     [
+      "Welthandelsorganisation",
+      "Eine internationale Organisation, die globale Handelsregeln überwacht und Handelsstreitigkeiten zwischen Ländern schlichtet."
+     ],
+     [
+      "Zoll",
+      "Eine Steuer, die beim Import von Waren aus einem anderen Land bezahlt werden muss."
+     ]
+    ],
+    "fragen": [
+     "Welche Argumente nennen die USA und China jeweils für ihre Handlungen im Handelskonflikt?",
+     "Welche Rolle spielen internationale Abkommen und Organisationen wie die Welthandelsorganisation in diesem Konflikt?"
+    ],
+    "quiz": [
+     {
+      "frage": "Wer hat das Gesetz zum Importverbot chinesischer Autos in den USA unterzeichnet?",
+      "optionen": [
+       "US-Präsident Donald Trump",
+       "Der chinesische Staatschef Xi Jinping",
+       "Kanadas Premierminister Mark Carney"
+      ],
+      "richtig": 0,
+      "erklaerung": "Laut übereinstimmenden Berichten von Spiegel, Zeit, Süddeutscher Zeitung und FAZ hat US-Präsident Donald Trump das Gesetz unterzeichnet."
+     },
+     {
+      "frage": "Wie reagierte das chinesische Handelsministerium auf das Gesetz?",
+      "optionen": [
+       "Es stimmte den Maßnahmen zu.",
+       "Es kündigte entschlossene Gegenmaßnahmen an.",
+       "Es trat sofort zurück."
+      ],
+      "richtig": 1,
+      "erklaerung": "Dem Spiegel und der Süddeutschen Zeitung zufolge teilte das Handelsministerium in Peking mit, man werde entschlossene Gegenmaßnahmen ergreifen."
+     },
+     {
+      "frage": "Welche Begründung nennen die USA für das Verbot vernetzter Autos aus China?",
+      "optionen": [
+       "Zu hohe Transportkosten über das Meer",
+       "Sorgen um sensible Daten und den Schutz von Arbeitsplätzen",
+       "Mangelndes Interesse der US-Bürger an Autos"
+      ],
+      "richtig": 1,
+      "erklaerung": "Laut Spiegel und Süddeutscher Zeitung gibt es in den USA Sorgen wegen sensibler Daten und dem Schutz von Arbeitsplätzen."
+     }
+    ]
+   },
+   "einfach": {
+    "vorspann": "Die USA haben ein neues Gesetz beschlossen. Autos aus China dürfen nicht mehr in den USA verkauft werden.",
+    "absaetze": [
+     "US-Präsident Donald Trump hat das Gesetz unterzeichnet. Es verbietet die Einfuhr von Autos, die in China hergestellt wurden.",
+     "Die Regierung in den USA sagt, das Gesetz schützt Arbeitsplätze. Außerdem gibt es Sorgen um die Datensicherheit.",
+     "Die chinesische Regierung kritisiert das Verbot scharf. Sie wirft den USA unfairen Handel vor und will Gegenmaßnahmen ergreifen.",
+     "Zusätzlich gibt es Streit um Zölle zwischen den USA und dem Nachbarland Kanada."
+    ]
+   },
+   "video": {
+    "kurz": [
+     "Die USA verbieten den Verkauf von Autos aus China per Gesetz.",
+     "Die chinesische Regierung kündigte daraufhin entschlossene Gegenmaßnahmen an.",
+     "Nach Angaben der US-Regierung dient der Schritt dem Schutz von Arbeitsplätzen und der Sicherheit."
+    ],
+    "lang": [
+     "Die USA haben ein neues Gesetz erlassen, das den Import von Autos aus China verbietet.",
+     "US-Präsident Donald Trump unterzeichnete das Verbot zum Jahreswechsel in Washington.",
+     "Betroffen sind Fahrzeuge, die in China entwickelt oder hergestellt wurden.",
+     "Das Verbot soll laut Berichten der Frankfurter Allgemeinen Zeitung bis mindestens zum Jahr zweitausendzweiundvierzig gelten.",
+     "Die US-Regierung begründet den Schritt nach Angaben aus Medien mit der nationalen Sicherheit und dem Schutz heimischer Arbeitsplätze.",
+     "Das chinesische Handelsministerium in Peking kritisierte das Gesetz als Protektionismus und warft den USA Verstöße gegen Regeln der Welthandelsorganisation vor.",
+     "Nach Angaben des Handelsministeriums wird die Volksrepublik zu gegebener Zeit entschlossene Gegenmaßnahmen ergreifen.",
+     "Das Gesetz verschärft das angespannte Verhältnis zwischen den beiden großen Wirtschaftsmächten weiter.",
+     "Zusätzlich kündigte die US-Regierung höhere Zölle auf Waren aus Kanada an.",
+     "Kanadas Premierminister Mark Carney kritisierte diese Zölle als ungerechtfertigt."
+    ],
+    "einfach": [
+     "Die USA verbieten den Verkauf von Autos aus China.",
+     "Das hat US-Präsident Donald Trump so entschieden.",
+     "Das neue Gesetz soll Arbeitsplätze in Amerika schützen.",
+     "China findet das gar nicht gut.",
+     "Die Regierung in Peking kündigte bereits Gegenmaßnahmen an.",
+     "Auch mit Kanada gibt es Streit um den Handel."
+    ]
+   },
+   "kurz": [
+    "Die USA verbieten die Einfuhr von Autos aus China per Gesetz.",
+    "China kritisiert das Gesetz als WTO-widrig und kündigt Gegenmaßnahmen an.",
+    "Die US-Regierung nennt nationale Sicherheit und den Schutz von Arbeitsplätzen als Gründe.",
+    "Auch der Handelsstreit mit Kanada verschärft sich durch neue Zölle."
+   ],
+   "fakten": [
+    [
+     "Frühestmögliches Auslaufen des Autoverbots",
+     "Jahr 2042"
+    ],
+    [
+     "Zoll auf Autos und Autoteile aus Kanada laut Ankündigung",
+     "35 Prozent"
+    ],
+    [
+     "Importzoll auf raffiniertes Kupfer",
+     "15 Prozent"
+    ]
+   ],
+   "dossier": {
+    "slug": "us-china-handelskonflikt",
+    "titel": "Handelskonflikt zwischen den USA und China"
+   },
+   "bildInfos": [],
+   "ortInfo": {
+    "name": "Washington, USA",
+    "lat": 38.895,
+    "lon": -77.036
+   },
+   "version": 5,
+   "bildVersucht": true
   },
   {
    "id": "brandkatastrophe-crans-montana",
@@ -4155,486 +5647,6 @@
      ],
      "g": "w",
      "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "lawinenunglueck-kaschmir-indien",
-   "rubrik": "Welt",
-   "zeit": "2026-12-31T19:18:26.000Z",
-   "aktualisiert": "aktualisiert um 09:08 Uhr",
-   "titel": "Lawinenunglück im indisch kontrollierten Teil von Kaschmir",
-   "vorspann": "Nach schweren Schneefällen in der Himalaya-Region hat eine Lawine ein abgelegenes Dorf im indischen Teil Kaschmirs verschüttet. Behörden und Regierungsvertreter machen unterschiedliche Angaben zur Zahl der Todesopfer und Vermissten.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
-   },
-   "zusammenfassung": [
-    "Eine schwere Lawine hat das abgelegene Dorf Gund Gul Sheikh im indischen Teil Kaschmirs verschüttet.",
-    "Die Behörden und Regierungsvertreter nennen unterschiedliche Zahlen zu den Todesopfern und Vermissten.",
-    "Rettungskräfte, die Armee und Hubschrauber versuchen unter schwierigen Wetterbedingungen, Überlebende zu bergen und Eingeschlossene zu versorgen.",
-    "Bewohner kritisieren die Rettungsmaßnahmen der Behörden, während die Region unter starken Schneefällen leidet."
-   ],
-   "einig": [
-    [
-     "Eine Lawine hat ein Dorf im Gurez-Tal in Kaschmir verschüttet.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "An den Rettungsarbeiten beteiligen sich Einheiten der Armee und Hilfskräfte.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutsche Welle"
-     ]
-    ],
-    [
-     "Heftige Schneefälle gingen dem Lawinenabgang voraus.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Deutsche Welle"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Die genaue Gesamtzahl der Todesopfer und Vermissten ist unklar, da verschiedene Regierungsstellen und Polizeisprecher unterschiedliche Zahlen nennen."
-   ],
-   "positionen": [
-    [
-     "Jitendra Singh (Indischer Minister für Wissenschaft und Technologie)",
-     "Er ging von mehr als 65 Toten infolge des Lawinenabgangs aus.",
-     "Tagesschau/ARD,ZDFheute,Deutsche Welle"
-    ],
-    [
-     "Omar Abdullah (Regierungschef des Unionsterritoriums Jammu und Kaschmir)",
-     "Er sprach von schrecklichen Nachrichten und erklärte, dass umgehend Rettungskräfte entsandt wurden.",
-     "ZDFheute,Deutsche Welle"
-    ],
-    [
-     "Surinder Kumar Choudhary (Stellvertretender Regierungschef von Jammu und Kaschmir)",
-     "Er erklärte, dass etwa 60 weitere Menschen im Gebiet des Orts Gund Gul Sheikh unter den Schneemassen begraben sein könnten.",
-     "Deutsche Welle"
-    ],
-    [
-     "Demonstranten und Bewohner des Gurez-Tals",
-     "Sie warfen der Regierung vor, bei den Rettungsarbeiten zu langsam zu handeln und abgelegene Gebiete zu vergessen.",
-     "Tagesschau/ARD"
-    ]
-   ],
-   "fehlend": "Stimmen der pakistanischen Regierung oder Behörden zum Zustand der Region auf der anderen Seite der Kontrolllinie.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 20:18",
-     "fokus": "Proteste und Details der Rettung",
-     "text": "Berichtet ausführlich über die Proteste von Bewohnern in Srinagar und die schwierigen Bedingungen für Rettungshubschrauber.",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 12,
-      "minuten": 2,
-      "woerter": 393,
-      "satzlaenge": 14,
-      "langeWoerter": 43
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 16:48",
-     "fokus": "Rettung eines Kindes und Wetterlage",
-     "text": "Erwähnt die Rettung eines Kindes und gibt Details zu den allgemeinen Auswirkungen des Wintereinbruchs in Kaschmir.",
-     "url": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 10,
-      "minuten": 2,
-      "woerter": 453,
-      "satzlaenge": 13,
-      "langeWoerter": 39
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Deutsche Welle",
-     "typ": "Auslandssender (öffentlich finanziert)",
-     "art": "internationaler Sender",
-     "stamm": true,
-     "datum": "31.12.26, 12:34",
-     "fokus": "Zahlen des stellvertretenden Regierungschefs",
-     "text": "Führt Aussagen des stellvertretenden Regierungschefs Surinder Kumar Choudhary an und berichtet über Evakuierungen von Touristen.",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 12,
-      "minuten": 1,
-      "woerter": 274,
-      "satzlaenge": 14,
-      "langeWoerter": 42
-     },
-     "traeger": "Deutsche Welle, Anstalt des öffentlichen Rechts (Auslandsrundfunk)",
-     "finanzierung": "Steuermittel des Bundes",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Opferzahlen",
-     "Die Quellen nennen unterschiedliche Zahlen: Die Tagesschau meldet 31 geborgene Leichen und mindestens 65 vermutete Tote laut Regierung, während die Deutsche Welle von mindestens 28 Toten und 60 Verschütteten nach Angaben des Vize-Regierungschefs spricht."
-    ]
-   ],
-   "wfragen": {
-    "wer": "Behörden, Armee, Rettungskräfte und betroffene Bewohner",
-    "was": "Lawinenabgang nach starken Schneefällen mit zahlreichen Todesopfern",
-    "wann": "Ende Dezember 2026",
-    "wo": "Gurez-Tal, indischer Teil Kaschmirs",
-    "wie": "Schneemassen verschütteten das Dorf Gund Gul Sheikh und blockierten Verkehrswege",
-    "warum": "anhaltende heftige Schnee- und Regenfälle in der Region",
-    "quellenlage": "Polizeisprecher, Regierungsvertreter, Minister und Medienberichte"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das Ereignis im Gurez-Tal",
-     "absaetze": [
-      "In der Himalaya-Region hat ein schweres Lawinenunglück ein gesamtes Dorf im indisch kontrollierten Teil von Kaschmir getroffen. Die Lawine verschüttete das abgelegene Dorf Gund Gul Sheikh im gebirgigen Gurez-Tal. Das betroffene Dorf liegt auf einer Höhe von rund 2.400 Metern und ist fast 200 Kilometer von der größten Stadt Srinagar entfernt. Laut Tagesschau/ARD und ZDFheute liegt das Dorf nahe der Grenze zu Pakistan. Das Ereignis ereignete sich in einer ohnehin durch starke Schneefälle isolierten Region.",
-      "Zahlreiche Schneefälle hatten die Region tagelang heimgesucht und das öffentliche Leben vielerorts zum Erliegen gebracht. Das Gurez-Tal war infolge der Witterungsbedingungen seit Tagen von der Außenwelt abgeschnitten. Die Lawine traf das Dorf Gund Gul Sheikh am Sonntagabend, wie das ZDFheute berichtet. Die Kommunikationsverbindungen waren unterbrochen, weshalb die Nachricht von dem Unglück die Behörden erst mit Verzögerung erreichte. Die Stromversorgung in der betroffenen Umgebung war ebenfalls unterbrochen.",
-      "Die genaue Zahl der Opfer ist Gegenstand unterschiedlicher offizieller Angaben. Ein Polizeisprecher des Distrikts Bandipora erklärte, dass bislang 31 Leichen geborgen worden seien. Zudem würden mindestens weitere 25 Menschen vermisst. Die Tagesschau/ARD berichtet, dass die Regierung von mindestens 65 Toten ausgeht. Die Deutsche Welle nennt unter Berufung auf den stellvertretenden Regierungschef Surinder Kumar Choudhary mindestens 28 Tote und etwa 60 weitere Menschen, die im Gebiet noch unter den Schneemassen begraben sein könnten."
-     ]
-    },
-    {
-     "ueberschrift": "Rettungsarbeiten und schwierige Bedingungen",
-     "absaetze": [
-      "Die Rettungsarbeiten vor Ort gestalten sich nach Angaben der beteiligten Stellen als äußerst schwierig. Neben dem Katastrophenschutz beteiligen sich auch Einheiten der Armee an der Suche nach Überlebenden. Die Helfer kämpfen gegen anhaltende Schneemassen und erneute Schneefälle an. Nach Berichten von ZDFheute und indischen Medien wurde bei der Suche ein Kind gerettet. Die Rettungshubschrauber haben große Schwierigkeiten, in dem abgelegenen und verschneiten Gebiet zu landen.",
-      "Der indische Minister für Wissenschaft und Technologie, Jitendra Singh, erklärte gegenüber Reportern, dass sich die Bergung aufgrund der schlechten Wetterbedingungen schwierig gestalte. Ein Forschungsinstitut der indischen Streitkräfte warnte unterdessen, dass in dem betroffenen Gebiet und weiteren Regionen mit weiteren Lawinenabgängen zu rechnen ist. Die indischen Luftstreitkräfte setzten Armeehubschrauber ein, um gestrandete Zivilisten zu bergen und lebenswichtige Güter in schwer zugängliche Bergorte zu liefern.",
-      "Der Wintereinbruch hat in der gesamten Region zu extremen Bedingungen geführt. Vor dem Lawinenunglück hatte der Wintereinbruch in Kaschmir laut Deutscher Welle bereits Todesopfer durch Lawinen, Erdrutsche und Unfälle auf vereisten Straßen gefordert. Zehntausende Menschen sitzen fest, und manche Gebiete sind unter einer tiefen Schneedecke begraben. Die Behörden veranlassten die Evakuierung von Touristen aus dem Ausflugsort Sonamarg."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund und Reaktionen",
-     "absaetze": [
-      "Heftige Schneefälle sind in Kaschmir in den Monaten Dezember und Januar üblich. Die Region wird im Winter regelmäßig monatelang von der Außenwelt abgeschnitten, und die wichtigste Straßenverbindung bleibt gewöhnlich von November bis Mai gesperrt. Kaschmir ist seit der Unabhängigkeit von Indien und Pakistan im Jahr 1947 geteilt, und beide Länder beanspruchen das Gebiet vollständig für sich. Entlang der Kontrolllinie kamen in der Vergangenheit bei Lawinenabgängen auch zahlreiche Soldaten beider Staaten ums Leben.",
-      "Die Situation in der Region führt zu Kritik aus der Bevölkerung. Dutzende Bewohner des Gurez-Tals, die in Srinagar arbeiten, versammelten sich im Geschäftszentrum der Stadt zu einer Protestkundgebung. Sie warfen der Regierung vor, bei den Rettungsarbeiten zu langsam zu handeln. Ein Demonstrant namens Jameed Ahmed erklärte laut Tagesschau/ARD, dass abgelegene Gebiete wie das ihre von den Behörden die meiste Zeit des Jahres vergessen würden. Gleichzeitig wiesen Politiker wie der Regierungschef von Jammu und Kaschmir, Omar Abdullah, auf die Entsendung von Rettungskräften hin."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Freitag vergangener Woche",
-     "Beginn der heftigen Schnee- und Regenfälle in der Himalaja-Region."
-    ],
-    [
-     "Vergangene Tage",
-     "Starker Schneefall fordert mindestens 28 bis 30 Todesopfer durch Unfälle, Lawinen und Erdrutsche in Nordindien."
-    ],
-    [
-     "Aktuelle Berichte",
-     "Eine Lawine verschüttet das Dorf Gund Gul Sheikh; Behörden entsenden Rettungskräfte und befürchten etwa 60 Tote."
-    ],
-    [
-     "Freitag vergangener Woche",
-     "Heftige Schnee- und Regenfälle setzen in der Himalaja-Region ein und trennen Orte von der Außenwelt."
-    ],
-    [
-     "Sonntagabend",
-     "Die Lawine trifft laut Berichten das Dorf Gund Gul Sheikh im Gurez-Tal."
-    ],
-    [
-     "Vergangene Tage",
-     "Unwetter fordern vor dem Unglück mindestens 23 bis 28 Menschenleben; Armee bringt erste Zivilisten in Sicherheit."
-    ],
-    [
-     "31. Dezember 2026",
-     "Nachrichten über die Katastrophe erreichen die Behörden; mindestens 31 Tote werden gemeldet und Rettungsteams rücken vor."
-    ],
-    [
-     "1. Januar 2027",
-     "Behörden hoffen auf Wetterbesserung, um Rettungsmannschaften und Hubschrauber vollständig einsetzen zu können."
-    ],
-    [
-     "Sonntagabend",
-     "Eine Lawine trifft das Dorf Gund Gul Sheikh im Gurez-Tal."
-    ],
-    [
-     "31. Dezember 2026",
-     "Berichte über das Lawinenunglück erreichen die Behörden und Rettungsarbeiten laufen an."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "keins",
-     "suchbegriff": "keins",
-     "bildunterschrift": "Kein Bild wegen des Unglücks mit Toten."
-    }
-   ],
-   "ort": {
-    "name": "Gurez-Tal, Indien"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "Zahlen und Höhenangaben an die exakten Quellenangaben angepasst.",
-    "Nicht belegte Details und unbelegte Vorjahreszahlen entfernt."
-   ],
-   "wortwarnung": [
-    "Heftige"
-   ],
-   "lernen": {
-    "begriffe": [
-     [
-      "Lawine",
-      "Eine große Menge Schnee, die plötzlich einen Berg hinunterstürzt."
-     ],
-     [
-      "Kontrolllinie",
-      "Die Grenze zwischen dem indischen und dem pakistanischen Teil der Region Kaschmir."
-     ],
-     [
-      "Unionsterritorium",
-      "Ein Gebiet, das direkt von der nationalen Regierung verwaltet wird."
-     ]
-    ],
-    "fragen": [
-     "Welche Probleme können bei Rettungseinsätzen in schwer zugänglichen Bergregionen auftreten?",
-     "Warum ist es für Medien manchmal schwierig, genaue Opferzahlen bei Naturkatastrophen zu nennen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Welches Naturereignis hat das Dorf Gund Gul Sheikh getroffen?",
-      "optionen": [
-       "Ein Erdbeben",
-       "Eine Lawine",
-       "Ein Erdrutsch"
-      ],
-      "richtig": 1,
-      "erklaerung": "Laut allen Quellen hat eine Lawine das Dorf im Gurez-Tal verschüttet."
-     },
-     {
-      "frage": "Wer beteiligt sich neben dem Katastrophenschutz an den Rettungsarbeiten?",
-      "optionen": [
-       "Einheiten der Armee",
-       "Ausländische Hilfsorganisationen",
-       "Touristen"
-      ],
-      "richtig": 0,
-      "erklaerung": "Alle Quellen bestätigen, dass sich Einheiten der Armee an der Suche beteiligen."
-     },
-     {
-      "frage": "Wie hoch liegt das betroffene Dorf in etwa?",
-      "optionen": [
-       "1.200 Meter",
-       "2.400 Meter",
-       "4.000 Meter"
-      ],
-      "richtig": 1,
-      "erklaerung": "Die Berichte nennen eine Höhe von rund 2.400 Metern."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "Nach starkem Schnee in der Region Kaschmir hat eine Lawine ein ganzes Dorf unter sich begraben.",
-    "absaetze": [
-     "Eine Lawine ist in das Dorf Gund Gul Sheikh im indischen Teil von Kaschmir gestürzt.",
-     "Die Behörden und Politiker haben unterschiedliche Angaben zu den getöteten Menschen gemacht.",
-     "Einheiten der Armee und Rettungskräfte versuchen seitdem, Überlebende zu finden.",
-     "Wegen des schlechten Wetters und viel Schnee kommen die Helfer nur schwer voran.",
-     "Einige Bewohner werfen der Regierung vor, zu langsam zu helfen und abgelegene Orte zu vergessen."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Eine Lawine hat ein Dorf im indischen Teil von Kaschmir verschüttet.",
-     "Nach Angaben von Behörden sind mindestens 31 Menschen gestorben und viele weitere werden vermisst.",
-     "Die Rettungsarbeiten gestalten sich wegen starker Schneefälle sehr schwierig."
-    ],
-    "lang": [
-     "Eine schwere Lawine hat ein abgelegenes Dorf im indischen Teil von Kaschmir verschüttet.",
-     "Das Unglück ereignete sich im Gurez-Tal nach tagelangen, heftigen Schneefällen.",
-     "Nach Angaben von Behörden wurden bisher einunddreißig Leichen geborgen.",
-     "Ein Polizeisprecher teilte mit, dass mindestens fünfundzwanzig weitere Menschen vermisst werden.",
-     "Der indische Minister Jitendra Singh erklärte, er gehe von mehr als fünfundsechzig Toten aus.",
-     "Einheiten der indischen Armee und Rettungskräfte sind im Einsatz.",
-     "Bewohner warfen der Regierung bei einer Protestkundgebung vor, zu langsam zu handeln.",
-     "Die Region Kaschmir ist seit dem Jahr neunzehnshundertsiebenundvierzig zwischen Indien und Pakistan geteilt.",
-     "Die Suche nach Überlebenden dauert an."
-    ],
-    "einfach": [
-     "Eine Lawine hat ein Dorf in Kaschmir verschüttet.",
-     "Dort hatte es zuvor tagelang stark geschneit.",
-     "Nach Angaben der Polizei starben mindestens einunddreißig Menschen.",
-     "Viele weitere Menschen werden noch vermisst.",
-     "Soldaten und Helfer suchen nach Überlebenden.",
-     "Das Wetter macht die Suche sehr schwer."
-    ]
-   },
-   "kurz": [
-    "Eine schwere Lawine hat ein abgelegenes Dorf im indischen Teil Kaschmirs verschüttet.",
-    "Behörden und Regierungsvertreter nennen unterschiedliche Opferzahlen zwischen 28 und mehr als 65 Toten.",
-    "Die Armee und Rettungskräfte suchen unter schwierigen Wetterbedingungen nach Überlebenden.",
-    "Bewohner kritisieren die langsamen Rettungsmaßnahmen der Behörden in der eingeschneiten Region."
-   ],
-   "fakten": [
-    [
-     "Höhe des verschütteten Dorfes",
-     "2400 Meter"
-    ],
-    [
-     "Geborgene Leichen",
-     "31"
-    ],
-    [
-     "Vermisste Personen",
-     "mindestens 25"
-    ]
-   ],
-   "dossier": {
-    "slug": "lawinenunglueck-kaschmir",
-    "titel": "Lawinenunglück im indisch kontrollierten Teil von Kaschmir"
-   },
-   "bildInfos": [],
-   "ortInfo": {
-    "name": "Gurez-Tal, Indien",
-    "lat": 34.645,
-    "lon": 74.708
-   },
-   "version": 5,
-   "ton": [
-    {
-     "k": "Eine schwere Lawine hat ein abgelegenes Dorf im indischen Teil von Kaschmir vers",
-     "d": "663996ddd5.mp3",
-     "l": 42.6,
-     "s": [
-      0.25,
-      5.3,
-      9.99,
-      13.94,
-      19.14,
-      24.65,
-      28.77,
-      33.65,
-      39.94
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Eine Lawine hat ein Dorf im indischen Teil von Kaschmir verschüttet. Nach Angabe",
-     "d": "1c61d042f8.mp3",
-     "l": 14.45,
-     "s": [
-      0.25,
-      4,
-      10.09
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Eine Lawine hat ein Dorf in Kaschmir verschüttet. Dort hatte es zuvor tagelang s",
-     "d": "beabaa5df8.mp3",
-     "l": 18.88,
-     "s": [
-      0.25,
-      3.32,
-      6.2,
-      10.69,
-      13.49,
-      16.52
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die genaue Gesamtzahl der Todesopfer und Vermissten ist unklar, da verschiedene ",
-     "d": "a2cae01358.mp3",
-     "l": 9.05,
-     "s": [
-      0.25
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Was bedeutet eigentlich Lawine? Eine große Menge Schnee, die plötzlich einen Ber",
-     "d": "bc9556a28d.mp3",
-     "l": 6.69,
-     "s": [
-      0.25,
-      2.46
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "In der Himalaya-Region hat ein schweres Lawinenunglück ein gesamtes Dorf im indi",
-     "d": "b5efdb8f09.mp3",
-     "l": 45.51,
-     "s": [
-      0.25,
-      7.43,
-      12.73,
-      16.06,
-      22.07,
-      28.32,
-      33.51,
-      40.04
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Die Rettungsarbeiten vor Ort gestalten sich nach Angaben der beteiligten Stellen",
-     "d": "8a78e768d2.mp3",
-     "l": 55.72,
-     "s": [
-      0.25,
-      6.28,
-      11.55,
-      16.11,
-      21.74,
-      27.45,
-      37.06,
-      46.1
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Heftige Schneefälle sind in Kaschmir in den Monaten Dezember und Januar üblich. ",
-     "d": "5d9129695e.mp3",
-     "l": 55.78,
-     "s": [
-      0.25,
-      5.11,
-      14.04,
-      24.08,
-      30.98,
-      34.83,
-      42.79,
-      47.1
-     ],
-     "g": "m",
-     "w": "Thorsten"
     }
    ]
   },
@@ -6249,658 +7261,6 @@
       16.89,
       23.27,
       31.15
-     ],
-     "g": "w",
-     "w": "Lena"
-    }
-   ]
-  },
-  {
-   "id": "us-autoverbot-china",
-   "rubrik": "Wirtschaft",
-   "zeit": "2026-12-31T11:24:00.000Z",
-   "titel": "US-Präsident Trump setzt Importverbot für chinesische Autos in Kraft",
-   "vorspann": "US-Präsident Donald Trump hat ein Gesetz unterzeichnet, das die Einfuhr chinesischer Autos untersagt. Die Regelung gilt für mindestens 15 Jahre und stößt bei der Regierung in Peking auf scharfe Kritik.",
-   "eil": false,
-   "verstaendlich": {
-    "stufe": "schwer",
-    "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft"
-   },
-   "zusammenfassung": [
-    "US-Präsident Donald Trump hat das Gesetz 'Connected Vehicle Security Act of 2026' unterzeichnet, das die Einfuhr chinesischer Autos für mindestens 15 Jahre untersagt.",
-    "Das Gesetzespaket war Mitte Dezember von Demokraten und Republikanern im US-Kongress mit breiter Mehrheit verabschiedet worden.",
-    "US-Politiker begründen den Schritt mit dem Schutz heimischer Arbeitsplätze und dem Abwenden von Sicherheitsrisiken durch vernetzte Fahrzeugtechnik.",
-    "China kritisierte das Vorgehen scharf als ungerechtfertigten Protektionismus und kündigte an, eigene Rechte und Interessen zu verteidigen."
-   ],
-   "einig": [
-    [
-     "US-Präsident Donald Trump hat das Gesetz für das Importverbot chinesischer Autos unterzeichnet.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Das Gesetz wurde Mitte Dezember vom US-Kongress parteiübergreifend beschlossen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Das Verbot gilt für einen Mindestzeitraum von 15 Jahren und untersagt auch vernetzte Technologien mit China-Bezug.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute"
-     ]
-    ],
-    [
-     "Chinas Außenamtssprecherin Mao Ning verurteilte das Importverbot und warf den USA vor, den Begriff der nationalen Sicherheit zu weit auszulegen.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Befürworter des Gesetzes in den USA begründen die Maßnahme mit dem Schutz von Arbeitsplätzen in der heimischen Autoindustrie.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ],
-    [
-     "Auf chinesische Elektrofahrzeuge erhoben die USA bereits vor dem neuen Gesetz sehr hohe Zölle.",
-     [
-      "Tagesschau/ARD",
-      "ZDFheute",
-      "Spiegel"
-     ]
-    ]
-   ],
-   "unklar": [
-    "Das genaue Datum des Inkrafttretens: Laut Tagesschau/ARD tritt das Verbot mit der Unterschrift in Kraft, während ZDFheute den 1. Januar 2027 als Startdatum nennt.",
-    "Die Dauer des verlängerten Zollabkommens: ZDFheute berichtet von einer Verlängerung um sechs Monate, Tagesschau/ARD nennt eine Verlängerung bis zum 10. Juli 2027."
-   ],
-   "positionen": [
-    [
-     "Donald Trump (US-Präsident)",
-     "Setzte das Importverbot durch seine Unterschrift in Kraft.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Bernie Moreno (US-Senator, Republikaner)",
-     "Begrüßt das Gesetz und erklärt, der Ausverkauf der US-Industrie an billige China-Waren sei vorbei.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Elissa Slotkin (US-Senatorin, Demokratin)",
-     "Sieht im Gesetz einen notwendigen Schutz für die wirtschaftliche und nationale Sicherheit vor schweren Schäden.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Brett Guthrie (Ausschussvorsitzender US-Repräsentantenhaus, Republikaner)",
-     "Erklärt, das Vorhaben schütze Verbraucher sowie Millionen Industriearbeitsplätze.",
-     "Spiegel"
-    ],
-    [
-     "Mao Ning (Sprecherin Außenministerium China)",
-     "Kritisiert das Gesetz als politische Waffe und Protektionismus, der Lieferketten schade.",
-     "Tagesschau/ARD"
-    ],
-    [
-     "Vanessa Miller (Rechtsexpertin, Kanzlei Foley & Lardner)",
-     "Sieht Autos nun dauerhaft außerhalb von Verhandlungen und vermutet Chinas Hebel eher bei Rohstoffen.",
-     "ZDFheute"
-    ],
-    [
-     "Kritiker des Gesetzes",
-     "Befürchten den Ausschluss günstiger Elektrofahrzeuge in Zeiten eines reduzierten US-Angebots.",
-     "ZDFheute"
-    ]
-   ],
-   "fehlend": "Vertreter der chinesischen Automobilhersteller selbst sowie Verbände von US-Verbraucherorganisationen kommen in den Berichten nicht direkt zu Wort.",
-   "medien": [
-    {
-     "name": "Tagesschau/ARD",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 10:39",
-     "fokus": "Politischer Beschluss und Reaktionen",
-     "text": "Betont die Verabschiedung durch beide US-Parteien und die Datensicherheitsbedenken. Zitiert ausführlich die Sprecherin des chinesischen Außenministeriums.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 12,
-      "minuten": 2,
-      "woerter": 300,
-      "satzlaenge": 16,
-      "langeWoerter": 37
-     },
-     "traeger": "ARD – Gemeinschaft der Landesrundfunkanstalten",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.73
-    },
-    {
-     "name": "ZDFheute",
-     "typ": "öffentlich-rechtlich",
-     "art": "öffentlich-rechtlich",
-     "stamm": true,
-     "datum": "31.12.26, 12:24",
-     "fokus": "Marktwirkung und Handelskonflikt",
-     "text": "Beleuchtet Absatzzahlen, den Exportboom chinesischer Hersteller und Expertenanalysen zu Lieferketten. Erwähnt zudem die Verlängerung bestehender Lkw- und Busverbote.",
-     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
-     "video": false,
-     "lesbar": {
-      "stufe": "mittel",
-      "fuerWen": "normale Nachrichtensprache – ab etwa Klasse 9 gut lesbar",
-      "klasse": 11,
-      "minuten": 3,
-      "woerter": 642,
-      "satzlaenge": 15,
-      "langeWoerter": 37
-     },
-     "traeger": "ZDF, Anstalt des öffentlichen Rechts",
-     "finanzierung": "Rundfunkbeitrag",
-     "publikumWert": 3.66
-    },
-    {
-     "name": "Spiegel",
-     "typ": "Nachrichtenmagazin",
-     "art": "privates Medium",
-     "stamm": true,
-     "datum": "31.12.26, 08:46",
-     "fokus": "Industrielle Tragweite und Ausnahmen",
-     "text": "Hebt die Dimension des Eingriffs hervor und nennt Details zu betroffenen Herstellern wie Zeekr und Waymo. Erwähnt die Debatte um eine Betroffenheit von Mercedes-Benz.",
-     "url": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
-     "video": false,
-     "lesbar": {
-      "stufe": "schwer",
-      "fuerWen": "lange Sätze und viele Fachwörter – Vorwissen hilft",
-      "klasse": 13,
-      "minuten": 2,
-      "woerter": 354,
-      "satzlaenge": 19,
-      "langeWoerter": 41
-     },
-     "traeger": "SPIEGEL-Verlag Rudolf Augstein GmbH & Co. KG; die Mitarbeiter halten die Mehrheit",
-     "finanzierung": "Abos und Werbung",
-     "publikumWert": null
-    }
-   ],
-   "unterschiede": [
-    [
-     "Unternehmensbeispiele",
-     "Der Spiegel nennt Zeekr, Waymo, General Motors und Details zu Mercedes-Benz, die in den anderen Berichten fehlen."
-    ],
-    [
-     "Verlängerungsregeln",
-     "ZDFheute und Spiegel erwähnen die Befugnis des US-Handelsministeriums zur unbegrenzten Verlängerung, die Tagesschau/ARD nicht ausführt."
-    ],
-    [
-     "Marktzahlen",
-     "ZDFheute liefert als einzige Quelle konkrete Prozentzahlen zu Chinas Fahrzeugexporten und Gewinneinbrüchen."
-    ]
-   ],
-   "wfragen": {
-    "wer": "US-Präsident Donald Trump",
-    "was": "Inkraftsetzung eines Importverbots für chinesische Automobile",
-    "wann": "Ende Dezember 2026",
-    "wo": "Washington, D.C., USA",
-    "wie": "Durch Unterzeichnung des vom Kongress beschlossenen Gesetzes Connected Vehicle Security Act",
-    "warum": "Laut US-Politikern zum Schutz der nationalen Sicherheit und US-Arbeitsplätze",
-    "quellenlage": "Berichte von Tagesschau/ARD, ZDFheute und Spiegel"
-   },
-   "artikel": [
-    {
-     "ueberschrift": "Das ist passiert",
-     "absaetze": [
-      "US-Präsident Donald Trump hat ein weitreichendes Importverbot für Automobile aus China durch seine Unterschrift in Kraft gesetzt. Das Gesetz mit dem Titel 'Connected Vehicle Security Act of 2026' war Mitte Dezember vom US-Kongress mit breiter überparteilicher Mehrheit beschlossen worden. Es untersagt für einen Zeitraum von mindestens 15 Jahren weitgehend die Einfuhr, die Herstellung sowie den Verkauf von Fahrzeugen mit China-Bezug in den Vereinigten Staaten. Die Bestimmungen richten sich zudem gegen den Einsatz bestimmter Fahrzeugtechnologien, die eine Verbindung zu China aufweisen. Medienberichten zufolge gilt der Schritt als einer der bedeutendsten staatlichen Eingriffe in die Automobilbranche seit Jahrzehnten.",
-      "Die Bestätigung über das Inkrafttreten der neuen Vorschriften erfolgte unter anderem über den US-Senator Bernie Moreno, der den Entwurf mitverfasst hatte. Nach Angaben von ZDFheute tritt das Einfuhrverbot ab dem 1. Januar 2027 in Kraft, während Tagesschau/ARD von einem unmittelbaren Inkrafttreten nach der Unterschrift berichtet. Das US-Handelsministerium erhält durch die Regelung die Befugnis, das Verbot nach Ablauf der Mindestdauer auf unbestimmte Zeit weiter zu verlängern. Der Spiegel verweist darauf, dass die Beschränkungen damit mindestens bis in das Jahr 2042 Gültigkeit besitzen. Fahrzeuge aus China werden dadurch weitgehend vom US-Automobilmarkt ferngehalten.",
-      "Die Regierung der Volksrepublik China reagierte unverzüglich auf den Beschluss aus Washington mit deutlicher Zurückweisung. Das Außenministerium in Peking warf den Vereinigten Staaten vor, wirtschaftliche Fragen zu politisieren und internationale Handelsregeln zu verletzen. Chinesische Regierungsvertreter erklärten, die eigenen Rechte und wirtschaftlichen Interessen entschlossen verteidigen zu wollen. Der US-Markt gilt weltweit als der finanziell profitabelste Absatzmarkt für Automobile. Für die betroffenen Unternehmen bedeutet der Ausschluss erhebliche Veränderungen in ihren globalen Vertriebsstrategien."
-     ]
-    },
-    {
-     "ueberschrift": "Die Einzelheiten",
-     "absaetze": [
-      "Das verabschiedete Gesetzeswerk umfasst mehrere detaillierte Vorgaben für die Automobilbranche und deren Zulieferer. Neben Personenkraftwagen sind von den Neuregelungen auch andere Fahrzeugklassen betroffen. Laut ZDFheute wurden mit dem Gesetzespaket die bestehenden Verbote für schwere Lastkraftwagen sowie Busse aus China bis zum Jahr 2032 verlängert. US-Sicherheitsbehörden und Gesetzgeber begründen das Verbot vernetzter Fahrzeuge unter anderem mit der Befürchtung vor Datenabflüssen. Es bestehe das Risiko, dass sensible Daten amerikanischer Fahrerinnen und Fahrer nach China übermittelt werden könnten.",
-      "Im Vorfeld der endgültigen Verabschiedung hatte es Debatten über den genauen Anwendungsbereich des Gesetzes gegeben. Wie der Spiegel berichtet, drohte zu einem früheren Zeitpunkt auch dem deutschen Fahrzeughersteller Mercedes-Benz ein Verkaufsverbot auf dem US-Markt. Der Stuttgarter Automobilkonzern befindet sich zu knapp 20 Prozent in chinesischem Besitz. Der Gesetzentwurf wurde im Gesetzgebungsverfahren jedoch angepasst, sodass Mercedes-Benz vorerst nicht von den Beschränkungen erfasst wird. US-Automobilbauer hatten sich zuvor intensiv für das Verkaufsverbot chinesischer Modelle eingesetzt.",
-      "Die US-Hersteller verwiesen bei ihren Initiativen auf deutliche Zuwächse chinesischer Fahrzeuganbieter auf Drittmärkten. So konnten Hersteller aus China auf den Automobilmärkten in Europa und Mexiko zuletzt größere Marktanteile gewinnen. Laut ZDFheute verzeichneten Chinas große Autobauer bei ihren weltweiten Exporten ein Plus von gut 62 Prozent. Gleichzeitig sank der Gewinn der chinesischen Hersteller infolge eines harten Preiskampfs und einer schwachen Inlandsnachfrage um rund 30 Prozent. Die US-Unternehmen befürchteten ähnliche Marktentwicklungen auf dem heimischen Absatzmarkt."
-     ]
-    },
-    {
-     "ueberschrift": "Hintergrund",
-     "absaetze": [
-      "Bereits vor der Unterzeichnung des aktuellen Gesetzes galten in den Vereinigten Staaten strenge Beschränkungen für Kraftfahrzeuge aus China. Die US-Regierung hatte chinesische Elektrofahrzeuge bereits mit Zöllen von mehr als einhundert Prozent belegt, wodurch der reguläre Verkauf faktisch unterbunden war. Abgeordnete aus US-Bundesstaaten mit bedeutender eigener Autoproduktion befürchteten jedoch weiterhin Wettbewerbsnachteile durch staatlich subventionierte Importe. Sowohl im Senat als auch im Repräsentantenhaus fand der Gesetzentwurf daher Mitte Dezember Unterstützung bei Republikanern und Demokraten. Auch die Europäische Union diskutiert derzeit Maßnahmen gegen die wachsende Einfuhr von Kraftfahrzeugen aus China.",
-      "Die wirtschaftlichen Beziehungen zwischen Washington und Peking sind seit Jahren durch Handelskonflikte und gegenseitige Zölle geprägt. Tagesschau/ARD und ZDFheute berichten über Vereinbarungen zur Verlängerung von Pausen im Zoll- und Handelsstreit beider Staaten. Laut ZDFheute verlängerten beide Seiten ihr Zollabkommen um sechs Monate, um Zölle zu deckeln und den USA Lieferungen wichtiger Rohstoffe zu sichern. Tagesschau/ARD nennt als Datum für das Auslaufen dieser Pause den 10. Juli 2027. Peking hatte nach Berichten des Spiegels Vertreter von General Motors und anderen Autokonzernen zu Gesprächen über das Verbot einbestellt."
-     ]
-    },
-    {
-     "ueberschrift": "Zum Verständnis",
-     "absaetze": [
-      "Ein Gesetz tritt in den Vereinigten Staaten in der Regel erst in Kraft, nachdem es beide Kammern des Parlaments passiert hat und vom Präsidenten unterzeichnet wurde. Der US-Kongress setzt sich aus dem Senat und dem Repräsentantenhaus zusammen. Beide Kammern müssen einem Gesetzestext in übereinstimmender Fassung zustimmen, bevor dieser dem Staatsoberhaupt zur Unterschrift vorgelegt wird. Bei überparteilichen Vorhaben stimmen Abgeordnete der Demokratischen und der Republikanischen Partei gemeinsam für eine Gesetzesinitiative. Die Unterschrift des Präsidenten unter ein solches Bundesgesetz bindet die Ministerien und Vollzugsbehörden an die Durchsetzung der festgelegten Richtlinien."
-     ]
-    },
-    {
-     "ueberschrift": "Reaktionen",
-     "absaetze": [
-      "Die Reaktionen auf die Unterzeichnung spiegeln die unterschiedlichen politischen und wirtschaftlichen Interessenlagen wider. Der republikanische Senator Bernie Moreno, der an der Ausarbeitung beteiligt war, begrüßte den Schritt auf der Plattform X und erklärte, die Verramschung der heimischen Industrie sei beendet. Die demokratische Senatorin Elissa Slotkin betonte, das Gesetz schütze die nationale und wirtschaftliche Sicherheit der USA und wende Gefahren für die Industrie ab. Der republikanische Ausschussvorsitzende Brett Guthrie erklärte laut Spiegel, die Maßnahme schütze US-Verbraucher und gut bezahlte Industriejobs. Kritiker merken laut ZDFheute an, dass dadurch günstige Elektroautos vom Markt ferngehalten würden.",
-      "Die Sprecherin des chinesischen Außenministeriums, Mao Ning, bekundete in Peking die tiefe Unzufriedenheit und entschiedene Ablehnung ihrer Regierung. Die US-Regierung lege den Begriff der nationalen Sicherheit zu weit aus und mache Wirtschaftsfragen zur politischen Waffe. Mao erklärte, der Schritt schade US-Verbrauchern, helfe der US-Industrie nicht und gefährde weltweite Lieferketten. China werde seine legitimen Rechte und Interessen verteidigen, nannte zunächst aber keine konkreten Schritte. Die Handelsexpertin Vanessa Miller von der Kanzlei Foley & Lardner analysierte laut ZDFheute, dass China das Thema Automobile nun als dauerhaft verhandlungsfern einstufen werde."
-     ]
-    },
-    {
-     "ueberschrift": "Wie geht es weiter?",
-     "absaetze": [
-      "Offen bleibt derzeit, welche Gegenmaßnahmen die chinesische Führung im bilateralen Handel ergreifen wird. Nach Einschätzung der Expertin Vanessa Miller liegen wesentliche Druckmittel Chinas vor allem in vorgelagerten Lieferketten, etwa bei Seltenen Erden, kritischen Mineralien und Materialien für die Batterieproduktion. Ein direktes Vorgehen gegen den Absatz von US-Fahrzeugen auf dem chinesischen Markt gilt als weniger wahrscheinlich, da sich diese dort nur mäßig verkaufen. Das US-Handelsministerium wird die Vorgaben des neuen Gesetzes administrativ umsetzen. Parallel dazu bleiben die weiteren Verhandlungen im Rahmen der Zollvereinbarungen bis Mitte 2027 auf der diplomatischen Agenda beider Staaten."
-     ]
-    }
-   ],
-   "zeitleiste": [
-    [
-     "Mitte Dezember 2026",
-     "Der US-Kongress beschließt das Gesetz mit breiter überparteilicher Mehrheit."
-    ],
-    [
-     "31. Dezember 2026",
-     "US-Präsident Donald Trump unterzeichnet das Importverbot."
-    ],
-    [
-     "1. Januar 2027",
-     "Vorgesehener Inkrafttretungstermin des Verbots laut ZDFheute."
-    ],
-    [
-     "10. Juli 2027",
-     "Ende der Pause im Zoll- und Handelsstreit laut Tagesschau/ARD."
-    ],
-    [
-     "2032",
-     "Ablauf der verlängerten Verbote für schwere Lastwagen und Busse aus China."
-    ],
-    [
-     "Mindestens 2042",
-     "Frühestmögliches Auslaufen des 15-jährigen Importverbots für Autos."
-    ]
-   ],
-   "bilder": [
-    {
-     "art": "person",
-     "suchbegriff": "Donald Trump",
-     "bildunterschrift": "US-Präsident Donald Trump unterzeichnete das Bundesgesetz über das Importverbot chinesischer Fahrzeuge."
-    },
-    {
-     "art": "person",
-     "suchbegriff": "Elissa Slotkin",
-     "bildunterschrift": "Die demokratische US-Senatorin Elissa Slotkin verfasste den Gesetzentwurf zum Verbot mit."
-    },
-    {
-     "art": "institution",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Im US-Kapitol in Washington verabschiedeten Senat und Repräsentantenhaus das Gesetz im Dezember mit überparteilicher Mehrheit."
-    },
-    {
-     "art": "symbol",
-     "suchbegriff": "Electric car charging station",
-     "bildunterschrift": "Vernetzte Technologien und moderne Elektrofahrzeuge stehen im Zentrum des neuen US-Handelsgesetzes."
-    }
-   ],
-   "ort": {
-    "name": "Washington, D.C., USA"
-   },
-   "geprueft": true,
-   "korrekturen": [
-    "In 'einig' wurde die Quelle Spiegel beim Punkt zu verbotenen Fahrzeugtechnologien gestrichen, da Spiegel diese Detailbestimmung nicht ausdrücklich aufführt.",
-    "Im Abschnitt 'Zum Verständnis' wurde der Begriff 'präsidiales Dekret' entfernt, da es sich um ein vom Kongress verabschiedetes Bundesgesetz handelt.",
-    "In 'wfragen' wurde die Zeitangabe präzisiert, da Tagesschau/ARD und ZDFheute voneinander abweichende Zeitpunkte für das Inkrafttreten nennen."
-   ],
-   "wortwarnung": [],
-   "lernen": {
-    "begriffe": [
-     [
-      "Protektionismus",
-      "Eine Wirtschaftspolitik, die heimische Firmen vor ausländischer Konkurrenz schützt. Das geschieht zum Beispiel durch Zölle oder Importverbote."
-     ],
-     [
-      "Importverbot",
-      "Ein staatliches Gesetz, das die Einfuhr bestimmter Waren aus dem Ausland in das eigene Land komplett untersagt."
-     ],
-     [
-      "Kongress",
-      "Das Parlament der Vereinigten Staaten von Amerika. Es besteht aus zwei Kammern: dem Senat und dem Repräsentantenhaus."
-     ],
-     [
-      "Subventionen",
-      "Finanzielle Unterstützung vom Staat für Unternehmen. Dadurch können Produkte oft günstiger am Markt angeboten werden."
-     ]
-    ],
-    "fragen": [
-     "Welche Vor- und Nachteile kann ein Importverbot für Verbraucherinnen und Verbraucher im eigenen Land haben?",
-     "Warum begründen Politiker handelspolitische Maßnahmen häufig mit der nationalen Sicherheit?",
-     "Wie könnten Staaten Handelskonflikte lösen, ohne Einfuhrverbote oder hohe Zölle zu verhängen?"
-    ],
-    "quiz": [
-     {
-      "frage": "Wer hat das Gesetz zum Importverbot chinesischer Autos in den USA in Kraft gesetzt?",
-      "optionen": [
-       "US-Präsident Donald Trump",
-       "Senator Bernie Moreno",
-       "Außenamtssprecherin Mao Ning"
-      ],
-      "richtig": 0,
-      "erklaerung": "US-Präsident Donald Trump setzte das Gesetz durch seine Unterschrift offiziell in Kraft."
-     },
-     {
-      "frage": "Für welchen Mindestzeitraum gilt das beschlossene Importverbot?",
-      "optionen": [
-       "Fünf Jahre",
-       "Zehn Jahre",
-       "Fünfzehn Jahre"
-      ],
-      "richtig": 2,
-      "erklaerung": "Das Gesetz untersagt die Einfuhr und den Verkauf von Autos mit China-Bezug für mindestens 15 Jahre."
-     },
-     {
-      "frage": "Wie reagierte die chinesische Regierung auf das US-Gesetz?",
-      "optionen": [
-       "Sie begrüßte die klare Regelung für beide Staaten.",
-       "Sie äußerte deutliche Ablehnung und warf den USA Protektionismus vor.",
-       "Sie verhängte sofort ein vollständiges Verbot für amerikanische Waren."
-      ],
-      "richtig": 1,
-      "erklaerung": "Chinas Außenamtssprecherin Mao Ning bekundete tiefe Unzufriedenheit und kritisierte die Überdehnung nationaler Sicherheitsbegriffe."
-     }
-    ]
-   },
-   "einfach": {
-    "vorspann": "In den USA dürfen ab sofort keine Autos aus China mehr verkauft werden. US-Präsident Donald Trump hat ein entsprechendes Gesetz unterschrieben. Die Regelung soll mindestens 15 Jahre lang gelten.",
-    "absaetze": [
-     "Politiker aus den USA wollen mit diesem Verbot die eigene Autoindustrie schützen. Sie sagen, dass billige Autos aus China viele Arbeitsplätze in den Vereinigten Staaten gefährden würden. Außerdem befürchten amerikanische Behörden, dass moderne, vernetzte Autos Daten über amerikanische Fahrer sammeln und nach China senden könnten.",
-     "Das Gesetz wurde von den beiden großen US-Parteien, den Demokraten und den Republikanern, gemeinsam beschlossen. Schon vor diesem Verbot mussten chinesische Elektroautos sehr hohe Zölle zahlen. Nun ist der Verkauf ganz verboten.",
-     "Die Regierung in China kritisiert die Entscheidung sehr scharf. Eine Sprecherin sagte, die USA würden Sicherheitsfragen als Vorwand nutzen, um den Handel zu behindern. Das schade auch den Autokäufern in den USA und weltweiten Lieferketten.",
-     "Auch in den USA gibt es Kritik an dem Gesetz. Einige Fachleute sagen, dass dadurch günstige Elektroautos für normale Bürger fehlen werden. Ob China mit Gegenmaßnahmen reagiert, ist noch nicht bekannt."
-    ]
-   },
-   "video": {
-    "kurz": [
-     "Die Vereinigten Staaten verbieten die Einfuhr chinesischer Autos für mindestens fünfzehn Jahre.",
-     "Präsident Donald Trump setzte ein überparteiliches Gesetz des US-Kongresses durch seine Unterschrift in Kraft.",
-     "US-Politiker wollen heimische Arbeitsplätze schützen, während die Regierung in Peking scharfen Protest einlegte."
-    ],
-    "lang": [
-     "Die Vereinigten Staaten stoppen den Verkauf von chinesischen Kraftfahrzeugen auf ihrem Markt.",
-     "Präsident Donald Trump unterzeichnete ein neues Gesetz in der Hauptstadt Washington.",
-     "Der Beschluss verbietet die Einfuhr und den Bau chinesischer Autos für mindestens fünfzehn Jahre.",
-     "Beide Kammern des Parlaments hatten dem Gesetz Mitte Dezember mit breiter Mehrheit zugestimmt.",
-     "Befürworter wollen damit amerikanische Arbeitsplätze und sensible Daten der Bürger schützen.",
-     "Bereits zuvor galten Zölle von mehr als einhundert Prozent auf chinesische Elektroautos.",
-     "Chinas Außenamtssprecherin Mao Ning warf den USA vor, den Welthandel politisch zu behindern.",
-     "Kritiker warnen vor einem Mangel an günstigen Elektrofahrzeugen für amerikanische Verbraucher.",
-     "Bisher ist offen, ob die Führung in Peking mit eigenen Handelsbeschränkungen reagieren wird."
-    ],
-    "einfach": [
-     "In den USA gilt ein Verbot für Autos aus China.",
-     "Präsident Donald Trump hat das neue Gesetz unterschrieben.",
-     "Das Verbot soll für mindestens fünfzehn Jahre gelten.",
-     "Amerikanische Politiker wollen damit Fabriken und Arbeitsplätze schützen.",
-     "Die Regierung in China kritisiert diese Entscheidung sehr deutlich."
-    ]
-   },
-   "kurz": [
-    "US-Präsident Donald Trump unterzeichnete ein mindestens 15-jähriges Importverbot für chinesische Automobile.",
-    "Das Gesetz wurde im Kongress überparteilich von Republikanern und Demokraten beschlossen.",
-    "Befürworter nennen Arbeitsplatz- und Datensicherheit, Kritiker fürchten Mangel an günstigen Elektroautos.",
-    "Die Regierung in Peking protestierte scharf gegen die protektionistische Maßnahme Washingtons."
-   ],
-   "fakten": [
-    [
-     "Mindestdauer des Importverbots",
-     "15 Jahre"
-    ],
-    [
-     "Zollsatz auf chinesische E-Autos vor dem Gesetz",
-     "Über 100 Prozent"
-    ],
-    [
-     "Verlängerung des Verbots für schwere Lkw und Busse",
-     "Bis 2032"
-    ],
-    [
-     "Exportzuwachs chinesischer Autobauer",
-     "Gut 62 Prozent"
-    ],
-    [
-     "Gewinnrückgang chinesischer Autobauer",
-     "Rund 30 Prozent"
-    ],
-    [
-     "Chinesischer Anteil an Mercedes-Benz",
-     "Knapp 20 Prozent"
-    ]
-   ],
-   "dossier": {
-    "slug": "usa-china-handelsstreit-autos",
-    "titel": "Handelskonflikt zwischen den USA und China im Automobilsektor"
-   },
-   "bildInfo": {
-    "titel": "US Capitol east side.JPG",
-    "beschreibung": "\"Capitol Hill\"",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-    "urheber": "Martin Falbisoner",
-    "lizenz": "CC BY-SA 3.0",
-    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artikel": "Kapitol der Vereinigten Staaten",
-    "sprache": "de",
-    "art": "institution",
-    "suchbegriff": "United States Capitol",
-    "bildunterschrift": "Das US-Kapitol in Washington, wo Gesetze für die Vereinigten Staaten beschlossen werden.",
-    "hinweis": "Archivfoto"
-   },
-   "bildInfos": [
-    {
-     "titel": "US Capitol east side.JPG",
-     "beschreibung": "\"Capitol Hill\"",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-     "urheber": "Martin Falbisoner",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "artikel": "Kapitol der Vereinigten Staaten",
-     "sprache": "de",
-     "art": "institution",
-     "suchbegriff": "United States Capitol",
-     "bildunterschrift": "Das US-Kapitol in Washington, wo Gesetze für die Vereinigten Staaten beschlossen werden.",
-     "hinweis": "Archivfoto"
-    },
-    {
-     "titel": "Cologne Germany Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg",
-     "beschreibung": "Cologne, Germany: Electric Car Charging Point at TUV Rheinland Headquarters in Cologne, Germany",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg/1280px-Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg",
-     "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "seite": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg",
-     "urheber": "CEphoto, Uwe Aranas",
-     "lizenz": "CC BY-SA 3.0",
-     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "art": "symbol",
-     "suchbegriff": "Electric car charging station",
-     "bildunterschrift": "Eine Ladesäule für Elektroautos als Symbol für die Automobilbranche.",
-     "hinweis": "Symbolbild"
-    }
-   ],
-   "ortInfo": {
-    "name": "Washington, D.C., USA",
-    "lat": 38.895,
-    "lon": -77.036
-   },
-   "version": 5,
-   "bildVersucht": true,
-   "ton": [
-    {
-     "k": "Die Vereinigten Staaten stoppen den Verkauf von chinesischen Kraftfahrzeugen auf",
-     "d": "f36e36c0bf.mp3",
-     "l": 54.24,
-     "s": [
-      0.25,
-      5.84,
-      11.11,
-      17.51,
-      24.04,
-      30.05,
-      35.79,
-      42.26,
-      48.36
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Vereinigten Staaten verbieten die Einfuhr chinesischer Autos für mindestens ",
-     "d": "37d2285fea.mp3",
-     "l": 20.6,
-     "s": [
-      0.25,
-      6.2,
-      13.04
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "In den USA gilt ein Verbot für Autos aus China. Präsident Donald Trump hat das n",
-     "d": "359327e4d9.mp3",
-     "l": 20.44,
-     "s": [
-      0.25,
-      3.79,
-      7.57,
-      10.95,
-      16.11
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "Das genaue Datum des Inkrafttretens: Laut Tagesschau/ARD tritt das Verbot mit de",
-     "d": "a3b7eda305.mp3",
-     "l": 13.51,
-     "s": [
-      0.25,
-      9.07
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Was bedeutet eigentlich Protektionismus? Eine Wirtschaftspolitik, die heimische ",
-     "d": "7886317179.mp3",
-     "l": 11.79,
-     "s": [
-      0.25,
-      2.91,
-      7.89
-     ],
-     "g": "m",
-     "w": "Thorsten"
-    },
-    {
-     "k": "US-Präsident Donald Trump hat ein weitreichendes Importverbot für Automobile aus",
-     "d": "9150781eb1.mp3",
-     "l": 69.93,
-     "s": [
-      0.25,
-      8.59,
-      19.86,
-      30.52,
-      38.44,
-      46.05,
-      55.92,
-      60.79
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Das verabschiedete Gesetzeswerk umfasst mehrere detaillierte Vorgaben für die Au",
-     "d": "486c003695.mp3",
-     "l": 62.64,
-     "s": [
-      0.25,
-      8.09,
-      13.65,
-      23.78,
-      32.23,
-      40.11,
-      47.03,
-      56.18
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Bereits vor der Unterzeichnung des aktuellen Gesetzes galten in den Vereinigten ",
-     "d": "6302351c56.mp3",
-     "l": 73.9,
-     "s": [
-      0.25,
-      9.12,
-      19.57,
-      30.01,
-      39.29,
-      46.75,
-      54.83,
-      63.86
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Ein Gesetz tritt in den Vereinigten Staaten in der Regel erst in Kraft, nachdem ",
-     "d": "a66630138c.mp3",
-     "l": 43.02,
-     "s": [
-      0.25,
-      10.11,
-      15.35,
-      23.99,
-      33.1
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Die Reaktionen auf die Unterzeichnung spiegeln die unterschiedlichen politischen",
-     "d": "00ad4db1bc.mp3",
-     "l": 72.32,
-     "s": [
-      0.25,
-      7.65,
-      19.54,
-      31.24,
-      40.17,
-      47.29,
-      56.96,
-      64.53
-     ],
-     "g": "w",
-     "w": "Lena"
-    },
-    {
-     "k": "Offen bleibt derzeit, welche Gegenmaßnahmen die chinesische Führung im bilateral",
-     "d": "d592d0ee41.mp3",
-     "l": 46.94,
-     "s": [
-      0.25,
-      7.02,
-      20.67,
-      29.8,
-      36.39
      ],
      "g": "w",
      "w": "Lena"
